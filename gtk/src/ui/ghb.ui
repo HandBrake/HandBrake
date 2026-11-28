@@ -220,6 +220,7 @@ conjunction with the &quot;Forced&quot; option.</property>
           <object class="GtkMenuButton">
             <property name="icon-name">pan-down-symbolic</property>
             <property name="menu-model">queue-start-menu-model</property>
+            <property name="tooltip-text" translatable="yes">More Start Options</property>
           </object>
         </child>
         <child>
