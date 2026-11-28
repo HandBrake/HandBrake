@@ -1348,11 +1348,11 @@ queue_update_all_status (signal_user_data_t *ud, int status)
 static void
 queue_filter_selected (GhbValue *queue, GtkListBox *listbox)
 {
-    for (int i = ghb_array_len(queue) - 1; i >= 0; i--)
+    for (int ii = ghb_array_len(queue) - 1; ii >= 0; ii--)
     {
-        GtkListBoxRow *row = gtk_list_box_get_row_at_index(listbox, i);
+        GtkListBoxRow *row = gtk_list_box_get_row_at_index(listbox, ii);
         if (row == NULL || !gtk_list_box_row_is_selected(row))
-            ghb_array_remove(queue, i);
+            ghb_array_remove(queue, ii);
     }
 }
 
