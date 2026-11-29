@@ -24,6 +24,13 @@
     <SolidColorBrush x:Key="Ui.Blue" Color="#00579f" />
     <SolidColorBrush x:Key="Ui.BlueBright" Color="#006cc5" />
 
+    <!-- Modern surface, border and accent colours -->
+    <SolidColorBrush x:Key="Ui.Accent" Color="#60CDFF" />
+    <SolidColorBrush x:Key="Ui.ControlPressed" Color="#454A50" />
+    <SolidColorBrush x:Key="Ui.Border" Color="#4A4F55" />
+    <SolidColorBrush x:Key="Ui.BorderHover" Color="#6B727A" />
+    <SolidColorBrush x:Key="Ui.ProgressTrack" Color="#4A4F55" />
+
     <SolidColorBrush x:Key="Ui.Background" Color="#3D4146" />
     <SolidColorBrush x:Key="Ui.BackgroundLight" Color="#C0C0C0" />
     <SolidColorBrush x:Key="Ui.BackgroundDark" Color="Black" />
@@ -112,6 +119,7 @@
     <!-- Tab Control -->
     <Style TargetType="{x:Type TabControl}">
         <Setter Property="Background" Value="{DynamicResource Ui.Mid}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource Ui.Border}"/>
         <Setter Property="BorderThickness" Value="1"/>
         <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}"/>
         <Setter Property="Template">
@@ -122,8 +130,8 @@
                             <RowDefinition x:Name="RowDefinition0" Height="Auto"/>
                             <RowDefinition x:Name="RowDefinition1" Height="*"/>
                         </Grid.RowDefinitions>
-                        <TabPanel x:Name="HeaderPanel" Grid.Row="0" Panel.ZIndex="1" Margin="2,2,2,0" IsItemsHost="True" KeyboardNavigation.TabIndex="1" Background="Transparent"/>
-                        <Border x:Name="ContentPanel" Grid.Row="1" CornerRadius="2,4,4,4"
+                        <TabPanel x:Name="HeaderPanel" Grid.Row="0" Panel.ZIndex="1" Margin="0,2,0,-1" IsItemsHost="True" KeyboardNavigation.TabIndex="1" Background="Transparent"/>
+                        <Border x:Name="ContentPanel" Grid.Row="1" CornerRadius="0,4,4,4"
                                 Background="{TemplateBinding Background}"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="{TemplateBinding BorderThickness}"
@@ -144,15 +152,24 @@
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="TabItem">
-                    <Border Name="Panel" CornerRadius="4,4,0,0"  BorderBrush="{DynamicResource Ui.ListBoxSelect}"  BorderThickness="1,1,1,0" Margin="0,0,1,0">
-                        <ContentPresenter x:Name="ContentSite" VerticalAlignment="Center" HorizontalAlignment="Center" ContentSource="Header" Margin="10,6"/>
+                    <Border Name="Panel" CornerRadius="4,4,0,0" BorderBrush="Transparent" BorderThickness="1,1,1,0" Margin="0,0,2,0" Background="Transparent">
+                        <Grid>
+                            <ContentPresenter x:Name="ContentSite" VerticalAlignment="Center" HorizontalAlignment="Center" ContentSource="Header" Margin="14,7"/>
+                        </Grid>
                     </Border>
                     <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Panel" Property="Background" Value="{DynamicResource Ui.ControlHover}" />
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="Panel" Property="BorderBrush" Value="{DynamicResource Ui.Accent}" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter TargetName="ContentSite" Property="Opacity" Value="0.5" />
+                        </Trigger>
                         <Trigger Property="IsSelected" Value="True">
                             <Setter TargetName="Panel" Property="Background" Value="{DynamicResource Ui.Mid}" />
-                        </Trigger>
-                        <Trigger Property="IsSelected" Value="False">
-                            <Setter TargetName="Panel" Property="Background" Value="{DynamicResource Ui.Dark}" />
+                            <Setter TargetName="Panel" Property="BorderBrush" Value="{DynamicResource Ui.Border}" />
                         </Trigger>
                     </ControlTemplate.Triggers>
                 </ControlTemplate>
