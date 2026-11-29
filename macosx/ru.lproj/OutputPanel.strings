@@ -11,11 +11,11 @@
 "24.title" = "Копировать содержимое окна";
 
 /* Class = "NSMenuItem"; title = "Open Activity Log For This Session In Default Application"; ObjectID = "33"; */
-"33.title" = "Открыть лог активности текущей сессии в приложении по умолчанию";
+"33.title" = "Открыть журнал текущей сессии в приложении по умолчанию";
 
 /* Class = "NSMenuItem"; title = "Clear Activity Log For This Session"; ObjectID = "35"; */
-"35.title" = "Очистить лог активности текущей сессии";
+"35.title" = "Очистить журнал текущей сессии";
 
 /* Class = "NSMenuItem"; title = "Open Activity Logs Directory In Finder"; ObjectID = "43"; */
-"43.title" = "Открыть папку с логами активности в Finder";
+"43.title" = "Открыть папку журналов в Finder";
 

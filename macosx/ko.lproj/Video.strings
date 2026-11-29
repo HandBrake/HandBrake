@@ -1,17 +1,29 @@
+/* Class = "NSMenuItem"; title = "Limited"; ObjectID = "0jj-Au-RHD"; */
+"0jj-Au-RHD.title" = "제한";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "auto"; ObjectID = "4Hq-BG-Ulb"; */
 "4Hq-BG-Ulb.ibShadowedIsNilPlaceholder" = "자동";
 
 /* Class = "NSButtonCell"; title = "Constant Framerate"; ObjectID = "6Dd-IP-Pwt"; */
 "6Dd-IP-Pwt.title" = "고정 프레임레이트";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder level. Sets and ensures compliance with the specified video compression standard level. Overrides all other settings."; ObjectID = "8CM-4G-oId"; */
+"8CM-4G-oId.ibShadowedToolTip" = "비디오 인코더 레벨. 지정한 비디오 압축 표준 레벨을 설정하고 이를 준수하도록 합니다. 다른 모든 설정보다 우선합니다.";
+
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Framerate (Frames Per Second). Number of pictures displayed during each second of video."; ObjectID = "9tc-EO-QMd"; */
-"9tc-EO-QMd.ibShadowedToolTip" = "프레임레이트(프레임/초). 매 초마다 보여줘야하는 영상 화면의 수.";
+"9tc-EO-QMd.ibShadowedToolTip" = "프레임레이트(초당 프레임 수). 비디오 1초 동안 표시되는 화면 수입니다.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Average Bitrate varies quality to ensure the data rate remains relatively consistent throughout the video."; ObjectID = "A3o-Zx-OfM"; */
-"A3o-Zx-OfM.ibShadowedToolTip" = "평균 비트레이트는 비디오 전체에 걸쳐 데이터 전송 속도가 비교적 일관성을 유지하도록 하기 위해 품질을 변화시킵니다.";
+"A3o-Zx-OfM.ibShadowedToolTip" = "평균 비트레이트는 비디오 전체에 걸쳐 데이터 전송률이 비교적 일정하게 유지되도록 품질을 변화시킵니다.";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Multi-pass encoding analyzes the entire source video before encoding. The information gathered enables the encoder to make more informed decisions about quality and data rate in Average Bitrate mode."; ObjectID = "bnV-aE-FVh"; */
+"bnV-aE-FVh.ibShadowedToolTip" = "다중 패스 인코딩은 인코딩 전에 원본 비디오 전체를 분석합니다. 수집된 정보를 통해 인코더는 평균 비트레이트 모드에서 품질과 데이터 전송률에 대해 더 나은 결정을 내릴 수 있습니다.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "bvD-W7-O0N"; */
 "bvD-W7-O0N.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "Unparse:"; ObjectID = "CLk-dp-1b7"; */
+"CLk-dp-1b7.title" = "Unparse:";
 
 /* Class = "NSTextFieldCell"; title = "Encoder Options:"; ObjectID = "cRF-pz-1jt"; */
 "cRF-pz-1jt.title" = "인코더 옵션:";
@@ -23,7 +35,7 @@
 "cXd-X7-OhB.ibShadowedToolTip" = "비디오 인코더 조정. 인코더 사전설정을 추가로 조정하여 특정 시나리오에 대한 설정을 최적화합니다.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Displays all internal video encoder options."; ObjectID = "dwn-bf-Ua0"; */
-"dwn-bf-Ua0.ibShadowedToolTip" = "모든 내부 비디오 설정값을 표시합니다.";
+"dwn-bf-Ua0.ibShadowedToolTip" = "모든 내부 비디오 인코더 옵션을 표시합니다.";
 
 /* Class = "NSButtonCell"; title = "Fast Decode"; ObjectID = "EcY-w1-bc8"; */
 "EcY-w1-bc8.title" = "빠른 디코딩";
@@ -31,11 +43,14 @@
 /* Class = "NSTextFieldCell"; title = "Quality:"; ObjectID = "F3s-qR-qeE"; */
 "F3s-qR-qeE.title" = "품질:";
 
+/* Class = "NSMenuItem"; title = "Same As Source"; ObjectID = "F37-pp-Zet"; */
+"F37-pp-Zet.title" = "원본과 동일";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "Video encoder preset. Adjusts encoder settings to balance compression efficiency and encoding speed. Slower encoder presets may use settings that are less compatible with certain devices.\n\nAdjust the slider to the right to increase compression efficiency at the expense of encoding speed, or to the left to increase encoding speed at the expense of compression efficiency."; ObjectID = "fue-2d-Bjn"; */
+"fue-2d-Bjn.ibShadowedToolTip" = "비디오 인코더 사전설정. 압축 효율과 인코딩 속도의 균형을 맞추도록 인코더 설정을 조정합니다. 느린 인코더 사전설정은 일부 장치와 호환성이 낮은 설정을 사용할 수 있습니다.\n\n슬라이더를 오른쪽으로 옮기면 인코딩 속도를 희생하여 압축 효율을 높이고, 왼쪽으로 옮기면 압축 효율을 희생하여 인코딩 속도를 높입니다.";
+
 /* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "fzT-im-zKN"; */
 "fzT-im-zKN.title" = "조정:";
-
-/* Class = "NSSlider"; ibShadowedToolTip = "Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2.\n\nRecommended values for the x264 and x265 encoders are RF 18-28. Higher quality settings may produce extremely large files.\n\nx264 is lossless at RF 0."; ObjectID = "GPu-Ht-bKg"; */
-"GPu-Ht-bKg.ibShadowedToolTip" = "전반적인 품질은 비디오 전체에 걸쳐 시각적 화질이 비교적 일관적일 수 있도록 비트레이트를 변화시킵니다.\n\n품질을 높이려면 슬라이더를 오른쪽으로 조정하고, 품질을 낮추려면 왼쪽으로 + 또는 - 1-2의 작은 단위로 조정하십시오.\n\nx264와 x265에 대한 추천 값은 RF 18-28입니다. 더 높은 품질 설정은 파일의 크기가 과도하게 커질 수 있습니다.\n\nx264는 RF 0에서 손실이 없습니다.";
 
 /* Class = "NSTextFieldCell"; title = "Profile:"; ObjectID = "Hho-GY-qOR"; */
 "Hho-GY-qOR.title" = "프로파일:";
@@ -43,17 +58,32 @@
 /* Class = "NSTextFieldCell"; title = "Additional Options:"; ObjectID = "ja7-Zr-y1P"; */
 "ja7-Zr-y1P.title" = "추가 옵션:";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder profile. Sets and ensures compliance with the specified video compression standard profile. Overrides all other settings."; ObjectID = "kh8-d2-hSD"; */
+"kh8-d2-hSD.ibShadowedToolTip" = "비디오 인코더 프로파일. 지정한 비디오 압축 표준 프로파일을 설정하고 이를 준수하도록 합니다. 다른 모든 설정보다 우선합니다.";
+
 /* Class = "NSTextFieldCell"; title = "Video Encoder:"; ObjectID = "Mrb-6Q-0YM"; */
 "Mrb-6Q-0YM.title" = "비디오 인코더:";
+
+/* Class = "NSButtonCell"; title = "Multi-pass encoding"; ObjectID = "nPA-nO-Eik"; */
+"nPA-nO-Eik.title" = "다중 패스 인코딩";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Turbo first pass speeds up the analysis pass of a multi-pass encode for a slight penalty to analysis."; ObjectID = "olm-zg-k9Y"; */
+"olm-zg-k9Y.ibShadowedToolTip" = "터보 첫 번째 패스는 다중 패스 인코딩의 분석 패스 속도를 높이며, 분석 품질은 약간 저하됩니다.";
 
 /* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "QWu-rv-zfM"; */
 "QWu-rv-zfM.title" = "사전설정:";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Color Range. Determines the values of the reference black and white. Set to limited to maximize compatibility."; ObjectID = "R00-pj-eFX"; */
+"R00-pj-eFX.ibShadowedToolTip" = "색 범위. 기준 검정 및 흰색 값을 결정합니다. 호환성을 최대화하려면 제한으로 설정하십시오.";
+
 /* Class = "NSMenu"; title = "OtherViews"; ObjectID = "r18-GT-7jT"; */
-"r18-GT-7jT.title" = "다른 견해들";
+"r18-GT-7jT.title" = "기타 보기";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Additional video encoder options. For advanced use only.\n\nSyntax: option-1=foo:opt2=bar,baz"; ObjectID = "rbo-w6-ENd"; */
-"rbo-w6-ENd.ibShadowedToolTip" = "고급 설정을 위한 추가 인코더 옵션. \n\n구문: 옵션-1=값:옵션2=값,값";
+"rbo-w6-ENd.ibShadowedToolTip" = "추가 비디오 인코더 옵션. 고급 사용자 전용입니다.\n\n구문: option-1=foo:opt2=bar,baz";
+
+/* Class = "NSTextFieldCell"; title = "RF:"; ObjectID = "rRB-9F-pHn"; */
+"rRB-9F-pHn.title" = "RF:";
 
 /* Class = "NSTextFieldCell"; title = "Framerate (FPS):"; ObjectID = "SJc-tv-AMH"; */
 "SJc-tv-AMH.title" = "프레임레이트(FPS):";
@@ -61,8 +91,23 @@
 /* Class = "NSTextFieldCell"; title = "Level:"; ObjectID = "sTM-lk-DBC"; */
 "sTM-lk-DBC.title" = "레벨:";
 
+/* Class = "NSButton"; ibShadowedToolTip = "Fast Decode uses settings that reduce CPU usage during playback of the encoded video. Useful for devices that struggle to play video without stuttering."; ObjectID = "stU-Fo-Avu"; */
+"stU-Fo-Avu.ibShadowedToolTip" = "빠른 디코딩은 인코딩된 비디오를 재생할 때 CPU 사용량을 줄이는 설정을 사용합니다. 비디오를 끊김 없이 재생하기 어려운 장치에 유용합니다.";
+
+/* Class = "NSMenuItem"; title = "Full"; ObjectID = "TVE-3O-C2l"; */
+"TVE-3O-C2l.title" = "전체";
+
 /* Class = "NSButtonCell"; title = "Average Bitrate (kbps):"; ObjectID = "VQe-CK-YDR"; */
 "VQe-CK-YDR.title" = "평균 비트레이트 (kbps):";
+
+/* Class = "NSButtonCell"; title = "Turbo analysis pass"; ObjectID = "vSc-VB-NEv"; */
+"vSc-VB-NEv.title" = "터보 분석 패스";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder. Determines video type and settings used during encoding."; ObjectID = "xwK-Yu-a1e"; */
+"xwK-Yu-a1e.ibShadowedToolTip" = "비디오 인코더. 인코딩 시 사용되는 비디오 형식과 설정을 결정합니다.";
+
+/* Class = "NSTextFieldCell"; title = "Color Range:"; ObjectID = "yBk-7V-j1G"; */
+"yBk-7V-j1G.title" = "색 범위:";
 
 /* Class = "NSButtonCell"; title = "Constant Quality"; ObjectID = "ZjL-cY-O5f"; */
 "ZjL-cY-O5f.title" = "고정 품질";

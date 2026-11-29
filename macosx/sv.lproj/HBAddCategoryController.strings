@@ -8,7 +8,7 @@
 "NQn-fS-Rbd.title" = "kategori utan namn";
 
 /* Class = "NSTextFieldCell"; title = "Name of the new category:"; ObjectID = "Pe0-gr-Yv4"; */
-"Pe0-gr-Yv4.title" = "Namn för nya kategorin:";
+"Pe0-gr-Yv4.title" = "Namn på den nya kategorin:";
 
 /* Class = "NSButtonCell"; title = "Create"; ObjectID = "Z9M-dc-5Ml"; */
 "Z9M-dc-5Ml.title" = "Skapa";

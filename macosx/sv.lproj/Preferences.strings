@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "Kapitel";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
 "1mY-Wc-qrc.ibShadowedToolTip" = "Bestämmer granuläriteten för kontroll av x264 konstant kvalitet. Mindre värden tillåter finare kvalitetsökningar.";
 
@@ -8,10 +11,10 @@
 "5.title" = "Inställningar";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Maximum title duration in seconds. Longer titles will be skipped"; ObjectID = "5AX-Hp-nby"; */
-"5AX-Hp-nby.ibShadowedToolTip" = "Maximal titellängd i sekunder. Längre titlar kommer att hoppas över";
+"5AX-Hp-nby.ibShadowedToolTip" = "Maximal titellängd i sekunder. Längre titlar hoppas över.";
 
 /* Class = "NSButtonCell"; title = "Keep preset edits when selecting a new title"; ObjectID = "6Sg-su-vLd"; */
-"6Sg-su-vLd.title" = "Behåll redigerade förval vid val av en ny titel";
+"6Sg-su-vLd.title" = "Behåll förinställningsändringar när en ny titel väljs";
 
 /* Class = "NSButtonCell"; title = "Show preview images on summary tab"; ObjectID = "7CY-9s-SGl"; */
 "7CY-9s-SGl.title" = "Visa förhandsbilder i sammandragsfliken";
@@ -26,7 +29,7 @@
 "7Qh-m6-OUo.title" = "Gör ingenting";
 
 /* Class = "NSTextFieldCell"; title = "When Done:"; ObjectID = "9yk-Cr-cB6"; */
-"9yk-Cr-cB6.title" = "När färdig:";
+"9yk-Cr-cB6.title" = "Vid slutförande:";
 
 /* Class = "NSButtonCell"; title = "Automatically check for updates weekly"; ObjectID = "305"; */
 "305.title" = "Leta automatiskt efter uppdateringar veckovis";
@@ -35,13 +38,13 @@
 "307.title" = "Vid uppstart:";
 
 /* Class = "NSButtonCell"; title = "Store Activity Logs in same location as video"; ObjectID = "348"; */
-"348.title" = "Lagra aktivitetsloggar i samma plats som videon";
+"348.title" = "Lagra aktivitetsloggar på samma plats som videon";
 
 /* Class = "NSTextFieldCell"; title = "Activity Logs:"; ObjectID = "351"; */
 "351.title" = "Aktivitetsloggar:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "352"; */
-"352.ibShadowedToolTip" = "Antal bilder att läsa in för förhandsvisning. Höger värden kan öka precisionen för automatisk beskäring på bekostnad av tid för titelinläsningen.";
+"352.ibShadowedToolTip" = "Antal förhandsbilder att läsa in. Högre värden kan öka precisionen för automatisk beskärning på bekostnad av tid för titelinläsningen.";
 
 /* Class = "NSMenuItem"; title = "10"; ObjectID = "355"; */
 "355.title" = "10";
@@ -53,7 +56,7 @@
 "357.title" = "20";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "359"; */
-"359.ibShadowedToolTip" = "Antal bilder att läsa in för förhandsvisning. Höger värden kan öka precisionen för automatisk beskäring på bekostnad av tid för titelinläsningen.";
+"359.ibShadowedToolTip" = "Antal förhandsbilder att läsa in. Högre värden kan öka precisionen för automatisk beskärning på bekostnad av tid för titelinläsningen.";
 
 /* Class = "NSTextFieldCell"; title = "Number of picture previews to scan:"; ObjectID = "360"; */
 "360.title" = "Antal förhandsbilder att läsa in:";
@@ -110,7 +113,7 @@
 "399.title" = "Använd libdvdnav (istället för libdvdread)";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Minimum title duration in seconds. Shorter titles will be skipped"; ObjectID = "480"; */
-"480.ibShadowedToolTip" = "Minimal titellängd i sekunder. Kortare titlar kommer att hoppas över";
+"480.ibShadowedToolTip" = "Minimal titellängd i sekunder. Kortare titlar hoppas över.";
 
 /* Class = "NSMenuItem"; title = "35"; ObjectID = "514"; */
 "514.title" = "35";
@@ -137,10 +140,10 @@
 "AYI-kG-it2.ibShadowedToolTip" = "Behåll alla titlar för att matcha titelnummer för en Blu-ray-spelare";
 
 /* Class = "NSTextFieldCell"; title = "DVD and Blu-ray:"; ObjectID = "bG9-Tu-YsZ"; */
-"bG9-Tu-YsZ.title" = "Dvd och Bluray:";
+"bG9-Tu-YsZ.title" = "DVD och Blu-ray:";
 
 /* Class = "NSButtonCell"; title = "Enable the VideoToolbox hardware decoders"; ObjectID = "BHK-QU-DwS"; */
-"BHK-QU-DwS.title" = "Aktivera kodare för VideoToolbox-hårdvara";
+"BHK-QU-DwS.title" = "Aktivera VideoToolbox-hårdvaruavkodare";
 
 /* Class = "NSTextFieldCell"; title = "GB"; ObjectID = "BKV-oH-uht"; */
 "BKV-oH-uht.title" = "GB";
@@ -167,7 +170,7 @@
 "dMs-sk-W4G.title" = "Pausa kö vid byte till batteriström";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Hardware decoders will reduce CPU usage and lower battery usage when combined with an hardware encoder. Depending on the CPU speed, they could either improve or decrease encoding speed."; ObjectID = "Doh-Ja-Gh7"; */
-"Doh-Ja-Gh7.ibShadowedToolTip" = "Hårdvarukodare kommer att minska CPU-användning och lägre batterianvändning när kombinerad med en hårdvarukodare. Beroende på CPU-hastighet så kan de antingen öka eller minska kodningshastigheten.";
+"Doh-Ja-Gh7.ibShadowedToolTip" = "Hårdvaruavkodare minskar CPU- och batterianvändningen när de används tillsammans med en hårdvarukodare. Beroende på CPU-hastigheten kan de öka eller minska kodningshastigheten.";
 
 /* Class = "NSButtonCell"; title = "Reset to \"Do nothing\" on launch"; ObjectID = "f47-PN-ctH"; */
 "f47-PN-ctH.title" = "Nollställ till 'Gör ingenting' vid uppstart";
@@ -179,7 +182,7 @@
 "fdI-zP-r7j.title" = "Visa avisering när varje jobb är färdigställt";
 
 /* Class = "NSButtonCell"; title = "Keep duplicate titles"; ObjectID = "FOr-iY-GVl"; */
-"FOr-iY-GVl.title" = "Behåll dubbletta titlar";
+"FOr-iY-GVl.title" = "Behåll dubblettitlar";
 
 /* Class = "NSButtonCell"; title = "Play notification sound"; ObjectID = "GFD-Ju-1n9"; */
 "GFD-Ju-1n9.title" = "Spela upp aviseringsljud";
@@ -220,6 +223,9 @@
 /* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
 "MSp-go-i1C.title" = "Dra etiketter till Format för att bygga ett namngivningsformat.";
 
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "Bildrutor";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
 "ODf-uW-BrD.title" = "Pausa kön om ledigt diskutrymme är mindre än:";
 
@@ -234,6 +240,9 @@
 
 /* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
 "PoY-PD-tSq.title" = "Ignorera titlar längre än:";
+
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "Omfång:";
 
 /* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
 "Qdg-Tw-rlf.title" = "Visa avisering när kön är färdigställd";
@@ -250,6 +259,9 @@
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "Ersätt understreck med blanksteg";
 
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "Sekunder";
+
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "Namnge automatiskt utdatafiler";
 
@@ -263,7 +275,7 @@
 "vGu-jb-kdW.title" = "Ta bort vanliga skiljetecken";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Minimum free space on destination disk."; ObjectID = "VSi-rk-Vk2"; */
-"VSi-rk-Vk2.ibShadowedToolTip" = "Minimum ledigt utrymme på måldisken.";
+"VSi-rk-Vk2.ibShadowedToolTip" = "Minsta lediga utrymme på måldisken.";
 
 /* Class = "NSMenuItem"; title = "1"; ObjectID = "WAI-Bu-jIu"; */
 "WAI-Bu-jIu.title" = "1";
@@ -281,7 +293,7 @@
 "wgg-7I-LBB.title" = ".mp4";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Higher values may help to fully utilize the CPU if a single encode can't scale to all available CPU cores."; ObjectID = "wOW-0q-lpT"; */
-"wOW-0q-lpT.ibShadowedToolTip" = "Högre värden kan hjälpa att fullständigt använda CPUn om en enda kodning inte kan skala till alla tillgängliga CPU-kärnor.";
+"wOW-0q-lpT.ibShadowedToolTip" = "Högre värden kan bidra till att utnyttja processorn fullt ut om en enskild kodning inte kan skalas till alla tillgängliga processorkärnor.";
 
 /* Class = "NSButtonCell"; title = "Use same destination folder as source when possible"; ObjectID = "wXE-Fz-Dru"; */
 "wXE-Fz-Dru.title" = "Använd samma målmapp som källan om möjligt";
@@ -296,7 +308,7 @@
 "zOc-PA-WQr.title" = "sekunder";
 
 /* Class = "NSButtonCell"; title = "Browse…"; ObjectID = "zot-Bx-Ch3"; */
-"zot-Bx-Ch3.title" = "Bläddra...";
+"zot-Bx-Ch3.title" = "Bläddra…";
 
 /* Class = "NSButtonCell"; title = "Show Open Source panel"; ObjectID = "Zqz-Kn-xOS"; */
 "Zqz-Kn-xOS.title" = "Visa Öppna källa-panelen";

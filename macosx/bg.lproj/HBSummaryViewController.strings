@@ -17,7 +17,7 @@
 "eJx-BO-rhL.ibShadowedToolTip" = "Копирай метаданни от източник към изход";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Aligns the initial timestamps of all audio and video streams by inserting blank frames or dropping frames. May improve audio/video sync for broken players that do not honor MP4 edit lists."; ObjectID = "fPv-Vw-I89"; */
-"fPv-Vw-I89.ibShadowedToolTip" = "Подравнява началните времена на всички аудио и видео потоци като добавя празни кадри или пропуска кадри. Може да подобри аудио/видео синхронизацията за счупени плеъри, които не уважават MP4 списъците с отместване (edit lists).";
+"fPv-Vw-I89.ibShadowedToolTip" = "Подравнява началните времена на всички аудио и видео потоци, като добавя празни кадри или пропуска кадри. Може да подобри аудио/видео синхронизацията при неправилно работещи плеъри, които не спазват MP4 списъците за редакция (edit lists).";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Size summary"; ObjectID = "Jaw-pH-rhf"; */
 "Jaw-pH-rhf.ibExternalAccessibilityDescription" = "Обобщение на размер";

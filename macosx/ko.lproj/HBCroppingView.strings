@@ -1,23 +1,23 @@
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "6Gj-ZU-E1E"; */
-"6Gj-ZU-E1E.ibExternalAccessibilityDescription" = "아래쪽 잘라내기";
+"6Gj-ZU-E1E.ibExternalAccessibilityDescription" = "아래쪽 자르기";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge cropping amount in pixels."; ObjectID = "6Gj-ZU-E1E"; */
 "6Gj-ZU-E1E.ibShadowedToolTip" = "지정한 픽셀만큼 아래쪽 모서리를 잘라냅니다";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "8e5-zI-IBg"; */
-"8e5-zI-IBg.ibExternalAccessibilityDescription" = "윗쪽 잘라내기";
+"8e5-zI-IBg.ibExternalAccessibilityDescription" = "위쪽 자르기";
 
 /* Class = "NSMenuItem"; title = "Conservative"; ObjectID = "8Vn-fL-hvM"; */
 "8Vn-fL-hvM.title" = "보수적";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "Cp5-xz-x1h"; */
-"Cp5-xz-x1h.ibExternalAccessibilityDescription" = "윗쪽 잘라내기";
+"Cp5-xz-x1h.ibExternalAccessibilityDescription" = "위쪽 자르기";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge cropping amount in pixels."; ObjectID = "Cp5-xz-x1h"; */
-"Cp5-xz-x1h.ibShadowedToolTip" = "지정한 픽셀만큼 윗쪽 모서리를 잘라냅니다.";
+"Cp5-xz-x1h.ibShadowedToolTip" = "지정한 픽셀만큼 위쪽 모서리를 잘라냅니다.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments."; ObjectID = "cWv-q0-EN9"; */
-"cWv-q0-EN9.ibShadowedToolTip" = "영상을 시계 방향으로 90도 돌리기";
+"cWv-q0-EN9.ibShadowedToolTip" = "영상을 시계 방향으로 90도씩 회전합니다.";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "dD5-og-dxx"; */
 "dD5-og-dxx.title" = "사용자 지정";

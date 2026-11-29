@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "Capitoli";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
 "1mY-Wc-qrc.ibShadowedToolTip" = "Determina la granularità del controllo qualità costante di x264. Valore più piccoli consentono incrementi di qualità più fini.";
 
@@ -220,6 +223,9 @@
 /* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
 "MSp-go-i1C.title" = "Trascina le etichette su Formato per comporre un formato del nome.";
 
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "Fotogrammi";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
 "ODf-uW-BrD.title" = "Metti in pausa la coda se lo spazio sul disco è minore di:";
 
@@ -235,6 +241,9 @@
 /* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
 "PoY-PD-tSq.title" = "Ignora titoli più lunghi di:";
 
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "Intervallo:";
+
 /* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
 "Qdg-Tw-rlf.title" = "Mostra una notifica quando la coda è completata";
 
@@ -249,6 +258,9 @@
 
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "Sostituisci caratteri di sottolineatura con spazi";
+
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "Secondi";
 
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "Imposta automaticamente il nome dei documenti";

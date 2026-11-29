@@ -236,7 +236,7 @@
 "LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Числитель в пропорциях пикселя";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibShadowedToolTip" = "Пропорции пикселя (Pixel Aspect) определяют его форму.\n\nПри соотношение 1:1 пиксели имеют форму квадрата. При других — форму вытянутого прямоугольника. При воспроизведении проигрыватели масштабируют изображение в соответствии с заданными пропорциями.";
+"LWv-Y9-b0S.ibShadowedToolTip" = "Пропорции пикселя (Pixel Aspect) определяют его форму.\n\nПри соотношении 1:1 пиксели имеют форму квадрата. При других — форму вытянутого прямоугольника.\nПри воспроизведении проигрыватели масштабируют изображение в соответствии с заданными пропорциями.";
 
 /* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "Lz1-Cx-d30"; */
 "Lz1-Cx-d30.title" = "Соотношение сторон:";
@@ -251,7 +251,7 @@
 "nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Знаменатель в пропорциях пикселя";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "nQe-Vq-Og2"; */
-"nQe-Vq-Og2.ibShadowedToolTip" = "Пропорции пикселя (Pixel Aspect) определяют его форму.\n\nПри соотношение 1:1 пиксели имеют форму квадрата. При других — форму вытянутого прямоугольника. При воспроизведении проигрыватели масштабируют изображение в соответствии с заданными пропорциями.";
+"nQe-Vq-Og2.ibShadowedToolTip" = "Пропорции пикселя (Pixel Aspect) определяют его форму.\n\nПри соотношении 1:1 пиксели имеют форму квадрата. При других — форму вытянутого прямоугольника.\nПри воспроизведении проигрыватели масштабируют изображение в соответствии с заданными пропорциями.";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum width"; ObjectID = "NRy-vc-8qX"; */
 "NRy-vc-8qX.ibExternalAccessibilityDescription" = "Максимальная ширина";
@@ -287,7 +287,7 @@
 "r9l-cH-pFW.ibExternalAccessibilityDescription" = "Кадрирование слева";
 
 /* Class = "NSButton"; ibShadowedToolTip = "If not enabled, scaled dimensions will be limited to source dimensions"; ObjectID = "ROS-UT-TiG"; */
-"ROS-UT-TiG.ibShadowedToolTip" = "Если выключено, то итоговый размер будет ограничен размерами исходного файла.";
+"ROS-UT-TiG.ibShadowedToolTip" = "Если выключено, то итоговый размер будет ограничен размерами источника.";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "sg1-tR-fnw"; */
 "sg1-tR-fnw.ibShadowedIsNilPlaceholder" = "0";
@@ -308,7 +308,7 @@
 "tIU-4H-3Xm.title" = "270°";
 
 /* Class = "NSTextFieldCell"; title = "Source Dimensions"; ObjectID = "Trk-C5-Npx"; */
-"Trk-C5-Npx.title" = "Размеры исходного файла";
+"Trk-C5-Npx.title" = "Размеры источника";
 
 /* Class = "NSTextFieldCell"; title = "Orientation & Cropping"; ObjectID = "u2U-SJ-szy"; */
 "u2U-SJ-szy.title" = "Ориентация и кадрирование";
@@ -371,7 +371,7 @@
 "Xao-1P-xPT.title" = "720p HD";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Flips (mirrors) the picture on the horizontal axis"; ObjectID = "xNB-9k-4uD"; */
-"xNB-9k-4uD.ibShadowedToolTip" = "Перевернуть (отразить зеркально) изображение по горизонтали ";
+"xNB-9k-4uD.ibShadowedToolTip" = "Перевернуть (отразить зеркально) изображение по горизонтали";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "Xun-U2-N6F"; */
 "Xun-U2-N6F.title" = "Своя настройка";

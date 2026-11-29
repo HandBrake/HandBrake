@@ -2,7 +2,7 @@
 "0te-ai-fgD.title" = "Tjänster";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "1GQ-n3-jfY"; */
-"1GQ-n3-jfY.title" = "Byt namn...";
+"1GQ-n3-jfY.title" = "Byt namn…";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "4VH-Mt-RSo"; */
 "4VH-Mt-RSo.title" = "Visa källa i Finder";
@@ -47,7 +47,7 @@
 "1192.title" = "Fönster";
 
 /* Class = "NSMenuItem"; title = "Open Source…"; ObjectID = "1198"; */
-"1198.title" = "Öppna källa...";
+"1198.title" = "Öppna källfil…";
 
 /* Class = "NSMenuItem"; title = "File"; ObjectID = "1200"; */
 "1200.title" = "Arkiv";
@@ -62,13 +62,13 @@
 "1431.title" = "Hjälp";
 
 /* Class = "NSMenuItem"; title = "HandBrake Website"; ObjectID = "1432"; */
-"1432.title" = "HandBrakes webbsida";
+"1432.title" = "HandBrakes webbplats";
 
 /* Class = "NSMenuItem"; title = "Online Community Forums"; ObjectID = "1433"; */
 "1433.title" = "Gemenskapsforum på nätet";
 
 /* Class = "NSMenuItem"; title = "Preferences…"; ObjectID = "1445"; */
-"1445.title" = "Inställningar...";
+"1445.title" = "Inställningar…";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "1795"; */
 "1795.title" = "Redigera";
@@ -98,7 +98,7 @@
 "1804.title" = "Hoppa till markering";
 
 /* Class = "NSMenuItem"; title = "Find…"; ObjectID = "1805"; */
-"1805.title" = "Sök...";
+"1805.title" = "Sök…";
 
 /* Class = "NSMenuItem"; title = "Find Next"; ObjectID = "1806"; */
 "1806.title" = "Hitta nästa";
@@ -116,7 +116,7 @@
 "1811.title" = "Stavningskontroll";
 
 /* Class = "NSMenuItem"; title = "Spelling…"; ObjectID = "1812"; */
-"1812.title" = "Stavningskontroll...";
+"1812.title" = "Stavningskontroll…";
 
 /* Class = "NSMenuItem"; title = "Check Spelling"; ObjectID = "1813"; */
 "1813.title" = "Kontrollera stavning";
@@ -149,19 +149,19 @@
 "1822.title" = "Klistra in och matcha stil";
 
 /* Class = "NSMenuItem"; title = "Presets"; ObjectID = "1884"; */
-"1884.title" = "Förval";
+"1884.title" = "Förinställningar";
 
 /* Class = "NSMenuItem"; title = "Presets"; ObjectID = "1948"; */
-"1948.title" = "Förval";
+"1948.title" = "Förinställningar";
 
 /* Class = "NSMenu"; title = "Presets"; ObjectID = "1949"; */
-"1949.title" = "Förval";
+"1949.title" = "Förinställningar";
 
 /* Class = "NSMenuItem"; title = "Reset Official Presets"; ObjectID = "1950"; */
-"1950.title" = "Nollställ officiella förval";
+"1950.title" = "Nollställ officiella förinställningar";
 
 /* Class = "NSMenuItem"; title = "New Preset…"; ObjectID = "1955"; */
-"1955.title" = "Nytt förval...";
+"1955.title" = "Ny förinställning…";
 
 /* Class = "NSMenuItem"; title = "Online Documentation"; ObjectID = "1985"; */
 "1985.title" = "Nätdokumentation";
@@ -191,7 +191,7 @@
 "2508.title" = "Stäng fönster";
 
 /* Class = "NSMenuItem"; title = "Check for Updates…"; ObjectID = "4964"; */
-"4964.title" = "Leta efter uppdateringar...";
+"4964.title" = "Leta efter uppdateringar…";
 
 /* Class = "NSMenuItem"; title = "Preview"; ObjectID = "5157"; */
 "5157.title" = "Förhandsvisning";
@@ -206,7 +206,7 @@
 "5280.title" = "Visa allt";
 
 /* Class = "NSMenuItem"; title = "Add Titles To Queue…"; ObjectID = "5897"; */
-"5897.title" = "Lägg till titlar i kö...";
+"5897.title" = "Lägg till titlar i kö…";
 
 /* Class = "NSMenuItem"; title = "Audio"; ObjectID = "brQ-mu-8JM"; */
 "brQ-mu-8JM.title" = "Ljud";
@@ -239,7 +239,7 @@
 "khp-X3-3Ws.title" = "Visa sidofält";
 
 /* Class = "NSMenuItem"; title = "Customize Toolbar…"; ObjectID = "KKV-n0-Fmr"; */
-"KKV-n0-Fmr.title" = "Anpassa verktygsrad...";
+"KKV-n0-Fmr.title" = "Anpassa verktygsrad…";
 
 /* Class = "NSMenuItem"; title = "Save"; ObjectID = "lab-Ly-3p3"; */
 "lab-Ly-3p3.title" = "Spara";
@@ -272,7 +272,7 @@
 "wPw-Uj-Gxi.title" = "Töm meny";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "wvb-60-cWL"; */
-"wvb-60-cWL.title" = "Ny kategori...";
+"wvb-60-cWL.title" = "Ny kategori…";
 
 /* Class = "NSMenuItem"; title = "Services"; ObjectID = "XcG-Aw-Gdb"; */
 "XcG-Aw-Gdb.title" = "Tjänster";

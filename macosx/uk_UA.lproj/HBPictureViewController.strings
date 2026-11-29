@@ -5,13 +5,13 @@
 "1AB-bM-qTs.title" = "Розмір відображення:";
 
 /* Class = "NSMenuItem"; title = "Off"; ObjectID = "1O3-th-4M5"; */
-"1O3-th-4M5.title" = "Вимкнути";
+"1O3-th-4M5.title" = "Вимкнено";
 
 /* Class = "NSMenuItem"; title = "Conservative"; ObjectID = "1Pn-6x-bhx"; */
 "1Pn-6x-bhx.title" = "Консервативний";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "1Z0-JT-vst"; */
-"1Z0-JT-vst.ibExternalAccessibilityDescription" = "Обітнути знизу";
+"1Z0-JT-vst.ibExternalAccessibilityDescription" = "Обтинання знизу";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge cropping amount in pixels"; ObjectID = "1Z0-JT-vst"; */
 "1Z0-JT-vst.ibShadowedToolTip" = "Величина обтинання нижнього краю в пікселях";
@@ -47,22 +47,22 @@
 "5Vi-N9-9kM.title" = "Співвідношення сторін:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Верхня підкладка";
+"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Рамка згори";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge border amount in pixels"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibShadowedToolTip" = "Розмір межі верхнього краю в пікселях";
+"6Jp-gt-DbX.ibShadowedToolTip" = "Розмір рамки верхнього краю в пікселях";
 
 /* Class = "NSMenuItem"; title = "None"; ObjectID = "6Qy-ik-hiE"; */
 "6Qy-ik-hiE.title" = "Відсутня";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "6W6-RI-fBx"; */
-"6W6-RI-fBx.ibExternalAccessibilityDescription" = "Обітнути знизу";
+"6W6-RI-fBx.ibExternalAccessibilityDescription" = "Обтинання знизу";
 
 /* Class = "NSTextFieldCell"; title = "Anamorphic:"; ObjectID = "8vS-Mw-bny"; */
 "8vS-Mw-bny.title" = "Анаморфний:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "09f-sT-7la"; */
-"09f-sT-7la.ibExternalAccessibilityDescription" = "Верхня підкладка";
+"09f-sT-7la.ibExternalAccessibilityDescription" = "Рамка згори";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Scaled Width"; ObjectID = "9hH-As-JSa"; */
 "9hH-As-JSa.ibExternalAccessibilityDescription" = "Масштабована ширина";
@@ -74,13 +74,16 @@
 "21C-Hg-mk4.title" = "480p NTSC SD";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "41c-48-2XJ"; */
-"41c-48-2XJ.ibExternalAccessibilityDescription" = "Обітнути згори";
+"41c-48-2XJ.ibExternalAccessibilityDescription" = "Обтинання згори";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge cropping amount in pixels"; ObjectID = "41c-48-2XJ"; */
 "41c-48-2XJ.ibShadowedToolTip" = "Величина обтинання верхнього краю в пікселях";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Custom border color"; ObjectID = "aby-WS-tzS"; */
 "aby-WS-tzS.ibExternalAccessibilityDescription" = "Власний колір рамки";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Custom border color in English, or a 0xRRGGBB sequence"; ObjectID = "aby-WS-tzS"; */
+"aby-WS-tzS.ibShadowedToolTip" = "Власний колір рамки англійською або послідовність 0xRRGGBB";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "Ag1-Tk-hCm"; */
 "Ag1-Tk-hCm.ibExternalAccessibilityDescription" = "Ширина відображення";
@@ -101,7 +104,7 @@
 "c9F-IW-Rln.title" = "0 x 0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "ck0-Gu-lGg"; */
-"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "Права підкладка";
+"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "Рамка справа";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge border amount in pixels"; ObjectID = "ck0-Gu-lGg"; */
 "ck0-Gu-lGg.ibShadowedToolTip" = "Розмір рамки правого краю в пікселях";
@@ -110,7 +113,7 @@
 "d0T-QG-WXU.title" = "Межа роздільної здатності:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "Ddg-4D-el9"; */
-"Ddg-4D-el9.ibExternalAccessibilityDescription" = "Обітнути справа";
+"Ddg-4D-el9.ibExternalAccessibilityDescription" = "Обтинання справа";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "DN4-KZ-LRc"; */
 "DN4-KZ-LRc.ibShadowedIsNilPlaceholder" = "0";
@@ -146,7 +149,7 @@
 "fau-iA-M1E.title" = "Відсутня";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments"; ObjectID = "ffe-SL-kPm"; */
-"ffe-SL-kPm.ibShadowedToolTip" = "Повертайте зображення за годинниковою стрілкою з кроком 90 градусів";
+"ffe-SL-kPm.ibShadowedToolTip" = "Повернути зображення за годинниковою стрілкою з кроком 90 градусів";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum height"; ObjectID = "FGm-oJ-FVW"; */
 "FGm-oJ-FVW.ibExternalAccessibilityDescription" = "Максимальна висота";
@@ -155,7 +158,7 @@
 "FGm-oJ-FVW.ibShadowedToolTip" = "Максимальна висота, на якій буде зберігатися відео.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Use highest resolution permitted by above settings"; ObjectID = "fjj-ZH-nqb"; */
-"fjj-ZH-nqb.ibShadowedToolTip" = "Використовуйте найвищу роздільну здатність, дозволену вищевказаними налаштуваннями";
+"fjj-ZH-nqb.ibShadowedToolTip" = "Використовувати найвищу роздільну здатність, дозволену налаштуваннями вище";
 
 /* Class = "NSMenuItem"; title = "White"; ObjectID = "fQM-vV-sUg"; */
 "fQM-vV-sUg.title" = "Білий";
@@ -188,7 +191,7 @@
 "iuc-JG-bhU.ibExternalAccessibilityDescription" = "Ширина контейнера";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "iZc-Ks-efB"; */
-"iZc-Ks-efB.ibExternalAccessibilityDescription" = "Ліва підкладка";
+"iZc-Ks-efB.ibExternalAccessibilityDescription" = "Рамка зліва";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "jru-UG-Rf6"; */
 "jru-UG-Rf6.ibExternalAccessibilityDescription" = "Ширина відображення";
@@ -209,10 +212,10 @@
 "krD-da-wuz.ibShadowedIsNilPlaceholder" = "0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "l2V-GK-BgU"; */
-"l2V-GK-BgU.ibExternalAccessibilityDescription" = "Ліва підкладка";
+"l2V-GK-BgU.ibExternalAccessibilityDescription" = "Рамка зліва";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Left edge border amount in pixels"; ObjectID = "l2V-GK-BgU"; */
-"l2V-GK-BgU.ibShadowedToolTip" = "Розмір межі лівого краю в пікселях";
+"l2V-GK-BgU.ibShadowedToolTip" = "Розмір рамки лівого краю в пікселях";
 
 /* Class = "NSTextFieldCell"; title = "Scaled Size:"; ObjectID = "L7V-2e-qf9"; */
 "L7V-2e-qf9.title" = "Масштабований розмір:";
@@ -224,28 +227,28 @@
 "LQm-LK-6tr.title" = "Власний";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "LTu-ic-Ty9"; */
-"LTu-ic-Ty9.ibExternalAccessibilityDescription" = "Обітнути зліва";
+"LTu-ic-Ty9.ibExternalAccessibilityDescription" = "Обтинання зліва";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Left edge cropping amount in pixels"; ObjectID = "LTu-ic-Ty9"; */
 "LTu-ic-Ty9.ibShadowedToolTip" = "Величина обтинання лівого краю в пікселях";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Numerator"; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Обчислювач аспекту пікселів";
+"LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Чисельник аспекту пікселів";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibShadowedToolTip" = "Аспект пікселів визначає форму пікселів.\n\nСпіввідношення 1:1 визначає квадратний піксель. Інші значення визначають прямокутні шейпери.\nГравці будуть масштабувати зображення, щоб досягти заданого аспекту.";
+"LWv-Y9-b0S.ibShadowedToolTip" = "Аспект пікселів визначає форму пікселів.\n\nСпіввідношення 1:1 визначає квадратний піксель. Інші значення визначають прямокутні форми.\nПрогравачі будуть масштабувати зображення, щоб досягти заданого аспекту.";
 
 /* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "Lz1-Cx-d30"; */
 "Lz1-Cx-d30.title" = "Співвідношення сторін:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "Mke-9L-LvB"; */
-"Mke-9L-LvB.ibExternalAccessibilityDescription" = "Обітнути згори";
+"Mke-9L-LvB.ibExternalAccessibilityDescription" = "Обтинання згори";
 
 /* Class = "NSMenuItem"; title = "Width & Height"; ObjectID = "N5d-nG-TZV"; */
 "N5d-nG-TZV.title" = "Ширина та висота";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Denominator"; ObjectID = "nQe-Vq-Og2"; */
-"nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Значення аспекту пікселів";
+"nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Знаменник аспекту пікселів";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "nQe-Vq-Og2"; */
 "nQe-Vq-Og2.ibShadowedToolTip" = "Аспект пікселів визначає форму пікселів.\n\nСпіввідношення 1:1 визначає квадратний піксель. Інші значення визначають прямокутні форми.\nПрогравачі будуть масштабувати зображення, щоб досягти заданого аспекту.";
@@ -266,7 +269,7 @@
 "owa-gb-koC.title" = "Власний";
 
 /* Class = "NSMenuItem"; title = "Height (Letterbox)"; ObjectID = "p7U-Ee-kt4"; */
-"p7U-Ee-kt4.title" = "Висота (поштова скринька)";
+"p7U-Ee-kt4.title" = "Висота (Letterbox)";
 
 /* Class = "NSMenuItem"; title = "Dark Gray"; ObjectID = "pWs-NL-FVO"; */
 "pWs-NL-FVO.title" = "Темно-сірий";
@@ -281,7 +284,7 @@
 "qzy-K8-2tY.title" = "1080p HD";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "r9l-cH-pFW"; */
-"r9l-cH-pFW.ibExternalAccessibilityDescription" = "Обітнути зліва";
+"r9l-cH-pFW.ibExternalAccessibilityDescription" = "Обтинання зліва";
 
 /* Class = "NSButton"; ibShadowedToolTip = "If not enabled, scaled dimensions will be limited to source dimensions"; ObjectID = "ROS-UT-TiG"; */
 "ROS-UT-TiG.ibShadowedToolTip" = "Якщо не увімкнено, масштабовані розміри будуть обмежені розмірами джерела";
@@ -293,7 +296,7 @@
 "SGn-b9-JVZ.ibShadowedIsNilPlaceholder" = "-";
 
 /* Class = "NSTextFieldCell"; title = "Pixel Aspect:"; ObjectID = "SPg-s0-Oh0"; */
-"SPg-s0-Oh0.title" = "Вигляд пікселів";
+"SPg-s0-Oh0.title" = "Аспект пікселів:";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "sut-JO-hwX"; */
 "sut-JO-hwX.ibShadowedIsNilPlaceholder" = "0";
@@ -311,7 +314,7 @@
 "u2U-SJ-szy.title" = "Орієнтація та обтинання";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "uoH-Hv-lNp"; */
-"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "Права підкладка";
+"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "Рамка справа";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = " "; ObjectID = "uqQ-uA-3xF"; */
 "uqQ-uA-3xF.ibExternalAccessibilityDescription" = "0b36a71978ca057bf0594fec41410ec0_tr";
@@ -326,13 +329,13 @@
 "V1G-sQ-eqd.title" = "90°";
 
 /* Class = "NSTextFieldCell"; title = "Rotation:"; ObjectID = "vb2-DA-Pgr"; */
-"vb2-DA-Pgr.title" = "Повертання:";
+"vb2-DA-Pgr.title" = "Обертання:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "How to apply crop settings"; ObjectID = "vfx-ON-9ys"; */
 "vfx-ON-9ys.ibShadowedToolTip" = "Як застосувати налаштування обтинання";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Add a border around the video"; ObjectID = "vKr-fn-Ujh"; */
-"vKr-fn-Ujh.ibShadowedToolTip" = "Додайте рамку навколо відео";
+"vKr-fn-Ujh.ibShadowedToolTip" = "Додати рамку навколо відео";
 
 /* Class = "NSMenuItem"; title = "4320p 8K Ultra HD"; ObjectID = "Vrx-BH-ry2"; */
 "Vrx-BH-ry2.title" = "4320p 8K Ultra HD";
@@ -344,22 +347,22 @@
 "w1f-3S-up0.ibShadowedToolTip" = "Анаморфний дозволяє зберігати довільні розміри контейнера, зберігаючи при цьому оригінальний формат під час відтворення.\n\nАвтоматично збільшує роздільну здатність контейнера зі збереженням оригінального співвідношення сторін. Рекомендовано.\n\nНе вимикати анаморфність. Розміри відео у контейнері та на екрані будуть однаковими. Корисно лише для сумісності з деякими застарілими пристроями.\n\nДозволяє встановити всі параметри власноруч. Корисно для виправлення хибного аспекту відображення джерела та для професіоналів, які потребують розширеного контролю для монтажу.";
 
 /* Class = "NSMenuItem"; title = "Width (Pillarbox)"; ObjectID = "W5p-nd-4WK"; */
-"W5p-nd-4WK.title" = "Ширина (Колонка)";
+"W5p-nd-4WK.title" = "Ширина (Pillarbox)";
 
 /* Class = "NSTextFieldCell"; title = "Display Size:"; ObjectID = "WBD-tH-x3h"; */
 "WBD-tH-x3h.title" = "Розмір відображення:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Нижня підкладка";
+"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Рамка знизу";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge border amount in pixels"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibShadowedToolTip" = "Розмір межі нижнього краю в пікселях";
+"WfM-tx-rC5.ibShadowedToolTip" = "Розмір рамки нижнього краю в пікселях";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "wsq-TS-cC6"; */
-"wsq-TS-cC6.ibExternalAccessibilityDescription" = "Обітнути справа";
+"wsq-TS-cC6.ibExternalAccessibilityDescription" = "Обтинання справа";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge cropping amount in pixels"; ObjectID = "wsq-TS-cC6"; */
-"wsq-TS-cC6.ibShadowedToolTip" = "Розмір обтинання правого краю в пікселях";
+"wsq-TS-cC6.ibShadowedToolTip" = "Величина обтинання правого краю в пікселях";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "x0H-9t-WiF"; */
 "x0H-9t-WiF.ibShadowedIsNilPlaceholder" = "0";
@@ -377,7 +380,7 @@
 "yue-jq-T1X.title" = "576p PAL SD";
 
 /* Class = "NSTextFieldCell"; title = "Borders"; ObjectID = "ywF-EG-IYr"; */
-"ywF-EG-IYr.title" = "Межі";
+"ywF-EG-IYr.title" = "Рамки";
 
 /* Class = "NSTextFieldCell"; title = "Cropping:"; ObjectID = "zsq-Le-41g"; */
 "zsq-Le-41g.title" = "Обтинання:";
@@ -386,7 +389,7 @@
 "ZTy-fJ-cDa.title" = "0 x 0";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "zVm-0W-Jxg"; */
-"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Нижня підкладка";
+"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Рамка знизу";
 
 /* Class = "NSTextFieldCell"; title = "Storage Size:"; ObjectID = "ZZ9-XW-Uib"; */
 "ZZ9-XW-Uib.title" = "Розмір контейнера:";

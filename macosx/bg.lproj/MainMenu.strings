@@ -2,7 +2,7 @@
 "0te-ai-fgD.title" = "Услуги";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "1GQ-n3-jfY"; */
-"1GQ-n3-jfY.title" = "Преименуване...";
+"1GQ-n3-jfY.title" = "Преименуване…";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "4VH-Mt-RSo"; */
 "4VH-Mt-RSo.title" = "Покажи източника във Finder";
@@ -37,6 +37,9 @@
 /* Class = "NSMenuItem"; title = "Window"; ObjectID = "1189"; */
 "1189.title" = "Прозорец";
 
+/* Class = "NSMenuItem"; title = "Bring All to Front"; ObjectID = "1190"; */
+"1190.title" = "Всички отпред";
+
 /* Class = "NSMenuItem"; title = "Minimize"; ObjectID = "1191"; */
 "1191.title" = "Минимизиране";
 
@@ -44,7 +47,7 @@
 "1192.title" = "Прозорец";
 
 /* Class = "NSMenuItem"; title = "Open Source…"; ObjectID = "1198"; */
-"1198.title" = "Отваряне на източник...";
+"1198.title" = "Отваряне на източник…";
 
 /* Class = "NSMenuItem"; title = "File"; ObjectID = "1200"; */
 "1200.title" = "Файл";
@@ -65,7 +68,7 @@
 "1433.title" = "Онлайн форум на общността";
 
 /* Class = "NSMenuItem"; title = "Preferences…"; ObjectID = "1445"; */
-"1445.title" = "Предпочитания...";
+"1445.title" = "Предпочитания…";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "1795"; */
 "1795.title" = "Редактиране";
@@ -82,6 +85,9 @@
 /* Class = "NSMenuItem"; title = "Undo"; ObjectID = "1799"; */
 "1799.title" = "Отмяна";
 
+/* Class = "NSMenuItem"; title = "Redo"; ObjectID = "1801"; */
+"1801.title" = "Повторение";
+
 /* Class = "NSMenuItem"; title = "Find"; ObjectID = "1802"; */
 "1802.title" = "Открий";
 
@@ -89,10 +95,10 @@
 "1803.title" = "Открий";
 
 /* Class = "NSMenuItem"; title = "Jump to Selection"; ObjectID = "1804"; */
-"1804.title" = "Прескочи на селекция";
+"1804.title" = "Към избраното";
 
 /* Class = "NSMenuItem"; title = "Find…"; ObjectID = "1805"; */
-"1805.title" = "Открий...";
+"1805.title" = "Открий…";
 
 /* Class = "NSMenuItem"; title = "Find Next"; ObjectID = "1806"; */
 "1806.title" = "Открий следващ";
@@ -101,7 +107,7 @@
 "1807.title" = "Открий предишен";
 
 /* Class = "NSMenuItem"; title = "Use Selection for Find"; ObjectID = "1808"; */
-"1808.title" = "Използвай селекция да намериш";
+"1808.title" = "Използвай избраното за търсене";
 
 /* Class = "NSMenuItem"; title = "Spelling"; ObjectID = "1810"; */
 "1810.title" = "Правопис";
@@ -110,7 +116,7 @@
 "1811.title" = "Правопис";
 
 /* Class = "NSMenuItem"; title = "Spelling…"; ObjectID = "1812"; */
-"1812.title" = "Правопис...";
+"1812.title" = "Правопис…";
 
 /* Class = "NSMenuItem"; title = "Check Spelling"; ObjectID = "1813"; */
 "1813.title" = "Проверка на правопис";
@@ -119,7 +125,7 @@
 "1814.title" = "Проверка на правопис по време на въвеждане";
 
 /* Class = "NSMenuItem"; title = "Cut"; ObjectID = "1815"; */
-"1815.title" = "Изрязване";
+"1815.title" = "Отрязване";
 
 /* Class = "NSMenuItem"; title = "Copy"; ObjectID = "1816"; */
 "1816.title" = "Копиране";
@@ -139,6 +145,9 @@
 /* Class = "NSMenuItem"; title = "Paste"; ObjectID = "1821"; */
 "1821.title" = "Поставяне";
 
+/* Class = "NSMenuItem"; title = "Paste and Match Style"; ObjectID = "1822"; */
+"1822.title" = "Поставяне и съчетаване на стила";
+
 /* Class = "NSMenuItem"; title = "Presets"; ObjectID = "1884"; */
 "1884.title" = "Шаблони";
 
@@ -152,7 +161,7 @@
 "1950.title" = "Възстанови официалните шаблони";
 
 /* Class = "NSMenuItem"; title = "New Preset…"; ObjectID = "1955"; */
-"1955.title" = "Нов шаблон...";
+"1955.title" = "Нов шаблон…";
 
 /* Class = "NSMenuItem"; title = "Online Documentation"; ObjectID = "1985"; */
 "1985.title" = "Онлайн документация";
@@ -182,22 +191,22 @@
 "2508.title" = "Затвори прозорец";
 
 /* Class = "NSMenuItem"; title = "Check for Updates…"; ObjectID = "4964"; */
-"4964.title" = "Проверка за актуализации...";
+"4964.title" = "Проверка за актуализации…";
 
 /* Class = "NSMenuItem"; title = "Preview"; ObjectID = "5157"; */
 "5157.title" = "Визуализация";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "5188"; */
-"5188.title" = "Експортиране...";
+"5188.title" = "Експортиране…";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "5192"; */
-"5192.title" = "Импортиране...";
+"5192.title" = "Импортиране…";
 
 /* Class = "NSMenuItem"; title = "Show All"; ObjectID = "5280"; */
 "5280.title" = "Покажи всичко";
 
 /* Class = "NSMenuItem"; title = "Add Titles To Queue…"; ObjectID = "5897"; */
-"5897.title" = "Добави заглавия на опашката...";
+"5897.title" = "Добави заглавия на опашката…";
 
 /* Class = "NSMenuItem"; title = "Audio"; ObjectID = "brQ-mu-8JM"; */
 "brQ-mu-8JM.title" = "Аудио";
@@ -207,6 +216,9 @@
 
 /* Class = "NSMenuItem"; title = "Subtitles"; ObjectID = "Csx-2S-iUe"; */
 "Csx-2S-iUe.title" = "Субтитри";
+
+/* Class = "NSMenuItem"; title = "Actual Size"; ObjectID = "dhI-xk-VkB"; */
+"dhI-xk-VkB.title" = "Реален размер";
 
 /* Class = "NSMenuItem"; title = "Open Recent"; ObjectID = "fNa-z2-K1i"; */
 "fNa-z2-K1i.title" = "Отвори скорошни";
@@ -223,8 +235,11 @@
 /* Class = "NSMenuItem"; title = "Video"; ObjectID = "Jef-U4-eQT"; */
 "Jef-U4-eQT.title" = "Видео";
 
+/* Class = "NSMenuItem"; title = "Show Sidebar"; ObjectID = "khp-X3-3Ws"; */
+"khp-X3-3Ws.title" = "Покажи страничната лента";
+
 /* Class = "NSMenuItem"; title = "Customize Toolbar…"; ObjectID = "KKV-n0-Fmr"; */
-"KKV-n0-Fmr.title" = "Персонализирай лентата с инструменти...";
+"KKV-n0-Fmr.title" = "Персонализирай лентата с инструменти…";
 
 /* Class = "NSMenuItem"; title = "Save"; ObjectID = "lab-Ly-3p3"; */
 "lab-Ly-3p3.title" = "Запазване";
@@ -257,10 +272,13 @@
 "wPw-Uj-Gxi.title" = "Изчисти меню";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "wvb-60-cWL"; */
-"wvb-60-cWL.title" = "Нова категория...";
+"wvb-60-cWL.title" = "Нова категория…";
 
 /* Class = "NSMenuItem"; title = "Services"; ObjectID = "XcG-Aw-Gdb"; */
 "XcG-Aw-Gdb.title" = "Услуги";
+
+/* Class = "NSMenuItem"; title = "Scale to Screen"; ObjectID = "xXN-Ui-Jyv"; */
+"xXN-Ui-Jyv.title" = "Мащабиране до екран";
 
 /* Class = "NSMenuItem"; title = "Switch to Previous Title"; ObjectID = "zgj-Iv-4xJ"; */
 "zgj-Iv-4xJ.title" = "Премини към предишното заглавие";

@@ -114,6 +114,12 @@ Touch bar */
 /* Player HUD -> audio menu */
 "Audio" = "Audio";
 
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Audio-Auswahlverhalten";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Durchschnittliche Bitrate (kbps)";
+
 /* Job statistics */
 "Average speed:" = "Durchschn. Geschw.:";
 
@@ -147,6 +153,12 @@ Preferences -> Output Name Token */
 
 /* Preferences -> Output Name Token */
 "Codec" = "Codec";
+
+/* Audio quality */
+"Constant Quality" = "Konstante Qualität";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "„Konstante Qualität“ passt die Bitrate an, um sicherzustellen, dass die Bildqualität über das gesamte Video hinweg relativ gleichbleibend bleibt.\n\nBewege den Qualitätsregler nach rechts, um die Qualität zu erhöhen, oder nach links, um sie zu verringern – in kleinen Schritten von plus oder minus 1–2.";
 
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Encodierung fortsetzen";
@@ -292,6 +304,9 @@ Queue Stop Alert -> stop and remove first button */
 /* Add preset window -> My Presets */
 "My Presets" = "Meine Voreinstellungen";
 
+/* Audio quality */
+"N/A" = "N/A";
+
 /* Queue status */
 "No encode pending" = "Keine Encodierungen anstehend";
 
@@ -412,6 +427,9 @@ Queue window title */
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "HandBrake beenden";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Empfohlene Werte sind %1$d-%2$d. Höhere Qualitätseinstellungen können zu extrem großen Dateien führen.";
 
 /* Touch bar */
 "Remaining Time" = "Verbleibende Zeit";
@@ -560,6 +578,9 @@ Toolbar Start/Stop Item */
 
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Untertitel";
+
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Untertitel-Auswahlverhalten";
 
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "Der Computer wird nach Beendigung der Encodierung heruntergefahren.";

@@ -114,6 +114,12 @@ Touch bar */
 /* Player HUD -> audio menu */
 "Audio" = "Audio";
 
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Cumpurtamentu di a selezzione audio";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Flussu medianu (kbps)";
+
 /* Job statistics */
 "Average speed:" = "Vitezza mediana :";
 
@@ -147,6 +153,12 @@ Preferences -> Output Name Token */
 
 /* Preferences -> Output Name Token */
 "Codec" = "Cudecu";
+
+/* Audio quality */
+"Constant Quality" = "Qualità custente";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "« Qualità custente » fà svarià u flussu binariu per assicurassi chì a qualità visuale stà guasi custente a video sana.\n\nAccumudà u cursore di qualità à manu diritta per aumentà a qualità o à manu manca per diminuiscela, in chjuchi passi di più o menu 1-2.";
 
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Cuntinuà a cudificazione";
@@ -292,6 +304,9 @@ Queue Stop Alert -> stop and remove first button */
 /* Add preset window -> My Presets */
 "My Presets" = "E mo prerigature";
 
+/* Audio quality */
+"N/A" = "N/A";
+
 /* Queue status */
 "No encode pending" = "Nisuna cudificazione in attesa";
 
@@ -412,6 +427,9 @@ Queue window title */
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "Piantà Handbrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "I valori ricumandati sò %1$d-%2$d.";
 
 /* Touch bar */
 "Remaining Time" = "Tempu rimanentu";
@@ -560,6 +578,9 @@ Toolbar Start/Stop Item */
 
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Sottutituli";
+
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Cumpurtamentu di a selezzione di i sottutituli";
 
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "L’urdinatore si pianterà dopu à a fine di a cudificazione.";

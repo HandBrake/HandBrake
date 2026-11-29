@@ -20,13 +20,16 @@
 "Io0-Vm-Qez.title" = "Нова категория";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "Преименуване...";
+"k6z-1U-qsp.title" = "Преименуване…";
+
+/* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
+"LQk-kD-5sj.title" = "Меню с действия за шаблони";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "Импортиране...";
+"LUl-ag-Iu6.title" = "Импортиране…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
-"M33-MU-aWd.title" = "Експортиране...";
+"M33-MU-aWd.title" = "Експортиране…";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "oBC-Nh-TwB"; */
 "oBC-Nh-TwB.title" = "Table View Cell";
@@ -35,16 +38,19 @@
 "r4V-6L-SO8.title" = "Шаблони";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "Преименуване...";
+"ryC-EH-q4k.title" = "Преименуване…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
 "uad-bt-uKD.ibExternalAccessibilityDescription" = "Шаблони";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Presets are groups of encode settings tailored for specific scenarios. Select the one closest matching your intent.\n\nOverrides all encode settings. Settings may be further adjusted after selecting a preset."; ObjectID = "uad-bt-uKD"; */
-"uad-bt-uKD.ibShadowedToolTip" = "Шаблоните са група от настройки за енкодера, подбрани за различни сценарии. Изберете тази, която са най-близка до намерението ви.\n\nПрезаписва всички настройки на енкодера. Настройките могат да се променят след избиране на шаблон.";
+"uad-bt-uKD.ibShadowedToolTip" = "Шаблоните са групи от настройки за кодиране, подбрани за конкретни сценарии. Изберете този, който е най-близо до целта ви.\n\nЗаменя всички настройки за кодиране. Настройките могат да се променят допълнително след избор на шаблон.";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
-"xEQ-Un-J0n.title" = "Експортиране...";
+"xEQ-Un-J0n.title" = "Експортиране…";
+
+/* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
+"xtN-lj-fJP.title" = "Изтриване…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "Допълнителни опции";

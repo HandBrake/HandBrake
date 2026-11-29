@@ -2,19 +2,19 @@
 "0te-ai-fgD.title" = "Serviços";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "1GQ-n3-jfY"; */
-"1GQ-n3-jfY.title" = "_Renomear";
+"1GQ-n3-jfY.title" = "Renomear…";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "4VH-Mt-RSo"; */
-"4VH-Mt-RSo.title" = "Mostrar Fonte no Localizador";
+"4VH-Mt-RSo.title" = "Mostrar origem no Finder";
 
 /* Class = "NSMenuItem"; title = "Filters"; ObjectID = "6rE-SM-AGi"; */
 "6rE-SM-AGi.title" = "Filtros";
 
 /* Class = "NSMenuItem"; title = "Summary"; ObjectID = "9ie-b7-RaS"; */
-"9ie-b7-RaS.title" = "Sumário";
+"9ie-b7-RaS.title" = "Resumo";
 
 /* Class = "NSMenu"; title = "MainMenu"; ObjectID = "29"; */
-"29.title" = "MenuPrincipal";
+"29.title" = "Menu principal";
 
 /* Class = "NSMenuItem"; title = "HandBrake"; ObjectID = "56"; */
 "56.title" = "HandBrake";
@@ -26,13 +26,13 @@
 "58.title" = "Sobre o HandBrake";
 
 /* Class = "NSMenuItem"; title = "Quit HandBrake"; ObjectID = "136"; */
-"136.title" = "Desista do Freio de Mão";
+"136.title" = "Encerrar HandBrake";
 
 /* Class = "NSMenuItem"; title = "Hide HandBrake"; ObjectID = "971"; */
-"971.title" = "Esconder freio de mão";
+"971.title" = "Ocultar HandBrake";
 
 /* Class = "NSMenuItem"; title = "Hide Others"; ObjectID = "973"; */
-"973.title" = "Esconder outros";
+"973.title" = "Ocultar outros";
 
 /* Class = "NSMenuItem"; title = "Window"; ObjectID = "1189"; */
 "1189.title" = "Janela";
@@ -47,7 +47,7 @@
 "1192.title" = "Janela";
 
 /* Class = "NSMenuItem"; title = "Open Source…"; ObjectID = "1198"; */
-"1198.title" = "Código Aberto...";
+"1198.title" = "Abrir origem…";
 
 /* Class = "NSMenuItem"; title = "File"; ObjectID = "1200"; */
 "1200.title" = "Arquivo";
@@ -68,7 +68,7 @@
 "1433.title" = "Fóruns da Comunidade Online";
 
 /* Class = "NSMenuItem"; title = "Preferences…"; ObjectID = "1445"; */
-"1445.title" = "Preferências: ";
+"1445.title" = "Preferências…";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "1795"; */
 "1795.title" = "Editar";
@@ -95,10 +95,10 @@
 "1803.title" = "Localizar";
 
 /* Class = "NSMenuItem"; title = "Jump to Selection"; ObjectID = "1804"; */
-"1804.title" = "Pular para seleção";
+"1804.title" = "Ir para a seleção";
 
 /* Class = "NSMenuItem"; title = "Find…"; ObjectID = "1805"; */
-"1805.title" = "_Localizar";
+"1805.title" = "Localizar…";
 
 /* Class = "NSMenuItem"; title = "Find Next"; ObjectID = "1806"; */
 "1806.title" = "Localizar Próximo";
@@ -107,22 +107,22 @@
 "1807.title" = "Localizar anterior";
 
 /* Class = "NSMenuItem"; title = "Use Selection for Find"; ObjectID = "1808"; */
-"1808.title" = "Use a Seleção para Achar";
+"1808.title" = "Usar seleção para localizar";
 
 /* Class = "NSMenuItem"; title = "Spelling"; ObjectID = "1810"; */
-"1810.title" = "Soletrando";
+"1810.title" = "Ortografia";
 
 /* Class = "NSMenu"; title = "Spelling"; ObjectID = "1811"; */
-"1811.title" = "Soletrando";
+"1811.title" = "Ortografia";
 
 /* Class = "NSMenuItem"; title = "Spelling…"; ObjectID = "1812"; */
-"1812.title" = "Soletrando...";
+"1812.title" = "Ortografia…";
 
 /* Class = "NSMenuItem"; title = "Check Spelling"; ObjectID = "1813"; */
 "1813.title" = "Verificar Ortografia";
 
 /* Class = "NSMenuItem"; title = "Check Spelling as You Type"; ObjectID = "1814"; */
-"1814.title" = "Verifique a Ortografia Enquanto Você Digita";
+"1814.title" = "Verificar ortografia ao digitar";
 
 /* Class = "NSMenuItem"; title = "Cut"; ObjectID = "1815"; */
 "1815.title" = "Cortar";
@@ -137,7 +137,7 @@
 "1818.title" = "Fala";
 
 /* Class = "NSMenuItem"; title = "Stop Speaking"; ObjectID = "1819"; */
-"1819.title" = "Pare de Falar";
+"1819.title" = "Parar de falar";
 
 /* Class = "NSMenuItem"; title = "Start Speaking"; ObjectID = "1820"; */
 "1820.title" = "Começar a Falar";
@@ -146,22 +146,22 @@
 "1821.title" = "Colar";
 
 /* Class = "NSMenuItem"; title = "Paste and Match Style"; ObjectID = "1822"; */
-"1822.title" = "Colar e Estilo de Partida";
+"1822.title" = "Colar e Manter Estilo";
 
 /* Class = "NSMenuItem"; title = "Presets"; ObjectID = "1884"; */
-"1884.title" = "Pré definições";
+"1884.title" = "Predefinições";
 
 /* Class = "NSMenuItem"; title = "Presets"; ObjectID = "1948"; */
-"1948.title" = "Pré definições";
+"1948.title" = "Predefinições";
 
 /* Class = "NSMenu"; title = "Presets"; ObjectID = "1949"; */
-"1949.title" = "Pré definições";
+"1949.title" = "Predefinições";
 
 /* Class = "NSMenuItem"; title = "Reset Official Presets"; ObjectID = "1950"; */
 "1950.title" = "Redefinir predefinições oficiais";
 
 /* Class = "NSMenuItem"; title = "New Preset…"; ObjectID = "1955"; */
-"1955.title" = "Novo Predefinido...";
+"1955.title" = "Nova predefinição…";
 
 /* Class = "NSMenuItem"; title = "Online Documentation"; ObjectID = "1985"; */
 "1985.title" = "Documentação Online";
@@ -173,25 +173,25 @@
 "2368.title" = "HandBrake";
 
 /* Class = "NSMenuItem"; title = "Select Default"; ObjectID = "2421"; */
-"2421.title" = "Selecione Padrão";
+"2421.title" = "Selecionar padrão";
 
 /* Class = "NSMenuItem"; title = "Add To Queue"; ObjectID = "2443"; */
 "2443.title" = "Adicionar à Fila";
 
 /* Class = "NSMenuItem"; title = "Start Encoding"; ObjectID = "2444"; */
-"2444.title" = "Começar a Codificar";
+"2444.title" = "Iniciar codificação";
 
 /* Class = "NSMenuItem"; title = "Queue"; ObjectID = "2445"; */
 "2445.title" = "Fila";
 
 /* Class = "NSMenuItem"; title = "Pause Encoding"; ObjectID = "2494"; */
-"2494.title" = "Codificação de pausa";
+"2494.title" = "Pausar codificação";
 
 /* Class = "NSMenuItem"; title = "Close Window"; ObjectID = "2508"; */
 "2508.title" = "Fechar Janela";
 
 /* Class = "NSMenuItem"; title = "Check for Updates…"; ObjectID = "4964"; */
-"4964.title" = "Verificar Atualizações...";
+"4964.title" = "Verificar Atualizações…";
 
 /* Class = "NSMenuItem"; title = "Preview"; ObjectID = "5157"; */
 "5157.title" = "Pré-visualização";
@@ -200,13 +200,13 @@
 "5188.title" = "Exportar…";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "5192"; */
-"5192.title" = "&Importar";
+"5192.title" = "Importar…";
 
 /* Class = "NSMenuItem"; title = "Show All"; ObjectID = "5280"; */
-"5280.title" = "Mostrar Todos";
+"5280.title" = "Mostrar tudo";
 
 /* Class = "NSMenuItem"; title = "Add Titles To Queue…"; ObjectID = "5897"; */
-"5897.title" = "Adicionar Títulos à Fila...";
+"5897.title" = "Adicionar Títulos à Fila…";
 
 /* Class = "NSMenuItem"; title = "Audio"; ObjectID = "brQ-mu-8JM"; */
 "brQ-mu-8JM.title" = "Áudio";
@@ -218,7 +218,7 @@
 "Csx-2S-iUe.title" = "Legendas";
 
 /* Class = "NSMenuItem"; title = "Actual Size"; ObjectID = "dhI-xk-VkB"; */
-"dhI-xk-VkB.title" = "Tamanho atual";
+"dhI-xk-VkB.title" = "Tamanho real";
 
 /* Class = "NSMenuItem"; title = "Open Recent"; ObjectID = "fNa-z2-K1i"; */
 "fNa-z2-K1i.title" = "Abrir Recente";
@@ -235,8 +235,11 @@
 /* Class = "NSMenuItem"; title = "Video"; ObjectID = "Jef-U4-eQT"; */
 "Jef-U4-eQT.title" = "Vídeo";
 
+/* Class = "NSMenuItem"; title = "Show Sidebar"; ObjectID = "khp-X3-3Ws"; */
+"khp-X3-3Ws.title" = "Mostrar barra lateral";
+
 /* Class = "NSMenuItem"; title = "Customize Toolbar…"; ObjectID = "KKV-n0-Fmr"; */
-"KKV-n0-Fmr.title" = "Personalize a barra de ferramentas...";
+"KKV-n0-Fmr.title" = "Personalizar barra de ferramentas…";
 
 /* Class = "NSMenuItem"; title = "Save"; ObjectID = "lab-Ly-3p3"; */
 "lab-Ly-3p3.title" = "Salvar";
@@ -245,7 +248,7 @@
 "lCU-PH-gal.title" = "Capítulos";
 
 /* Class = "NSMenuItem"; title = "Enter Full Screen"; ObjectID = "mGX-7Z-siB"; */
-"mGX-7Z-siB.title" = "Digite tela cheia";
+"mGX-7Z-siB.title" = "Entrar em tela cheia";
 
 /* Class = "NSMenu"; title = "View"; ObjectID = "ndG-Ig-Yol"; */
 "ndG-Ig-Yol.title" = "Ver";
@@ -260,23 +263,23 @@
 "ukX-HN-SXk.title" = "Abrir Recente";
 
 /* Class = "NSMenuItem"; title = "Switch to Next Title"; ObjectID = "viv-aA-SoB"; */
-"viv-aA-SoB.title" = "Alterne para o próximo título";
+"viv-aA-SoB.title" = "Alternar para o próximo título";
 
 /* Class = "NSMenuItem"; title = "Show Destination in Finder"; ObjectID = "Vka-FP-wZE"; */
-"Vka-FP-wZE.title" = "Mostrar Destino no Localizador";
+"Vka-FP-wZE.title" = "Mostrar destino no Finder";
 
 /* Class = "NSMenuItem"; title = "Clear Menu"; ObjectID = "wPw-Uj-Gxi"; */
 "wPw-Uj-Gxi.title" = "Limpar Menu";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "wvb-60-cWL"; */
-"wvb-60-cWL.title" = "Nova categoria...";
+"wvb-60-cWL.title" = "Nova categoria…";
 
 /* Class = "NSMenuItem"; title = "Services"; ObjectID = "XcG-Aw-Gdb"; */
 "XcG-Aw-Gdb.title" = "Serviços";
 
 /* Class = "NSMenuItem"; title = "Scale to Screen"; ObjectID = "xXN-Ui-Jyv"; */
-"xXN-Ui-Jyv.title" = "Escala para tela";
+"xXN-Ui-Jyv.title" = "Ajustar à tela";
 
 /* Class = "NSMenuItem"; title = "Switch to Previous Title"; ObjectID = "zgj-Iv-4xJ"; */
-"zgj-Iv-4xJ.title" = "Alterne para o título anterior";
+"zgj-Iv-4xJ.title" = "Alternar para o título anterior";
 

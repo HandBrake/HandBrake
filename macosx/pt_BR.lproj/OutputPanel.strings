@@ -11,11 +11,11 @@
 "24.title" = "Copiar Conteúdo da Janela";
 
 /* Class = "NSMenuItem"; title = "Open Activity Log For This Session In Default Application"; ObjectID = "33"; */
-"33.title" = "Abra o registro de atividades para esta sessão no aplicativo padrão";
+"33.title" = "Abrir o log de atividades desta sessão no aplicativo padrão";
 
 /* Class = "NSMenuItem"; title = "Clear Activity Log For This Session"; ObjectID = "35"; */
-"35.title" = "Limpar Registro de Log para Esta Sessão";
+"35.title" = "Limpar o log de atividades desta sessão";
 
 /* Class = "NSMenuItem"; title = "Open Activity Logs Directory In Finder"; ObjectID = "43"; */
-"43.title" = "Diretório de registros de atividades abertas no localizador";
+"43.title" = "Abrir diretório de logs de atividades no Finder";
 

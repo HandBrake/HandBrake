@@ -8,7 +8,7 @@
 "84p-08-fGK.ibExternalAccessibilityDescription" = "Завершити огляд наживо";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Exit player and return to still image previews."; ObjectID = "84p-08-fGK"; */
-"84p-08-fGK.ibShadowedToolTip" = "Вийдіть з програвача і поверніться до огляду зображень.";
+"84p-08-fGK.ibShadowedToolTip" = "Вийти з програвача і повернутися до огляду зображень.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Go To End"; ObjectID = "CQ0-pk-SFk"; */
 "CQ0-pk-SFk.ibExternalAccessibilityDescription" = "Перейти до кінця";
@@ -35,7 +35,7 @@
 "lBp-JT-ehn.ibExternalAccessibilityDescription" = "Часова доріжка";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Drag to change timeline position."; ObjectID = "lBp-JT-ehn"; */
-"lBp-JT-ehn.ibShadowedToolTip" = "Перетягніть, для зміни позиції на часовій доріжці.";
+"lBp-JT-ehn.ibShadowedToolTip" = "Перетягніть, щоб змінити позицію на часовій доріжці.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Play/Pause"; ObjectID = "mLA-ei-4sK"; */
 "mLA-ei-4sK.ibExternalAccessibilityDescription" = "Відтворення/Пауза";

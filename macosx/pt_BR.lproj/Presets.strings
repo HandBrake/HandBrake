@@ -2,7 +2,7 @@
 "0di-xq-jgi.ibShadowedToolTips[0]" = "Crie uma nova predefinição personalizada com base nas configurações selecionadas atualmente.";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[1]" = "Exclua a predefinição selecionada.";
+"0di-xq-jgi.ibShadowedToolTips[1]" = "Excluir a predefinição selecionada.";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "4tC-UE-40G"; */
 "4tC-UE-40G.title" = "Célula de Texto";
@@ -20,13 +20,13 @@
 "Io0-Vm-Qez.title" = "Nova Categoria";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "_Renomear";
+"k6z-1U-qsp.title" = "Renomear…";
 
 /* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
-"LQk-kD-5sj.title" = "Menu de ação predefinições";
+"LQk-kD-5sj.title" = "Menu de ações de predefinições";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "&Importar";
+"LUl-ag-Iu6.title" = "Importar…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
 "M33-MU-aWd.title" = "Exportar…";
@@ -35,26 +35,26 @@
 "oBC-Nh-TwB.title" = "Célula de Exibição da Tabela";
 
 /* Class = "NSTextFieldCell"; title = "Presets"; ObjectID = "r4V-6L-SO8"; */
-"r4V-6L-SO8.title" = "Pré definições";
+"r4V-6L-SO8.title" = "Predefinições";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "_Renomear";
+"ryC-EH-q4k.title" = "Renomear…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
-"uad-bt-uKD.ibExternalAccessibilityDescription" = "Pré definições";
+"uad-bt-uKD.ibExternalAccessibilityDescription" = "Predefinições";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Presets are groups of encode settings tailored for specific scenarios. Select the one closest matching your intent.\n\nOverrides all encode settings. Settings may be further adjusted after selecting a preset."; ObjectID = "uad-bt-uKD"; */
-"uad-bt-uKD.ibShadowedToolTip" = "Predefinições são grupos de configurações de codificação sob medida para cenários específicos. Selecione o mais próximo que corresponde à sua intenção.\n\nSubstitui todas as configurações de código. As configurações podem ser ajustadas após a seleção de uma predefinição.";
+"uad-bt-uKD.ibShadowedToolTip" = "Predefinições são grupos de configurações de codificação sob medida para cenários específicos. Selecione a que mais se aproxima do seu objetivo.\n\nSubstitui todas as configurações de codificação. As configurações podem ser ajustadas após selecionar uma predefinição.";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
 "xEQ-Un-J0n.title" = "Exportar…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
-"xtN-lj-fJP.title" = "Excluir...";
+"xtN-lj-fJP.title" = "Excluir…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "Opções Adicionais";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Show additional options."; ObjectID = "Ybq-Zt-sta"; */
-"Ybq-Zt-sta.ibShadowedToolTip" = "Mostar opções adicionais.";
+"Ybq-Zt-sta.ibShadowedToolTip" = "Mostrar opções adicionais.";
 

@@ -2,7 +2,7 @@
 "2c7-G5-4KL.ibExternalAccessibilityDescription" = "Усилване";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "2c7-G5-4KL"; */
-"2c7-G5-4KL.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намаля звука на аудиото.";
+"2c7-G5-4KL.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намалява силата на звука.";
 
 /* Class = "NSTableColumn"; headerCell.title = "Gain"; ObjectID = "5xO-DR-4cR"; */
 "5xO-DR-4cR.headerCell.title" = "Усилване";
@@ -26,7 +26,7 @@
 "AMA-Ul-v2f.title" = "Добави всички пътечки";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "aYF-d5-Ya6"; */
-"aYF-d5-Ya6.title" = "Поведение на селекция...";
+"aYF-d5-Ya6.title" = "Поведение при избор…";
 
 /* Class = "NSSliderCell"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "BBQ-FP-aQN"; */
 "BBQ-FP-aQN.ibExternalAccessibilityDescription" = "Усилване";
@@ -41,7 +41,7 @@
 "fqs-Q8-hNY.title" = "Премахни всички пътечки";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "gtC-MM-esd"; */
-"gtC-MM-esd.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намаля звука на аудиото.";
+"gtC-MM-esd.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намалява силата на звука.";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "HKE-hO-jOm"; */
 "HKE-hO-jOm.title" = "Text Cell";
@@ -82,8 +82,8 @@
 /* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "o3M-fP-6Ps"; */
 "o3M-fP-6Ps.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
 
-/* Class = "NSTableColumn"; headerCell.title = "Bitrate"; ObjectID = "obP-lK-sY0"; */
-"obP-lK-sY0.headerCell.title" = "Побитова скорост";
+/* Class = "NSTableColumn"; headerCell.title = "Quality"; ObjectID = "obP-lK-sY0"; */
+"obP-lK-sY0.headerCell.title" = "Качество";
 
 /* Class = "NSMenuItem"; title = "Tracks"; ObjectID = "Pfh-Bc-83k"; */
 "Pfh-Bc-83k.title" = "Пътечки";
@@ -113,7 +113,7 @@
 "sq7-Ux-T6D.title" = "Презареждане";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "TK6-fY-4Sk"; */
-"TK6-fY-4Sk.title" = "Поведение на селекция...";
+"TK6-fY-4Sk.title" = "Поведение при избор…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "tYY-w7-ZIq"; */
 "tYY-w7-ZIq.ibExternalAccessibilityDescription" = "Кодек";
@@ -125,10 +125,10 @@
 "U4U-1b-rQF.title" = "Text Cell";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure audio tracks Selection Behavior. These settings affect which tracks will be added to the audio tracks list, and the settings used for each track."; ObjectID = "vFP-nq-IQg"; */
-"vFP-nq-IQg.ibShadowedToolTip" = "Конфигуриране на поведението на избрани аудио пътечки. Тези настройки влияят на това кои пътечки да бъдат добавени в списъка с аудио пътечки и на използваните настройки за всяка пътечка.";
+"vFP-nq-IQg.ibShadowedToolTip" = "Конфигуриране на поведението при избор на аудио пътечки. Тези настройки определят кои пътечки да бъдат добавени в списъка с аудио пътечки и какви настройки да се използват за всяка пътечка.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the audio tracks list using the configured Selection Behavior."; ObjectID = "wcL-rL-aYS"; */
-"wcL-rL-aYS.ibShadowedToolTip" = "Презареждане на списък с аудио пътечки чрез конфигурираното поведение на селекция.";
+"wcL-rL-aYS.ibShadowedToolTip" = "Презареждане на списъка с аудио пътечки чрез конфигурираното поведение при избор.";
 
 /* Class = "NSTableView"; ibExternalAccessibilityDescription = "Audio tracks"; ObjectID = "yix-PF-sqH"; */
 "yix-PF-sqH.ibExternalAccessibilityDescription" = "Аудио пътечки";
@@ -143,5 +143,5 @@
 "yPh-4R-HRQ.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Audio tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the audio Selection Behavior dialog."; ObjectID = "Yzu-Rk-hTv"; */
-"Yzu-Rk-hTv.ibShadowedToolTip" = "Списък с аудио пътечки. Поведението на избраните пътечки и настройките се зареждат от избрания шаблон и могат да се конфигурират чрез диалоговия прозорец за поведение на избрано аудио.";
+"Yzu-Rk-hTv.ibShadowedToolTip" = "Списък с аудио пътечки. Поведението при избор на пътечки и настройките се зареждат от избрания шаблон и могат да се конфигурират чрез диалоговия прозорец „Поведение при избор“ за аудио.";
 

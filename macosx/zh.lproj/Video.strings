@@ -14,10 +14,10 @@
 "9tc-EO-QMd.ibShadowedToolTip" = "帧率 (每秒帧数/FPS)。每秒视频中显示的画面数量。";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Average Bitrate varies quality to ensure the data rate remains relatively consistent throughout the video."; ObjectID = "A3o-Zx-OfM"; */
-"A3o-Zx-OfM.ibShadowedToolTip" = "平均码率会通过调整画质以确保视频中的数据传输速率保持相对稳定。";
+"A3o-Zx-OfM.ibShadowedToolTip" = "平均码率会调整质量，以确保整个视频的数据速率保持相对一致。";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Multi-pass encoding analyzes the entire source video before encoding. The information gathered enables the encoder to make more informed decisions about quality and data rate in Average Bitrate mode."; ObjectID = "bnV-aE-FVh"; */
-"bnV-aE-FVh.ibShadowedToolTip" = "多阶段编码会在对源视频进行编码前对其进行整体分析。所收集的信息能让编码器在平均码率模式下就质量和数据速率做出更明智的决策。";
+"bnV-aE-FVh.ibShadowedToolTip" = "多遍编码会在编码前分析整个源视频。收集的信息可帮助编码器在平均码率模式下，对质量和数据速率做出更合理的调整。";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "bvD-W7-O0N"; */
 "bvD-W7-O0N.title" = "0";
@@ -41,7 +41,7 @@
 "EcY-w1-bc8.title" = "快速解码";
 
 /* Class = "NSTextFieldCell"; title = "Quality:"; ObjectID = "F3s-qR-qeE"; */
-"F3s-qR-qeE.title" = "品质：";
+"F3s-qR-qeE.title" = "质量：";
 
 /* Class = "NSMenuItem"; title = "Same As Source"; ObjectID = "F37-pp-Zet"; */
 "F37-pp-Zet.title" = "与源视频相同";
@@ -51,9 +51,6 @@
 
 /* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "fzT-im-zKN"; */
 "fzT-im-zKN.title" = "微调：";
-
-/* Class = "NSSlider"; ibShadowedToolTip = "Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2.\n\nRecommended values for the x264 and x265 encoders are RF 18-28. Higher quality settings may produce extremely large files.\n\nx264 is lossless at RF 0."; ObjectID = "GPu-Ht-bKg"; */
-"GPu-Ht-bKg.ibShadowedToolTip" = "固定品质模式会根据需要调整码率，以确保视频的视觉质量在整个视频中保持相对稳定。\n\n将品质滑动条向右调整可提高画质，向左调整可降低画质，每次调整幅度为正负 1 到 2 之间的微小增量。\n\n对于 x264 和 x265 编码器，推荐的值为 RF 18 至 28。更高的品质设置可能会生成体积巨大的文件。\n\nx264 在 RF 0 时是无损压缩。";
 
 /* Class = "NSTextFieldCell"; title = "Profile:"; ObjectID = "Hho-GY-qOR"; */
 "Hho-GY-qOR.title" = "配置：";
@@ -71,7 +68,7 @@
 "nPA-nO-Eik.title" = "多阶段编码";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Turbo first pass speeds up the analysis pass of a multi-pass encode for a slight penalty to analysis."; ObjectID = "olm-zg-k9Y"; */
-"olm-zg-k9Y.ibShadowedToolTip" = "分析阶段加速功能可加速处理多遍编码的分析阶段，但会对分析效果造成轻微影响。";
+"olm-zg-k9Y.ibShadowedToolTip" = "快速首轮会加快多遍编码中的分析过程，但会略微降低分析精度。";
 
 /* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "QWu-rv-zfM"; */
 "QWu-rv-zfM.title" = "预设：";
@@ -110,10 +107,10 @@
 "xwK-Yu-a1e.ibShadowedToolTip" = "视频编码器。决定编码过程中使用的视频类型和设置。";
 
 /* Class = "NSTextFieldCell"; title = "Color Range:"; ObjectID = "yBk-7V-j1G"; */
-"yBk-7V-j1G.title" = "颜色范围：";
+"yBk-7V-j1G.title" = "色彩范围：";
 
 /* Class = "NSButtonCell"; title = "Constant Quality"; ObjectID = "ZjL-cY-O5f"; */
-"ZjL-cY-O5f.title" = "固定品质";
+"ZjL-cY-O5f.title" = "恒定质量";
 
 /* Class = "NSButtonCell"; title = "Variable Framerate"; ObjectID = "zZo-75-1WG"; */
 "zZo-75-1WG.title" = "可变帧率";

@@ -1,11 +1,23 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "챕터";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
+"1mY-Wc-qrc.ibShadowedToolTip" = "x264 고정 품질 조절의 세분성을 결정합니다. 값이 작을수록 품질을 더 세밀하게 조절할 수 있습니다.";
+
 /* Class = "NSMenuItem"; title = "Shut Down Computer"; ObjectID = "2Js-R4-g0K"; */
 "2Js-R4-g0K.title" = "컴퓨터 끄기";
 
 /* Class = "NSWindow"; title = "Preferences"; ObjectID = "5"; */
 "5.title" = "환경설정";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Maximum title duration in seconds. Longer titles will be skipped"; ObjectID = "5AX-Hp-nby"; */
+"5AX-Hp-nby.ibShadowedToolTip" = "최대 제목 지속 시간(초). 이보다 긴 제목은 건너뜁니다";
+
 /* Class = "NSButtonCell"; title = "Keep preset edits when selecting a new title"; ObjectID = "6Sg-su-vLd"; */
-"6Sg-su-vLd.title" = "새 영상 선택시 사전 설정 편집 유지";
+"6Sg-su-vLd.title" = "새 제목 선택 시 사전설정 편집 내용 유지";
+
+/* Class = "NSButtonCell"; title = "Show preview images on summary tab"; ObjectID = "7CY-9s-SGl"; */
+"7CY-9s-SGl.title" = "요약 탭에 미리보기 이미지 표시";
 
 /* Class = "NSTextFieldCell"; title = "None"; ObjectID = "7hX-9H-spK"; */
 "7hX-9H-spK.title" = "없음";
@@ -17,19 +29,22 @@
 "7Qh-m6-OUo.title" = "아무것도 안 함";
 
 /* Class = "NSTextFieldCell"; title = "When Done:"; ObjectID = "9yk-Cr-cB6"; */
-"9yk-Cr-cB6.title" = "완료시:";
+"9yk-Cr-cB6.title" = "완료 시:";
 
 /* Class = "NSButtonCell"; title = "Automatically check for updates weekly"; ObjectID = "305"; */
 "305.title" = "일주일마다 자동으로 업데이트 검사";
 
 /* Class = "NSTextFieldCell"; title = "At Launch:"; ObjectID = "307"; */
-"307.title" = "시작할 때:";
+"307.title" = "실행 시:";
 
 /* Class = "NSButtonCell"; title = "Store Activity Logs in same location as video"; ObjectID = "348"; */
 "348.title" = "비디오와 동일한 위치에 작업 로그 저장";
 
 /* Class = "NSTextFieldCell"; title = "Activity Logs:"; ObjectID = "351"; */
 "351.title" = "작업 로그:";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "352"; */
+"352.ibShadowedToolTip" = "스캔할 미리보기 이미지 수. 값이 클수록 자동 자르기의 정확도가 높아질 수 있지만 제목 스캔 시간이 늘어납니다.";
 
 /* Class = "NSMenuItem"; title = "10"; ObjectID = "355"; */
 "355.title" = "10";
@@ -40,6 +55,12 @@
 /* Class = "NSMenuItem"; title = "20"; ObjectID = "357"; */
 "357.title" = "20";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "359"; */
+"359.ibShadowedToolTip" = "스캔할 미리보기 이미지 수. 값이 클수록 자동 자르기의 정확도가 높아질 수 있지만 제목 스캔 시간이 늘어납니다.";
+
+/* Class = "NSTextFieldCell"; title = "Number of picture previews to scan:"; ObjectID = "360"; */
+"360.title" = "스캔할 미리보기 이미지 수:";
+
 /* Class = "NSMenuItem"; title = "25"; ObjectID = "361"; */
 "361.title" = "25";
 
@@ -47,7 +68,7 @@
 "362.title" = "30";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "363"; */
-"363.ibShadowedToolTip" = "로그 상세 레벨. 레벨이 확장될 수도록 더 많은 기술 정보가 활동 로그에 기록됩니다. 레벨이 낮아질수록 정보가 적어집니다.";
+"363.ibShadowedToolTip" = "로그 상세 레벨. 확장은 더 많은 기술 정보를 작업 로그에 기록합니다. 최소는 더 적은 정보를 기록합니다.";
 
 /* Class = "NSMenuItem"; title = "Extended"; ObjectID = "368"; */
 "368.title" = "확장";
@@ -56,13 +77,16 @@
 "369.title" = "표준";
 
 /* Class = "NSMenuItem"; title = "Minimised"; ObjectID = "370"; */
-"370.title" = "최소화";
+"370.title" = "최소화됨";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "371"; */
-"371.ibShadowedToolTip" = "로그 상세 레벨. 레벨이 확장될 수도록 더 많은 기술 정보가 활동 로그에 기록됩니다. 레벨이 낮아질수록 정보가 적어집니다.";
+"371.ibShadowedToolTip" = "로그 상세 레벨. 확장은 더 많은 기술 정보를 작업 로그에 기록합니다. 최소는 더 적은 정보를 기록합니다.";
 
 /* Class = "NSTextFieldCell"; title = "Verbosity Level:"; ObjectID = "372"; */
 "372.title" = "로그 상세 레벨:";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "387"; */
+"387.ibShadowedToolTip" = "x264 고정 품질 조절의 세분성을 결정합니다. 값이 작을수록 품질을 더 세밀하게 조절할 수 있습니다.";
 
 /* Class = "NSMenuItem"; title = "0.20"; ObjectID = "390"; */
 "390.title" = "0.20";
@@ -76,8 +100,20 @@
 /* Class = "NSMenuItem"; title = "1.0"; ObjectID = "394"; */
 "394.title" = "1.0";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "395"; */
+"395.ibShadowedToolTip" = "x264 고정 품질 조절의 세분성을 결정합니다. 값이 작을수록 품질을 더 세밀하게 조절할 수 있습니다.";
+
+/* Class = "NSTextFieldCell"; title = "Constant Quality fractional granularity:"; ObjectID = "396"; */
+"396.title" = "고정 품질 소수 단위:";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Use libdvdnav to read DVDs. Only disable this for problematic DVDs where libdvdread works better (rare)."; ObjectID = "398"; */
+"398.ibShadowedToolTip" = "DVD를 읽을 때 libdvdnav를 사용합니다. libdvdread가 더 잘 동작하는 문제 있는 DVD에서만 비활성화하십시오(드묾).";
+
 /* Class = "NSButtonCell"; title = "Use libdvdnav (instead of libdvdread)"; ObjectID = "399"; */
-"399.title" = "libdvdnav 사용하기 (libdvdread 대신)";
+"399.title" = "libdvdnav 사용 (libdvdread 대신)";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Minimum title duration in seconds. Shorter titles will be skipped"; ObjectID = "480"; */
+"480.ibShadowedToolTip" = "최소 제목 지속 시간(초). 이보다 짧은 제목은 건너뜁니다";
 
 /* Class = "NSMenuItem"; title = "35"; ObjectID = "514"; */
 "514.title" = "35";
@@ -97,6 +133,18 @@
 /* Class = "NSMenuItem"; title = "60"; ObjectID = "519"; */
 "519.title" = "60";
 
+/* Class = "NSTableView"; ibShadowedToolTip = "The following file extensions will be ignored when scanning a folder. The list is case insensitive"; ObjectID = "ax0-hR-WPq"; */
+"ax0-hR-WPq.ibShadowedToolTip" = "폴더를 스캔할 때 다음 파일 확장자는 무시됩니다. 대소문자를 구분하지 않습니다";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Keep all the titles to match the titles numbers of a Blu-ray player"; ObjectID = "AYI-kG-it2"; */
+"AYI-kG-it2.ibShadowedToolTip" = "Blu-ray 플레이어의 제목 번호와 일치하도록 모든 제목을 유지합니다";
+
+/* Class = "NSTextFieldCell"; title = "DVD and Blu-ray:"; ObjectID = "bG9-Tu-YsZ"; */
+"bG9-Tu-YsZ.title" = "DVD 및 Blu-ray:";
+
+/* Class = "NSButtonCell"; title = "Enable the VideoToolbox hardware decoders"; ObjectID = "BHK-QU-DwS"; */
+"BHK-QU-DwS.title" = "VideoToolbox 하드웨어 디코더 활성화";
+
 /* Class = "NSTextFieldCell"; title = "GB"; ObjectID = "BKV-oH-uht"; */
 "BKV-oH-uht.title" = "GB";
 
@@ -106,14 +154,38 @@
 /* Class = "NSMenuItem"; title = "2"; ObjectID = "Cge-hb-Nh8"; */
 "Cge-hb-Nh8.title" = "2";
 
+/* Class = "NSTextFieldCell"; title = "Encode up to"; ObjectID = "cI9-ML-lqx"; */
+"cI9-ML-lqx.title" = "최대";
+
 /* Class = "NSTextFieldCell"; title = "Encoder:"; ObjectID = "cqp-xU-GOe"; */
 "cqp-xU-GOe.title" = "인코더:";
 
 /* Class = "NSMenuItem"; title = "Auto"; ObjectID = "cZP-RL-fcB"; */
 "cZP-RL-fcB.title" = "자동";
 
+/* Class = "NSButtonCell"; title = "Also use in combination with software encoders"; ObjectID = "d9B-Vd-jMM"; */
+"d9B-Vd-jMM.title" = "소프트웨어 인코더와 함께 사용할 때도 적용";
+
+/* Class = "NSButtonCell"; title = "Pause queue when switching to battery power"; ObjectID = "dMs-sk-W4G"; */
+"dMs-sk-W4G.title" = "배터리 전원으로 전환 시 대기열 일시중지";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Hardware decoders will reduce CPU usage and lower battery usage when combined with an hardware encoder. Depending on the CPU speed, they could either improve or decrease encoding speed."; ObjectID = "Doh-Ja-Gh7"; */
+"Doh-Ja-Gh7.ibShadowedToolTip" = "하드웨어 디코더를 하드웨어 인코더와 함께 사용하면 CPU 사용량과 배터리 소모가 줄어듭니다. CPU 속도에 따라 인코딩 속도가 향상되거나 저하될 수 있습니다.";
+
+/* Class = "NSButtonCell"; title = "Reset to \"Do nothing\" on launch"; ObjectID = "f47-PN-ctH"; */
+"f47-PN-ctH.title" = "실행 시 \"아무것도 안 함\"으로 재설정";
+
 /* Class = "NSMenuItem"; title = "4"; ObjectID = "FB2-Vr-VKP"; */
 "FB2-Vr-VKP.title" = "4";
+
+/* Class = "NSButtonCell"; title = "Show notification when each job is completed"; ObjectID = "fdI-zP-r7j"; */
+"fdI-zP-r7j.title" = "각 작업이 완료될 때마다 알림 표시";
+
+/* Class = "NSButtonCell"; title = "Keep duplicate titles"; ObjectID = "FOr-iY-GVl"; */
+"FOr-iY-GVl.title" = "중복된 제목 유지";
+
+/* Class = "NSButtonCell"; title = "Play notification sound"; ObjectID = "GFD-Ju-1n9"; */
+"GFD-Ju-1n9.title" = "알림 사운드 재생";
 
 /* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "ImU-Vn-SGr"; */
 "ImU-Vn-SGr.title" = "옵션:";
@@ -121,8 +193,17 @@
 /* Class = "NSMenuItem"; title = "3"; ObjectID = "IWj-tu-UhC"; */
 "IWj-tu-UhC.title" = "3";
 
+/* Class = "NSTextFieldCell"; title = "Decoder:"; ObjectID = "j6w-xf-tC0"; */
+"j6w-xf-tC0.title" = "디코더:";
+
+/* Class = "NSButtonCell"; title = "Ignore titles shorter than:"; ObjectID = "jNT-vQ-h0c"; */
+"jNT-vQ-h0c.title" = "다음보다 짧은 제목 무시:";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "None"; ObjectID = "JZb-Vz-cY4"; */
 "JZb-Vz-cY4.ibShadowedIsNilPlaceholder" = "없음";
+
+/* Class = "NSTextFieldCell"; title = "jobs simultaneously"; ObjectID = "kBl-mO-erf"; */
+"kBl-mO-erf.title" = "개 작업 동시 인코딩";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "kCF-8e-gXS"; */
 "kCF-8e-gXS.title" = "테이블 보기 셀";
@@ -136,8 +217,20 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "l9y-MS-HnS"; */
 "l9y-MS-HnS.title" = "텍스트 셀";
 
+/* Class = "NSButtonCell"; title = "Remove old logs from main Activity Logs folder after 7 days"; ObjectID = "lgn-RF-k0d"; */
+"lgn-RF-k0d.title" = "7일이 지난 로그를 기본 작업 로그 폴더에서 제거";
+
+/* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
+"MSp-go-i1C.title" = "레이블을 형식으로 드래그하여 이름 형식을 구성합니다.";
+
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "프레임";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
-"ODf-uW-BrD.title" = "작업을 일시중지할 디스크 남은 공간:";
+"ODf-uW-BrD.title" = "디스크 여유 공간이 다음보다 적으면 대기열 일시중지:";
+
+/* Class = "NSTableColumn"; headerCell.title = "Extensions"; ObjectID = "p5b-EU-Y2V"; */
+"p5b-EU-Y2V.headerCell.title" = "확장자";
 
 /* Class = "NSButtonCell"; title = "Send file to:"; ObjectID = "P5f-Vq-TeL"; */
 "P5f-Vq-TeL.title" = "파일 보내기:";
@@ -145,8 +238,20 @@
 /* Class = "NSMenuItem"; title = ".m4v"; ObjectID = "phv-oU-WnC"; */
 "phv-oU-WnC.title" = ".m4v";
 
+/* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
+"PoY-PD-tSq.title" = "다음보다 긴 제목 무시:";
+
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "범위:";
+
+/* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
+"Qdg-Tw-rlf.title" = "대기열이 완료되면 알림 표시";
+
 /* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "saX-n7-YV0"; */
 "saX-n7-YV0.title" = "옵션:";
+
+/* Class = "NSButtonCell"; title = "Clear completed jobs after an encode completes"; ObjectID = "szf-YE-Wml"; */
+"szf-YE-Wml.title" = "인코딩이 끝나면 완료된 작업 지우기";
 
 /* Class = "NSButtonCell"; title = "Use ISO Date Format (YYYY-MM-DD)"; ObjectID = "t9b-CO-ShI"; */
 "t9b-CO-ShI.title" = "ISO 날짜 형식(YYYY-MM-DD) 사용";
@@ -154,8 +259,11 @@
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "밑줄을 공백으로 변경";
 
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "초";
+
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
-"UCC-tm-0Sa.title" = "자동으로 출력파일 이름 설정";
+"UCC-tm-0Sa.title" = "출력 파일 이름 자동 지정";
 
 /* Class = "NSButtonCell"; title = "Clear completed jobs at launch"; ObjectID = "uIJ-tX-PEA"; */
 "uIJ-tX-PEA.title" = "시작 시 완료된 작업 지우기";
@@ -164,7 +272,7 @@
 "v6r-mL-XmA.title" = "기본 MP4 확장자:";
 
 /* Class = "NSButtonCell"; title = "Remove common punctuation"; ObjectID = "vGu-jb-kdW"; */
-"vGu-jb-kdW.title" = "마침표 제거";
+"vGu-jb-kdW.title" = "일반 문장 부호 제거";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Minimum free space on destination disk."; ObjectID = "VSi-rk-Vk2"; */
 "VSi-rk-Vk2.ibShadowedToolTip" = "대상 디스크의 최소 여유 공간.";
@@ -172,18 +280,39 @@
 /* Class = "NSMenuItem"; title = "1"; ObjectID = "WAI-Bu-jIu"; */
 "WAI-Bu-jIu.title" = "1";
 
+/* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[0] = "Add Extension"; ObjectID = "wbU-4j-344"; */
+"wbU-4j-344.ibShadowedToolTips[0]" = "확장자 추가";
+
+/* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[1] = "Remove Selected Extension"; ObjectID = "wbU-4j-344"; */
+"wbU-4j-344.ibShadowedToolTips[1]" = "선택한 확장자 제거";
+
+/* Class = "NSTextFieldCell"; title = "Excluded file extensions:"; ObjectID = "wFM-UD-vzS"; */
+"wFM-UD-vzS.title" = "제외할 파일 확장자:";
+
 /* Class = "NSMenuItem"; title = ".mp4"; ObjectID = "wgg-7I-LBB"; */
 "wgg-7I-LBB.title" = ".mp4";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Higher values may help to fully utilize the CPU if a single encode can't scale to all available CPU cores."; ObjectID = "wOW-0q-lpT"; */
+"wOW-0q-lpT.ibShadowedToolTip" = "단일 인코딩이 사용 가능한 모든 CPU 코어를 활용하지 못하는 경우, 값을 높이면 CPU를 최대한 활용하는 데 도움이 될 수 있습니다.";
+
+/* Class = "NSButtonCell"; title = "Use same destination folder as source when possible"; ObjectID = "wXE-Fz-Dru"; */
+"wXE-Fz-Dru.title" = "가능한 경우 원본과 같은 폴더를 대상으로 사용";
+
 /* Class = "NSMenuItem"; title = "Put Computer To Sleep"; ObjectID = "x7i-WX-w6l"; */
 "x7i-WX-w6l.title" = "컴퓨터를 잠자기 상태로 변경";
+
+/* Class = "NSButtonCell"; title = "Change case to Title Case"; ObjectID = "Y9B-ue-3sE"; */
+"Y9B-ue-3sE.title" = "각 단어의 첫 글자를 대문자로 변경";
 
 /* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "zOc-PA-WQr"; */
 "zOc-PA-WQr.title" = "초";
 
 /* Class = "NSButtonCell"; title = "Browse…"; ObjectID = "zot-Bx-Ch3"; */
-"zot-Bx-Ch3.title" = "탐색...";
+"zot-Bx-Ch3.title" = "탐색…";
 
 /* Class = "NSButtonCell"; title = "Show Open Source panel"; ObjectID = "Zqz-Kn-xOS"; */
-"Zqz-Kn-xOS.title" = "원본 패널 열기 표시";
+"Zqz-Kn-xOS.title" = "원본 열기 패널 표시";
+
+/* Class = "NSTokenField"; ibShadowedToolTip = "Drag labels to the Format field to compose a naming format."; ObjectID = "Zvg-MF-RQF"; */
+"Zvg-MF-RQF.ibShadowedToolTip" = "레이블을 형식 필드로 드래그하여 이름 형식을 구성합니다.";
 

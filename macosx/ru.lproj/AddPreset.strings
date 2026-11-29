@@ -8,7 +8,7 @@
 "75B-xq-Qbe.title" = "Предельное разрешение:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "a0j-nw-n23"; */
-"a0j-nw-n23.title" = "Поведение выбора...";
+"a0j-nw-n23.title" = "Поведение выбора…";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "aez-2b-JXx"; */
 "aez-2b-JXx.ibShadowedToolTip" = "Поведение выбора определяет дорожку (-ки) и используемые настройки при выборе пресета.";
@@ -17,10 +17,10 @@
 "aKg-n4-OUS.ibShadowedToolTip" = "Введите имя нового пресета. Оно будет отображаться в списке пресетов.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Picture Size controls how video dimensions are applied when selecting the preset.\n\nNone uses the currently set dimensions.\n\nCustom allows you to set a maximum width and/or height.\n\nSource maximum uses the full dimensions of each source."; ObjectID = "bma-pS-phM"; */
-"bma-pS-phM.ibShadowedToolTip" = "Размер изображения управляет тем, как размеры видео применяются при выборе пресета.\n\n'Нет' использует выбранные в данный момент размеры.\n\n'Пользовательское' позволяет установить максимальную ширину и/или высоту.\n\n'Максимум исходного файла' использует полные размеры каждого исходного файла.";
+"bma-pS-phM.ibShadowedToolTip" = "Размер изображения управляет тем, как размеры видео применяются при выборе пресета.\n\n• «Нет» — используются выбранные в данный момент размеры.\n\n• «Своя настройка» — позволяет установить максимальную ширину и / или высоту.\n\n• «Максимум источника» — используются полные размеры каждого источника.";
 
 /* Class = "NSWindow"; title = "New Preset"; ObjectID = "dbZ-Wo-9nG"; */
-"dbZ-Wo-9nG.title" = "Новая предустановка";
+"dbZ-Wo-9nG.title" = "Новый пресет";
 
 /* Class = "NSButtonCell"; title = "Add"; ObjectID = "Deg-rS-mRc"; */
 "Deg-rS-mRc.title" = "Добавить";
@@ -35,7 +35,7 @@
 "hc8-1h-Jye.title" = "Описание:";
 
 /* Class = "NSTextFieldCell"; title = "Audio:"; ObjectID = "HKp-K9-MF4"; */
-"HKp-K9-MF4.title" = "Аудио";
+"HKp-K9-MF4.title" = "Аудио:";
 
 /* Class = "NSTextFieldCell"; title = "Category:"; ObjectID = "IyE-Lz-32s"; */
 "IyE-Lz-32s.title" = "Категория:";
@@ -44,7 +44,7 @@
 "jhj-Et-ncF.title" = "Имя пресета:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "LPX-Rc-KLa"; */
-"LPX-Rc-KLa.title" = "Поведение выбора...";
+"LPX-Rc-KLa.title" = "Поведение выбора…";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Picture Height"; ObjectID = "Mga-dS-8BF"; */
 "Mga-dS-8BF.ibExternalAccessibilityDescription" = "Высота изображения";
@@ -62,7 +62,7 @@
 "OYE-GG-Vo3.title" = "Субтитры:";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "Sf8-HP-mhE"; */
-"Sf8-HP-mhE.title" = "Новая категория...";
+"Sf8-HP-mhE.title" = "Новая категория…";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Resolution Limit allows you to set a maximum width and/or height."; ObjectID = "z6B-ig-ouq"; */
 "z6B-ig-ouq.ibShadowedToolTip" = "Предельные значения ширины или высоты видео. Можно выбрать стандартный формат или задать свой.";

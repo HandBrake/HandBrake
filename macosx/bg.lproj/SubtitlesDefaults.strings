@@ -1,84 +1,87 @@
-/* Class = "NSButtonCell"; title = "Add Closed Captions when available"; ObjectID = "66v-2g-DHn"; */
-"66v-2g-DHn.title" = " Добави затворени надписи, когато са налични";
+/* Class = "NSButton"; ibShadowedToolTip = "Add Closed Caption subtitles as a soft subtitle track (not burned-in)."; ObjectID = "2YS-Sp-l3C"; */
+"2YS-Sp-l3C.ibShadowedToolTip" = "Добави субтитри със затворени надписи като невградени субтитри.";
 
-/* Class = "NSButtonCell"; title = "DVD Subtitles"; ObjectID = "69Q-xB-Vyq"; */
-"69Q-xB-Vyq.title" = "Субтитри за DVD";
+/* Class = "NSTextFieldCell"; title = "Only one subtitles burn-in option will be applied, starting with the first (top)."; ObjectID = "5yq-Cn-oOI"; */
+"5yq-Cn-oOI.title" = "Ще бъде приложена само една опция за вграждане на субтитри, започвайки от първата (най-горната).";
 
-/* Class = "NSTextFieldCell"; title = "Burn-In Behavior:"; ObjectID = "640-NB-Uby"; */
-"640-NB-Uby.title" = "Поведение на вграждане:";
+/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "Arj-fH-lQr"; */
+"Arj-fH-lQr.title" = "Име:";
 
-/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Subtitles Track Languages"; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibExternalAccessibilityDescription" = "Езици за пътечка за субтитри";
+/* Class = "NSButton"; ibShadowedToolTip = "Foreign Audio Search scans the source for short sequences of foreign or alien audio that are displayed by default."; ObjectID = "b16-q9-bqf"; */
+"b16-q9-bqf.ibShadowedToolTip" = "\"Търсене на чуждо аудио\" сканира източника за кратки поредици от чуждо аудио, които се показват по подразбиране.";
 
-/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibShadowedToolTip" = "Избери езиците, които ще се използват с настройката \"Поведение на избрани пътечки\".";
+/* Class = "NSMenuItem"; title = "None"; ObjectID = "cA2-Ju-32n"; */
+"cA2-Ju-32n.title" = "Няма";
 
-/* Class = "NSButtonCell"; title = "Blu-ray Subtitles"; ObjectID = "bfV-9D-6dh"; */
-"bfV-9D-6dh.title" = "Субтитри за Blu-ray";
+/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "cto-Yi-fFq"; */
+"cto-Yi-fFq.title" = "Всички отговарящи избрани езици";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded. Use this option if your playback software or device does not support DVD subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "ceZ-On-t5S"; */
-"ceZ-On-t5S.ibShadowedToolTip" = "Запишете първата избрана DVD песен със субтитри. Всички останали записи на DVD субтитри ще бъдат изхвърлени. Използвайте тази опция, ако софтуерът или устройството за възпроизвеждане не поддържат DVD субтитри.\n\nМоже да бъде записана само една песен със субтитри.";
+/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "d9R-35-s5x"; */
+"d9R-35-s5x.title" = "Поведение при избор на пътечки:";
 
-/* Class = "NSMenuItem"; title = "Foreign Audio, then First Selected Track"; ObjectID = "d79-2j-fhc"; */
-"d79-2j-fhc.title" = "Чуждо аудио, след това първа избрана пътечка";
+/* Class = "NSButtonCell"; title = "Add Foreign Audio Search"; ObjectID = "ew9-7e-C13"; */
+"ew9-7e-C13.title" = "Добави търсене за чуждо аудио";
 
-/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "ego-rt-a64"; */
-"ego-rt-a64.title" = "Отмяна";
+/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "EYz-gw-JND"; */
+"EYz-gw-JND.title" = "Table View Cell";
 
-/* Class = "NSMenuItem"; title = "None"; ObjectID = "ej8-4k-1vd"; */
-"ej8-4k-1vd.title" = "Няма";
+/* Class = "NSButtonCell"; title = "Blu-ray Subtitles"; ObjectID = "fHe-Hc-hs6"; */
+"fHe-Hc-hs6.title" = "Субтитри за Blu-ray";
 
-/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "GbM-vm-RC2"; */
-"GbM-vm-RC2.title" = "Поведение на избрани пътечки";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Burn-In Behavior. Select which subtitles to make permanent by overlaying them onto the video track.\n\nOnly one subtitles track can be burned in."; ObjectID = "Fz3-EK-1bu"; */
+"Fz3-EK-1bu.ibShadowedToolTip" = "Поведение при вграждане. Изберете кои субтитри да станат постоянни, като се наслагват върху видео пътечката.\n\nМоже да бъде вградена само една пътечка за субтитри.";
 
-/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "GZP-q7-SYy"; */
-"GZP-q7-SYy.title" = "Всички отговарящи избрани езици";
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "hbS-kz-SDH"; */
+"hbS-kz-SDH.title" = "Отмяна";
 
-/* Class = "NSButtonCell"; title = "OK"; ObjectID = "iLI-Nb-D7t"; */
-"iLI-Nb-D7t.title" = "ОК";
+/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Subtitles Track Languages"; ObjectID = "hG9-BL-MgD"; */
+"hG9-BL-MgD.ibExternalAccessibilityDescription" = "Езици за пътечка за субтитри";
 
-/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "jDd-Ji-7Sm"; */
-"jDd-Ji-7Sm.title" = "Първи отговарящи избрани езици";
+/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "hG9-BL-MgD"; */
+"hG9-BL-MgD.ibShadowedToolTip" = "Изберете езиците, които да се използват с настройката „Поведение при избор на пътечки“.";
 
-/* Class = "NSWindow"; title = "Subtitles Selection Behaviour"; ObjectID = "kwM-lz-5lG"; */
-"kwM-lz-5lG.title" = "Поведение на избрани субтитри";
+/* Class = "NSMenuItem"; title = "Foreign Audio, then First Selected Track"; ObjectID = "HnL-cN-cTA"; */
+"HnL-cN-cTA.title" = "Чуждо аудио, след това първа избрана пътечка";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Burn-In Behavior. Select which subtitles to make permanent by overlaying them onto the video track.\n\nOnly one subtitles track can be burned in."; ObjectID = "Lsa-kB-2BP"; */
-"Lsa-kB-2BP.ibShadowedToolTip" = "Поведение при прегаряне. Изберете кои субтитри да бъдат постоянни, като се наслагват върху видеопистата.\n\nМоже да бъде записана само една писта със субтитри.";
+/* Class = "NSButtonCell"; title = "OK"; ObjectID = "ktK-20-mxi"; */
+"ktK-20-mxi.title" = "ОК";
 
-/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "mAT-Jp-SG1"; */
-"mAT-Jp-SG1.title" = "Езици:";
+/* Class = "NSButtonCell"; title = "Passthru track name"; ObjectID = "KwV-zf-Ada"; */
+"KwV-zf-Ada.title" = "Име на подадената пътечка";
 
-/* Class = "NSMenuItem"; title = "First Selected Track"; ObjectID = "mnl-P8-dtK"; */
-"mnl-P8-dtK.title" = "Първа избрана пътечка";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "L4u-cl-7nw"; */
+"L4u-cl-7nw.ibShadowedToolTip" = "Поведение при избор на пътечки.\n\n„Няма“ не избира аудио пътечки по подразбиране.\n\n„Първи отговарящи избрани езици“ добавя първата аудио пътечка, отговаряща на всеки от избраните езици в източника.\n\n„Всички отговарящи избрани езици“ добавя всички аудио пътечки, отговарящи на всеки от избраните езици в източника.";
 
-/* Class = "NSMenuItem"; title = "None"; ObjectID = "mvw-Hg-JFM"; */
-"mvw-Hg-JFM.title" = "Няма";
+/* Class = "NSButtonCell"; title = "DVD Subtitles"; ObjectID = "LQn-Tx-Itg"; */
+"LQn-Tx-Itg.title" = "Субтитри за DVD";
 
-/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "NJl-q3-zXL"; */
-"NJl-q3-zXL.title" = "Опции:";
+/* Class = "NSTextFieldCell"; title = "Burn-In Behavior:"; ObjectID = "nbE-9M-KG4"; */
+"nbE-9M-KG4.title" = "Поведение при вграждане:";
 
-/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "Nks-nt-ePt"; */
-"Nks-nt-ePt.title" = "Име:";
+/* Class = "NSMenuItem"; title = "First Selected Track"; ObjectID = "NYL-Tf-fS5"; */
+"NYL-Tf-fS5.title" = "Първа избрана пътечка";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "oiD-QI-wly"; */
-"oiD-QI-wly.ibShadowedToolTip" = "Поведение при избор на писта.\n\nПо подразбиране няма да се избират аудиописти.\n\nFirst Matching Selected Languages (Първа, съответстваща на избраните езици) добавя първата аудиописта, съответстваща на всеки от избраните езици в източника.\n\nAll Matching Selected Languages (Всички, съответстващи на избраните езици) добавя всички аудиопътеки, съответстващи на всеки от избраните езици в източника.";
+/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded. Use this option if your playback software or device does not support DVD subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "OyY-SA-aGd"; */
+"OyY-SA-aGd.ibShadowedToolTip" = "Вграждане на първата избрана пътечка за DVD субтитри. Всички останали пътечки за DVD субтитри ще бъдат премахнати. Използвайте тази опция, ако софтуерът или устройството за възпроизвеждане не поддържат DVD субтитри.\n\nМоже да бъде вградена само една пътечка за субтитри.";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Foreign Audio Search scans the source for short sequences of foreign or alien audio that are displayed by default."; ObjectID = "OOC-GZ-OFA"; */
-"OOC-GZ-OFA.ibShadowedToolTip" = "\"Търсене на чуждо аудио\" сканира източника за кратки поредици от чуждо аудио, които се показват по подразбиране.";
+/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "P5Q-yF-fLB"; */
+"P5Q-yF-fLB.title" = "Езици:";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded. Use this option if your playback software or device does not support Blu-ray subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "Px8-G6-NVX"; */
-"Px8-G6-NVX.ibShadowedToolTip" = "Запишете първата избрана Blu-ray песен със субтитри. Всички останали Blu-ray песни със субтитри ще бъдат изхвърлени. Използвайте тази опция, ако софтуерът или устройството за възпроизвеждане не поддържат Blu-ray субтитри.\n\nМоже да бъде записана само една песен със субтитри.";
+/* Class = "NSButtonCell"; title = "Add Closed Captions when available"; ObjectID = "s9B-cy-uLG"; */
+"s9B-cy-uLG.title" = "Добави затворени надписи, когато са налични";
 
-/* Class = "NSMenuItem"; title = "Foreign Audio Subtitles Track"; ObjectID = "QRd-XH-6TH"; */
-"QRd-XH-6TH.title" = "Пътечка за субтитри за чуждо аудио";
+/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded. Use this option if your playback software or device does not support Blu-ray subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "TPY-sf-b96"; */
+"TPY-sf-b96.ibShadowedToolTip" = "Вграждане на първата избрана пътечка за Blu-ray субтитри. Всички останали пътечки за Blu-ray субтитри ще бъдат премахнати. Използвайте тази опция, ако софтуерът или устройството за възпроизвеждане не поддържат Blu-ray субтитри.\n\nМоже да бъде вградена само една пътечка за субтитри.";
 
-/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "qVQ-fS-w1S"; */
-"qVQ-fS-w1S.title" = "Table View Cell";
+/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "VJK-C2-Nyu"; */
+"VJK-C2-Nyu.title" = "Първи отговарящи избрани езици";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Add Closed Caption subtitles as a soft subtitle track (not burned-in)."; ObjectID = "uF5-6E-EIe"; */
-"uF5-6E-EIe.ibShadowedToolTip" = "Добави субтитри със затворени надписи като невградени субтитри.";
+/* Class = "NSMenuItem"; title = "Foreign Audio Subtitles Track"; ObjectID = "W9V-sQ-3qe"; */
+"W9V-sQ-3qe.title" = "Пътечка за субтитри за чуждо аудио";
 
-/* Class = "NSButtonCell"; title = "Add Foreign Audio Search"; ObjectID = "vNY-OC-hTJ"; */
-"vNY-OC-hTJ.title" = "Добави търсене за чуждо аудио";
+/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "WyJ-yM-NtQ"; */
+"WyJ-yM-NtQ.title" = "Опции:";
+
+/* Class = "NSMenuItem"; title = "None"; ObjectID = "YGA-Iw-5Qi"; */
+"YGA-Iw-5Qi.title" = "Няма";
 

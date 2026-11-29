@@ -2,7 +2,7 @@
 " (%@ %% of the source file)" = " (원본 파일의 %@ %%)";
 
 /* Preview -> size info label */
-" Scaled To Screen" = "화면에 맞추기";
+" Scaled To Screen" = " 화면에 맞추기";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -23,10 +23,10 @@
 "%@ fps" = "%@ fps";
 
 /* Queue status */
-"%lu encode pending" = "%lu 인코딩 대기중";
+"%lu encode pending" = "%lu 인코딩 대기 중";
 
 /* Queue status */
-"%lu encodes pending" = "%lu 인코딩 대기중";
+"%lu encodes pending" = "%lu 인코딩 대기 중";
 
 /* No comment provided by engineer. */
 "%lu jobs selected" = "%lu 작업 선택";
@@ -62,6 +62,9 @@ File already exists alert -> message */
 /* Main Window Activity Toolbar Item */
 "Activity" = "작업";
 
+/* Picture HUD -> scale button */
+"Actual Scale" = "실제 크기";
+
 /* Main Window Add Toolbar Item */
 "Add All Titles To Queue" = "대기열에 모든 제목 추가";
 
@@ -75,10 +78,10 @@ File already exists alert -> message */
 "Add Preset" = "사전설정 추가";
 
 /* Touch bar */
-"Add Titles To Queue" = "대기열에 제목 추가...";
+"Add Titles To Queue" = "대기열에 제목 추가";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "대기열에 제목 추가...";
+"Add Titles To Queue…" = "대기열에 제목 추가…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -87,17 +90,41 @@ Touch bar */
 /* Preferences Advanced Toolbar Item */
 "Advanced" = "고급";
 
+/* Main Window -> Same as source destination open panel */
+"Allow" = "허용";
+
+/* Preferences -> Output Name Token */
+"Angle" = "각도";
+
+/* HBLanguage -> Any language */
+"Any" = "모든 언어";
+
 /* Delete preset alert -> message */
 "Are you sure you want to permanently delete the selected preset?" = "선택한 사전설정을 완전히 삭제하시겠습니까?";
 
 /* Delete preset alert -> message */
 "Are you sure you want to permanently delete the selected presets?" = "선택한 사전설정을 완전히 삭제하시겠습니까?";
 
+/* Quit Alert -> message */
+"Are you sure you want to quit HandBrake?" = "HandBrake를 종료하시겠습니까?";
+
+/* Copy Protection Alert -> first button */
+"Attempt Scan Anyway" = "그래도 스캔 시도";
+
 /* Player HUD -> audio menu */
 "Audio" = "오디오";
 
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "오디오 선택 동작";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "평균 비트레이트 (kbps)";
+
 /* Job statistics */
 "Average speed:" = "평균 속도:";
+
+/* Preferences -> Output Name Token */
+"Bit Depth" = "비트 심도";
 
 /* Copy Protection Alert -> second button
 Delete preset alert -> second button
@@ -115,7 +142,7 @@ Touch bar */
 "Cancel Scan" = "스캔 취소";
 
 /* Toolbar Open/Cancel Item */
-"Cancel Scanning Source" = "소스 스캔 취소";
+"Cancel Scanning Source" = "원본 스캔 취소";
 
 /* HBRange -> display name
 Preferences -> Output Name Token */
@@ -127,11 +154,17 @@ Preferences -> Output Name Token */
 /* Preferences -> Output Name Token */
 "Codec" = "코덱";
 
+/* Audio quality */
+"Constant Quality" = "고정 품질";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "고정 품질은 비디오 전체에 걸쳐 시각적 품질이 비교적 일정하게 유지되도록 비트레이트를 변화시킵니다.\n\n품질 슬라이더를 오른쪽으로 옮기면 품질이 높아지고 왼쪽으로 옮기면 낮아집니다. 1~2 정도씩 조금씩 조정하십시오.";
+
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "인코딩 계속";
 
 /* Copy Protection Alert -> message */
-"Copy-Protected sources are not supported." = "복사 방지 영상은 지원하지 않습니다.";
+"Copy-Protected sources are not supported." = "복사 방지된 원본은 지원하지 않습니다.";
 
 /* Preferences -> Output Name Token */
 "Creation-Date" = "생성한 날짜";
@@ -155,7 +188,7 @@ Preferences -> Output Name Token */
 "Delete Presets" = "사전설정 삭제";
 
 /* Queue Window Details Toolbar Item */
-"Details" = "상세정보";
+"Details" = "세부 정보";
 
 /* Queue Window When Done Toolbar Item */
 "Do Nothing" = "아무것도 안 함";
@@ -163,6 +196,9 @@ Preferences -> Output Name Token */
 /* File already exists alert -> informative text
 File already exists in queue alert -> informative text */
 "Do you want to overwrite %@?" = "%@을/를 덮어쓰시겠습니까?";
+
+/* Quit Alert -> second button */
+"Don't Quit" = "종료하지 않음";
 
 /* Touch bar */
 "Done" = "완료";
@@ -178,19 +214,22 @@ Queue done notification failed message */
 "Encode failed" = "인코딩 실패";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode ready" = "인코딩 준비완료";
+"Encode ready" = "인코딩 준비 완료";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode working" = "인코딩 작업중";
+"Encode working" = "인코딩 중";
+
+/* Preferences -> Output Name Token */
+"Encoder" = "인코더";
 
 /* No comment provided by engineer. */
-"Encoding %lu Jobs" = "%lu 작업 인코딩중";
+"Encoding %lu Jobs" = "%lu 작업 인코딩 중";
 
 /* No comment provided by engineer. */
 "Encoding Job: %@" = "인코딩 작업: %@";
 
 /* Job statistics */
-"Ended at:" = "완료:";
+"Ended at:" = "종료 시간:";
 
 /* Export presets save panel title */
 "Export preset" = "사전설정 내보내기";
@@ -198,8 +237,14 @@ Queue done notification failed message */
 /* Export presets save panel title */
 "Export presets" = "사전설정 내보내기";
 
+/* Default name for a newly added excluded file extension */
+"extension" = "확장자";
+
 /* File already exists alert -> message */
-"File already exists." = "이미 파일이 있습니다.";
+"File already exists." = "파일이 이미 존재합니다.";
+
+/* Preferences Output File Name Toolbar Item */
+"File name" = "파일 이름";
 
 /* HBRange -> display name */
 "Frames" = "프레임";
@@ -211,13 +256,22 @@ Queue done notification failed message */
 "HandBrake" = "HandBrake";
 
 /* Preview -> live preview alert message */
-"HandBrake can't open the preview." = "HandBrake 가 미리보기를 열 수 없습니다.";
+"HandBrake can't open the preview." = "HandBrake가 미리보기를 열 수 없습니다.";
 
 /* Preview -> live preview alert informative text */
-"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "HandBrake 에서 이 비디오/오디오/파일 포맷 조합을 재생할 수 없습니다. 외부 플레이어에서 여시겠습니까?";
+"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "HandBrake에서 이 비디오/오디오/컨테이너 형식 조합을 재생할 수 없습니다. 외부 플레이어에서 여시겠습니까?";
+
+/* Main Window -> Same as source destination open panel */
+"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "HandBrake에 이 폴더에 쓸 수 있는 권한이 없습니다. HandBrake가 이 폴더에 쓸 수 있도록 하려면 \"허용\"을 클릭하십시오";
+
+/* Preferences -> Output Name Token */
+"Height" = "높이";
+
+/* Queue -> sidebar menu */
+"Hide Sidebar" = "사이드바 가리기";
 
 /* Quit Alert -> informative text */
-"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "HandBrake 를 종료하면 다음 시작시에 진행 중인 인코딩을 대기열에 다시 읽어들입니다. 종료를 계속하시겠습니까?";
+"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "HandBrake를 종료하면 진행 중인 인코딩이 다음 실행 시 대기열에 다시 추가됩니다. 그래도 종료하시겠습니까?";
 
 /* Import preset open panel title */
 "Import presets" = "사전설정 가져오기";
@@ -226,7 +280,7 @@ Queue done notification failed message */
 "Incorrect line count" = "잘못된 줄 수";
 
 /* Chapters import -> invalid CSV description */
-"Invalid chapters CSV file" = "잘못된 챕터 CSV파일";
+"Invalid chapters CSV file" = "잘못된 챕터 CSV 파일";
 
 /* Queue Edit Alert -> stop and edit first button
 Queue Stop Alert -> stop and remove first button */
@@ -235,20 +289,38 @@ Queue Stop Alert -> stop and remove first button */
 /* Touch bar */
 "Live Preview" = "실시간 미리보기";
 
+/* Preferences -> Output Name Token */
+"Modification-Date" = "수정한 날짜";
+
+/* Preferences -> Output Name Token */
+"Modification-Time" = "수정한 시간";
+
+/* Queue undo action name */
+"Move Job in Queue" = "대기열에서 작업 이동";
+
+/* Queue undo action name */
+"Move Jobs in Queue" = "대기열에서 작업 이동";
+
 /* Add preset window -> My Presets */
 "My Presets" = "내 사전설정";
 
+/* Audio quality */
+"N/A" = "해당 없음";
+
 /* Queue status */
-"No encode pending" = "대기중인 인코딩 없음";
+"No encode pending" = "대기 중인 인코딩 없음";
 
 /* Preview -> accessibility label */
 "No image" = "이미지 없음";
 
 /* No comment provided by engineer. */
-"No job selected" = "선택된 작업없음";
+"No job selected" = "선택된 작업 없음";
 
 /* Main Window -> Info text */
-"No Valid Source Found" = "적절한 원본을 찾을 수 없음";
+"No Valid Preset" = "유효한 사전설정 없음";
+
+/* Main Window -> Info text */
+"No Valid Source Found" = "유효한 원본을 찾을 수 없음";
 
 /* Add preset window -> picture setting */
 "None" = "없음";
@@ -256,6 +328,9 @@ Queue Stop Alert -> stop and remove first button */
 /* Queue Done Alert -> shut down first button
 Queue Done Alert -> sleep first button */
 "OK" = "확인";
+
+/* File already exists alert -> informative text */
+"One or more file already exists. Do you want to overwrite?" = "하나 이상의 파일이 이미 존재합니다. 덮어쓰시겠습니까?";
 
 /* Preview -> live preview alert default button */
 "Open in external player" = "외부 플레이어에서 열기";
@@ -286,18 +361,27 @@ Touch bar */
 "Paused time:" = "일시중지 시간:";
 
 /* Video -> Framerate */
-"Peak Framerate (VFR)" = "프레임레이트 순간 최고값 (VFR)";
+"Peak Framerate (VFR)" = "최대 프레임레이트 (VFR)";
+
+/* Queue Window Action Toolbar Item */
+"Perform tasks with the selected items" = "선택한 항목으로 작업 수행";
 
 /* Touch bar */
 "Play/Pause" = "재생/일시중지";
 
 /* Add preset window -> name alert informative text
 Rename preset window -> name alert informative text */
-"Please enter a name." = "이름을 넣어주세요.";
+"Please enter a name." = "이름을 입력하십시오.";
+
+/* Copy Protection Alert -> informative text */
+"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "HandBrake는 DVD 디스크의 복사 방지 해제를 지원하지 않습니다. 원하는 경우 이 기능을 위해 다른 타사 소프트웨어를 사용할 수 있습니다. 이 경고는 HandBrake를 실행할 때마다 한 번만 표시됩니다.";
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "환경설정...";
+"Preferences…" = "환경설정…";
+
+/* Preferences -> Output Name Token */
+"Preset" = "사전설정";
 
 /* Main Window Presets Toolbar Item */
 "Presets" = "사전설정";
@@ -312,8 +396,17 @@ Preview -> window title */
 /* Preview -> window title format */
 "Preview - %@ %@" = "미리보기 - %1$@ %2$@";
 
+/* Preview -> accessibility label */
+"Preview Image, Size: %f x %f, Scale: %.0f%%" = "미리보기 이미지, 크기: %1$f x %2$f, 배율: %3$.0f%%";
+
 /* Queue Window When Done Toolbar Item */
 "Put Computer to Sleep" = "컴퓨터를 잠자기 상태로 변경";
+
+/* Queue notification alert message */
+"Put down that cocktail…" = "칵테일은 잠시 내려놓으세요…";
+
+/* Preferences -> Output Name Token */
+"Quality Type" = "품질 유형";
 
 /* Preferences -> Output Name Token */
 "Quality/Bitrate" = "품질/비트레이트";
@@ -330,10 +423,13 @@ Queue window title */
 "Quick Look" = "Quick Look";
 
 /* Quit Alert -> first button */
-"Quit" = "중단";
+"Quit" = "종료";
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "HandBrake 종료";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "권장 값은 %1$d-%2$d입니다. 품질 설정이 높을수록 파일이 매우 커질 수 있습니다.";
 
 /* Touch bar */
 "Remaining Time" = "남은 시간";
@@ -353,6 +449,9 @@ Queue window title */
 /* Queue undo action name */
 "Remove Jobs From Queue" = "대기열에서 여러 작업 제거";
 
+/* HBQueueItemView -> Encode state accessibility label */
+"Rescanning for editing" = "편집을 위해 다시 스캔 중";
+
 /* Queue Window Action Toolbar Item */
 "Reset All Jobs" = "모든 작업 재설정";
 
@@ -366,8 +465,11 @@ Queue window title */
 Toolbar Pause Item */
 "Resume Encoding" = "인코딩 이어하기";
 
+/* HBQueueItemView -> Reveal button accessibility label */
+"Reveal destination in Finder" = "Finder에서 대상 보기";
+
 /* Job statistics */
-"Run time:" = "동작 시간:";
+"Run time:" = "실행 시간:";
 
 /* Export presets panel prompt */
 "Save" = "저장";
@@ -379,8 +481,17 @@ Touch bar */
 /* HBRange -> display name */
 "Seconds" = "초";
 
+/* Queue Window When Done Toolbar Item */
+"Select an action to run when the queue is done" = "대기열이 완료되면 실행할 동작 선택";
+
+/* Queue Alert -> cancel rip informative text */
+"Select Continue Encoding to dismiss this dialog without making changes." = "변경 없이 이 대화상자를 닫으려면 \"인코딩 계속\"을 선택하십시오.";
+
+/* Preferences -> send to app destination open panel */
+"Select the desired external application" = "원하는 외부 응용프로그램 선택";
+
 /* Titles selection sheet -> informative text */
-"Select the titles to add to the queue using the %@ preset:" = "%@ 사전설정을 사용하는 대기열에 추가할 영상 선택:";
+"Select the titles to add to the queue using the %@ preset:" = "%@ 사전설정을 사용하여 대기열에 추가할 제목 선택:";
 
 /* Notification -> Show in Finder */
 "Show" = "표시";
@@ -398,6 +509,9 @@ Touch bar */
 
 /* Main Window Presets Toolbar Item */
 "Show Queue Window" = "대기열 창 표시";
+
+/* Queue -> sidebar menu */
+"Show Sidebar" = "사이드바 보기";
 
 /* Queue Window When Done Toolbar Item */
 "Shut Down Computer" = "컴퓨터 끄기";
@@ -438,7 +552,7 @@ Toolbar Start/Stop Item */
 "Stop" = "중지";
 
 /* Queue -> Stop action */
-"Stop action." = "동작 중단";
+"Stop action." = "중지 동작.";
 
 /* Queue Alert -> cancel rip third button */
 "Stop After Current Job" = "현재 작업 후 중지";
@@ -465,18 +579,30 @@ Toolbar Start/Stop Item */
 /* Player HUD -> subtitles menu */
 "Subtitles" = "자막";
 
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "자막 선택 동작";
+
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "인코딩이 완료되면 컴퓨터가 종료됩니다.";
 
 /* Queue Done Alert -> sleep message */
-"The computer will sleep after encoding is done." = "인코딩이 완료되면 잠자기 상태가 됩니다.";
+"The computer will sleep after encoding is done." = "인코딩이 완료되면 컴퓨터가 잠자기 상태로 전환됩니다.";
 
 /* Chapters import -> invalid CSV recovery suggestion */
 "The CSV file is not a valid chapters CSV file." = "올바른 챕터 CSV 파일이 아닙니다.";
 
+/* Destination same as source alert -> informative text */
+"The destination is the same as the source, you can not overwrite your source file!" = "대상이 원본과 같습니다. 원본 파일을 덮어쓸 수 없습니다!";
+
+/* Chapters import -> invalid CSV line count recovery suggestion */
+"The line count in the chapters CSV file does not match the number of chapters in the movie." = "챕터 CSV 파일의 줄 수가 영상의 챕터 수와 일치하지 않습니다.";
+
 /* Add preset window -> name alert message
 Rename preset window -> name alert message */
 "The preset name cannot be empty." = "사전설정 이름은 비워 둘 수 없습니다.";
+
+/* File already exists in queue alert -> message */
+"There is already a queue item for this destination." = "이 대상에 대한 대기열 항목이 이미 있습니다.";
 
 /* Invalid destination alert -> informative text */
 "This is not a valid destination directory!" = "올바른 대상 디렉터리가 아닙니다!";
@@ -486,6 +612,9 @@ Rename preset window -> name alert message */
 
 /* Preferences -> Output Name Token */
 "Title" = "제목";
+
+/* Queue Window Details Toolbar Item */
+"Toggle details sidebar" = "세부 정보 사이드바 전환";
 
 /* HBLanguage -> Unknown language */
 "Unknown" = "알 수 없음";
@@ -497,19 +626,25 @@ Rename preset window -> name alert message */
 "Warning!" = "경고!";
 
 /* Queue Window When Done Toolbar Item */
-"When Done" = "완료시";
+"When Done" = "완료 시";
+
+/* Preferences -> Output Name Token */
+"Width" = "너비";
 
 /* No comment provided by engineer. */
-"Working" = "작업중";
+"Working" = "작업 중";
+
+/* Queue Alert -> cancel rip message */
+"You are currently encoding. What would you like to do?" = "현재 인코딩 중입니다. 어떻게 하시겠습니까?";
 
 /* Delete preset alert -> informative text */
 "You can't undo this action." = "이 작업은 되돌릴 수 없습니다.";
 
 /* Queue Done Alert -> shut down informative text */
-"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "인코딩 완료후 컴퓨터 끄기를 선택하였습니다. 컴퓨터 끄기를 취소하려면 HandBrake 환경설정으로 이동하세요.";
+"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "인코딩 완료 후 컴퓨터 끄기를 선택했습니다. 컴퓨터 끄기를 해제하려면 HandBrake 환경설정으로 이동하십시오.";
 
 /* Queue Done Alert -> sleep informative text */
-"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "인코딩 완료후 잠자기를 선택하셨습니다. 잠자기를 취소하려면 HandBrake 환경설정으로 이동하세요.";
+"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "인코딩 완료 후 잠자기를 선택했습니다. 잠자기를 해제하려면 HandBrake 환경설정으로 이동하십시오.";
 
 /* Queue -> disk almost full alert informative text */
 "You need to make more space available on your destination disk." = "대상 디스크에 더 많은 공간이 필요합니다.";
@@ -526,4 +661,7 @@ Rename preset window -> name alert message */
 /* Queue Edit Alert -> stop and edit informative text
 Queue Stop Alert -> stop and remove informative text */
 "Your movie will be lost if you don't continue encoding." = "인코딩을 계속하지 않으면 영상이 손실됩니다.";
+
+/* Queue done notification message */
+"Your queue is done!" = "대기열이 완료되었습니다!";
 

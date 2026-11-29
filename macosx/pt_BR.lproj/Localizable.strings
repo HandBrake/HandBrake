@@ -1,8 +1,8 @@
 /* Job statistics */
-" (%@ %% of the source file)" = " (%@ %% do arquivo do código fonte)";
+" (%@ %% of the source file)" = " (%@ %% do arquivo de origem)";
 
 /* Preview -> size info label */
-" Scaled To Screen" = " Redimensionado Para Tela";
+" Scaled To Screen" = " Ajustado à tela";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -11,10 +11,10 @@
 "--:--" = "--:--";
 
 /* Preview -> size info label */
-"(%.0f%% actual size)" = "(%.0f%% tamanho atual)";
+"(%.0f%% actual size)" = "(%.0f%% do tamanho real)";
 
 /* Preview -> size info label */
-"(Actual size)" = "(Tamanho atual)";
+"(Actual size)" = "(Tamanho real)";
 
 /* Main Window -> preset modified */
 "(Modified)" = "(Modificado)";
@@ -63,7 +63,7 @@ File already exists alert -> message */
 "Activity" = "Atividade";
 
 /* Picture HUD -> scale button */
-"Actual Scale" = "Escala Atual";
+"Actual Scale" = "Escala real";
 
 /* Main Window Add Toolbar Item */
 "Add All Titles To Queue" = "Adicionar Todos os Títulos à Fila";
@@ -75,13 +75,13 @@ File already exists alert -> message */
 "Add Jobs To Queue" = "Adicionar Tarefas à Fila";
 
 /* Touch bar */
-"Add Preset" = "Adicionar Pré-definição";
+"Add Preset" = "Adicionar Predefinição";
 
 /* Touch bar */
 "Add Titles To Queue" = "Adicionar Títulos à Fila";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Adicionar Títulos à Fila...";
+"Add Titles To Queue…" = "Adicionar Títulos à Fila…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -93,23 +93,32 @@ Touch bar */
 /* Main Window -> Same as source destination open panel */
 "Allow" = "Permitir";
 
+/* Preferences -> Output Name Token */
+"Angle" = "Ângulo";
+
 /* HBLanguage -> Any language */
 "Any" = "Qualquer";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected preset?" = "Tem certeza de que deseja excluir permanentemente a pré-definição selecionada?";
+"Are you sure you want to permanently delete the selected preset?" = "Tem certeza de que deseja excluir permanentemente a predefinição selecionada?";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected presets?" = "Tem certeza de que deseja excluir permanentemente a pré-definição selecionada?";
+"Are you sure you want to permanently delete the selected presets?" = "Tem certeza de que deseja excluir permanentemente a predefinição selecionada?";
 
 /* Quit Alert -> message */
-"Are you sure you want to quit HandBrake?" = "Tem certeza que quer sair do HandBrake?";
+"Are you sure you want to quit HandBrake?" = "Tem certeza de que deseja encerrar o HandBrake?";
 
 /* Copy Protection Alert -> first button */
-"Attempt Scan Anyway" = "Tentar fazer a Varredura de Qualquer Maneira";
+"Attempt Scan Anyway" = "Tentar varredura mesmo assim";
 
 /* Player HUD -> audio menu */
 "Audio" = "Áudio";
+
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Comportamento de Seleção de Áudio";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Média de Bitrate (kbps)";
 
 /* Job statistics */
 "Average speed:" = "Velocidade média:";
@@ -133,7 +142,7 @@ Touch bar */
 "Cancel Scan" = "Cancelar Varredura";
 
 /* Toolbar Open/Cancel Item */
-"Cancel Scanning Source" = "Cancelar a Fonte de Varredura";
+"Cancel Scanning Source" = "Cancelar varredura da origem";
 
 /* HBRange -> display name
 Preferences -> Output Name Token */
@@ -145,17 +154,23 @@ Preferences -> Output Name Token */
 /* Preferences -> Output Name Token */
 "Codec" = "Codec";
 
+/* Audio quality */
+"Constant Quality" = "Qualidade Constante";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "A Qualidade Constante varia o bitrate para garantir que a qualidade visual permaneça relativamente consistente durante todo o vídeo.\n\nAjuste o controle deslizante de qualidade para a direita para aumentar a qualidade ou para a esquerda para diminuí-la, em pequenos incrementos de mais ou menos 1-2.";
+
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Continuar Codificação";
 
 /* Copy Protection Alert -> message */
-"Copy-Protected sources are not supported." = "As fontes protegidas por cópia não são suportadas.";
+"Copy-Protected sources are not supported." = "Origens protegidas contra cópia não são suportadas.";
 
 /* Preferences -> Output Name Token */
 "Creation-Date" = "Data de Criação";
 
 /* Preferences -> Output Name Token */
-"Creation-Time" = "Tempo de Criação";
+"Creation-Time" = "Hora de criação";
 
 /* Touch bar */
 "Current Time" = "Hora Atual";
@@ -173,36 +188,36 @@ Preferences -> Output Name Token */
 "Delete Presets" = "Excluir predefinições";
 
 /* Queue Window Details Toolbar Item */
-"Details" = "Destalhes";
+"Details" = "Detalhes";
 
 /* Queue Window When Done Toolbar Item */
-"Do Nothing" = "Fazer nada";
+"Do Nothing" = "Não fazer nada";
 
 /* File already exists alert -> informative text
 File already exists in queue alert -> informative text */
 "Do you want to overwrite %@?" = "Você quer substituir %@?";
 
 /* Quit Alert -> second button */
-"Don't Quit" = "Não desista.";
+"Don't Quit" = "Não encerrar";
 
 /* Touch bar */
 "Done" = "Concluído";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode canceled" = "Encode cancelado";
+"Encode canceled" = "Codificação cancelada";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode complete" = "Codificação completa";
+"Encode complete" = "Codificação concluída";
 
 /* HBQueueItemView -> Encode state accessibility label
 Queue done notification failed message */
-"Encode failed" = "Encode falhou";
+"Encode failed" = "Falha na codificação";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode ready" = "Encode pronto";
+"Encode ready" = "Codificação pronta";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode working" = "Encode trabalhando";
+"Encode working" = "Codificação em andamento";
 
 /* Preferences -> Output Name Token */
 "Encoder" = "Codificador";
@@ -214,10 +229,10 @@ Queue done notification failed message */
 "Encoding Job: %@" = "Tarefa de codificação: %@";
 
 /* Job statistics */
-"Ended at:" = "Terminou em:";
+"Ended at:" = "Terminado em:";
 
 /* Export presets save panel title */
-"Export preset" = "Predefinição de exportação";
+"Export preset" = "Exportar predefinição";
 
 /* Export presets save panel title */
 "Export presets" = "Exportar Predefinições";
@@ -232,7 +247,7 @@ Queue done notification failed message */
 "File name" = "Nome do arquivo";
 
 /* HBRange -> display name */
-"Frames" = "Tempo de início em frames";
+"Frames" = "Quadros";
 
 /* Preferences General Toolbar Item */
 "General" = "Geral";
@@ -244,16 +259,19 @@ Queue done notification failed message */
 "HandBrake can't open the preview." = "O HandBrake não pode abrir a pré-visualização.";
 
 /* Preview -> live preview alert informative text */
-"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "O HandBrake não pode reproduzir essa combinação de formato de vídeo/áudio/contêiner. Você quer abri-lo em um jogador externo?";
+"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "O HandBrake não pode reproduzir essa combinação de formato de vídeo/áudio/contêiner. Deseja abri-lo em um reprodutor externo?";
 
 /* Main Window -> Same as source destination open panel */
-"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "O HandBrake não tem permissão para gravar nessa pasta. Para permitir que o HandBrake grave nessa pasta, clique em “Allow” (Permitir)";
+"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "O HandBrake não tem permissão para gravar nesta pasta. Para permitir que o HandBrake grave nesta pasta, clique em \"Permitir\"";
 
 /* Preferences -> Output Name Token */
 "Height" = "Altura";
 
+/* Queue -> sidebar menu */
+"Hide Sidebar" = "Ocultar barra lateral";
+
 /* Quit Alert -> informative text */
-"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Se você sair do HandBrake, seu código atual será recarregado na sua fila no próximo lançamento. Você quer parar de qualquer maneira?";
+"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Se você encerrar o HandBrake, a codificação atual será recarregada na fila na próxima inicialização. Deseja encerrar mesmo assim?";
 
 /* Import preset open panel title */
 "Import presets" = "Importar Predefinições";
@@ -262,11 +280,11 @@ Queue done notification failed message */
 "Incorrect line count" = "Contagem de linhas incorreta";
 
 /* Chapters import -> invalid CSV description */
-"Invalid chapters CSV file" = "Arquivo CSV de capítulos inválidos";
+"Invalid chapters CSV file" = "Arquivo CSV de capítulos inválido";
 
 /* Queue Edit Alert -> stop and edit first button
 Queue Stop Alert -> stop and remove first button */
-"Keep Encoding" = "Manter a codificação";
+"Keep Encoding" = "Continuar codificando";
 
 /* Touch bar */
 "Live Preview" = "Visualização ao vivo";
@@ -275,16 +293,19 @@ Queue Stop Alert -> stop and remove first button */
 "Modification-Date" = "Data de modificação";
 
 /* Preferences -> Output Name Token */
-"Modification-Time" = "Tempo de modificação";
+"Modification-Time" = "Hora de modificação";
 
 /* Queue undo action name */
-"Move Job in Queue" = "Mova o trabalho na fila";
+"Move Job in Queue" = "Mover tarefa na fila";
 
 /* Queue undo action name */
-"Move Jobs in Queue" = "Mova empregos na fila";
+"Move Jobs in Queue" = "Mover tarefas na fila";
 
 /* Add preset window -> My Presets */
 "My Presets" = "Minhas predefinições";
+
+/* Audio quality */
+"N/A" = "N/D";
 
 /* Queue status */
 "No encode pending" = "Não há codificações pendentes";
@@ -293,13 +314,13 @@ Queue Stop Alert -> stop and remove first button */
 "No image" = "Sem imagem";
 
 /* No comment provided by engineer. */
-"No job selected" = "Nenhum trabalho selecionado";
+"No job selected" = "Nenhuma tarefa selecionada";
 
 /* Main Window -> Info text */
 "No Valid Preset" = "Nenhuma predefinição válida";
 
 /* Main Window -> Info text */
-"No Valid Source Found" = "Nenhuma fonte válida encontrada";
+"No Valid Source Found" = "Nenhuma origem válida encontrada";
 
 /* Add preset window -> picture setting */
 "None" = "Nenhum";
@@ -312,12 +333,12 @@ Queue Done Alert -> sleep first button */
 "One or more file already exists. Do you want to overwrite?" = "Um ou mais arquivos já existem. Você quer substituir?";
 
 /* Preview -> live preview alert default button */
-"Open in external player" = "Aberto em jogador externo";
+"Open in external player" = "Abrir em reprodutor externo";
 
 /* Main Window Open Toolbar Item
 Toolbar Open/Cancel Item
 Touch bar */
-"Open Source" = "Código-Fonte Aberto";
+"Open Source" = "Abrir origem";
 
 /* File already exists alert -> second button
 File already exists in queue alert -> second button */
@@ -330,11 +351,11 @@ Toolbar Pause Item */
 /* Queue -> pause/resume menu
 Toolbar Pause Item
 Touch bar */
-"Pause Encoding" = "Codificação de pausa";
+"Pause Encoding" = "Pausar codificação";
 
 /* Main Window Pause Toolbar Item
 Touch bar */
-"Pause/Resume Encoding" = "Codificação pausa/currículo";
+"Pause/Resume Encoding" = "Pausar/Retomar codificação";
 
 /* Job statistics */
 "Paused time:" = "Tempo pausado:";
@@ -342,25 +363,28 @@ Touch bar */
 /* Video -> Framerate */
 "Peak Framerate (VFR)" = "Taxa de quadro de pico (VFR)";
 
+/* Queue Window Action Toolbar Item */
+"Perform tasks with the selected items" = "Executar tarefas com os itens selecionados";
+
 /* Touch bar */
-"Play/Pause" = "Tocar/Pausar";
+"Play/Pause" = "Reproduzir/Pausar";
 
 /* Add preset window -> name alert informative text
 Rename preset window -> name alert informative text */
 "Please enter a name." = "Por favor informe um nome.";
 
 /* Copy Protection Alert -> informative text */
-"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "Observe que o HandBrake não suporta a remoção da proteção de cópias de discos de DVD. Você pode se desejar usar qualquer outro software de terceiros para esta função. Este aviso será mostrado apenas uma vez que o HandBrake for executado.";
+"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "Observe que o HandBrake não suporta a remoção da proteção contra cópia de discos DVD. Se desejar, você pode usar qualquer outro software de terceiros para essa função. Este aviso será mostrado apenas uma vez a cada execução do HandBrake.";
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Preferências: ";
+"Preferences…" = "Preferências…";
 
 /* Preferences -> Output Name Token */
 "Preset" = "Predefinição";
 
 /* Main Window Presets Toolbar Item */
-"Presets" = "Pré definições";
+"Presets" = "Predefinições";
 
 /* Preview -> progress formatter title */
 "preview" = "visualização";
@@ -370,16 +394,16 @@ Preview -> window title */
 "Preview" = "Pré-visualização";
 
 /* Preview -> window title format */
-"Preview - %@ %@" = "Pré-visualização - %1$@ %2$ @";
+"Preview - %@ %@" = "Pré-visualização - %1$@ %2$@";
 
 /* Preview -> accessibility label */
 "Preview Image, Size: %f x %f, Scale: %.0f%%" = "Imagem de visualização, tamanho: %1$f x %2$f, Escala: %3$.0f%%";
 
 /* Queue Window When Done Toolbar Item */
-"Put Computer to Sleep" = "Coloque o computador para dormir";
+"Put Computer to Sleep" = "Colocar o computador em repouso";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Abaixe o coquetel...";
+"Put down that cocktail…" = "Pode largar esse coquetel…";
 
 /* Preferences -> Output Name Token */
 "Quality Type" = "Tipo de qualidade";
@@ -393,53 +417,56 @@ Queue window title */
 "Queue" = "Fila";
 
 /* Queue window title */
-"Queue (%@)" = "Começar a Fila";
+"Queue (%@)" = "Fila (%@)";
 
 /* Queue Window Quick Look Toolbar Item */
 "Quick Look" = "Visualização Rápida";
 
 /* Quit Alert -> first button */
-"Quit" = "Sair";
+"Quit" = "Encerrar";
 
 /* Queue Window When Done Toolbar Item */
-"Quit HandBrake" = "Desista do Freio de Mão";
+"Quit HandBrake" = "Encerrar HandBrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Os valores recomendados são %1$d-%2$d. Configurações de qualidade mais altas podem produzir arquivos extremamente grandes.";
 
 /* Touch bar */
 "Remaining Time" = "Tempo Restante";
 
 /* Queue Window Action Toolbar Item */
-"Remove All Jobs" = "Remover todos os trabalhos";
+"Remove All Jobs" = "Remover todas as tarefas";
 
 /* Queue Window Action Toolbar Item */
-"Remove Completed Jobs" = "Remover trabalhos concluídos";
+"Remove Completed Jobs" = "Remover tarefas concluídas";
 
 /* HBQueueItemView -> Remove button accessibility label */
-"Remove job" = "Remova o trabalho";
+"Remove job" = "Remover tarefa";
 
 /* Queue undo action name */
-"Remove Job From Queue" = "Remover o trabalho da fila";
+"Remove Job From Queue" = "Remover tarefa da fila";
 
 /* Queue undo action name */
-"Remove Jobs From Queue" = "Remover empregos da fila";
+"Remove Jobs From Queue" = "Remover tarefas da fila";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Rescanning for editing" = "Reformulando para edição";
+"Rescanning for editing" = "Varrendo novamente para edição";
 
 /* Queue Window Action Toolbar Item */
-"Reset All Jobs" = "Redefinir todos os empregos";
+"Reset All Jobs" = "Redefinir todas as tarefas";
 
 /* Queue Window Action Toolbar Item */
-"Reset Failed Jobs" = "Redefinir trabalhos com falha";
+"Reset Failed Jobs" = "Redefinir tarefas com falha";
 
 /* Toolbar Pause Item */
-"Resume" = "Currículo";
+"Resume" = "Retomar";
 
 /* Queue -> pause/resume men
 Toolbar Pause Item */
-"Resume Encoding" = "Codificação de currículo";
+"Resume Encoding" = "Retomar codificação";
 
 /* HBQueueItemView -> Reveal button accessibility label */
-"Reveal destination in Finder" = "Revelar destino no Finder";
+"Reveal destination in Finder" = "Mostrar destino no Finder";
 
 /* Job statistics */
 "Run time:" = "Tempo de execução:";
@@ -449,10 +476,13 @@ Toolbar Pause Item */
 
 /* Picture HUD -> scale button
 Touch bar */
-"Scale To Screen" = "Escala para tela";
+"Scale To Screen" = "Ajustar à tela";
 
 /* HBRange -> display name */
 "Seconds" = "Segundos";
+
+/* Queue Window When Done Toolbar Item */
+"Select an action to run when the queue is done" = "Selecione uma ação para executar quando a fila for concluída";
 
 /* Queue Alert -> cancel rip informative text */
 "Select Continue Encoding to dismiss this dialog without making changes." = "Selecione Continuar codificação para descartar essa caixa de diálogo sem fazer alterações.";
@@ -471,7 +501,7 @@ Touch bar */
 "Show Activity Window" = "Mostrar Janela de Atividades";
 
 /* Main Window Presets Toolbar Item */
-"Show Presets List" = "Mostrar Lista de Pré-definições";
+"Show Presets List" = "Mostrar Lista de Predefinições";
 
 /* Main Window Preview Toolbar Item
 Touch bar */
@@ -479,6 +509,9 @@ Touch bar */
 
 /* Main Window Presets Toolbar Item */
 "Show Queue Window" = "Mostrar Janela de Fila";
+
+/* Queue -> sidebar menu */
+"Show Sidebar" = "Mostrar barra lateral";
 
 /* Queue Window When Done Toolbar Item */
 "Shut Down Computer" = "Desligar Computador";
@@ -493,7 +526,7 @@ Touch bar */
 "Slider" = "Slider";
 
 /* Preferences -> Output Name Token */
-"Source" = "Fonte";
+"Source" = "Origem";
 
 /* Main Window Start Toolbar Item
 Toolbar Start/Stop Item */
@@ -502,27 +535,27 @@ Toolbar Start/Stop Item */
 /* Menu Start/Stop Item
 Queue -> start/stop menu
 Toolbar Start/Stop Item */
-"Start Encoding" = "Começar a Codificar";
+"Start Encoding" = "Iniciar codificação";
 
 /* Toolbar Start/Stop Item */
-"Start Queue" = "Começar a Fila";
+"Start Queue" = "Iniciar fila";
 
 /* Main Window Start Toolbar Item
 Touch bar */
-"Start/Stop Encoding" = "Começar/Parar Codificação";
+"Start/Stop Encoding" = "Iniciar/Parar codificação";
 
 /* Job statistics */
-"Started at:" = "Começou em:";
+"Started at:" = "Iniciado em:";
 
 /* Queue -> Stop action
 Toolbar Start/Stop Item */
 "Stop" = "Parar";
 
 /* Queue -> Stop action */
-"Stop action." = "Pare a ação.";
+"Stop action." = "Ação de parada.";
 
 /* Queue Alert -> cancel rip third button */
-"Stop After Current Job" = "Pare Após a Tarefa Atual";
+"Stop After Current Job" = "Parar após a tarefa atual";
 
 /* Queue Alert -> cancel rip fourth button */
 "Stop All" = "Parar Tudo";
@@ -532,38 +565,41 @@ Toolbar Start/Stop Item */
 "Stop Encoding" = "Parar Codificação";
 
 /* Queue Stop Alert -> stop and remove second button */
-"Stop Encoding and Delete" = "Pare a Codificação e Apague";
+"Stop Encoding and Delete" = "Parar codificação e excluir";
 
 /* Queue Edit Alert -> stop and edit second button */
-"Stop Encoding and Edit" = "Pare a Codificação e Edite";
+"Stop Encoding and Edit" = "Parar codificação e editar";
 
 /* Queue Edit Alert -> stop and edit message */
-"Stop This Encode and Edit It?" = "Pare Essa Codificação e Edite-a?";
+"Stop This Encode and Edit It?" = "Parar esta codificação e editá-la?";
 
 /* Queue Stop Alert -> stop and remove message */
-"Stop This Encode and Remove It?" = "Pare Essa Codificação e Remova-a?";
+"Stop This Encode and Remove It?" = "Parar esta codificação e removê-la?";
 
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Legendas";
 
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Comportamento da Seleção de Legendas";
+
 /* Queue Done Alert -> shut down message */
-"The computer will shut down after encoding is done." = "O computador desligará depois que a codificação estiver pronta.";
+"The computer will shut down after encoding is done." = "O computador será desligado depois que a codificação for concluída.";
 
 /* Queue Done Alert -> sleep message */
-"The computer will sleep after encoding is done." = "O computador dormirá depois que a codificação estiver pronta.";
+"The computer will sleep after encoding is done." = "O computador entrará em repouso depois que a codificação for concluída.";
 
 /* Chapters import -> invalid CSV recovery suggestion */
-"The CSV file is not a valid chapters CSV file." = "O arquivo CSV não é um arquivo CSV de capítulos válidos.";
+"The CSV file is not a valid chapters CSV file." = "O arquivo CSV não é um arquivo CSV de capítulos válido.";
 
 /* Destination same as source alert -> informative text */
-"The destination is the same as the source, you can not overwrite your source file!" = "O destino é o mesmo que a fonte, você não pode substituir seu arquivo de origem!";
+"The destination is the same as the source, you can not overwrite your source file!" = "O destino é o mesmo que a origem, você não pode substituir o arquivo de origem!";
 
 /* Chapters import -> invalid CSV line count recovery suggestion */
-"The line count in the chapters CSV file does not match the number of chapters in the movie." = "A contagem de linhas nos capítulos CSV arquivo não corresponde ao número de capítulos no filme.";
+"The line count in the chapters CSV file does not match the number of chapters in the movie." = "A contagem de linhas do arquivo CSV de capítulos não corresponde ao número de capítulos do filme.";
 
 /* Add preset window -> name alert message
 Rename preset window -> name alert message */
-"The preset name cannot be empty." = "O nome da pré-definição não pode estar vazio.";
+"The preset name cannot be empty." = "O nome da predefinição não pode estar vazio.";
 
 /* File already exists in queue alert -> message */
 "There is already a queue item for this destination." = "Já existe um item de fila para este destino.";
@@ -596,7 +632,7 @@ Rename preset window -> name alert message */
 "Width" = "Largura";
 
 /* No comment provided by engineer. */
-"Working" = "Trabalhando";
+"Working" = "Em andamento";
 
 /* Queue Alert -> cancel rip message */
 "You are currently encoding. What would you like to do?" = "Você está atualmente codificando. O que você gostaria de fazer?";
@@ -605,10 +641,10 @@ Rename preset window -> name alert message */
 "You can't undo this action." = "Você não pode desfazer esta ação.";
 
 /* Queue Done Alert -> shut down informative text */
-"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Você escolheu desligar o computador depois de codificar. Para desligar esta opção, vá até as opções do HandBrake.";
+"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Você escolheu desligar o computador após a codificação. Para desativar o desligamento, vá para as preferências do HandBrake.";
 
 /* Queue Done Alert -> sleep informative text */
-"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Você selecionou para o computador dormir após a codificação. Para desligar o modo dormir, vá para as preferências do HandBrake.";
+"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Você escolheu colocar o computador em repouso após a codificação. Para desativar o repouso, vá para as preferências do HandBrake.";
 
 /* Queue -> disk almost full alert informative text */
 "You need to make more space available on your destination disk." = "Você precisa liberar mais espaço no seu disco de destino.";
@@ -617,7 +653,7 @@ Rename preset window -> name alert message */
 "Your destination disk is almost full." = "Seu disco de destino está quase cheio.";
 
 /* Queue done notification message */
-"Your encode %@ couldn't be completed." = "Sua codificação %@ não pode ser completada.";
+"Your encode %@ couldn't be completed." = "Sua codificação %@ não pôde ser concluída.";
 
 /* Queue done notification message */
 "Your encode %@ is done!" = "Sua codificação %@ está concluída!";

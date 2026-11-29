@@ -1,5 +1,5 @@
 /* Class = "NSMenuItem"; title = "Remove All Jobs"; ObjectID = "5AR-we-iHC"; */
-"5AR-we-iHC.title" = "Удалить Все Задания";
+"5AR-we-iHC.title" = "Удалить все задания";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "5Rl-P0-bhc"; */
 "5Rl-P0-bhc.title" = "Table View Cell";
@@ -20,16 +20,19 @@
 "gNj-D1-wa7.title" = "Удалить завершенные задания";
 
 /* Class = "NSMenuItem"; title = "Move to Bottom"; ObjectID = "HwR-LP-IK8"; */
-"HwR-LP-IK8.title" = "Сдвинуть Вниз";
+"HwR-LP-IK8.title" = "Сдвинуть вниз";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "Text Cell";
 
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "Добавить действие остановки";
+
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
-"NN5-Yq-Cth.title" = "Сдвинуть Вверх";
+"NN5-Yq-Cth.title" = "Сдвинуть вверх";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "Pps-jm-zcd"; */
-"Pps-jm-zcd.title" = "Показать исходный файл в Finder";
+"Pps-jm-zcd.title" = "Показать источник в Finder";
 
 /* Class = "NSMenuItem"; title = "Reset"; ObjectID = "xMs-43-lL0"; */
 "xMs-43-lL0.title" = "Сбросить";
@@ -38,5 +41,5 @@
 "xSd-Hl-5Qk.title" = "Table View Cell";
 
 /* Class = "NSMenuItem"; title = "Show Activity Log in Finder"; ObjectID = "zA7-r8-i4L"; */
-"zA7-r8-i4L.title" = "Показать лог активности в Finder";
+"zA7-r8-i4L.title" = "Показать журнал в Finder";
 

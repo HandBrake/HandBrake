@@ -1,14 +1,14 @@
 /* Class = "NSWindow"; title = "Internal Error"; ObjectID = "1"; */
-"1.title" = "Внутрішня Помилка";
+"1.title" = "Внутрішня помилка";
 
 /* Class = "NSTextFieldCell"; title = "An internal error has occurred. You can choose to continue in an unstable state, or crash."; ObjectID = "10"; */
 "10.title" = "Сталася внутрішня помилка. Ви можете продовжити у нестабільному стані або аварійно завершити.";
 
 /* Class = "NSTextFieldCell"; title = "Reason contents go here."; ObjectID = "12"; */
-"12.title" = "Щоб дізнатися причину перейдіть сюди";
+"12.title" = "Тут буде вказано причину.";
 
 /* Class = "NSButtonCell"; title = "Crash"; ObjectID = "14"; */
-"14.title" = "Стався збій";
+"14.title" = "Аварійно завершити";
 
 /* Class = "NSButtonCell"; title = "Continue"; ObjectID = "16"; */
 "16.title" = "Продовжити";

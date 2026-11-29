@@ -8,7 +8,7 @@
 "c1Z-ZC-b8b.title" = "Покажи изходната директория във Finder";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "DTF-om-j0l"; */
-"DTF-om-j0l.title" = "Редартиране";
+"DTF-om-j0l.title" = "Редактиране";
 
 /* Class = "NSTextFieldCell"; title = "Encoding status"; ObjectID = "eEU-Dr-Qh8"; */
 "eEU-Dr-Qh8.title" = "Статус на кодиране";
@@ -25,6 +25,9 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "Text Cell";
 
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "Добави действие за спиране";
+
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
 "NN5-Yq-Cth.title" = "Премести отгоре";
 
@@ -38,5 +41,5 @@
 "xSd-Hl-5Qk.title" = "Table View Cell";
 
 /* Class = "NSMenuItem"; title = "Show Activity Log in Finder"; ObjectID = "zA7-r8-i4L"; */
-"zA7-r8-i4L.title" = "Покажи дневника на активностите във Finder";
+"zA7-r8-i4L.title" = "Покажи дневника на дейностите във Finder";
 

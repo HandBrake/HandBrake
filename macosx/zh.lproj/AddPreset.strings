@@ -17,7 +17,7 @@
 "aKg-n4-OUS.ibShadowedToolTip" = "输入新预设的名称。此名称将显示在预设列表中。";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Picture Size controls how video dimensions are applied when selecting the preset.\n\nNone uses the currently set dimensions.\n\nCustom allows you to set a maximum width and/or height.\n\nSource maximum uses the full dimensions of each source."; ObjectID = "bma-pS-phM"; */
-"bma-pS-phM.ibShadowedToolTip" = "画面大小控制在选择预设时视频尺寸的应用方式。\n\n无：使用当前设置的尺寸。\n\n自定义：允许您设置最大宽度和高度。\n\n源文件最大值：使用每个源媒体的完整尺寸。";
+"bma-pS-phM.ibShadowedToolTip" = "图像尺寸用于控制选择预设时如何应用视频尺寸。\n\n无：使用当前设置的尺寸。\n\n自定义：允许设置最大宽度和/或高度。\n\n源最大值：使用每个源视频的完整尺寸。";
 
 /* Class = "NSWindow"; title = "New Preset"; ObjectID = "dbZ-Wo-9nG"; */
 "dbZ-Wo-9nG.title" = "新建预设";
@@ -38,7 +38,7 @@
 "HKp-K9-MF4.title" = "音频：";
 
 /* Class = "NSTextFieldCell"; title = "Category:"; ObjectID = "IyE-Lz-32s"; */
-"IyE-Lz-32s.title" = "类别：";
+"IyE-Lz-32s.title" = "分类：";
 
 /* Class = "NSTextFieldCell"; title = "Preset Name:"; ObjectID = "jhj-Et-ncF"; */
 "jhj-Et-ncF.title" = "预设名称：";
@@ -62,7 +62,7 @@
 "OYE-GG-Vo3.title" = "字幕：";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "Sf8-HP-mhE"; */
-"Sf8-HP-mhE.title" = "新建类别...";
+"Sf8-HP-mhE.title" = "新建分类…";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Resolution Limit allows you to set a maximum width and/or height."; ObjectID = "z6B-ig-ouq"; */
 "z6B-ig-ouq.ibShadowedToolTip" = "分辨率限制允许您设置最大宽度和高度。";

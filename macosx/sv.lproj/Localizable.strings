@@ -29,7 +29,7 @@
 "%lu encodes pending" = "%lu kodningar väntar";
 
 /* No comment provided by engineer. */
-"%lu jobs selected" = "%lu jobb valt";
+"%lu jobs selected" = "%lu jobb valda";
 
 /* Add preset window -> picture setting */
 "480p NTSC SD" = "480p NTSC SD";
@@ -75,13 +75,13 @@ File already exists alert -> message */
 "Add Jobs To Queue" = "Lägg till jobb i kö";
 
 /* Touch bar */
-"Add Preset" = "Lägg till förval";
+"Add Preset" = "Lägg till förinställning";
 
 /* Touch bar */
 "Add Titles To Queue" = "Lägg till titlar i kö";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Lägg till titlar i kö...";
+"Add Titles To Queue…" = "Lägg till titlar i kö…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -97,13 +97,13 @@ Touch bar */
 "Angle" = "Vinkel";
 
 /* HBLanguage -> Any language */
-"Any" = "Alla";
+"Any" = "Valfri";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected preset?" = "Är du säker på att du vill permanent ta bort valt förval?";
+"Are you sure you want to permanently delete the selected preset?" = "Är du säker på att du vill ta bort den valda förinställningen permanent?";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected presets?" = "Är du säker på att du vill permanent ta bort valda förval?";
+"Are you sure you want to permanently delete the selected presets?" = "Är du säker på att du vill ta bort de valda förinställningarna permanent?";
 
 /* Quit Alert -> message */
 "Are you sure you want to quit HandBrake?" = "Är du säker på att du vill avsluta HandBrake?";
@@ -113,6 +113,12 @@ Touch bar */
 
 /* Player HUD -> audio menu */
 "Audio" = "Ljud";
+
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Beteende för ljudval";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Genomsnittlig bithastighet (kbps)";
 
 /* Job statistics */
 "Average speed:" = "Genomsnittlig hastighet:";
@@ -148,6 +154,12 @@ Preferences -> Output Name Token */
 /* Preferences -> Output Name Token */
 "Codec" = "Kodek";
 
+/* Audio quality */
+"Constant Quality" = "Konstant kvalitet";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "Konstant kvalitet varierar bithastigheten för att säkerställa att den visuella kvaliteten förblir relativt jämn genom hela videon.\n\nFlytta kvalitetsreglaget åt höger för att öka kvaliteten eller åt vänster för att minska den, i små steg om plus eller minus 1–2.";
+
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Fortsätt kodning";
 
@@ -170,10 +182,10 @@ Preferences -> Output Name Token */
 "Date" = "Datum";
 
 /* Delete preset alert -> first button */
-"Delete Preset" = "Ta bort förval";
+"Delete Preset" = "Ta bort förinställning";
 
 /* Delete preset alert -> first button */
-"Delete Presets" = "Ta bort förval";
+"Delete Presets" = "Ta bort förinställningar";
 
 /* Queue Window Details Toolbar Item */
 "Details" = "Information";
@@ -220,10 +232,10 @@ Queue done notification failed message */
 "Ended at:" = "Avslutad:";
 
 /* Export presets save panel title */
-"Export preset" = "Exportera förval";
+"Export preset" = "Exportera förinställning";
 
 /* Export presets save panel title */
-"Export presets" = "Exportera förval";
+"Export presets" = "Exportera förinställningar";
 
 /* Default name for a newly added excluded file extension */
 "extension" = "filändelse";
@@ -262,13 +274,13 @@ Queue done notification failed message */
 "If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Om du avslutar HandBrake kommer din aktuella kodning att läsas in i din kö vid nästa start. Vill du avsluta ändå?";
 
 /* Import preset open panel title */
-"Import presets" = "Importera förval";
+"Import presets" = "Importera förinställningar";
 
 /* Chapters import -> invalid CSV line count description */
 "Incorrect line count" = "Felaktigt radantal";
 
 /* Chapters import -> invalid CSV description */
-"Invalid chapters CSV file" = "Ogiltiga kapitel i CSV-filen";
+"Invalid chapters CSV file" = "Ogiltig CSV-fil med kapitel";
 
 /* Queue Edit Alert -> stop and edit first button
 Queue Stop Alert -> stop and remove first button */
@@ -290,7 +302,10 @@ Queue Stop Alert -> stop and remove first button */
 "Move Jobs in Queue" = "Flytta jobb i kö";
 
 /* Add preset window -> My Presets */
-"My Presets" = "Mina förval";
+"My Presets" = "Mina förinställningar";
+
+/* Audio quality */
+"N/A" = "Ej tillgängligt";
 
 /* Queue status */
 "No encode pending" = "Ingen kodning väntar";
@@ -302,7 +317,7 @@ Queue Stop Alert -> stop and remove first button */
 "No job selected" = "Inget jobb valt";
 
 /* Main Window -> Info text */
-"No Valid Preset" = "Inget giltigt förval";
+"No Valid Preset" = "Ingen giltig förinställning";
 
 /* Main Window -> Info text */
 "No Valid Source Found" = "Ingen giltig källa hittades";
@@ -312,7 +327,7 @@ Queue Stop Alert -> stop and remove first button */
 
 /* Queue Done Alert -> shut down first button
 Queue Done Alert -> sleep first button */
-"OK" = "Ok";
+"OK" = "OK";
 
 /* File already exists alert -> informative text */
 "One or more file already exists. Do you want to overwrite?" = "En eller flera filer finns redan. Vill du skriva över?";
@@ -323,7 +338,7 @@ Queue Done Alert -> sleep first button */
 /* Main Window Open Toolbar Item
 Toolbar Open/Cancel Item
 Touch bar */
-"Open Source" = "Öppna källa";
+"Open Source" = "Öppna källfil";
 
 /* File already exists alert -> second button
 File already exists in queue alert -> second button */
@@ -363,13 +378,13 @@ Rename preset window -> name alert informative text */
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Inställningar...";
+"Preferences…" = "Inställningar…";
 
 /* Preferences -> Output Name Token */
-"Preset" = "Förval";
+"Preset" = "Förinställning";
 
 /* Main Window Presets Toolbar Item */
-"Presets" = "Förval";
+"Presets" = "Förinställningar";
 
 /* Preview -> progress formatter title */
 "preview" = "förhandsvisa";
@@ -382,19 +397,19 @@ Preview -> window title */
 "Preview - %@ %@" = "Förhandsvisning - %1$@ %2$@";
 
 /* Preview -> accessibility label */
-"Preview Image, Size: %f x %f, Scale: %.0f%%" = "Förhandsvisning av bild, Storlek: %1$f x %2$f, Skala: %3$.0f%%";
+"Preview Image, Size: %f x %f, Scale: %.0f%%" = "Förhandsvisning av bild, storlek: %1$f x %2$f, skala: %3$.0f%%";
 
 /* Queue Window When Done Toolbar Item */
 "Put Computer to Sleep" = "Försätt datorn i sömnläge";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Ställ ner din cocktail...";
+"Put down that cocktail…" = "Ställ ner din cocktail…";
 
 /* Preferences -> Output Name Token */
 "Quality Type" = "Kvalitetstyp";
 
 /* Preferences -> Output Name Token */
-"Quality/Bitrate" = "Kvalitet/Bitfrekvens";
+"Quality/Bitrate" = "Kvalitet/Bithastighet";
 
 /* Main Window Presets Toolbar Item
 Preferences Queue Toolbar Item
@@ -412,6 +427,9 @@ Queue window title */
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "Avsluta HandBrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Rekommenderade värden är %1$d–%2$d. Högre kvalitetsinställningar kan ge mycket stora filer.";
 
 /* Touch bar */
 "Remaining Time" = "Återstående tid";
@@ -451,7 +469,7 @@ Toolbar Pause Item */
 "Reveal destination in Finder" = "Visa målet i Finder";
 
 /* Job statistics */
-"Run time:" = "Speltid:";
+"Run time:" = "Körtid:";
 
 /* Export presets panel prompt */
 "Save" = "Spara";
@@ -473,7 +491,7 @@ Touch bar */
 "Select the desired external application" = "Välj önskat externt program";
 
 /* Titles selection sheet -> informative text */
-"Select the titles to add to the queue using the %@ preset:" = "Välj de titlar att lägga till i kön med förvalet %@:";
+"Select the titles to add to the queue using the %@ preset:" = "Välj titlarna som ska läggas till i kön med förinställningen %@:";
 
 /* Notification -> Show in Finder */
 "Show" = "Visa";
@@ -483,7 +501,7 @@ Touch bar */
 "Show Activity Window" = "Visa aktivitetsfönster";
 
 /* Main Window Presets Toolbar Item */
-"Show Presets List" = "Visa förvalslista";
+"Show Presets List" = "Visa förinställningslista";
 
 /* Main Window Preview Toolbar Item
 Touch bar */
@@ -505,7 +523,7 @@ Touch bar */
 "Skip Current Job" = "Hoppa över aktuellt jobb";
 
 /* Touch bar */
-"Slider" = "Draglist";
+"Slider" = "Reglage";
 
 /* Preferences -> Output Name Token */
 "Source" = "Källa";
@@ -527,14 +545,14 @@ Touch bar */
 "Start/Stop Encoding" = "Starta/Stoppa kodning";
 
 /* Job statistics */
-"Started at:" = "Startades:";
+"Started at:" = "Starttid:";
 
 /* Queue -> Stop action
 Toolbar Start/Stop Item */
 "Stop" = "Stoppa";
 
 /* Queue -> Stop action */
-"Stop action." = "Stoppa åtgärd.";
+"Stop action." = "Åtgärd vid stopp.";
 
 /* Queue Alert -> cancel rip third button */
 "Stop After Current Job" = "Stoppa efter aktuellt jobb";
@@ -561,11 +579,14 @@ Toolbar Start/Stop Item */
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Undertexter";
 
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Beteende för undertextval";
+
 /* Queue Done Alert -> shut down message */
-"The computer will shut down after encoding is done." = "Datorn kommer att stängas av efter att kodningen är färdig.";
+"The computer will shut down after encoding is done." = "Datorn stängs av när kodningen har slutförts.";
 
 /* Queue Done Alert -> sleep message */
-"The computer will sleep after encoding is done." = "Denna datorn kommer att försättas i sömnläge efter kodningen är färdig.";
+"The computer will sleep after encoding is done." = "Datorn försätts i viloläge efter att kodningen har slutförts.";
 
 /* Chapters import -> invalid CSV recovery suggestion */
 "The CSV file is not a valid chapters CSV file." = "CSV-filen är inte en giltig CSV-fil med kapitel.";
@@ -578,7 +599,7 @@ Toolbar Start/Stop Item */
 
 /* Add preset window -> name alert message
 Rename preset window -> name alert message */
-"The preset name cannot be empty." = "Förvalsnamnet får inte vara tomt.";
+"The preset name cannot be empty." = "Förinställningsnamnet får inte vara tomt.";
 
 /* File already exists in queue alert -> message */
 "There is already a queue item for this destination." = "Det finns redan ett köobjekt för detta mål.";
@@ -605,7 +626,7 @@ Rename preset window -> name alert message */
 "Warning!" = "Varning!";
 
 /* Queue Window When Done Toolbar Item */
-"When Done" = "När färdig";
+"When Done" = "Vid slutförande";
 
 /* Preferences -> Output Name Token */
 "Width" = "Bredd";
@@ -632,10 +653,10 @@ Rename preset window -> name alert message */
 "Your destination disk is almost full." = "Din måldisk är nästan full.";
 
 /* Queue done notification message */
-"Your encode %@ couldn't be completed." = "Din kodning %@ kunde inte färdigställas.";
+"Your encode %@ couldn't be completed." = "Kodningen %@ kunde inte slutföras.";
 
 /* Queue done notification message */
-"Your encode %@ is done!" = "Din kodning %@ är färdig!";
+"Your encode %@ is done!" = "Kodningen %@ är klar!";
 
 /* Queue Edit Alert -> stop and edit informative text
 Queue Stop Alert -> stop and remove informative text */

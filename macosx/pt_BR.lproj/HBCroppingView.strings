@@ -1,20 +1,20 @@
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "6Gj-ZU-E1E"; */
-"6Gj-ZU-E1E.ibExternalAccessibilityDescription" = "Corte da parte de baixo";
+"6Gj-ZU-E1E.ibExternalAccessibilityDescription" = "Cortar parte inferior";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge cropping amount in pixels."; ObjectID = "6Gj-ZU-E1E"; */
-"6Gj-ZU-E1E.ibShadowedToolTip" = "A quantidade de corte da borda de baixo em pixels.";
+"6Gj-ZU-E1E.ibShadowedToolTip" = "Quantidade de corte da borda inferior em pixels.";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "8e5-zI-IBg"; */
-"8e5-zI-IBg.ibExternalAccessibilityDescription" = "Corte do topo";
+"8e5-zI-IBg.ibExternalAccessibilityDescription" = "Cortar parte superior";
 
 /* Class = "NSMenuItem"; title = "Conservative"; ObjectID = "8Vn-fL-hvM"; */
-"8Vn-fL-hvM.title" = "Preservador";
+"8Vn-fL-hvM.title" = "Conservador";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "Cp5-xz-x1h"; */
-"Cp5-xz-x1h.ibExternalAccessibilityDescription" = "Corte do topo";
+"Cp5-xz-x1h.ibExternalAccessibilityDescription" = "Cortar parte superior";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge cropping amount in pixels."; ObjectID = "Cp5-xz-x1h"; */
-"Cp5-xz-x1h.ibShadowedToolTip" = "A maior quantidade de corte de borda em pixels.";
+"Cp5-xz-x1h.ibShadowedToolTip" = "Quantidade de corte da borda superior em pixels.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments."; ObjectID = "cWv-q0-EN9"; */
 "cWv-q0-EN9.ibShadowedToolTip" = "Gire a imagem no sentido horário em incrementos de 90 graus.";
@@ -23,7 +23,7 @@
 "dD5-og-dxx.title" = "Personalizado";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "php-p6-Nz6"; */
-"php-p6-Nz6.ibExternalAccessibilityDescription" = "Crop right";
+"php-p6-Nz6.ibExternalAccessibilityDescription" = "Cortar lado direito";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge cropping amount in pixels."; ObjectID = "php-p6-Nz6"; */
 "php-p6-Nz6.ibShadowedToolTip" = "Quantidade de corte da borda direita em pixels.";
@@ -35,17 +35,17 @@
 "sUG-Cw-nQU.title" = "Automático";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "sWf-fq-lvl"; */
-"sWf-fq-lvl.ibExternalAccessibilityDescription" = "Corte da parte de baixo";
+"sWf-fq-lvl.ibExternalAccessibilityDescription" = "Cortar parte inferior";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "Td7-sa-0TV"; */
-"Td7-sa-0TV.ibExternalAccessibilityDescription" = "Corte do lado esquerdo";
+"Td7-sa-0TV.ibExternalAccessibilityDescription" = "Cortar lado esquerdo";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Left edge cropping amount in pixels."; ObjectID = "Td7-sa-0TV"; */
 "Td7-sa-0TV.ibShadowedToolTip" = "Quantidade de corte da borda esquerda em pixels.";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "y7P-yk-q46"; */
-"y7P-yk-q46.ibExternalAccessibilityDescription" = "Crop right";
+"y7P-yk-q46.ibExternalAccessibilityDescription" = "Cortar lado direito";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "Yua-R6-mWU"; */
-"Yua-R6-mWU.ibExternalAccessibilityDescription" = "Corte do lado esquerdo";
+"Yua-R6-mWU.ibExternalAccessibilityDescription" = "Cortar lado esquerdo";
 

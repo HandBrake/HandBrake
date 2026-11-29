@@ -5,7 +5,7 @@
 "16b-R9-bBU.ibShadowedToolTip" = "Koda och spela upp en förhandsvisning av videon med aktuella inställningar.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Duration to encode in seconds."; ObjectID = "ASA-X8-16P"; */
-"ASA-X8-16P.ibShadowedToolTip" = "Längd att koda i sekunder.";
+"ASA-X8-16P.ibShadowedToolTip" = "Antal sekunder att koda.";
 
 /* Class = "NSTextFieldCell"; title = "sec"; ObjectID = "ksF-Ma-hB1"; */
 "ksF-Ma-hB1.title" = "s";

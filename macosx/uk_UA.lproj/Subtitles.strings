@@ -8,7 +8,7 @@
 "4PX-In-DpF.title" = "Додати всі доріжки";
 
 /* Class = "NSTableColumn"; headerCell.title = "Language"; ObjectID = "9ka-9O-WDj"; */
-"9ka-9O-WDj.headerCell.title" = "Мови";
+"9ka-9O-WDj.headerCell.title" = "Мова";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "SRT/SSA Offset"; ObjectID = "aJi-zQ-0cg"; */
 "aJi-zQ-0cg.ibExternalAccessibilityDescription" = "SRT/SSA Offset";
@@ -35,7 +35,7 @@
 "fvq-pE-sOC.headerCell.title" = "За замовчуванням";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "fXD-7h-jMl"; */
-"fXD-7h-jMl.title" = "Додати доріжку зовнішніх субтитрів...";
+"fXD-7h-jMl.title" = "Додати доріжку зовнішніх субтитрів…";
 
 /* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "g4b-FM-qX4"; */
 "g4b-FM-qX4.title" = "Item 2";
@@ -50,7 +50,7 @@
 "HC5-ql-Vcr.ibExternalAccessibilityDescription" = "Тільки примусові субтитри";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Forced Only. Use only subtitles marked as “forced” in the selected source track."; ObjectID = "HC5-ql-Vcr"; */
-"HC5-ql-Vcr.ibShadowedToolTip" = "Тільки примусові. Використовуйте лише субтитри, позначені як «примусові» на вибраній вихідній доріжці.";
+"HC5-ql-Vcr.ibShadowedToolTip" = "Тільки примусові. Використовувати лише субтитри, позначені як «примусові», у вибраній вихідній доріжці.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "hhH-c3-gD0"; */
 "hhH-c3-gD0.title" = "0";
@@ -59,10 +59,10 @@
 "HQq-Mp-4sI.title" = "Елемент 2";
 
 /* Class = "NSMenuItem"; ibShadowedToolTip = "Add new SRT/SSA subtitle to the list."; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.ibShadowedToolTip" = "Додайте нові субтитри SRT/SSA до списку.";
+"HW0-PS-t0U.ibShadowedToolTip" = "Додати нові субтитри SRT/SSA до списку.";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.title" = "Додати доріжку зовнішніх субтитрів...";
+"HW0-PS-t0U.title" = "Додати доріжку зовнішніх субтитрів…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Language"; ObjectID = "Inz-O5-B8g"; */
 "Inz-O5-B8g.ibExternalAccessibilityDescription" = "Мова SRT/SSA";
@@ -80,7 +80,7 @@
 "JLr-Qi-X0X.title" = "Перевірка.";
 
 /* Class = "NSTableColumn"; headerCell.title = "Forced Only"; ObjectID = "klV-Gy-igk"; */
-"klV-Gy-igk.headerCell.title" = "Тільки Примусово";
+"klV-Gy-igk.headerCell.title" = "Тільки примусові";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Default"; ObjectID = "mdO-Qu-3Pb"; */
 "mdO-Qu-3Pb.ibExternalAccessibilityDescription" = "За замовчуванням";
@@ -98,16 +98,16 @@
 "ooy-Sh-Edm.title" = "Перевірити";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "Вибрати поведінку...";
+"oxg-bs-1si.title" = "Поведінка вибору…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "Вибрати поведінку...";
+"pwm-PV-1x4.title" = "Поведінка вибору…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
 "QRj-KI-a03.title" = "Текст";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure subtitle tracks Selection Behavior. These settings affect which tracks will be added to the subtitle tracks list, and the settings used for each track."; ObjectID = "QsM-28-Pya"; */
-"QsM-28-Pya.ibShadowedToolTip" = "Налаштування Поведінки Вибору доріжок субтитрів. Ці налаштування впливають на те, які доріжки будуть додані до списку доріжок субтитрів, а також на параметри, що використовуються для кожної доріжки.";
+"QsM-28-Pya.ibShadowedToolTip" = "Налаштувати поведінку вибору доріжок субтитрів. Ці налаштування визначають, які доріжки додаватимуться до списку доріжок субтитрів, і які налаштування будуть використовуватися для кожної доріжки.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Character Encoding"; ObjectID = "QV0-kE-4yR"; */
 "QV0-kE-4yR.ibExternalAccessibilityDescription" = "Кодування символів SRT/SSA";
@@ -128,7 +128,7 @@
 "S2I-Jd-Lyg.title" = "Додати всі доріжки";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Subtitle tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the subtitle Selection Behavior dialog."; ObjectID = "Syo-rH-vof"; */
-"Syo-rH-vof.ibShadowedToolTip" = "Список доріжок субтитрів. Поведінка вибору треку та налаштування завантажуються з обраного пресету та можуть бути налаштовані за допомогою діалогового вікна \"Поведінка Вибору\" субтитрів.";
+"Syo-rH-vof.ibShadowedToolTip" = "Список доріжок субтитрів. Поведінка вибору доріжок і налаштування завантажуються з вибраного шаблону, їх можна змінити в діалоговому вікні «Поведінка вибору» для субтитрів.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Selected track"; ObjectID = "Tf3-cP-TGw"; */
 "Tf3-cP-TGw.ibExternalAccessibilityDescription" = "Вибрана доріжка";
@@ -146,7 +146,7 @@
 "vHW-fn-RSG.title" = "Спливаючий";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the subtitles tracks list using the configured Selection Behavior."; ObjectID = "Vxx-gk-9kY"; */
-"Vxx-gk-9kY.ibShadowedToolTip" = "Перезавантажити список доріжок субтитрів використовуючи налаштування з Поведінка Вибору.";
+"Vxx-gk-9kY.ibShadowedToolTip" = "Перезавантажити список доріжок субтитрів, використовуючи налаштовану поведінку вибору.";
 
 /* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "yDg-DK-z5D"; */
 "yDg-DK-z5D.title" = "Елемент 1";
@@ -158,5 +158,5 @@
 "zpm-9Z-Hsq.ibExternalAccessibilityDescription" = "Вшита";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Burned In. Make the selected subtitles permanent by overlaying them onto the video track."; ObjectID = "zpm-9Z-Hsq"; */
-"zpm-9Z-Hsq.ibShadowedToolTip" = "Вшити. Зробіть вибрані субтитри постійними, наклавши їх на відеодоріжку.";
+"zpm-9Z-Hsq.ibShadowedToolTip" = "Вшиті. Робить вибрані субтитри постійними, накладаючи їх на відеодоріжку.";
 

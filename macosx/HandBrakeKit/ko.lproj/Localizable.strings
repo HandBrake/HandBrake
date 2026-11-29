@@ -1,12 +1,30 @@
+/* Video description */
+" - fastdecode" = " - fastdecode";
+
 /* HBStateFormatter -> work time format */
 " (%.2f fps, avg %.2f fps, ETA %@)" = " (%1$.2f fps, 평균 %2$.2f fps, 예상시간 %3$@)";
+
+/* HBStateFormatter -> work time format */
+" (%.2f fps, avg %.2f fps)" = " (%1$.2f fps, 평균 %2$.2f fps)";
 
 /* HBStateFormatter -> search time format
 HBStateFormatter -> work time format */
 " (ETA %@)" = " (예상시간 %@)";
 
+/* HBJob -> video short description framerate */
+" FPS CFR" = " FPS CFR";
+
+/* HBJob -> video short description framerate */
+" FPS PFR" = " FPS PFR";
+
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d 오디오 트랙";
+
+/* Audio description */
+", %d kbps" = ", %d kbps";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d 자막 트랙";
@@ -23,6 +41,9 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 ", Border: %d/%d/%d/%d" = ", 경계: %1$d/%2$d/%3$d/%4$d";
 
+/* HBJob -> subtitles short description */
+", Burned" = ", 영상에 입힘";
+
 /* Format description */
 ", Chapter Markers" = ", 챕터 표시";
 
@@ -38,14 +59,35 @@ HBStateFormatter -> work time format */
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(자막 스캔)";
 
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
+
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ 인코더: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@출력: %2$dx%3$d";
+
+/* HBPicture -> short info */
+"%@Output: %dx%d, Anamorphic: %dx%d Automatic" = "%1$@출력: %2$dx%3$d, 아나모픽: %4$dx%5$d 자동";
+
+/* HBPicture -> short info */
+"%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@출력: %2$dx%3$d, 아나모픽: %4$dx%5$d 사용자 지정";
+
+/* Video description */
+"%d kbps" = "%d kbps";
+
+/* HBPicture -> short non anamorphic info */
+"%dx%d" = "%1$dx%2$d";
+
+/* HBPicture -> short info */
+"%dx%d Storage, %dx%d Display" = "%1$dx%2$d 저장, %3$dx%4$d 표시";
 
 /* HBJob -> audio short description */
 "+ %lu additional audio tracks" = "+ %lu 추가 오디오 트랙";
@@ -59,6 +101,15 @@ HBStateFormatter -> work time format */
 /* HBJob -> subtitles short description */
 "+ 1 additional subtitles track" = "+ 1 추가 자막 트랙";
 
+/* Title description */
+"1 Foreign Language Search Pass - " = "외국어 검색 패스 1회 - ";
+
+/* HBAudio -> Mixdown */
+"3.0 Channels" = "3.0 채널";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "4.0 채널";
+
 /* HBAudio -> Mixdown */
 "5.1 Channels" = "5.1 채널";
 
@@ -66,7 +117,7 @@ HBStateFormatter -> work time format */
 "6.1 Channels" = "6.1 채널";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "7.1 채널";
@@ -77,11 +128,14 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "자동";
 
-/* Video description */
-"Bitrate: %d kbps" = "비트레이트: %d kbps";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "영상에 입히기";
+
+/* Detelecine filter */
+"Bwdif" = "Bwdif";
 
 /* Title -> chapter name
 Title description */
@@ -96,23 +150,33 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "챕터 %1$d 부터 %2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Chroma Smooth" = "색차 스무딩";
+
+/* Detelecine filter */
 "Colorspace" = "색공간";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "빗살 모양 감지";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "품질고정: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "컴프레서";
+
+/* HBJob -> video short description framerate */
+"CRF" = "CRF";
 
 /* HBFilters -> custom display name
 HBPicture -> summary */
 "Custom" = "사용자 지정";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "밴딩 제거";
+
+/* Detelecine filter */
 "Deblock" = "블록제거";
+
+/* Detelecine filter */
+"Decomb" = "빗살 제거";
 
 /* HBFilters -> default display name
 Subtitles description */
@@ -122,20 +186,22 @@ Subtitles description */
 "default settings" = "기본 설정";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Default: " = "기본값:";
+"Default: " = "기본값: ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "디인터레이스";
+
+/* HBFilter */
 "Denoise" = "잡음제거";
 
 /* Destination description */
 "Destination:" = "대상:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "텔레시네 제거";
 
 /* Dimensions description */
-"Dimensions:" = "차원:";
+"Dimensions:" = "크기:";
 
 /* HBAudio -> Mixdown */
 "Dolby Pro Logic II" = "Dolby Pro Logic II";
@@ -144,25 +210,22 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "다이내믹레인지 압축: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "인코더: %@, ";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
-"Encoding %@ " = "%@ 인코딩 중";
+"Encoding %@ " = "%@ 인코딩 중 ";
 
 /* Filters description */
 "Filters:" = "필터:";
 
+/* Subtitles description */
+"Forced Only" = "강제 자막만";
+
 /* HBSubtitles -> search pass name */
-"Foreign Audio Search" = "외부 오디오 검색";
+"Foreign Audio Search" = "외국어 오디오 검색";
 
 /* Format description */
 "Format:" = "형식:";
-
-/* Video description */
-"Framerate: " = "프레임레이트: ";
 
 /* HBRange -> display name */
 "Frames" = "프레임";
@@ -171,47 +234,34 @@ HBJob -> filters short description */
 "Frames %d through %d" = "프레임 %1$d 부터 %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "볼륨: %.2f";
+"Gain (%.2f)" = "볼륨 설정 (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "회색조";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
 
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "부적절한 색공간 사용자 정의 설정";
+/* HBPicture -> invalid pad custom string description */
+"Invalid custom border color." = "잘못된 사용자 정의 경계색입니다.";
 
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "부적절한 빗살 모양 감지 사용자 정의 설정";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "사용자 지정 텔레시네 제거 설정이 잘못되었습니다.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "부적절한 HQDN3D 사용자 정의 설정";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "부적절한 블록제거 사용자 정의 설정";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "부적절한 Decomb 사용자 정의 설정";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "잘못된 사용자 정의 설정입니다.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "잘못된 이름";
 
 /* HBJob -> invalid preset */
-"Invalid preset" = "잘못된 사전 설정";
+"Invalid preset" = "잘못된 사전설정";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "부적절한 Yadif 사용자 정의 설정";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "잘못된 시간 범위 값입니다.";
+
+/* Detelecine filter */
+"Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "레벨: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Mixdown: %1$@, 샘플링 속도: %2$@, 비트레이트: %3$d kbps";
 
 /* HBAudio -> Mixdown */
 "Mono" = "모노";
@@ -222,8 +272,20 @@ HBJob -> filters short description */
 /* HBAudio -> Mixdown */
 "Mono (Right Only)" = "모노 (오른쪽만)";
 
+/* Title description */
+"Multi Passes" = "다중 패스";
+
+/* Title description */
+"Multi Passes Turbo" = "다중 패스 터보";
+
 /* HBStateFormatter -> pass display name */
-"Muxing…" = "섞기...";
+"Muxing…" = "먹싱 중…";
+
+/* Detelecine filter */
+"NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "노이즈 게이트";
 
 /* HBVideo -> tune */
 "none" = "없음";
@@ -234,24 +296,29 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "없음";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "끔";
 
 /* Video description */
 "Options: %@" = "옵션: %@";
 
+/* HBStateFormatter -> work pass number format */
+"Pass %d %@ of %d, %.2f %%" = "패스 %1$d %2$@ / %3$d, %4$.2f %%";
+
+/* HBStateFormatter -> work pass number format */
+"Pass %d of %d, %.2f %%" = "패스 %1$d / %2$d, %3$.2f %%";
+
 /* HBStateFormatter -> work first pass number format */
 "Pass 1" = "패스 1";
 
 /* HBStateFormatter -> pass display name */
-"Paused" = "일시 중지";
+"Paused" = "일시중지됨";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "순간최대값 %@ (고정 프레임레이트)";
+"Peak framerate %@ (constant)" = "최대 프레임레이트 %@ (고정)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "순간최대값 %@ (더 낮을 수 있음)";
+"Peak framerate %@ (may be lower)" = "최대 프레임레이트 %@ (더 낮을 수 있음)";
 
 /* Preset description */
 "Preset:" = "사전설정:";
@@ -262,6 +329,9 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "프로파일: %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "쿼드러포닉";
+
 /* Range description */
 "Range:" = "범위:";
 
@@ -269,15 +339,27 @@ HBFilters -> off display name */
 "Same as source" = "원본과 동일";
 
 /* Video description */
-"Same as source (constant)" = "원본과 동일 (고정)";
+"Same as source framerate (constant)" = "원본과 동일한 프레임레이트 (고정)";
 
 /* Video description */
-"Same as source (variable)" = "원본과 동일 (가변)";
+"Same as source framerate (variable)" = "원본과 동일한 프레임레이트 (가변)";
+
+/* HBStateFormatter -> scan pass format */
+"Scanning title %d of %d, preview %d…" = "제목 %1$d / %2$d 스캔 중, 미리보기 %3$d…";
+
+/* HBStateFormatter -> scan pass format */
+"Scanning title %d of %d…" = "제목 %1$d / %2$d 스캔 중…";
+
+/* HBStateFormatter -> search pass display name */
+"Searching for start point:  %.2f %%" = "시작 지점 검색 중:  %.2f %%";
 
 /* HBRange -> display name */
 "Seconds" = "초";
 
-/* Filters description */
+/* Title description */
+"Seconds %d through %d" = "초 %1$d 부터 %2$d";
+
+/* HBFilter */
 "Sharpen" = "선명도";
 
 /* Source description */
@@ -293,7 +375,7 @@ HBFilters -> off display name */
 "Subtitles:" = "자막:";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Syntax: " = "구문:";
+"Syntax: " = "구문: ";
 
 /* HBJob -> invalid name error recovery suggestion */
 "The file name can't be empty." = "파일 이름은 비워둘 수 없습니다.";
@@ -305,7 +387,7 @@ HBFilters -> off display name */
 "The preset \"%@\" could not be imported." = "\"%@\" 사전설정은 가져올 수 없습니다.";
 
 /* Job preset -> invalid preset recovery suggestion */
-"The preset is not a valid, try to select a different one." = "사전 설정이 잘못되었습니다. 다른 설정을 선택하세요.";
+"The preset is not a valid, try to select a different one." = "사전설정이 유효하지 않습니다. 다른 사전설정을 선택하십시오.";
 
 /* Preset -> import error reason */
 "The selected preset is invalid." = "선택된 사전설정이 유효하지 않습니다.";
@@ -314,23 +396,23 @@ HBFilters -> off display name */
 "The selected preset was created with a newer version of HandBrake." = "선택한 사전설정은 최신 버전의 HandBrake로 만들어졌습니다.";
 
 /* Title description */
-"Title %d, %@" = "영상 %1$d, %2$@";
+"Title %d, %@" = "제목 %1$d, %2$@";
 
 /* Title description */
-"Title %d, %@, %@" = "영상 %1$d, %2$@, %3$@";
+"Title %d, %@, %@" = "제목 %1$d, %2$@, %3$@";
 
 /* Audio track title description
 Subtitles track title description */
 "Title: %@" = "제목: %@";
 
 /* Video description */
-"Tune: " = "조정:";
+"Tune: " = "조정: ";
 
 /* HBJob -> video short description encoder name
 Video description */
 "Unknown" = "알 수 없음";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
@@ -342,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "비디오:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

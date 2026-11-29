@@ -1,8 +1,8 @@
 /* Job statistics */
-" (%@ %% of the source file)" = " (%@ %% исходного файла)";
+" (%@ %% of the source file)" = " (%@ %% источника)";
 
 /* Preview -> size info label */
-" Scaled To Screen" = "вписано в экран";
+" Scaled To Screen" = " вписано в экран";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -20,7 +20,7 @@
 "(Modified)" = "(Изменено)";
 
 /* Job statistics */
-"%@ fps" = "%@ фпс";
+"%@ fps" = "%@ кадр./с";
 
 /* Queue status */
 "%lu encode pending" = "%lu кодирование в ожидании";
@@ -81,7 +81,7 @@ File already exists alert -> message */
 "Add Titles To Queue" = "Добавить разделы в очередь";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Добавить разделы в очередь...";
+"Add Titles To Queue…" = "Добавить разделы в очередь…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -103,7 +103,7 @@ Touch bar */
 "Are you sure you want to permanently delete the selected preset?" = "Вы уверены, что хотите безвозвратно удалить выбранный пресет?";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected presets?" = "Вы уверены что хотите безвозвратно удалить выбранные пресеты?";
+"Are you sure you want to permanently delete the selected presets?" = "Вы уверены, что хотите безвозвратно удалить выбранные пресеты?";
 
 /* Quit Alert -> message */
 "Are you sure you want to quit HandBrake?" = "Вы уверены, что хотите выйти из HandBrake?";
@@ -113,6 +113,12 @@ Touch bar */
 
 /* Player HUD -> audio menu */
 "Audio" = "Аудио";
+
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Выбор аудио-дорожек";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Средний битрейт (кбит/с)";
 
 /* Job statistics */
 "Average speed:" = "Средняя скорость:";
@@ -136,7 +142,7 @@ Touch bar */
 "Cancel Scan" = "Отменить сканирование";
 
 /* Toolbar Open/Cancel Item */
-"Cancel Scanning Source" = "Отменить сканирование исходного файла";
+"Cancel Scanning Source" = "Отменить сканирование источника";
 
 /* HBRange -> display name
 Preferences -> Output Name Token */
@@ -148,11 +154,17 @@ Preferences -> Output Name Token */
 /* Preferences -> Output Name Token */
 "Codec" = "Кодек";
 
+/* Audio quality */
+"Constant Quality" = "Постоянное качество";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "Постоянное качество изменяет битрейт так, чтобы визуальное качество оставалось относительно одинаковым на протяжении всего видео.\n\nСдвигайте ползунок качества вправо, чтобы повысить качество, или влево, чтобы понизить его, небольшими шагами по 1–2 единицы.";
+
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Продолжить кодирование";
 
 /* Copy Protection Alert -> message */
-"Copy-Protected sources are not supported." = "Защищенные от копирования Исходные Файлы не поддерживаются.";
+"Copy-Protected sources are not supported." = "Источники с защитой от копирования не поддерживаются.";
 
 /* Preferences -> Output Name Token */
 "Creation-Date" = "Дата создания";
@@ -161,7 +173,7 @@ Preferences -> Output Name Token */
 "Creation-Time" = "Время создания";
 
 /* Touch bar */
-"Current Time" = "Текущее Время";
+"Current Time" = "Текущее время";
 
 /* Add preset window -> picture setting */
 "Custom" = "Своя настройка";
@@ -173,7 +185,7 @@ Preferences -> Output Name Token */
 "Delete Preset" = "Удалить пресет";
 
 /* Delete preset alert -> first button */
-"Delete Presets" = "Удалить Пресеты";
+"Delete Presets" = "Удалить пресеты";
 
 /* Queue Window Details Toolbar Item */
 "Details" = "Детали";
@@ -186,7 +198,7 @@ File already exists in queue alert -> informative text */
 "Do you want to overwrite %@?" = "Вы хотите перезаписать %@?";
 
 /* Quit Alert -> second button */
-"Don't Quit" = "Не Выходить";
+"Don't Quit" = "Не выходить";
 
 /* Touch bar */
 "Done" = "Завершено";
@@ -211,13 +223,13 @@ Queue done notification failed message */
 "Encoder" = "Кодировщик";
 
 /* No comment provided by engineer. */
-"Encoding %lu Jobs" = "Кодирование %lu Заданий";
+"Encoding %lu Jobs" = "Кодирование %lu заданий";
 
 /* No comment provided by engineer. */
 "Encoding Job: %@" = "Кодирование: %@";
 
 /* Job statistics */
-"Ended at:" = "Закончено: ";
+"Ended at:" = "Закончено:";
 
 /* Export presets save panel title */
 "Export preset" = "Экспортировать пресет";
@@ -259,7 +271,7 @@ Queue done notification failed message */
 "Hide Sidebar" = "Скрыть боковое меню";
 
 /* Quit Alert -> informative text */
-"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Если вы выйдете из HandBrake, ваша текущая работа будет перезагружена в вашу очередь при следующем запуске. Вы действительно хотите выйти?";
+"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Если вы выйдете из HandBrake, текущее кодирование будет снова добавлено в очередь при следующем запуске. Вы действительно хотите выйти?";
 
 /* Import preset open panel title */
 "Import presets" = "Импортировать пресеты";
@@ -292,6 +304,9 @@ Queue Stop Alert -> stop and remove first button */
 /* Add preset window -> My Presets */
 "My Presets" = "Мои пресеты";
 
+/* Audio quality */
+"N/A" = "Н/Д";
+
 /* Queue status */
 "No encode pending" = "Нет заданий в ожидании";
 
@@ -302,10 +317,10 @@ Queue Stop Alert -> stop and remove first button */
 "No job selected" = "Задание не выбрано";
 
 /* Main Window -> Info text */
-"No Valid Preset" = "Нету Валидных Пресетов";
+"No Valid Preset" = "Нет корректных пресетов";
 
 /* Main Window -> Info text */
-"No Valid Source Found" = "Не найдено действительного исходного файла";
+"No Valid Source Found" = "Допустимый источник не обнаружен";
 
 /* Add preset window -> picture setting */
 "None" = "Нет";
@@ -323,7 +338,7 @@ Queue Done Alert -> sleep first button */
 /* Main Window Open Toolbar Item
 Toolbar Open/Cancel Item
 Touch bar */
-"Open Source" = "Открыть исходный файл";
+"Open Source" = "Открыть источник";
 
 /* File already exists alert -> second button
 File already exists in queue alert -> second button */
@@ -346,10 +361,10 @@ Touch bar */
 "Paused time:" = "Время паузы:";
 
 /* Video -> Framerate */
-"Peak Framerate (VFR)" = "Наивысшая частота кадров (VFR)";
+"Peak Framerate (VFR)" = "Пиковая частота кадров (VFR)";
 
 /* Queue Window Action Toolbar Item */
-"Perform tasks with the selected items" = "Выполнить задания для выбранных элементов ";
+"Perform tasks with the selected items" = "Выполнить задания для выбранных элементов";
 
 /* Touch bar */
 "Play/Pause" = "Воспроизвести/пауза";
@@ -363,7 +378,7 @@ Rename preset window -> name alert informative text */
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Настройки...";
+"Preferences…" = "Настройки…";
 
 /* Preferences -> Output Name Token */
 "Preset" = "Пресет";
@@ -388,7 +403,7 @@ Preview -> window title */
 "Put Computer to Sleep" = "Переводить компьютер в режим сна";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Отложите коктейль...";
+"Put down that cocktail…" = "Отложите коктейль…";
 
 /* Preferences -> Output Name Token */
 "Quality Type" = "Режим качества";
@@ -405,13 +420,16 @@ Queue window title */
 "Queue (%@)" = "Очередь (%@)";
 
 /* Queue Window Quick Look Toolbar Item */
-"Quick Look" = "Быстрый Просмотр";
+"Quick Look" = "Быстрый просмотр";
 
 /* Quit Alert -> first button */
 "Quit" = "Выход";
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "Завершить HandBrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Рекомендуемые значения: %1$d-%2$d. Более высокие настройки качества могут привести к созданию очень больших файлов.";
 
 /* Touch bar */
 "Remaining Time" = "Осталось времени";
@@ -461,13 +479,13 @@ Touch bar */
 "Scale To Screen" = "Вписать";
 
 /* HBRange -> display name */
-"Seconds" = "Секунд";
+"Seconds" = "Секунды";
 
 /* Queue Window When Done Toolbar Item */
 "Select an action to run when the queue is done" = "Выберите действие по завершении очереди заданий";
 
 /* Queue Alert -> cancel rip informative text */
-"Select Continue Encoding to dismiss this dialog without making changes." = "Выберите 'Продолжить кодирование', чтобы закрыть это диалоговое окно без применения изменений.";
+"Select Continue Encoding to dismiss this dialog without making changes." = "Выберите «Продолжить кодирование», чтобы закрыть это окно без изменений.";
 
 /* Preferences -> send to app destination open panel */
 "Select the desired external application" = "Выбрать предпочитаемое внешнее приложение";
@@ -480,7 +498,7 @@ Touch bar */
 
 /* Main Window Activity Toolbar Item
 Touch bar */
-"Show Activity Window" = "Показать окно активности";
+"Show Activity Window" = "Показать окно журнала";
 
 /* Main Window Presets Toolbar Item */
 "Show Presets List" = "Показать список пресетов";
@@ -508,7 +526,7 @@ Touch bar */
 "Slider" = "Ползунок";
 
 /* Preferences -> Output Name Token */
-"Source" = "Исходный файл";
+"Source" = "Источник";
 
 /* Main Window Start Toolbar Item
 Toolbar Start/Stop Item */
@@ -553,13 +571,16 @@ Toolbar Start/Stop Item */
 "Stop Encoding and Edit" = "Остановить кодирование и редактировать";
 
 /* Queue Edit Alert -> stop and edit message */
-"Stop This Encode and Edit It?" = "Остановить эту работу и редактировать её?";
+"Stop This Encode and Edit It?" = "Остановить это кодирование и редактировать его?";
 
 /* Queue Stop Alert -> stop and remove message */
-"Stop This Encode and Remove It?" = "Остановить эту работу и удалить её?";
+"Stop This Encode and Remove It?" = "Остановить это кодирование и удалить его?";
 
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Субтитры";
+
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Поведение выбора субтитров";
 
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "Компьютер будет выключен после завершения кодирования.";
@@ -571,7 +592,7 @@ Toolbar Start/Stop Item */
 "The CSV file is not a valid chapters CSV file." = "CSV-файл не является действительным CSV-файлом с главами";
 
 /* Destination same as source alert -> informative text */
-"The destination is the same as the source, you can not overwrite your source file!" = "Путь назначения совпадает с исходным файлом, вы не можете перезаписать исходный файл!";
+"The destination is the same as the source, you can not overwrite your source file!" = "Путь назначения совпадает с источником, перезапись невозможна!";
 
 /* Chapters import -> invalid CSV line count recovery suggestion */
 "The line count in the chapters CSV file does not match the number of chapters in the movie." = "Количество строк в CSV-файле с главами не совпадает с количеством глав в фильме.";
@@ -599,7 +620,7 @@ Rename preset window -> name alert message */
 "Unknown" = "Неизвестно";
 
 /* Video -> Framerate */
-"Variable Framerate" = "Переменная";
+"Variable Framerate" = "Переменная частота кадров";
 
 /* Invalid destination alert -> message */
 "Warning!" = "Предупреждение!";
@@ -620,13 +641,13 @@ Rename preset window -> name alert message */
 "You can't undo this action." = "Вы не можете отменить это действие.";
 
 /* Queue Done Alert -> shut down informative text */
-"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Вы выбрали выключение компьютера после заврешения кодирования. Чтобы отключить, перейдите в настройки HandBrake.";
+"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Вы выбрали выключение компьютера после завершения кодирования. Чтобы отключить это, перейдите в настройки HandBrake.";
 
 /* Queue Done Alert -> sleep informative text */
-"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Вы выбрали перевести компьютер в спящий режим после заврешения кодирования. Чтобы отключить, перейдите в настройки HandBrake.";
+"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Вы выбрали перевод компьютера в режим сна после завершения кодирования. Чтобы отключить это, перейдите в настройки HandBrake.";
 
 /* Queue -> disk almost full alert informative text */
-"You need to make more space available on your destination disk." = "Вам необходимо больше освободить диск назначения.";
+"You need to make more space available on your destination disk." = "Необходимо освободить больше места на диске назначения.";
 
 /* Queue -> disk almost full alert message */
 "Your destination disk is almost full." = "На диске пути назначения практически не осталось места.";
@@ -639,7 +660,7 @@ Rename preset window -> name alert message */
 
 /* Queue Edit Alert -> stop and edit informative text
 Queue Stop Alert -> stop and remove informative text */
-"Your movie will be lost if you don't continue encoding." = "Ваш фильм будет потерян если вы не продолжите кодирование.";
+"Your movie will be lost if you don't continue encoding." = "Ваш фильм будет потерян, если вы не продолжите кодирование.";
 
 /* Queue done notification message */
 "Your queue is done!" = "В очереди все готово!";

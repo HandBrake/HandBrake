@@ -14,7 +14,7 @@
 "1Z0-JT-vst.ibExternalAccessibilityDescription" = "Beskär botten";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge cropping amount in pixels"; ObjectID = "1Z0-JT-vst"; */
-"1Z0-JT-vst.ibShadowedToolTip" = "Beskäring av nederkanten i antal bildpunkter";
+"1Z0-JT-vst.ibShadowedToolTip" = "Beskärning av nederkanten i antal bildpunkter";
 
 /* Class = "NSMenuItem"; title = "2160p 4K Ultra HD"; ObjectID = "1Zm-mM-8Tb"; */
 "1Zm-mM-8Tb.title" = "2160p 4K Ultra HD";
@@ -47,10 +47,10 @@
 "5Vi-N9-9kM.title" = "Bildförhållande:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Fyll överst";
+"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Fyll upptill";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge border amount in pixels"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibShadowedToolTip" = "Sorgkant för överkanten i antal bildpunkter";
+"6Jp-gt-DbX.ibShadowedToolTip" = "Kantbredd upptill i bildpunkter";
 
 /* Class = "NSMenuItem"; title = "None"; ObjectID = "6Qy-ik-hiE"; */
 "6Qy-ik-hiE.title" = "Ingen";
@@ -62,13 +62,13 @@
 "8vS-Mw-bny.title" = "Anamorfisk:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "09f-sT-7la"; */
-"09f-sT-7la.ibExternalAccessibilityDescription" = "Fyll överst";
+"09f-sT-7la.ibExternalAccessibilityDescription" = "Fyll upptill";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Scaled Width"; ObjectID = "9hH-As-JSa"; */
 "9hH-As-JSa.ibExternalAccessibilityDescription" = "Skalad bredd";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Video scaled width. This is the number of pixels wide to be encoded. Scaled width may differ from display width depending on anamorphic settings and fill settings"; ObjectID = "9hH-As-JSa"; */
-"9hH-As-JSa.ibShadowedToolTip" = "Skalad videobredd. Detta är antalet bildpunkter på bredden som ska kodas. Skalad bredd kan skilja sig från skärmbredden beroende på anamorfiska inställningar och fyllnadsinställningar.";
+"9hH-As-JSa.ibShadowedToolTip" = "Skalad videobredd. Detta är antalet bildpunkter på bredden som ska kodas. Skalad bredd kan skilja sig från visningsbredden beroende på anamorfiska inställningar och fyllnadsinställningar.";
 
 /* Class = "NSMenuItem"; title = "480p NTSC SD"; ObjectID = "21C-Hg-mk4"; */
 "21C-Hg-mk4.title" = "480p NTSC SD";
@@ -77,10 +77,13 @@
 "41c-48-2XJ.ibExternalAccessibilityDescription" = "Beskär toppen";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge cropping amount in pixels"; ObjectID = "41c-48-2XJ"; */
-"41c-48-2XJ.ibShadowedToolTip" = "Beskäring av överkanten i antal bildpunkter";
+"41c-48-2XJ.ibShadowedToolTip" = "Beskärning av överkanten i antal bildpunkter";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Custom border color"; ObjectID = "aby-WS-tzS"; */
 "aby-WS-tzS.ibExternalAccessibilityDescription" = "Anpassad ramfärg";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Custom border color in English, or a 0xRRGGBB sequence"; ObjectID = "aby-WS-tzS"; */
+"aby-WS-tzS.ibShadowedToolTip" = "Anpassad kantfärg på engelska, eller en 0xRRGGBB-sekvens";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "Ag1-Tk-hCm"; */
 "Ag1-Tk-hCm.ibExternalAccessibilityDescription" = "Visningsbredd";
@@ -89,7 +92,7 @@
 "aVx-b3-2AK.title" = "Upplösning och skalning";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Color of the border added around the video"; ObjectID = "BjH-qa-mJM"; */
-"BjH-qa-mJM.ibShadowedToolTip" = "Färg för sorgkanten som läggs runt videon";
+"BjH-qa-mJM.ibShadowedToolTip" = "Färg på kanten runt videon";
 
 /* Class = "NSTextFieldCell"; title = "0 x 0"; ObjectID = "byr-LI-ap5"; */
 "byr-LI-ap5.title" = "0 x 0";
@@ -104,7 +107,7 @@
 "ck0-Gu-lGg.ibExternalAccessibilityDescription" = "Fyll höger";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge border amount in pixels"; ObjectID = "ck0-Gu-lGg"; */
-"ck0-Gu-lGg.ibShadowedToolTip" = "Sorgkant för högerkanten i antal bildpunkter";
+"ck0-Gu-lGg.ibShadowedToolTip" = "Kantbredd till höger i bildpunkter";
 
 /* Class = "NSTextFieldCell"; title = "Resolution Limit:"; ObjectID = "d0T-QG-WXU"; */
 "d0T-QG-WXU.title" = "Upplösningsgräns:";
@@ -146,13 +149,13 @@
 "fau-iA-M1E.title" = "Ingen";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments"; ObjectID = "ffe-SL-kPm"; */
-"ffe-SL-kPm.ibShadowedToolTip" = "Rotera bilden medurs i inkrement av 90 grader";
+"ffe-SL-kPm.ibShadowedToolTip" = "Rotera bilden medurs i steg om 90 grader";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum height"; ObjectID = "FGm-oJ-FVW"; */
 "FGm-oJ-FVW.ibExternalAccessibilityDescription" = "Maximal höjd";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "The maximum height that the video will be stored at."; ObjectID = "FGm-oJ-FVW"; */
-"FGm-oJ-FVW.ibShadowedToolTip" = "Maximal höjd som videon kommer att lagras med.";
+"FGm-oJ-FVW.ibShadowedToolTip" = "Den maximala höjd som videon lagras med.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Use highest resolution permitted by above settings"; ObjectID = "fjj-ZH-nqb"; */
 "fjj-ZH-nqb.ibShadowedToolTip" = "Använd högsta upplösningen som tillåts med ovanstående inställningar";
@@ -173,7 +176,7 @@
 "Hkl-7Z-J2e.ibExternalAccessibilityDescription" = "Lagringshöjd";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Video scaled height. This is the number of pixels tall to be encoded. Scaled height may differ from display height depending on anamorphic settings and fill settings"; ObjectID = "Hkl-7Z-J2e"; */
-"Hkl-7Z-J2e.ibShadowedToolTip" = "Skalad videohöjd. Detta är antalet bildpunkter på höjden som ska kodas. Skalad höjd kan skilja sig från skärmbredden beroende på anamorfiska inställningar och fyllnadsinställningar.";
+"Hkl-7Z-J2e.ibShadowedToolTip" = "Skalad videohöjd. Detta är antalet bildpunkter på höjden som ska kodas. Skalad höjd kan skilja sig från visningshöjden beroende på anamorfiska inställningar och fyllnadsinställningar.";
 
 /* Class = "NSTextFieldCell"; title = "x"; ObjectID = "hN1-S9-zl8"; */
 "hN1-S9-zl8.title" = "x";
@@ -212,7 +215,7 @@
 "l2V-GK-BgU.ibExternalAccessibilityDescription" = "Fyll vänster";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Left edge border amount in pixels"; ObjectID = "l2V-GK-BgU"; */
-"l2V-GK-BgU.ibShadowedToolTip" = "Sorgkant för vänterkanten i antal bildpunkter";
+"l2V-GK-BgU.ibShadowedToolTip" = "Kantbredd till vänster i bildpunkter";
 
 /* Class = "NSTextFieldCell"; title = "Scaled Size:"; ObjectID = "L7V-2e-qf9"; */
 "L7V-2e-qf9.title" = "Skalad storlek:";
@@ -227,13 +230,13 @@
 "LTu-ic-Ty9.ibExternalAccessibilityDescription" = "Beskär vänster";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Left edge cropping amount in pixels"; ObjectID = "LTu-ic-Ty9"; */
-"LTu-ic-Ty9.ibShadowedToolTip" = "Beskäring av vänsterkanten i antal bildpunkter";
+"LTu-ic-Ty9.ibShadowedToolTip" = "Beskärning av vänsterkanten i antal bildpunkter";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Numerator"; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Numerator för bildpunktsförhållande";
+"LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Täljare för bildpunktsförhållande";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibShadowedToolTip" = "Bildpunktsförhållande definierar formen för bildpunkterna.\n\nEtt förhållande på 1:1 definierar en fyrkantig bildpunkt. Andra värden definierar rektangulära former.\nUppspelare kommer att skala bilden för att kunna uppnå angivet förhållande.";
+"LWv-Y9-b0S.ibShadowedToolTip" = "Bildpunktsförhållandet anger formen på bildpunkterna.\n\nEtt förhållande på 1:1 ger kvadratiska bildpunkter. Andra värden ger rektangulära bildpunkter.\nUppspelare skalar bilden för att uppnå det angivna bildförhållandet.";
 
 /* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "Lz1-Cx-d30"; */
 "Lz1-Cx-d30.title" = "Bildförhållande:";
@@ -245,16 +248,16 @@
 "N5d-nG-TZV.title" = "Bredd och höjd";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Denominator"; ObjectID = "nQe-Vq-Og2"; */
-"nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Denominator för bildpunktsförhållande";
+"nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Nämnare för bildpunktsförhållande";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "nQe-Vq-Og2"; */
-"nQe-Vq-Og2.ibShadowedToolTip" = "Bildpunktsförhållande definierar formen för bildpunkterna.\n\nEtt förhållande på 1:1 definierar en fyrkantig bildpunkt. Andra värden definierar rektangulära former.\nUppspelare kommer att skala bilden för att kunna uppnå angivet förhållande.";
+"nQe-Vq-Og2.ibShadowedToolTip" = "Bildpunktsförhållandet anger formen på bildpunkterna.\n\nEtt förhållande på 1:1 ger kvadratiska bildpunkter. Andra värden ger rektangulära bildpunkter.\nUppspelare skalar bilden för att uppnå det angivna bildförhållandet.";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum width"; ObjectID = "NRy-vc-8qX"; */
 "NRy-vc-8qX.ibExternalAccessibilityDescription" = "Maximal bredd";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "The maximum width that the video will be stored at."; ObjectID = "NRy-vc-8qX"; */
-"NRy-vc-8qX.ibShadowedToolTip" = "Maximal bredd som videon kommer att lagras med.";
+"NRy-vc-8qX.ibShadowedToolTip" = "Den maximala bredd som videon lagras med.";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "ob5-QF-mOC"; */
 "ob5-QF-mOC.ibShadowedIsNilPlaceholder" = "0";
@@ -266,7 +269,7 @@
 "owa-gb-koC.title" = "Anpassad";
 
 /* Class = "NSMenuItem"; title = "Height (Letterbox)"; ObjectID = "p7U-Ee-kt4"; */
-"p7U-Ee-kt4.title" = "Höjd (Letterbox)";
+"p7U-Ee-kt4.title" = "Höjd (letterbox)";
 
 /* Class = "NSMenuItem"; title = "Dark Gray"; ObjectID = "pWs-NL-FVO"; */
 "pWs-NL-FVO.title" = "Mörkgrå";
@@ -284,7 +287,7 @@
 "r9l-cH-pFW.ibExternalAccessibilityDescription" = "Beskär vänster";
 
 /* Class = "NSButton"; ibShadowedToolTip = "If not enabled, scaled dimensions will be limited to source dimensions"; ObjectID = "ROS-UT-TiG"; */
-"ROS-UT-TiG.ibShadowedToolTip" = "Skalade dimensioner kommer att begränsas till källdimensionerna om inte aktiverad.";
+"ROS-UT-TiG.ibShadowedToolTip" = "Om funktionen inte är aktiverad begränsas de skalade dimensionerna till källans dimensioner.";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "sg1-tR-fnw"; */
 "sg1-tR-fnw.ibShadowedIsNilPlaceholder" = "0";
@@ -299,7 +302,7 @@
 "sut-JO-hwX.ibShadowedIsNilPlaceholder" = "0";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Changing the displays size will stretch the video"; ObjectID = "tHu-FW-tzx"; */
-"tHu-FW-tzx.ibShadowedToolTip" = "Ändring av skärmstorleken kommer att sträcka ut videon";
+"tHu-FW-tzx.ibShadowedToolTip" = "Om visningsstorleken ändras sträcks videon ut.";
 
 /* Class = "NSMenuItem"; title = "270°"; ObjectID = "tIU-4H-3Xm"; */
 "tIU-4H-3Xm.title" = "270°";
@@ -308,7 +311,7 @@
 "Trk-C5-Npx.title" = "Källans dimensioner";
 
 /* Class = "NSTextFieldCell"; title = "Orientation & Cropping"; ObjectID = "u2U-SJ-szy"; */
-"u2U-SJ-szy.title" = "Orientering och beskäring";
+"u2U-SJ-szy.title" = "Orientering och beskärning";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "uoH-Hv-lNp"; */
 "uoH-Hv-lNp.ibExternalAccessibilityDescription" = "Fyll höger";
@@ -332,7 +335,7 @@
 "vfx-ON-9ys.ibShadowedToolTip" = "Hur man tillämpar beskäringsinställningar";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Add a border around the video"; ObjectID = "vKr-fn-Ujh"; */
-"vKr-fn-Ujh.ibShadowedToolTip" = "Lägg till en sorgkant runt videon";
+"vKr-fn-Ujh.ibShadowedToolTip" = "Lägg till en kant runt videon";
 
 /* Class = "NSMenuItem"; title = "4320p 8K Ultra HD"; ObjectID = "Vrx-BH-ry2"; */
 "Vrx-BH-ry2.title" = "4320p 8K Ultra HD";
@@ -341,25 +344,25 @@
 "vzz-ej-1nx.title" = "Anpassad";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Anamorphic allows arbitrary storage dimensions while preserving the original aspect during playback.\n\nAutomatic maximizes storage resolution while preserving the original display aspect ratio. Recommended.\n\nNone disables anamorphic. Video storage dimensions and display dimensions will be identical. Only useful for compatibility with certain legacy devices.\n\nCustom allows manually setting all parameters. Useful for correcting an incorrect source display aspect and for professionals needing advanced control in post-production."; ObjectID = "w1f-3S-up0"; */
-"w1f-3S-up0.ibShadowedToolTip" = "Anamorfisk tillåter godtyckliga lagringsdimensioner samtidigt som ursprungliga bildförhållanden bibehålls under uppspelning.\n\nAutomatic maximerar lagringsupplösningen samtidigt som ursprunglig skärmbildförhållande bibehålls. Rekommenderas.\n\nNone inaktiverar anamorfisk. Lagringsdimensionerna för video och skärmdimensioner kommer att vara identiska. Endast användbar för kompatibilitet med vissa gamla enheter.\n\nCustom tillåter manuell inställningar av alla parametrar. Användbart för att korrigera en felaktig skärmupplösning för en källa och för proffs som behöver avancerade kontroller för efterbehandling.";
+"w1f-3S-up0.ibShadowedToolTip" = "Anamorfisk tillåter godtyckliga lagringsdimensioner samtidigt som det ursprungliga bildförhållandet bevaras vid uppspelning. Automatisk maximerar lagringsupplösningen samtidigt som det ursprungliga visningsbildförhållandet bevaras. Rekommenderas. Ingen inaktiverar anamorfisk kodning. Videons lagrings- och visningsdimensioner blir identiska. Endast användbart för kompatibilitet med vissa äldre enheter. Anpassad låter dig ange alla parametrar manuellt. Användbart för att korrigera ett felaktigt visningsbildförhållande i källan och för yrkesanvändare som behöver avancerad kontroll vid efterbearbetning.";
 
 /* Class = "NSMenuItem"; title = "Width (Pillarbox)"; ObjectID = "W5p-nd-4WK"; */
-"W5p-nd-4WK.title" = "Bredd (Pillarbox)";
+"W5p-nd-4WK.title" = "Bredd (pelarbox)";
 
 /* Class = "NSTextFieldCell"; title = "Display Size:"; ObjectID = "WBD-tH-x3h"; */
 "WBD-tH-x3h.title" = "Visningsstorlek:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Fyll nederst";
+"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Fyll nedtill";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge border amount in pixels"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibShadowedToolTip" = "Sorgkant för nederkanten i antal bildpunkter";
+"WfM-tx-rC5.ibShadowedToolTip" = "Kantbredd nedtill i bildpunkter";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "wsq-TS-cC6"; */
 "wsq-TS-cC6.ibExternalAccessibilityDescription" = "Beskär höger";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge cropping amount in pixels"; ObjectID = "wsq-TS-cC6"; */
-"wsq-TS-cC6.ibShadowedToolTip" = "Beskäring av högerkanten i antal bildpunkter";
+"wsq-TS-cC6.ibShadowedToolTip" = "Beskärning av högerkanten i antal bildpunkter";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "x0H-9t-WiF"; */
 "x0H-9t-WiF.ibShadowedIsNilPlaceholder" = "0";
@@ -368,7 +371,7 @@
 "Xao-1P-xPT.title" = "720p HD";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Flips (mirrors) the picture on the horizontal axis"; ObjectID = "xNB-9k-4uD"; */
-"xNB-9k-4uD.ibShadowedToolTip" = "Vänder (speglar) bilder på den horisontella axeln.";
+"xNB-9k-4uD.ibShadowedToolTip" = "Vänder (speglar) bilden längs den horisontella axeln.";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "Xun-U2-N6F"; */
 "Xun-U2-N6F.title" = "Anpassad";
@@ -377,7 +380,7 @@
 "yue-jq-T1X.title" = "576p PAL SD";
 
 /* Class = "NSTextFieldCell"; title = "Borders"; ObjectID = "ywF-EG-IYr"; */
-"ywF-EG-IYr.title" = "Sorgkanter";
+"ywF-EG-IYr.title" = "Kanter";
 
 /* Class = "NSTextFieldCell"; title = "Cropping:"; ObjectID = "zsq-Le-41g"; */
 "zsq-Le-41g.title" = "Beskärning:";
@@ -386,7 +389,7 @@
 "ZTy-fJ-cDa.title" = "0 x 0";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "zVm-0W-Jxg"; */
-"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Fyll nederst";
+"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Fyll nedtill";
 
 /* Class = "NSTextFieldCell"; title = "Storage Size:"; ObjectID = "ZZ9-XW-Uib"; */
 "ZZ9-XW-Uib.title" = "Lagringsstorlek:";

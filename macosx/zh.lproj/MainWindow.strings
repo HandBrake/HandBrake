@@ -1,5 +1,5 @@
 /* Class = "NSTabViewItem"; label = "Filters"; ObjectID = "0UB-bG-kwS"; */
-"0UB-bG-kwS.label" = "过滤";
+"0UB-bG-kwS.label" = "滤镜";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Save New Preset…"; ObjectID = "2vD-zN-YMe"; */
 "2vD-zN-YMe.ibShadowedToolTip" = "保存新的预设…";

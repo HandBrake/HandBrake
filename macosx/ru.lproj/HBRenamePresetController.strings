@@ -2,7 +2,7 @@
 "C4G-OG-ksc.title" = "Переименовать пресет";
 
 /* Class = "NSTextFieldCell"; title = "New description:"; ObjectID = "GiC-Xi-NGv"; */
-"GiC-Xi-NGv.title" = "Новое описание";
+"GiC-Xi-NGv.title" = "Новое описание:";
 
 /* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "N2f-jz-YyX"; */
 "N2f-jz-YyX.title" = "Отмена";

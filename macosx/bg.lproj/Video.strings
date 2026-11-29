@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Limited"; ObjectID = "0jj-Au-RHD"; */
+"0jj-Au-RHD.title" = "Ограничен";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "auto"; ObjectID = "4Hq-BG-Ulb"; */
 "4Hq-BG-Ulb.ibShadowedIsNilPlaceholder" = "автоматично";
 
@@ -11,10 +14,10 @@
 "9tc-EO-QMd.ibShadowedToolTip" = "Кадрова честота (Кадри в секунда). Броят на изображенията визуализирани във всяка секунда на едно видео.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Average Bitrate varies quality to ensure the data rate remains relatively consistent throughout the video."; ObjectID = "A3o-Zx-OfM"; */
-"A3o-Zx-OfM.ibShadowedToolTip" = "Средната побитова скорост варира качеството, за да подсигури побитовата скорост е сравнително постоянна през цялото видео.";
+"A3o-Zx-OfM.ibShadowedToolTip" = "Средната побитова скорост променя качеството, за да остане скоростта на данните относително постоянна в цялото видео.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Multi-pass encoding analyzes the entire source video before encoding. The information gathered enables the encoder to make more informed decisions about quality and data rate in Average Bitrate mode."; ObjectID = "bnV-aE-FVh"; */
-"bnV-aE-FVh.ibShadowedToolTip" = "Многопроходното кодиране анализира целия видеоизточник преди кодирането. Събраната информация позволява на енкодера да взема по-информирани решения за качеството и скоростта на предаване на данни в режим „Среден битрейт“.";
+"bnV-aE-FVh.ibShadowedToolTip" = "Многопроходното кодиране анализира целия видеоизточник преди кодирането. Събраната информация позволява на енкодера да взема по-информирани решения за качеството и скоростта на данните в режим „Средна побитова скорост“.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "bvD-W7-O0N"; */
 "bvD-W7-O0N.title" = "0";
@@ -29,10 +32,10 @@
 "CRz-On-Jen.ibShadowedIsNilPlaceholder" = "автоматично";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder tune. Further adjusts encoder preset to optimize settings for specific scenarios."; ObjectID = "cXd-X7-OhB"; */
-"cXd-X7-OhB.ibShadowedToolTip" = "Настройка на видеокодер. Допълнително регулира предварителната настройка на енкодера, за да оптимизира настройките за конкретни сценарии.";
+"cXd-X7-OhB.ibShadowedToolTip" = "Настройка на видео енкодер. Допълнително регулира предварителната настройка на енкодера, за да оптимизира настройките за конкретни сценарии.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Displays all internal video encoder options."; ObjectID = "dwn-bf-Ua0"; */
-"dwn-bf-Ua0.ibShadowedToolTip" = "Показва всички опции на вътрешния видеокодер.";
+"dwn-bf-Ua0.ibShadowedToolTip" = "Показва всички вътрешни опции на видео енкодера.";
 
 /* Class = "NSButtonCell"; title = "Fast Decode"; ObjectID = "EcY-w1-bc8"; */
 "EcY-w1-bc8.title" = "Бързо декодиране";
@@ -40,14 +43,14 @@
 /* Class = "NSTextFieldCell"; title = "Quality:"; ObjectID = "F3s-qR-qeE"; */
 "F3s-qR-qeE.title" = "Качество:";
 
+/* Class = "NSMenuItem"; title = "Same As Source"; ObjectID = "F37-pp-Zet"; */
+"F37-pp-Zet.title" = "Същият като при източника";
+
 /* Class = "NSSlider"; ibShadowedToolTip = "Video encoder preset. Adjusts encoder settings to balance compression efficiency and encoding speed. Slower encoder presets may use settings that are less compatible with certain devices.\n\nAdjust the slider to the right to increase compression efficiency at the expense of encoding speed, or to the left to increase encoding speed at the expense of compression efficiency."; ObjectID = "fue-2d-Bjn"; */
-"fue-2d-Bjn.ibShadowedToolTip" = "Предварителна настройка на видеокодер. Регулира настройките на енкодера, за да балансира ефективността на компресията и скоростта на кодиране. По-бавните предварителни настройки на енкодера може да използват настройки, които са по-малко съвместими с определени устройства.\n\nНастройте плъзгача надясно, за да увеличите ефективността на компресиране за сметка на скоростта на кодиране, или наляво, за да увеличите скоростта на кодиране за сметка на ефективността на компресиране.";
+"fue-2d-Bjn.ibShadowedToolTip" = "Предварителна настройка на видео енкодера. Регулира настройките на енкодера, за да балансира ефективността на компресията и скоростта на кодиране. По-бавните предварителни настройки на енкодера може да използват настройки, които са по-малко съвместими с определени устройства.\n\nНастройте плъзгача надясно, за да увеличите ефективността на компресиране за сметка на скоростта на кодиране, или наляво, за да увеличите скоростта на кодиране за сметка на ефективността на компресиране.";
 
 /* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "fzT-im-zKN"; */
 "fzT-im-zKN.title" = "Настройка:";
-
-/* Class = "NSSlider"; ibShadowedToolTip = "Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2.\n\nRecommended values for the x264 and x265 encoders are RF 18-28. Higher quality settings may produce extremely large files.\n\nx264 is lossless at RF 0."; ObjectID = "GPu-Ht-bKg"; */
-"GPu-Ht-bKg.ibShadowedToolTip" = "Constant Quality (Постоянно качество) променя битрейта, за да гарантира, че визуалното качество остава относително постоянно в целия видеоклип.\n\nРегулирайте плъзгача за качество надясно, за да увеличите качеството, или наляво, за да го намалите, с малки стъпки от плюс или минус 1-2.\n\nПрепоръчителните стойности за енкодерите x264 и x265 са RF 18-28. По-високите настройки на качеството могат да доведат до създаването на изключително големи файлове.\n\nx264 е без загуби при RF 0.";
 
 /* Class = "NSTextFieldCell"; title = "Profile:"; ObjectID = "Hho-GY-qOR"; */
 "Hho-GY-qOR.title" = "Профил:";
@@ -61,8 +64,11 @@
 /* Class = "NSTextFieldCell"; title = "Video Encoder:"; ObjectID = "Mrb-6Q-0YM"; */
 "Mrb-6Q-0YM.title" = "Видео енкодер:";
 
+/* Class = "NSButtonCell"; title = "Multi-pass encoding"; ObjectID = "nPA-nO-Eik"; */
+"nPA-nO-Eik.title" = "Многопроходно кодиране";
+
 /* Class = "NSButton"; ibShadowedToolTip = "Turbo first pass speeds up the analysis pass of a multi-pass encode for a slight penalty to analysis."; ObjectID = "olm-zg-k9Y"; */
-"olm-zg-k9Y.ibShadowedToolTip" = "Първото преминаване на турбо ускорява преминаването на анализа при многопроходно кодиране за сметка на леки загуби при анализа.";
+"olm-zg-k9Y.ibShadowedToolTip" = "Турбо режимът на първия цикъл ускорява цикъла на анализ при многопроходно кодиране с цената на леко влошаване на анализа.";
 
 /* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "QWu-rv-zfM"; */
 "QWu-rv-zfM.title" = "Шаблон:";
@@ -88,11 +94,20 @@
 /* Class = "NSButton"; ibShadowedToolTip = "Fast Decode uses settings that reduce CPU usage during playback of the encoded video. Useful for devices that struggle to play video without stuttering."; ObjectID = "stU-Fo-Avu"; */
 "stU-Fo-Avu.ibShadowedToolTip" = "Бързото декодиране използва настройки, които намаляват използването на процесора по време на възпроизвеждането на кодирания видеоклип. Полезно за устройства, които трудно възпроизвеждат видео без заекване.";
 
+/* Class = "NSMenuItem"; title = "Full"; ObjectID = "TVE-3O-C2l"; */
+"TVE-3O-C2l.title" = "Пълен";
+
 /* Class = "NSButtonCell"; title = "Average Bitrate (kbps):"; ObjectID = "VQe-CK-YDR"; */
 "VQe-CK-YDR.title" = "Средна побитова скорост (kbps):";
 
+/* Class = "NSButtonCell"; title = "Turbo analysis pass"; ObjectID = "vSc-VB-NEv"; */
+"vSc-VB-NEv.title" = "Турбо цикъл на анализ";
+
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder. Determines video type and settings used during encoding."; ObjectID = "xwK-Yu-a1e"; */
 "xwK-Yu-a1e.ibShadowedToolTip" = "Видео енкодер. Определя типа на видеото и използваните настройки по време на кодиране.";
+
+/* Class = "NSTextFieldCell"; title = "Color Range:"; ObjectID = "yBk-7V-j1G"; */
+"yBk-7V-j1G.title" = "Цветови диапазон:";
 
 /* Class = "NSButtonCell"; title = "Constant Quality"; ObjectID = "ZjL-cY-O5f"; */
 "ZjL-cY-O5f.title" = "Постоянно качество";

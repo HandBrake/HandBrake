@@ -14,7 +14,7 @@
 "mV7-hU-tMt.ibShadowedToolTip" = "Настройки кадрирования.";
 
 /* Class = "NSButtonCell"; title = "Crop"; ObjectID = "NWd-Lq-c1A"; */
-"NWd-Lq-c1A.title" = "Кадр";
+"NWd-Lq-c1A.title" = "Кадрирование";
 
 /* Class = "NSButtonCell"; title = "Scale To Screen"; ObjectID = "STc-Po-p1X"; */
 "STc-Po-p1X.title" = "Вписать";

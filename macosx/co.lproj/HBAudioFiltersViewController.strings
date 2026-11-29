@@ -1,0 +1,33 @@
+/* Class = "NSTextFieldCell"; title = "Custom:"; ObjectID = "0Ut-zg-zW0"; */
+"0Ut-zg-zW0.title" = "Persunalizatu :";
+
+/* Class = "NSMenuItem"; title = "Remove all"; ObjectID = "4yK-81-w0w"; */
+"4yK-81-w0w.title" = "Tuttu caccià";
+
+/* Class = "NSTableView"; ibExternalAccessibilityDescription = "Filters"; ObjectID = "ars-Tz-UZN"; */
+"ars-Tz-UZN.ibExternalAccessibilityDescription" = "Filtri";
+
+/* Class = "NSTextFieldCell"; title = "Filter"; ObjectID = "cqc-si-0CR"; */
+"cqc-si-0CR.title" = "Filtru";
+
+/* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "czd-P0-8ai"; */
+"czd-P0-8ai.title" = "Rigatura :";
+
+/* Class = "NSMenuItem"; title = "Remove"; ObjectID = "IGd-NX-U1l"; */
+"IGd-NX-U1l.title" = "Caccià";
+
+/* Class = "NSMenuItem"; title = "Remove All"; ObjectID = "jDU-Mj-R1Y"; */
+"jDU-Mj-R1Y.title" = "Tuttu caccià";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "Kyv-Vm-7RC"; */
+"Kyv-Vm-7RC.title" = "Text Cell";
+
+/* Class = "NSMenuItem"; title = "Filters"; ObjectID = "mXM-Vc-HkU"; */
+"mXM-Vc-HkU.title" = "Filtri";
+
+/* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "Nj1-Lv-TBY"; */
+"Nj1-Lv-TBY.title" = "Prerigatura :";
+
+/* Class = "NSButtonCell"; title = "Done"; ObjectID = "Vzr-yd-VKe"; */
+"Vzr-yd-VKe.title" = "Fattu";
+

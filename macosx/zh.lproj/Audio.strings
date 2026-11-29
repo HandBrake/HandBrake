@@ -32,7 +32,7 @@
 "BBQ-FP-aQN.ibExternalAccessibilityDescription" = "增益";
 
 /* Class = "NSTableColumn"; headerCell.title = "DRC"; ObjectID = "eAS-E5-fip"; */
-"eAS-E5-fip.headerCell.title" = "动态对比压缩 (DRC)";
+"eAS-E5-fip.headerCell.title" = "动态范围压缩（DRC）";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "eFn-1M-3hk"; */
 "eFn-1M-3hk.title" = "Text Cell";
@@ -71,19 +71,19 @@
 "LLW-KN-65P.ibShadowedToolTip" = "音频混缩类型。控制多声道音频如何混缩为较少声道，亦或是保留原始声道。\n\nDolby Surround 和 Dolby Pro Logic II 会将多声道音频转换为立体声，并对额外声道进行矩阵编码，以便在兼容设备上实现环绕声重放，同时保持立体声兼容性。";
 
 /* Class = "NSTableColumn"; headerCell.title = "Codec"; ObjectID = "lnO-sZ-6xv"; */
-"lnO-sZ-6xv.headerCell.title" = "编码";
+"lnO-sZ-6xv.headerCell.title" = "编解码器";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "MZ7-W1-uGl"; */
 "MZ7-W1-uGl.title" = "Text Cell";
 
 /* Class = "NSSliderCell"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "nII-CW-aWc"; */
-"nII-CW-aWc.ibExternalAccessibilityDescription" = "动态对比压缩 (DRC)";
+"nII-CW-aWc.ibExternalAccessibilityDescription" = "动态范围压缩（DRC）";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "o3M-fP-6Ps"; */
 "o3M-fP-6Ps.ibShadowedToolTip" = "动态范围压缩。降低响亮声音与轻柔声音之间的音量差异。仅适用于从 AC-3 格式源轨道编码为其他格式时。\n\n0：不应用动态范围压缩。\n1：根据源轨道中嵌入的压缩提示应用动态范围压缩。\n\n数值大于 1 会进一步增大安静声音的音量。数值大于 2.5 通常没有必要，而且可能会引入可感知的失真。";
 
-/* Class = "NSTableColumn"; headerCell.title = "Bitrate"; ObjectID = "obP-lK-sY0"; */
-"obP-lK-sY0.headerCell.title" = "码率";
+/* Class = "NSTableColumn"; headerCell.title = "Quality"; ObjectID = "obP-lK-sY0"; */
+"obP-lK-sY0.headerCell.title" = "质量";
 
 /* Class = "NSMenuItem"; title = "Tracks"; ObjectID = "Pfh-Bc-83k"; */
 "Pfh-Bc-83k.title" = "轨道";
@@ -116,7 +116,7 @@
 "TK6-fY-4Sk.title" = "选择行为…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "tYY-w7-ZIq"; */
-"tYY-w7-ZIq.ibExternalAccessibilityDescription" = "编码";
+"tYY-w7-ZIq.ibExternalAccessibilityDescription" = "编解码器";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio encoder."; ObjectID = "tYY-w7-ZIq"; */
 "tYY-w7-ZIq.ibShadowedToolTip" = "音频编码器。";
@@ -137,7 +137,7 @@
 "YlA-ue-5oE.title" = "移除所有轨道";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "yPh-4R-HRQ"; */
-"yPh-4R-HRQ.ibExternalAccessibilityDescription" = "动态对比压缩 (DRC)";
+"yPh-4R-HRQ.ibExternalAccessibilityDescription" = "动态范围压缩（DRC）";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "yPh-4R-HRQ"; */
 "yPh-4R-HRQ.ibShadowedToolTip" = "动态范围压缩。降低响亮声音与轻柔声音之间的音量差异。仅适用于从 AC-3 格式源轨道编码为其他格式时。\n\n0：不应用动态范围压缩。\n1：根据源轨道中嵌入的压缩提示应用动态范围压缩。\n\n数值大于 1 会进一步增大安静声音的音量。数值大于 2.5 通常没有必要，而且可能会引入可感知的失真。";

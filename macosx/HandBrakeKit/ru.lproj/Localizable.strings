@@ -1,8 +1,8 @@
 /* Video description */
-" - fastdecode" = "- fastdecode";
+" - fastdecode" = " - fastdecode";
 
 /* HBStateFormatter -> work time format */
-" (%.2f fps, avg %.2f fps, ETA %@)" = " (%1$.2f к/с, сред. %2$.2f к/с, ост. %3$@)";
+" (%.2f fps, avg %.2f fps, ETA %@)" = " (%1$.2f кадр./с, в среднем %2$.2f кадр./с, ост. %3$@)";
 
 /* HBStateFormatter -> work time format */
 " (%.2f fps, avg %.2f fps)" = " (%1$.2f кадр./с, в среднем %2$.2f кадр./с)";
@@ -17,14 +17,20 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d аудио-дорожек";
+
+/* Audio description */
+", %d kbps" = ", %d кбит/с";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d дорожек субтитров";
 
 /* Title short description -> audio format */
-", 1 audio track" = ", 1 аудио-дорожка";
+", 1 audio track" = ", 1 аудиодорожка";
 
 /* Title short description -> subtitles format */
 ", 1 subtitles track" = ", 1 дорожка субтитров";
@@ -48,16 +54,22 @@ HBStateFormatter -> work time format */
 ", iPod 5G Support" = ", Поддержка iPod 5G";
 
 /* Format description */
-", Web Optimized" = ", Оптимизирован для Веб";
+", Web Optimized" = ", Оптимизирован для веба";
 
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(сканирование субтитров)";
+
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
 
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ Кодировщик: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@Выходной файл: %2$d×%3$d";
@@ -66,7 +78,10 @@ HBStateFormatter -> work time format */
 "%@Output: %dx%d, Anamorphic: %dx%d Automatic" = "%1$@Выходной файл: %2$d×%3$d, анаморфирование: %4$d×%5$d автоматически";
 
 /* HBPicture -> short info */
-"%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Выходное: %2$dx%3$d, Анаморфирование: %4$dx%5$d Пользовательское";
+"%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Выходной файл: %2$d×%3$d, анаморфирование: %4$d×%5$d свой формат";
+
+/* Video description */
+"%d kbps" = "%d кбит/с";
 
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$d×%2$d";
@@ -81,7 +96,7 @@ HBStateFormatter -> work time format */
 "+ %lu additional subtitles tracks" = "+ %lu дополнительных дорожек субтитров";
 
 /* HBJob -> audio short description */
-"+ 1 additional audio track" = "+ 1 дополнительная аудио-дорожка";
+"+ 1 additional audio track" = "+ 1 дополнительная аудиодорожка";
 
 /* HBJob -> subtitles short description */
 "+ 1 additional subtitles track" = "+ 1 дополнительная дорожка субтитров";
@@ -90,30 +105,36 @@ HBStateFormatter -> work time format */
 "1 Foreign Language Search Pass - " = "1 Проход поиска иностранных языков - ";
 
 /* HBAudio -> Mixdown */
+"3.0 Channels" = "3.0 Каналов";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "4.0 Каналов";
+
+/* HBAudio -> Mixdown */
 "5.1 Channels" = "5.1 Каналов";
 
 /* HBAudio -> Mixdown */
 "6.1 Channels" = "6.1 Каналов";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "7.1 Каналов";
 
 /* Audio description */
-"Audio:" = "Аудио";
+"Audio:" = "Аудио:";
 
 /* HBPicture -> summary */
 "Automatic" = "Автоматически";
 
-/* Video description */
-"Bitrate: %d kbps" = "Битрейт: %d кбит/с";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "Вшитые";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -127,21 +148,19 @@ Title description */
 "Chapters" = "Главы";
 
 /* Title description */
-"Chapters %d through %d" = "Главы %1$d из %2$d";
+"Chapters %d through %d" = "Главы %1$d–%2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Chroma Smooth" = "Сглаживание цветности";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "Цветовое пространство";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "Обнаружение гребенки";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "Постоянное качество: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "Компрессор";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "Своя настройка";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "Дебандинг";
+
+/* Detelecine filter */
 "Deblock" = "Деблокинг";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Decomb" = "Decomb";
 
 /* HBFilters -> default display name
@@ -165,16 +186,18 @@ Subtitles description */
 "default settings" = "настройки по умолчанию";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Default: " = "По умолчанию:";
+"Default: " = "По умолчанию: ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "Деинтерлейсинг";
+
+/* HBFilter */
 "Denoise" = "Шумодав";
 
 /* Destination description */
 "Destination:" = "Путь назначения:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "Устранение эффекта «Телекино»";
 
 /* Dimensions description */
@@ -187,19 +210,16 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "Кодировщик: %@";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
-"Encoding %@ " = "Кодирование %@";
+"Encoding %@ " = "Кодирование %@ ";
 
 /* Filters description */
 "Filters:" = "Фильтры:";
 
 /* Subtitles description */
-"Forced Only" = "Только принудительно";
+"Forced Only" = "Только принудительные";
 
 /* HBSubtitles -> search pass name */
 "Foreign Audio Search" = "Поиск иноязычного аудио";
@@ -207,57 +227,26 @@ HBJob -> filters short description */
 /* Format description */
 "Format:" = "Формат:";
 
-/* Video description */
-"Framerate: " = "Частота кадров:";
-
 /* HBRange -> display name */
 "Frames" = "Кадры";
 
 /* Title description */
-"Frames %d through %d" = "Кадры %1$d из %2$d";
+"Frames %d through %d" = "Кадры %1$d–%2$d";
 
 /* Audio description */
-"Gain: %.2f" = "Усиление:%.2f";
+"Gain (%.2f)" = "Усиление (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "Оттенки серого";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
-
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "Некорректные параметры фильтра Bwdif.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "Некорректные параметры сглаживания цветности.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "Некорректные параметры цветового пространства.";
 
 /* HBPicture -> invalid pad custom string description */
 "Invalid custom border color." = "Некорректное значение для своего цвета полос.";
 
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "Недействительные пользовательские параметры обнаружения \"гребенки\".";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "Некорректные параметры устранения эффекта «Телекино».";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "Некорректные параметры фильтра HQDN3D.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "Некорректные параметры фильтра NLMeans.";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "Недействительные пользовательские настройки деблокинга.";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "Недействительные пользовательские параметры удаления ТВ-\"гребенки\".";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "Недействительные пользовательские настройки lapsharp.";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "Некорректные пользовательские настройки.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "Некорректное имя";
@@ -265,20 +254,14 @@ HBJob -> filters short description */
 /* HBJob -> invalid preset */
 "Invalid preset" = "Некорректный пресет";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "Недействительные пользовательские настройки unsharp.";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "Некорректное значение временного промежутка.";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "Некорректные параметры фильтра Yadif.";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "Уровень: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Микширование: %1$@, Частота дискретизации: %2$@, Битрейт: %3$d кбит/с";
 
 /* HBAudio -> Mixdown */
 "Mono" = "Моно";
@@ -296,10 +279,13 @@ HBJob -> filters short description */
 "Multi Passes Turbo" = "В несколько проходов (турбо)";
 
 /* HBStateFormatter -> pass display name */
-"Muxing…" = "Миксирую...";
+"Muxing…" = "Мультиплексирование…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "Шумовой гейт";
 
 /* HBVideo -> tune */
 "none" = "нет";
@@ -310,8 +296,7 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "Ничего";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "Выключено";
 
 /* Video description */
@@ -327,13 +312,13 @@ HBFilters -> off display name */
 "Pass 1" = "Проход 1";
 
 /* HBStateFormatter -> pass display name */
-"Paused" = "На Паузе";
+"Paused" = "На паузе";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "Наивысший %@ (постоянный FPS)";
+"Peak framerate %@ (constant)" = "Пиковая частота кадров %@ (постоянная)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "Наивысший %@ (может быть медленнее)";
+"Peak framerate %@ (may be lower)" = "Пиковая частота кадров %@ (может быть ниже)";
 
 /* Preset description */
 "Preset:" = "Пресет:";
@@ -344,41 +329,44 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "Профиль: %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "Квадрофония";
+
 /* Range description */
 "Range:" = "Промежуток:";
 
 /* HBVideo -> frame rates display name */
-"Same as source" = "Такой же, как в исходном файле";
+"Same as source" = "Такой же, как в источнике";
 
 /* Video description */
-"Same as source (constant)" = "Такой же, как в исходном файле (постоянный)";
+"Same as source framerate (constant)" = "Частота кадров как в источнике (постоянная)";
 
 /* Video description */
-"Same as source (variable)" = "Такой же, как в исходном файле (переменный)";
+"Same as source framerate (variable)" = "Частота кадров как в источнике (переменная)";
 
 /* HBStateFormatter -> scan pass format */
-"Scanning title %d of %d, preview %d…" = "Сканирую раздел %1$d из %2$d, изображение предпросмотра %3$d...";
+"Scanning title %d of %d, preview %d…" = "Сканирую раздел %1$d из %2$d, изображение предпросмотра %3$d…";
 
 /* HBStateFormatter -> scan pass format */
-"Scanning title %d of %d…" = "Сканирую раздел %1$d из %2$d...";
+"Scanning title %d of %d…" = "Сканирую раздел %1$d из %2$d…";
 
 /* HBStateFormatter -> search pass display name */
 "Searching for start point:  %.2f %%" = "Ищу точку старта: %.2f %%";
 
 /* HBRange -> display name */
-"Seconds" = "Секунд";
+"Seconds" = "Секунды";
 
 /* Title description */
-"Seconds %d through %d" = "Секунды %1$d из %2$d";
+"Seconds %d through %d" = "Секунды %1$d–%2$d";
 
-/* Filters description */
+/* HBFilter */
 "Sharpen" = "Увеличение резкости";
 
 /* Source description */
-"Source:" = "Исходный файл:";
+"Source:" = "Источник:";
 
 /* HBPicture -> short info */
-"Source: %dx%d, " = "Исходный файл: %1$d×%2$d • ";
+"Source: %dx%d, " = "Источник: %1$d×%2$d • ";
 
 /* HBAudio -> Mixdown */
 "Stereo" = "Стерео";
@@ -387,7 +375,7 @@ HBFilters -> off display name */
 "Subtitles:" = "Субтитры:";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Syntax: " = "Синтаксис:";
+"Syntax: " = "Синтаксис: ";
 
 /* HBJob -> invalid name error recovery suggestion */
 "The file name can't be empty." = "Имя файла не может быть пустым.";
@@ -399,7 +387,7 @@ HBFilters -> off display name */
 "The preset \"%@\" could not be imported." = "Пресет \"%@\" не может быть импортирован.";
 
 /* Job preset -> invalid preset recovery suggestion */
-"The preset is not a valid, try to select a different one." = "Пресет невалидный, попробуйте выбрать другой.";
+"The preset is not a valid, try to select a different one." = "Некорректный пресет, попробуйте выбрать другой.";
 
 /* Preset -> import error reason */
 "The selected preset is invalid." = "Выбран некорректный пресет.";
@@ -418,13 +406,13 @@ Subtitles track title description */
 "Title: %@" = "Имя: %@";
 
 /* Video description */
-"Tune: " = "Подстройка:";
+"Tune: " = "Подстройка: ";
 
 /* HBJob -> video short description encoder name
 Video description */
 "Unknown" = "Неизвестно";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
@@ -436,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "Видео:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

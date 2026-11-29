@@ -14,7 +14,7 @@
 "aJi-zQ-0cg.ibExternalAccessibilityDescription" = "SRT/SSA-justering";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Positive or negative offset in milliseconds (ms) for the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "aJi-zQ-0cg"; */
-"aJi-zQ-0cg.ibShadowedToolTip" = "Positiv eller negativ förskjutning i millisekunder (ms) för valt källspår med SRT/SSA-format. Inte tillämpningsbart för andra format.";
+"aJi-zQ-0cg.ibShadowedToolTip" = "Positiv eller negativ förskjutning i millisekunder (ms) för valt källspår med SRT/SSA-format. Gäller inte andra format.";
 
 /* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "cSW-OC-qKA"; */
 "cSW-OC-qKA.title" = "Popupp";
@@ -35,7 +35,7 @@
 "fvq-pE-sOC.headerCell.title" = "Standard";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "fXD-7h-jMl"; */
-"fXD-7h-jMl.title" = "Lägg till externt undertextspår...";
+"fXD-7h-jMl.title" = "Lägg till externt undertextspår…";
 
 /* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "g4b-FM-qX4"; */
 "g4b-FM-qX4.title" = "Objekt 2";
@@ -47,10 +47,10 @@
 "gYk-0C-2tR.title" = "Textcell";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Forced subtitles only"; ObjectID = "HC5-ql-Vcr"; */
-"HC5-ql-Vcr.ibExternalAccessibilityDescription" = "Tvingade undertexter endast";
+"HC5-ql-Vcr.ibExternalAccessibilityDescription" = "Endast tvingade undertexter";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Forced Only. Use only subtitles marked as “forced” in the selected source track."; ObjectID = "HC5-ql-Vcr"; */
-"HC5-ql-Vcr.ibShadowedToolTip" = "Endast tvingad. Använd endast undertexter markerade som \"tvingad\" i valt källspår.";
+"HC5-ql-Vcr.ibShadowedToolTip" = "Endast tvingade undertexter. Använd endast undertexter markerade som ”tvingade” i valt källspår.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "hhH-c3-gD0"; */
 "hhH-c3-gD0.title" = "0";
@@ -62,13 +62,13 @@
 "HW0-PS-t0U.ibShadowedToolTip" = "Lägg till ny SRT/SSA-undertext till listan.";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.title" = "Lägg till externt undertextspår...";
+"HW0-PS-t0U.title" = "Lägg till externt undertextspår…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Language"; ObjectID = "Inz-O5-B8g"; */
 "Inz-O5-B8g.ibExternalAccessibilityDescription" = "SRT/SSA-språk";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Language of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "Inz-O5-B8g"; */
-"Inz-O5-B8g.ibShadowedToolTip" = "Språket för det valda källspåret i SRT/SSA-format. Inte tillämpningsbart för andra format.";
+"Inz-O5-B8g.ibShadowedToolTip" = "Språket för det valda källspåret i SRT/SSA-format. Gäller inte andra format.";
 
 /* Class = "NSMenuItem"; title = "Reload"; ObjectID = "jcM-HL-QJ6"; */
 "jcM-HL-QJ6.title" = "Läs om";
@@ -80,7 +80,7 @@
 "JLr-Qi-X0X.title" = "Markerat";
 
 /* Class = "NSTableColumn"; headerCell.title = "Forced Only"; ObjectID = "klV-Gy-igk"; */
-"klV-Gy-igk.headerCell.title" = "Endast tvingad";
+"klV-Gy-igk.headerCell.title" = "Endast tvingade";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Default"; ObjectID = "mdO-Qu-3Pb"; */
 "mdO-Qu-3Pb.ibExternalAccessibilityDescription" = "Standard";
@@ -98,22 +98,22 @@
 "ooy-Sh-Edm.title" = "Markerat";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "Valbeteende...";
+"oxg-bs-1si.title" = "Valbeteende…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "Valbeteende...";
+"pwm-PV-1x4.title" = "Valbeteende…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
 "QRj-KI-a03.title" = "Text";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure subtitle tracks Selection Behavior. These settings affect which tracks will be added to the subtitle tracks list, and the settings used for each track."; ObjectID = "QsM-28-Pya"; */
-"QsM-28-Pya.ibShadowedToolTip" = "Konfigurera valbeteende för undertextspår. Dessa inställningar påverkar vilka spår som kommer att läggas till i undertextspårlistan och de inställningar som användas för varje spår.";
+"QsM-28-Pya.ibShadowedToolTip" = "Konfigurera valbeteende för undertextspår. Dessa inställningar påverkar vilka spår som läggs till i undertextspårlistan och vilka inställningar som används för varje spår.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Character Encoding"; ObjectID = "QV0-kE-4yR"; */
 "QV0-kE-4yR.ibExternalAccessibilityDescription" = "Teckenkodning för SRT/SSA";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Character encoding/codeset of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "QV0-kE-4yR"; */
-"QV0-kE-4yR.ibShadowedToolTip" = "Teckenkodning för det valda källspåret i SRT/SSA-format. Inte tillämpningsbart för andra format.";
+"QV0-kE-4yR.ibShadowedToolTip" = "Teckenkodning för det valda källspåret i SRT/SSA-format. Gäller inte andra format.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "R8a-qg-ASg"; */
 "R8a-qg-ASg.title" = "Ta bort alla spår";
@@ -128,7 +128,7 @@
 "S2I-Jd-Lyg.title" = "Lägg till alla spår";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Subtitle tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the subtitle Selection Behavior dialog."; ObjectID = "Syo-rH-vof"; */
-"Syo-rH-vof.ibShadowedToolTip" = "Undertextspårlista. Beteendet för spårval och inställningar läses in från valt förval och kan konfigureras med dialogrutan för Beteende för undertextval.";
+"Syo-rH-vof.ibShadowedToolTip" = "Undertextspårlistan. Spårvalsbeteende och inställningar läses in från den valda förinställningen och kan konfigureras i dialogrutan för undertextspårens valbeteende.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Selected track"; ObjectID = "Tf3-cP-TGw"; */
 "Tf3-cP-TGw.ibExternalAccessibilityDescription" = "Valt spår";
@@ -158,5 +158,5 @@
 "zpm-9Z-Hsq.ibExternalAccessibilityDescription" = "Inbränd";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Burned In. Make the selected subtitles permanent by overlaying them onto the video track."; ObjectID = "zpm-9Z-Hsq"; */
-"zpm-9Z-Hsq.ibShadowedToolTip" = "Inbränd. Markera valda undertexter permanent genom att överlägga dem på videospåret.";
+"zpm-9Z-Hsq.ibShadowedToolTip" = "Inbränd. Gör de valda undertexterna permanenta genom att lägga dem över videospåret.";
 

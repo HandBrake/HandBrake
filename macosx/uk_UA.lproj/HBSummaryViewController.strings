@@ -11,10 +11,10 @@
 "CZZ-bW-jZc.title" = "Передавати загальні метадані";
 
 /* Class = "NSButtonCell"; title = "Align A/V Start"; ObjectID = "De0-Je-MAm"; */
-"De0-Je-MAm.title" = "Вирівняти A/V Почати";
+"De0-Je-MAm.title" = "Вирівняти початок A/V";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Copy metadata from source to output"; ObjectID = "eJx-BO-rhL"; */
-"eJx-BO-rhL.ibShadowedToolTip" = "Копіювання метаданих з джерела у вихідні дані";
+"eJx-BO-rhL.ibShadowedToolTip" = "Копіювати метадані з джерела у вихідний файл";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Aligns the initial timestamps of all audio and video streams by inserting blank frames or dropping frames. May improve audio/video sync for broken players that do not honor MP4 edit lists."; ObjectID = "fPv-Vw-I89"; */
 "fPv-Vw-I89.ibShadowedToolTip" = "Вирівнює початкові мітки часу всіх аудіо- та відеопотоків, вставляючи порожні кадри або видаляючи кадри. Може покращити синхронізацію аудіо/відео для несправних програвачів, які не підтримують списки редагування MP4.";
@@ -23,7 +23,7 @@
 "Jaw-pH-rhf.ibExternalAccessibilityDescription" = "Зведення розмірів";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Optimize for progressive download. After encoding, data is reorganized and rewritten to allow immediate playback over a network, without needing to download the entire file."; ObjectID = "lUi-Oc-208"; */
-"lUi-Oc-208.ibShadowedToolTip" = "Оптимізація для поступового завантаження. Після кодування дані реорганізуються і переписуються, щоб забезпечити негайне відтворення через мережу без необхідності завантажувати весь файл.";
+"lUi-Oc-208.ibShadowedToolTip" = "Оптимізація для поступового завантаження. Після перетворення дані реорганізуються і переписуються, щоб забезпечити негайне відтворення через мережу без необхідності завантажувати весь файл.";
 
 /* Class = "NSView"; ibExternalAccessibilityDescription = "Preview"; ObjectID = "m5a-0z-QQ4"; */
 "m5a-0z-QQ4.ibExternalAccessibilityDescription" = "Огляд";
@@ -32,7 +32,7 @@
 "OCw-f6-uA0.title" = "Фільтри:";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Add a special MP4 marker to allow playback on vintage iPod 5th Generation devices circa 2006. Other settings may affect compatibility."; ObjectID = "QKv-GR-d2g"; */
-"QKv-GR-d2g.ibShadowedToolTip" = "Додайте спеціальний маркер MP4, щоб дозволити відтворення на вінтажних пристроях iPod 5-го покоління приблизно 2006 року. Інші налаштування можуть вплинути на сумісність.";
+"QKv-GR-d2g.ibShadowedToolTip" = "Додати спеціальний маркер MP4, щоб дозволити відтворення на старих пристроях iPod 5-го покоління приблизно 2006 року. Інші налаштування можуть вплинути на сумісність.";
 
 /* Class = "NSTextFieldCell"; title = "None"; ObjectID = "RIB-ME-Yhh"; */
 "RIB-ME-Yhh.title" = "Відсутня";
