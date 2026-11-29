@@ -90,6 +90,7 @@ namespace HandBrakeWPF.ViewModels
 
             AudioVideoFilter newFilter  = new AudioVideoFilter(hbFilter, null, null, null, ChangeTrigger);
             this.VideoFilters.Add(newFilter);
+            this.SortVideoFiltersByAvailableOrder();
 
             ChangeTrigger();
         }
@@ -97,6 +98,21 @@ namespace HandBrakeWPF.ViewModels
         private void ChangeTrigger()
         {
             this.TabStatusChanged?.Invoke(this, new TabStatusEventArgs(null));
+        }
+
+        private void SortVideoFiltersByAvailableOrder()
+        {
+            var orderedFilters = this.VideoFilters
+                .OrderBy(f => this.AvailableFilters
+                    .Select((filter, index) => new { filter.FilterId, index })
+                    .FirstOrDefault(x => x.FilterId == f.HandBrakeFilterChoice?.FilterId)?.index ?? int.MaxValue)
+                .ToList();
+
+            this.VideoFilters.Clear();
+            foreach (var filter in orderedFilters)
+            {
+                this.VideoFilters.Add(filter);
+            }
         }
 
         public void Clear()
