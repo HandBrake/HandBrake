@@ -47,7 +47,7 @@ unzip handbrakeproject_mac-ui_*.zip -d Translations
 cd HandBrake || exit 1
 
 # Supported languages (add all available languages in macosx here)
-SUPPORTED_LANGS=("bg" "co" "de" "fr" "it" "ja_jp" "ko" "pt_br" "ru" "sv_se" "uk_ua" "zh") 
+SUPPORTED_LANGS=("bg" "co" "de" "fr" "it" "ja_JP" "ko" "pt_BR" "ru" "sv_SE" "uk_UA" "zh") 
 
 # Function to check whether a language is supported
 is_supported_lang() {
@@ -62,7 +62,7 @@ is_supported_lang() {
 find ../Translations -name "*.xlf" | while read -r xlf; do
     filename=$(basename "$xlf")
 
-    if [[ "$filename" =~ ^enxliff-([A-Za-z0-9_]+)\.xlf$ ]]; then
+    if [[ "$filename" =~ ^enxliff_([A-Za-z0-9_]+)\.xlf$ ]]; then
         lang="${BASH_REMATCH[1]}"
     else
         echo "Skipping unrecognized file: $filename"
