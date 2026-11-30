@@ -1,5 +1,5 @@
 /* Class = "NSTableView"; ibExternalAccessibilityDescription = "Subtitles tracks"; ObjectID = "0yM-wE-D2x"; */
-"0yM-wE-D2x.ibExternalAccessibilityDescription" = "Legendas de faixas";
+"0yM-wE-D2x.ibExternalAccessibilityDescription" = "Faixas de legendas";
 
 /* Class = "NSTableColumn"; headerCell.title = "Encoding"; ObjectID = "1Qg-We-ltR"; */
 "1Qg-We-ltR.headerCell.title" = "Codificação";
@@ -8,13 +8,13 @@
 "4PX-In-DpF.title" = "Adicionar Todas as Faixas";
 
 /* Class = "NSTableColumn"; headerCell.title = "Language"; ObjectID = "9ka-9O-WDj"; */
-"9ka-9O-WDj.headerCell.title" = "Linguagem";
+"9ka-9O-WDj.headerCell.title" = "Idioma";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "SRT/SSA Offset"; ObjectID = "aJi-zQ-0cg"; */
 "aJi-zQ-0cg.ibExternalAccessibilityDescription" = "Deslocamento SRT/SSA";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Positive or negative offset in milliseconds (ms) for the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "aJi-zQ-0cg"; */
-"aJi-zQ-0cg.ibShadowedToolTip" = "Compensação positiva ou negativa em milissegundos (ms) para a faixa de origem do formato SRT/SSA selecionada. Não se aplica a outros formatos.";
+"aJi-zQ-0cg.ibShadowedToolTip" = "Deslocamento positivo ou negativo em milissegundos (ms) para a faixa de origem selecionada no formato SRT/SSA. Não se aplica a outros formatos.";
 
 /* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "cSW-OC-qKA"; */
 "cSW-OC-qKA.title" = "Pop Up";
@@ -29,13 +29,13 @@
 "Fgh-pZ-6uu.headerCell.title" = "Deslocamento";
 
 /* Class = "NSTableColumn"; headerCell.title = "Burned In"; ObjectID = "fIe-Fg-ufj"; */
-"fIe-Fg-ufj.headerCell.title" = "Queimado Em";
+"fIe-Fg-ufj.headerCell.title" = "Embutida";
 
 /* Class = "NSTableColumn"; headerCell.title = "Default"; ObjectID = "fvq-pE-sOC"; */
 "fvq-pE-sOC.headerCell.title" = "Padrão";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "fXD-7h-jMl"; */
-"fXD-7h-jMl.title" = "Adicionar Faixa Externa de Legendas...";
+"fXD-7h-jMl.title" = "Adicionar Faixa Externa de Legendas…";
 
 /* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "g4b-FM-qX4"; */
 "g4b-FM-qX4.title" = "Item 2";
@@ -62,7 +62,7 @@
 "HW0-PS-t0U.ibShadowedToolTip" = "Adicione a nova legenda SRT/SSA à lista.";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.title" = "Adicionar Faixa Externa de Legendas...";
+"HW0-PS-t0U.title" = "Adicionar Faixa Externa de Legendas…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Language"; ObjectID = "Inz-O5-B8g"; */
 "Inz-O5-B8g.ibExternalAccessibilityDescription" = "Idioma SRT/SSA";
@@ -86,10 +86,10 @@
 "mdO-Qu-3Pb.ibExternalAccessibilityDescription" = "Padrão";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Default flag. Mark the selected subtitles track as the default to be displayed on playback."; ObjectID = "mdO-Qu-3Pb"; */
-"mdO-Qu-3Pb.ibShadowedToolTip" = "Bandeira padrão. Marque a faixa de legendas selecionadas como o padrão a ser exibido na reprodução.";
+"mdO-Qu-3Pb.ibShadowedToolTip" = "Sinalizador padrão. Marca a faixa de legendas selecionada como padrão a ser exibida na reprodução.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "mVi-zH-KUq"; */
-"mVi-zH-KUq.title" = "Remova todas as faixas";
+"mVi-zH-KUq.title" = "Remover todas as faixas";
 
 /* Class = "NSTableColumn"; headerCell.title = "Track"; ObjectID = "N3S-st-yGv"; */
 "N3S-st-yGv.headerCell.title" = "Faixa";
@@ -98,16 +98,16 @@
 "ooy-Sh-Edm.title" = "Checar";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "Comportamento de seleção...";
+"oxg-bs-1si.title" = "Comportamento de seleção…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "Comportamento de seleção...";
+"pwm-PV-1x4.title" = "Comportamento de seleção…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
 "QRj-KI-a03.title" = "Texto";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure subtitle tracks Selection Behavior. These settings affect which tracks will be added to the subtitle tracks list, and the settings used for each track."; ObjectID = "QsM-28-Pya"; */
-"QsM-28-Pya.ibShadowedToolTip" = "Configurar a legenda rastreia Comportamento de seleção. Essas configurações afetam quais faixas serão adicionadas à lista de faixas de legenda e às configurações usadas para cada faixa.";
+"QsM-28-Pya.ibShadowedToolTip" = "Configurar o comportamento de seleção das faixas de legendas. Essas configurações afetam quais faixas serão adicionadas à lista de faixas de legendas e as configurações usadas para cada faixa.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Character Encoding"; ObjectID = "QV0-kE-4yR"; */
 "QV0-kE-4yR.ibExternalAccessibilityDescription" = "Codificação de Caracteres SRT/SSA";
@@ -116,7 +116,7 @@
 "QV0-kE-4yR.ibShadowedToolTip" = "Codificação/codeset de caracteres da faixa-fonte de formato SRT/SSA selecionada. Não se aplica a outros formatos.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "R8a-qg-ASg"; */
-"R8a-qg-ASg.title" = "Remova todas as faixas";
+"R8a-qg-ASg.title" = "Remover todas as faixas";
 
 /* Class = "NSButtonCell"; title = "Check"; ObjectID = "R9w-Bn-CCt"; */
 "R9w-Bn-CCt.title" = "Checar";
@@ -134,7 +134,7 @@
 "Tf3-cP-TGw.ibExternalAccessibilityDescription" = "Faixa selecionada";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Subtitles language and type."; ObjectID = "Tf3-cP-TGw"; */
-"Tf3-cP-TGw.ibShadowedToolTip" = "Idioma de legendas e tipo.";
+"Tf3-cP-TGw.ibShadowedToolTip" = "Idioma e tipo das legendas.";
 
 /* Class = "NSMenuItem"; title = "Item 3"; ObjectID = "ThR-Cn-Vfr"; */
 "ThR-Cn-Vfr.title" = "Item 3";
@@ -155,8 +155,8 @@
 "yEC-jb-q8b.title" = "Item 3";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Burned In"; ObjectID = "zpm-9Z-Hsq"; */
-"zpm-9Z-Hsq.ibExternalAccessibilityDescription" = "Queimado Em";
+"zpm-9Z-Hsq.ibExternalAccessibilityDescription" = "Embutida";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Burned In. Make the selected subtitles permanent by overlaying them onto the video track."; ObjectID = "zpm-9Z-Hsq"; */
-"zpm-9Z-Hsq.ibShadowedToolTip" = "Queimado Em. Torna permanentes as legendas selecionadas sobrepondo-as na faixa de vídeo.";
+"zpm-9Z-Hsq.ibShadowedToolTip" = "Embutida. Torna permanentes as legendas selecionadas sobrepondo-as à faixa de vídeo.";
 

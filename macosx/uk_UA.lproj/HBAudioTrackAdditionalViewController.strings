@@ -1,11 +1,47 @@
+/* Class = "NSTextFieldCell"; title = "Custom:"; ObjectID = "0Ut-zg-zW0"; */
+"0Ut-zg-zW0.title" = "Власний:";
+
+/* Class = "NSMenuItem"; title = "Remove all"; ObjectID = "4yK-81-w0w"; */
+"4yK-81-w0w.title" = "Видалити всі";
+
+/* Class = "NSTextFieldCell"; title = "Filters"; ObjectID = "9fv-Og-OMj"; */
+"9fv-Og-OMj.title" = "Фільтри";
+
+/* Class = "NSTableView"; ibExternalAccessibilityDescription = "Filters"; ObjectID = "ars-Tz-UZN"; */
+"ars-Tz-UZN.ibExternalAccessibilityDescription" = "Фільтри";
+
+/* Class = "NSTextFieldCell"; title = "Filter"; ObjectID = "cqc-si-0CR"; */
+"cqc-si-0CR.title" = "Фільтр";
+
+/* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "czd-P0-8ai"; */
+"czd-P0-8ai.title" = "Налаштування:";
+
 /* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "eBw-qE-Hyb"; */
 "eBw-qE-Hyb.title" = "Ім'я:";
+
+/* Class = "NSTextFieldCell"; title = "Metadata"; ObjectID = "efq-ic-w8O"; */
+"efq-ic-w8O.title" = "Метадані";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Track name"; ObjectID = "FpM-Jx-vLD"; */
 "FpM-Jx-vLD.ibExternalAccessibilityDescription" = "Назва треку";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Players may use this in the audio/subtitles selection list."; ObjectID = "FpM-Jx-vLD"; */
 "FpM-Jx-vLD.ibShadowedToolTip" = "Плеєри можуть використовувати його у списку вибору аудіо/субтитрів.";
+
+/* Class = "NSMenuItem"; title = "Remove"; ObjectID = "IGd-NX-U1l"; */
+"IGd-NX-U1l.title" = "Прибрати";
+
+/* Class = "NSMenuItem"; title = "Remove All"; ObjectID = "jDU-Mj-R1Y"; */
+"jDU-Mj-R1Y.title" = "Видалити всі";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "Kyv-Vm-7RC"; */
+"Kyv-Vm-7RC.title" = "Text Cell";
+
+/* Class = "NSMenuItem"; title = "Filters"; ObjectID = "mXM-Vc-HkU"; */
+"mXM-Vc-HkU.title" = "Фільтри";
+
+/* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "Nj1-Lv-TBY"; */
+"Nj1-Lv-TBY.title" = "Шаблон:";
 
 /* Class = "NSButtonCell"; title = "Done"; ObjectID = "Vzr-yd-VKe"; */
 "Vzr-yd-VKe.title" = "Готово";

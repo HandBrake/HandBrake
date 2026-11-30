@@ -1,237 +1,255 @@
-/* Class = "NSTableColumn"; headerCell.title = "Mixdown"; ObjectID = "0kT-0J-3k2"; */
-"0kT-0J-3k2.headerCell.title" = "Смесване";
+/* Class = "NSButtonCell"; title = "AC3"; ObjectID = "1f4-NH-5Tn"; */
+"1f4-NH-5Tn.title" = "AC3";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "1XC-VS-X3g"; */
-"1XC-VS-X3g.title" = "Text Cell";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports TrueHD. This permits TrueHD passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "2D8-ds-Gyd"; */
+"2D8-ds-Gyd.ibShadowedToolTip" = "Изберете това, ако устройството поддържа TrueHD. Това позволява подаване на TrueHD да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "3o5-Gn-Vao"; */
-"3o5-Gn-Vao.title" = "Text Cell";
+/* Class = "NSTableColumn"; headerCell.title = "Codec"; ObjectID = "2GC-LO-FbX"; */
+"2GC-LO-FbX.headerCell.title" = "Кодек";
 
-/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "6lx-af-rBL"; */
-"6lx-af-rBL.ibExternalAccessibilityDescription" = "Кодек";
+/* Class = "NSMenuItem"; title = "Unnamed Tracks"; ObjectID = "3Au-iM-NiT"; */
+"3Au-iM-NiT.title" = "Неназовани пътечки";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio encoder."; ObjectID = "6lx-af-rBL"; */
-"6lx-af-rBL.ibShadowedToolTip" = "Аудио енкодер:";
+/* Class = "NSButtonCell"; title = "ALAC"; ObjectID = "4Fb-B0-bVH"; */
+"4Fb-B0-bVH.title" = "ALAC";
 
-/* Class = "NSTextFieldCell"; title = "Audio encoder settings for each selected track:"; ObjectID = "007-WM-RmC"; */
-"007-WM-RmC.title" = "Настройки за аудио енкодера за всяка избрана пътечка";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "5gw-zK-vgw"; */
+"5gw-zK-vgw.title" = "Text Cell";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "7sl-o7-pUh"; */
-"7sl-o7-pUh.title" = "Text Cell";
+/* Class = "NSButtonCell"; title = "OK"; ObjectID = "5ri-Kt-dt3"; */
+"5ri-Kt-dt3.title" = "ОК";
 
-/* Class = "NSButtonCell"; title = "DTS"; ObjectID = "8mC-Wx-myL"; */
-"8mC-Wx-myL.title" = "DTS";
+/* Class = "NSButtonCell"; title = "FLAC"; ObjectID = "6JB-IJ-azS"; */
+"6JB-IJ-azS.title" = "FLAC";
 
-/* Class = "NSButtonCell"; title = "Use only first encoder for secondary audio"; ObjectID = "66v-2g-DHn"; */
-"66v-2g-DHn.title" = "Използвай само първия енкодер за второстепенно аудио";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "7kg-YC-qBC"; */
+"7kg-YC-qBC.ibShadowedToolTip" = "Поведение при избор на пътечки.\n\n„Няма“ не избира аудио пътечки по подразбиране.\n\n„Първи отговарящи избрани езици“ добавя първата аудио пътечка, отговаряща на всеки от избраните езици в източника.\n\n„Всички отговарящи избрани езици“ добавя всички аудио пътечки, отговарящи на всеки от избраните езици в източника.";
 
-/* Class = "NSMenuItem"; title = "Off"; ObjectID = "AaG-rx-x5W"; */
-"AaG-rx-x5W.title" = "Изключено";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports AAC. This permits AAC passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "7N7-RR-TOb"; */
+"7N7-RR-TOb.ibShadowedToolTip" = "Изберете това, ако устройството поддържа AAC. Това позволява подаване на AAC да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSTextFieldCell"; title = "Passthru Fallback:"; ObjectID = "AQe-Sg-Qgh"; */
-"AQe-Sg-Qgh.title" = "Резерва при подаване:";
+/* Class = "NSButtonCell"; title = "MP2"; ObjectID = "8ni-bn-MYE"; */
+"8ni-bn-MYE.title" = "MP2";
 
-/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "aQn-7q-tQG"; */
-"aQn-7q-tQG.title" = "Име:";
+/* Class = "NSSlider"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "9SH-sO-MKm"; */
+"9SH-sO-MKm.ibExternalAccessibilityDescription" = "КДО";
 
-/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Audio Track Languages"; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibExternalAccessibilityDescription" = "Езици за аудио пътечка";
+/* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "9SH-sO-MKm"; */
+"9SH-sO-MKm.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
 
-/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibShadowedToolTip" = "Избери езиците, които ще се използват с настройката \"Поведение на избрани пътечки\".";
+/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "36Q-wN-fUi"; */
+"36Q-wN-fUi.title" = "Table View Cell";
 
-/* Class = "NSTextField"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "BaY-Lo-8xn"; */
-"BaY-Lo-8xn.ibExternalAccessibilityDescription" = "КДО";
+/* Class = "NSButtonCell"; title = "Vorbis"; ObjectID = "39x-ez-hzs"; */
+"39x-ez-hzs.title" = "Vorbis";
 
-/* Class = "NSTextField"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "BaY-Lo-8xn"; */
-"BaY-Lo-8xn.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports Opus. This permits Opus passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "46s-if-hiq"; */
+"46s-if-hiq.ibShadowedToolTip" = "Изберете това, ако устройството поддържа Opus. Това позволява подаване на Opus да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports E-AC3. This permits E-AC3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "BK7-c4-kkk"; */
-"BK7-c4-kkk.ibShadowedToolTip" = "Изберете това, ако устройството поддържа E-AC3. Това позволява подаване на E-AC3 да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSButtonCell"; title = "PCM"; ObjectID = "a5g-L5-E4n"; */
+"a5g-L5-E4n.title" = "PCM";
 
-/* Class = "NSButtonCell"; title = "AAC"; ObjectID = "cUX-iP-UAs"; */
-"cUX-iP-UAs.title" = "AAC";
+/* Class = "NSTextFieldCell"; title = "Audio encoder settings for each selected track:"; ObjectID = "aaf-NF-czD"; */
+"aaf-NF-czD.title" = "Настройки за аудио енкодера за всяка избрана пътечка:";
 
-/* Class = "NSSlider"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "DbI-6O-BzA"; */
-"DbI-6O-BzA.ibExternalAccessibilityDescription" = "Усилване";
+/* Class = "NSMenuItem"; title = "None"; ObjectID = "AFD-BZ-nQf"; */
+"AFD-BZ-nQf.title" = "Няма";
 
-/* Class = "NSSlider"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "DbI-6O-BzA"; */
-"DbI-6O-BzA.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намаля звука на аудиото.";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports ALAC. This permits ALAC passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "Ay9-5w-zEf"; */
+"Ay9-5w-zEf.ibShadowedToolTip" = "Включете това, ако вашето устройство за възпроизвеждане поддържа ALAC. Това позволява да бъде избрано подаване на ALAC, когато е включен автоматичният избор на подаване.";
 
-/* Class = "NSSlider"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "DGi-Dl-5nh"; */
-"DGi-Dl-5nh.ibExternalAccessibilityDescription" = "КДО";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports MP3. This permits MP3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "BCH-8r-SDP"; */
+"BCH-8r-SDP.ibShadowedToolTip" = "Изберете това, ако устройството поддържа MP3. Това позволява подаване на MP3 да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "DGi-Dl-5nh"; */
-"DGi-Dl-5nh.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
+/* Class = "NSButtonCell"; title = "Opus"; ObjectID = "bkR-To-H9J"; */
+"bkR-To-H9J.title" = "Opus";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "dpw-He-8eZ"; */
-"dpw-He-8eZ.title" = "Text Cell";
+/* Class = "NSButtonCell"; title = "AAC"; ObjectID = "C3N-hB-Fxz"; */
+"C3N-hB-Fxz.title" = "AAC";
 
-/* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "Auto"; ObjectID = "DxT-bF-prJ"; */
-"DxT-bF-prJ.ibShadowedIsNilPlaceholder" = "Автоматично";
+/* Class = "NSMenuItem"; title = "Item"; ObjectID = "cvS-zd-iQz"; */
+"cvS-zd-iQz.title" = "Елемент";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports DTS. This permits DTS passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "E93-Md-aWa"; */
-"E93-Md-aWa.ibShadowedToolTip" = "Изберете това, ако устройството поддържа DTS. Това позволява подаване на DTS да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "d9e-qs-0Zf"; */
+"d9e-qs-0Zf.title" = "Отмяна";
 
-/* Class = "NSButtonCell"; title = "Opus"; ObjectID = "eA6-za-Up0"; */
-"eA6-za-Up0.title" = "Opus";
+/* Class = "NSMenuItem"; title = "All Tracks"; ObjectID = "dqp-DG-9fx"; */
+"dqp-DG-9fx.title" = "Всички пътечки";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports AC3. This permits AC3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "fgl-Ev-ELt"; */
-"fgl-Ev-ELt.ibShadowedToolTip" = "Изберете това, ако устройството поддържа AC3. Това позволява подаване на AC3 да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports FLAC. This permits FLAC passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "E0X-As-PTg"; */
+"E0X-As-PTg.ibShadowedToolTip" = "Изберете това, ако устройството поддържа FLAC. Това позволява подаване на FLAC да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "fH9-oV-QdJ"; */
-"fH9-oV-QdJ.title" = "Text Cell";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "f2L-dG-Ono"; */
+"f2L-dG-Ono.title" = "Text Cell";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports AAC. This permits AAC passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "fzd-MO-xaB"; */
-"fzd-MO-xaB.ibShadowedToolTip" = "Изберете това, ако устройството поддържа AAC. Това позволява подаване на AAC да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSMenuItem"; title = "Off"; ObjectID = "fkz-K6-TgW"; */
+"fkz-K6-TgW.title" = "Изключено";
 
-/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "GbM-vm-RC2"; */
-"GbM-vm-RC2.title" = "Поведение на избрани пътечки";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports DTS-HD. This permits DTS-HD passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "GcO-XL-Phb"; */
+"GcO-XL-Phb.ibShadowedToolTip" = "Изберете това, ако устройството поддържа DTS-HD. Това позволява подаване на DTS-HD да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports MP2. This permits MP2 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "GHJ-25-kZl"; */
-"GHJ-25-kZl.ibShadowedToolTip" = "Изберете това, ако устройството поддържа MP2. Това позволява подаване на MP2 да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio encoder to use when a track suitable for passthru is unavailable."; ObjectID = "Gnw-HK-flP"; */
+"Gnw-HK-flP.ibShadowedToolTip" = "Аудио енкодер, който да се използва, когато не е налична подходяща пътечка за подаване.";
 
-/* Class = "NSMenuItem"; title = "Unnamed Tracks"; ObjectID = "gjw-kg-H3W"; */
-"gjw-kg-H3W.title" = "Неназовани пътеки";
+/* Class = "NSButtonCell"; title = "E-AC3"; ObjectID = "go6-yY-nLG"; */
+"go6-yY-nLG.title" = "E-AC3";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports FLAC. This permits FLAC passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "gOm-E9-8K7"; */
-"gOm-E9-8K7.ibShadowedToolTip" = "Изберете това, ако устройството поддържа FLAC. Това позволява подаване на FLAC да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Mixdown"; ObjectID = "gOj-B9-Hs2"; */
+"gOj-B9-Hs2.ibExternalAccessibilityDescription" = "Смесване";
 
-/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "GZP-q7-SYy"; */
-"GZP-q7-SYy.title" = "Всички отговарящи избрани езици";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Mixdown type. Controls how multi-channel audio is mixed into fewer channels, or whether the original channels are preserved.\n\nDolby Surround and Dolby Pro Logic II convert multi-channel audio to stereo and matrix encode additional channels for surround reproduction on compatible equipment, while maintaining stereo compatibility."; ObjectID = "gOj-B9-Hs2"; */
+"gOj-B9-Hs2.ibShadowedToolTip" = "Тип смесване. Контролира начина на смесване на многоканален звук в по-малко канали или дали оригиналните канали се запазват.\n\nDolby Surround и Dolby Pro Logic II конвертират многоканално аудио в стерео и матрично кодират допълнителни канали за съраунд възпроизвеждане на съвместимо оборудване, като запазват стерео съвместимостта.";
 
-/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Bitrate"; ObjectID = "hHP-dw-nba"; */
-"hHP-dw-nba.ibExternalAccessibilityDescription" = "Побитова скорост";
+/* Class = "NSButtonCell"; title = "Use only first encoder for secondary audio"; ObjectID = "gp6-Za-RV3"; */
+"gp6-Za-RV3.title" = "Използвай само първия енкодер за второстепенно аудио";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio bit rate in kilobits per second (kbps). Smaller values reduce audio quality. Larger values use more data and may be less compatible."; ObjectID = "hHP-dw-nba"; */
-"hHP-dw-nba.ibShadowedToolTip" = "Побитова скорост на аудио в килобита в секунда (kbps). По-ниските стойности намаляват качеството на аудиото. По-високите стойности използват повече данни и може да са по-малко съвместими.";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "h8U-7E-gEB"; */
+"h8U-7E-gEB.title" = "Text Cell";
 
-/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Mixdown"; ObjectID = "igm-hS-rrD"; */
-"igm-hS-rrD.ibExternalAccessibilityDescription" = "Смесване";
+/* Class = "NSSlider"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "Ha6-IN-hpC"; */
+"Ha6-IN-hpC.ibExternalAccessibilityDescription" = "Усилване";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Mixdown type. Controls how multi-channel audio is mixed into fewer channels, or whether the original channels are preserved.\n\nDolby Surround and Dolby Pro Logic II convert multi-channel audio to stereo and matrix encode additional channels for surround reproduction on compatible equipment, while maintaining stereo compatibility."; ObjectID = "igm-hS-rrD"; */
-"igm-hS-rrD.ibShadowedToolTip" = "Тип смесване. Контролира начина на смесване на многоканален звук в по-малко канали или дали оригиналните канали се запазват.\n\nDolby Surround и Dolby Pro Logic II конвертират многоканално аудио в стерео и матрично кодират допълнителни канали за съраунд възпроизвеждане на съвместимо оборудване, като запазват стерео съвместимостта.";
+/* Class = "NSSlider"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "Ha6-IN-hpC"; */
+"Ha6-IN-hpC.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намалява силата на звука.";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports DTS-HD. This permits DTS-HD passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "IxI-o9-jMs"; */
-"IxI-o9-jMs.ibShadowedToolTip" = "Изберете това, ако устройството поддържа DTS-HD. Това позволява подаване на DTS-HD да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports MP2. This permits MP2 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "hxN-Fr-Msu"; */
+"hxN-Fr-Msu.ibShadowedToolTip" = "Изберете това, ако устройството поддържа MP2. Това позволява подаване на MP2 да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "jDd-Ji-7Sm"; */
-"jDd-Ji-7Sm.title" = "Първи отговарящи избрани езици";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "I5h-QA-APF"; */
+"I5h-QA-APF.title" = "Text Cell";
 
-/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "Jn4-1L-J1g"; */
-"Jn4-1L-J1g.title" = "Отмяна";
+/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Audio Track Languages"; ObjectID = "IDn-gG-57l"; */
+"IDn-gG-57l.ibExternalAccessibilityDescription" = "Езици за аудио пътечка";
 
-/* Class = "NSButtonCell"; title = "OK"; ObjectID = "kDe-1L-VkD"; */
-"kDe-1L-VkD.title" = "ОК";
+/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "IDn-gG-57l"; */
+"IDn-gG-57l.ibShadowedToolTip" = "Изберете езиците, които да се използват с настройката „Поведение при избор на пътечки“.";
 
-/* Class = "NSWindow"; title = "Audio Selection Behaviour"; ObjectID = "kwM-lz-5lG"; */
-"kwM-lz-5lG.title" = "Поведение на избрано аудио";
+/* Class = "NSTextFieldCell"; title = "Passthru Fallback:"; ObjectID = "IR3-cH-fil"; */
+"IR3-cH-fil.title" = "Резерва при подаване:";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio encoder to use when a track suitable for passthru is unavailable."; ObjectID = "LdN-Cx-ZJY"; */
-"LdN-Cx-ZJY.ibShadowedToolTip" = "Аудио енкодер, който да се използва, когато не е налична подходяща пътечка за подаване.";
+/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "JFv-Kg-dFJ"; */
+"JFv-Kg-dFJ.title" = "Първи отговарящи избрани езици";
 
-/* Class = "NSButtonCell"; title = "DTS-HD"; ObjectID = "LX6-kc-5vq"; */
-"LX6-kc-5vq.title" = "DTS-HD";
+/* Class = "NSButton"; ibShadowedToolTip = "Only the primary audio track will be encoded with the full encoder list. All additional audio tracks will be encoded with first encoder only."; ObjectID = "kl9-x8-gZ2"; */
+"kl9-x8-gZ2.ibShadowedToolTip" = "Само основната аудио пътечка ще бъде кодирана с пълния списък с енкодери. Всички допълнителни аудио пътечки ще бъдат кодирани само с първия енкодер.";
 
-/* Class = "NSTableColumn"; headerCell.title = "Samplerate"; ObjectID = "LxC-Qx-psh"; */
-"LxC-Qx-psh.headerCell.title" = "Честота на дискретизация";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports AC3. This permits AC3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "lEJ-Xa-mHv"; */
+"lEJ-Xa-mHv.ibShadowedToolTip" = "Изберете това, ако устройството поддържа AC3. Това позволява подаване на AC3 да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "mAT-Jp-SG1"; */
-"mAT-Jp-SG1.title" = "Езици:";
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "lgP-xp-VXQ"; */
+"lgP-xp-VXQ.ibExternalAccessibilityDescription" = "Усилване";
 
-/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "MiI-OV-waZ"; */
-"MiI-OV-waZ.title" = "0";
+/* Class = "NSTextField"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "lgP-xp-VXQ"; */
+"lgP-xp-VXQ.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намалява силата на звука.";
 
-/* Class = "NSMenuItem"; title = "None"; ObjectID = "mvw-Hg-JFM"; */
-"mvw-Hg-JFM.title" = "Няма";
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "lGU-KF-pe3"; */
+"lGU-KF-pe3.ibExternalAccessibilityDescription" = "КДО";
 
-/* Class = "NSTableColumn"; headerCell.title = "Gain"; ObjectID = "N7h-CJ-quV"; */
-"N7h-CJ-quV.headerCell.title" = "Усилване";
+/* Class = "NSTextField"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "lGU-KF-pe3"; */
+"lGU-KF-pe3.ibShadowedToolTip" = "Компресия на динамичен обхват. Намалява разликата в звука между шумни и тихи звуци. Прилага се само при пътечки източници AC-3, когато се кодират в друг формат.\n\n0: Не се прилага КДО.\n1: КДО се прилага според подсказки за компресия, налични в пътечката източник.\n\nСтойности над 1 още повече увеличават звука на тихите звуци. Стойности над 2.5 обикновено не са нужни и може да причинят доловимо изкривяване на звука.";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "oiD-QI-wly"; */
-"oiD-QI-wly.ibShadowedToolTip" = "Поведение при избор на писта.\n\nПо подразбиране няма да се избират аудиописти.\n\nFirst Matching Selected Languages (Първа, съответстваща на избраните езици) добавя първата аудиописта, съответстваща на всеки от избраните езици в източника.\n\nAll Matching Selected Languages (Всички, съответстващи на избраните езици) добавя всички аудиопътеки, съответстващи на всеки от избраните езици в източника.";
+/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Bitrate"; ObjectID = "llP-AX-bbA"; */
+"llP-AX-bbA.ibExternalAccessibilityDescription" = "Побитова скорост";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports TrueHD. This permits TrueHD passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "os0-Jl-OXF"; */
-"os0-Jl-OXF.ibShadowedToolTip" = "Изберете това, ако устройството поддържа TrueHD. Това позволява подаване на TrueHD да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio bit rate in kilobits per second (kbps). Smaller values reduce audio quality. Larger values use more data and may be less compatible."; ObjectID = "llP-AX-bbA"; */
+"llP-AX-bbA.ibShadowedToolTip" = "Побитова скорост на аудио в килобита в секунда (kbps). По-ниските стойности намаляват качеството на аудиото. По-високите стойности използват повече данни и може да са по-малко съвместими.";
 
-/* Class = "NSSegmentedCell"; otA-K4-TxM.ibShadowedToolTips[0] = "Add Audio Track"; ObjectID = "otA-K4-TxM"; */
-"otA-K4-TxM.ibShadowedToolTips[0]" = "Добави аудио пътечка";
+/* Class = "NSButtonCell"; title = "DTS-HD"; ObjectID = "Mij-JY-qk2"; */
+"Mij-JY-qk2.title" = "DTS-HD";
 
-/* Class = "NSSegmentedCell"; otA-K4-TxM.ibShadowedToolTips[1] = "Remove Selected Audio Track"; ObjectID = "otA-K4-TxM"; */
-"otA-K4-TxM.ibShadowedToolTips[1]" = "Премахни избраната аудио пътечка";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports E-AC3. This permits E-AC3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "Msh-0E-90W"; */
+"Msh-0E-90W.ibShadowedToolTip" = "Изберете това, ако устройството поддържа E-AC3. Това позволява подаване на E-AC3 да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "OVr-Jm-VrK"; */
-"OVr-Jm-VrK.title" = "0";
+/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "N27-Fi-l6O"; */
+"N27-Fi-l6O.title" = "Поведение при избор на пътечки:";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports Opus. This permits Opus passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "OWh-gZ-JcF"; */
-"OWh-gZ-JcF.ibShadowedToolTip" = "Изберете това, ако устройството поддържа Opus. Това позволява подаване на Opus да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSTableColumn"; headerCell.title = "DRC"; ObjectID = "nNS-6G-bhb"; */
+"nNS-6G-bhb.headerCell.title" = "КДО";
 
-/* Class = "NSTableColumn"; headerCell.title = "Codec"; ObjectID = "pR9-d4-SNf"; */
-"pR9-d4-SNf.headerCell.title" = "Кодек";
+/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Samplerate"; ObjectID = "O4j-65-8L5"; */
+"O4j-65-8L5.ibExternalAccessibilityDescription" = "Честота на дискретизация";
 
-/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Samplerate"; ObjectID = "r80-yv-59n"; */
-"r80-yv-59n.ibExternalAccessibilityDescription" = "Честота на дискретизация";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio sample rate in kilohertz (kHz). Auto is recommended."; ObjectID = "O4j-65-8L5"; */
+"O4j-65-8L5.ibShadowedToolTip" = "Честота на дискретизация на аудиото в килохерци (kHz). Автоматично е препоръчително.";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio sample rate in kilohertz (kHz). Auto is recommended."; ObjectID = "r80-yv-59n"; */
-"r80-yv-59n.ibShadowedToolTip" = "Честота на дискретизация на аудиото в килохерци (kHz). Автоматично е препоръчително.";
+/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "OAV-jK-FAs"; */
+"OAV-jK-FAs.title" = "Всички отговарящи избрани езици";
 
-/* Class = "NSButtonCell"; title = "Vorbis"; ObjectID = "rXl-qc-MHk"; */
-"rXl-qc-MHk.title" = "Vorbis";
+/* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "Auto"; ObjectID = "OIW-VX-6BO"; */
+"OIW-VX-6BO.ibShadowedIsNilPlaceholder" = "Автоматично";
 
-/* Class = "NSMenuItem"; title = "All Tracks"; ObjectID = "s0U-gp-0sK"; */
-"s0U-gp-0sK.title" = "всички пътечки";
+/* Class = "NSButtonCell"; title = "DTS"; ObjectID = "OOJ-d2-tpz"; */
+"OOJ-d2-tpz.title" = "DTS";
 
-/* Class = "NSButtonCell"; title = "ALAC"; ObjectID = "S0X-gJ-f6A"; */
-"S0X-gJ-f6A.title" = "ALAC";
+/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "PSa-M2-78g"; */
+"PSa-M2-78g.title" = "Име:";
 
-/* Class = "NSTextFieldCell"; title = "Auto Passthru:"; ObjectID = "s6s-EH-5CB"; */
-"s6s-EH-5CB.title" = "Автоматично подаване";
+/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "qc7-is-l0B"; */
+"qc7-is-l0B.ibExternalAccessibilityDescription" = "Кодек";
 
-/* Class = "NSButtonCell"; title = "MP3"; ObjectID = "sdZ-Rx-JoG"; */
-"sdZ-Rx-JoG.title" = "MP3";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio encoder."; ObjectID = "qc7-is-l0B"; */
+"qc7-is-l0B.ibShadowedToolTip" = "Аудио енкодер.";
 
-/* Class = "NSButtonCell"; title = "FLAC"; ObjectID = "sJU-xA-Jo1"; */
-"sJU-xA-Jo1.title" = "FLAC";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports PCM. This permits PCM passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "QL4-Lx-ehT"; */
+"QL4-Lx-ehT.ibShadowedToolTip" = "Включете това, ако вашето устройство за възпроизвеждане поддържа PCM. Това позволява да бъде избрано подаване на PCM, когато е включен автоматичният избор на подаване.";
 
-/* Class = "NSButtonCell"; title = "E-AC3"; ObjectID = "u9h-dn-wcK"; */
-"u9h-dn-wcK.title" = "E-AC3";
+/* Class = "NSTableColumn"; headerCell.title = "Filters"; ObjectID = "qNO-tF-7Xa"; */
+"qNO-tF-7Xa.headerCell.title" = "Филтри";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Only the primary audio track will be encoded with the full encoder list. All additional audio tracks will be encoded with first encoder only."; ObjectID = "uF5-6E-EIe"; */
-"uF5-6E-EIe.ibShadowedToolTip" = "Само основната аудио пътечка ще бъде кодирана с пълния списък с енкодери. Всички допълнителни аудио пътечки ще бъдат кодирани само с първия енкодер.";
+/* Class = "NSTextFieldCell"; title = "Auto Passthru:"; ObjectID = "R5M-d6-5l9"; */
+"R5M-d6-5l9.title" = "Автоматично подаване:";
 
-/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "uFK-z7-8Yj"; */
-"uFK-z7-8Yj.title" = "Text Cell";
+/* Class = "NSButtonCell"; title = "Passthru track name"; ObjectID = "RKd-eV-QLq"; */
+"RKd-eV-QLq.title" = "Име на подадената пътечка";
 
-/* Class = "NSMenuItem"; title = "Item"; ObjectID = "UJy-A2-Bb1"; */
-"UJy-A2-Bb1.title" = "Елемент";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "rmA-kj-F9u"; */
+"rmA-kj-F9u.title" = "Text Cell";
 
-/* Class = "NSTableColumn"; headerCell.title = "Bitrate"; ObjectID = "vhn-7C-4aZ"; */
-"vhn-7C-4aZ.headerCell.title" = "Побитова скорост";
+/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports DTS. This permits DTS passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "rNI-pj-P6u"; */
+"rNI-pj-P6u.ibShadowedToolTip" = "Изберете това, ако устройството поддържа DTS. Това позволява подаване на DTS да бъде избрано, когато автоматичното подаване е включено.";
 
-/* Class = "NSButtonCell"; title = "AC3"; ObjectID = "VnE-3R-bUf"; */
-"VnE-3R-bUf.title" = "AC3";
+/* Class = "NSButtonCell"; title = "Edit…"; ObjectID = "rol-Ac-ZXA"; */
+"rol-Ac-ZXA.title" = "Редактиране…";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Enable this if your playback device supports MP3. This permits MP3 passthru to be selected when automatic passthru selecion is enabled."; ObjectID = "vUx-OV-W5T"; */
-"vUx-OV-W5T.ibShadowedToolTip" = "Изберете това, ако устройството поддържа MP3. Това позволява подаване на MP3 да бъде избрано, когато автоматичното подаване е включено.";
+/* Class = "NSTextFieldCell"; title = "Autonaming:"; ObjectID = "roP-6N-PDf"; */
+"roP-6N-PDf.title" = "Автоматично именуване:";
 
-/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "XKL-2e-Dlv"; */
-"XKL-2e-Dlv.title" = "Table View Cell";
+/* Class = "NSTableColumn"; headerCell.title = "Samplerate"; ObjectID = "rzC-IK-5uD"; */
+"rzC-IK-5uD.headerCell.title" = "Честота на дискретизация";
 
-/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "xnA-03-Bul"; */
-"xnA-03-Bul.ibExternalAccessibilityDescription" = "Усилване";
+/* Class = "NSButtonCell"; title = "MP3"; ObjectID = "sxM-4J-bq1"; */
+"sxM-4J-bq1.title" = "MP3";
 
-/* Class = "NSTextField"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "xnA-03-Bul"; */
-"xnA-03-Bul.ibShadowedToolTip" = "Усилване на аудиото в децибели (dB). Увеличава или намаля звука на аудиото.";
+/* Class = "NSTableColumn"; headerCell.title = "Gain"; ObjectID = "t7n-RN-2Be"; */
+"t7n-RN-2Be.headerCell.title" = "Усилване";
 
-/* Class = "NSTextFieldCell"; title = "Autonaming:"; ObjectID = "XOM-af-vzp"; */
-"XOM-af-vzp.title" = "Автонамиране:";
+/* Class = "NSButtonCell"; title = "TrueHD"; ObjectID = "V9b-40-3Ir"; */
+"V9b-40-3Ir.title" = "TrueHD";
 
-/* Class = "NSButtonCell"; title = "MP2"; ObjectID = "Z8O-AS-UdA"; */
-"Z8O-AS-UdA.title" = "MP2";
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "WOg-K8-XjV"; */
+"WOg-K8-XjV.title" = "Text Cell";
 
-/* Class = "NSButtonCell"; title = "TrueHD"; ObjectID = "z9d-P3-6UP"; */
-"z9d-P3-6UP.title" = "TrueHD";
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "xdd-X6-LuW"; */
+"xdd-X6-LuW.title" = "0";
 
-/* Class = "NSTableColumn"; headerCell.title = "DRC"; ObjectID = "zX9-T9-wKy"; */
-"zX9-T9-wKy.headerCell.title" = "КДО";
+/* Class = "NSTableColumn"; headerCell.title = "Mixdown"; ObjectID = "xNC-wj-pqd"; */
+"xNC-wj-pqd.headerCell.title" = "Смесване";
+
+/* Class = "NSSegmentedCell"; yJB-9V-bd8.ibShadowedToolTips[0] = "Add Audio Track"; ObjectID = "yJB-9V-bd8"; */
+"yJB-9V-bd8.ibShadowedToolTips[0]" = "Добави аудио пътечка";
+
+/* Class = "NSSegmentedCell"; yJB-9V-bd8.ibShadowedToolTips[1] = "Remove Selected Audio Track"; ObjectID = "yJB-9V-bd8"; */
+"yJB-9V-bd8.ibShadowedToolTips[1]" = "Премахни избраната аудио пътечка";
+
+/* Class = "NSTextFieldCell"; title = "0"; ObjectID = "yk8-8q-Z7h"; */
+"yk8-8q-Z7h.title" = "0";
+
+/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "Ypa-cI-n36"; */
+"Ypa-cI-n36.title" = "Езици:";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "ZGx-44-qMn"; */
+"ZGx-44-qMn.title" = "Text Cell";
+
+/* Class = "NSTableColumn"; headerCell.title = "Quality"; ObjectID = "zio-Ye-VIi"; */
+"zio-Ye-VIi.headerCell.title" = "Качество";
 

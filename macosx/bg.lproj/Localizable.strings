@@ -2,7 +2,7 @@
 " (%@ %% of the source file)" = " (%@ %% от източника)";
 
 /* Preview -> size info label */
-" Scaled To Screen" = "Мащабиран до екран";
+" Scaled To Screen" = " Мащабиран до екран";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -81,7 +81,7 @@ File already exists alert -> message */
 "Add Titles To Queue" = "Добави заглавия на опашката";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Добави заглавия на опашката...";
+"Add Titles To Queue…" = "Добави заглавия на опашката…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -89,6 +89,12 @@ Touch bar */
 
 /* Preferences Advanced Toolbar Item */
 "Advanced" = "Разширени";
+
+/* Main Window -> Same as source destination open panel */
+"Allow" = "Разреши";
+
+/* Preferences -> Output Name Token */
+"Angle" = "Ъгъл";
 
 /* HBLanguage -> Any language */
 "Any" = "Всякакви";
@@ -108,8 +114,17 @@ Touch bar */
 /* Player HUD -> audio menu */
 "Audio" = "Аудио";
 
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Поведение при избор на аудио";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Средна побитова скорост (kbps)";
+
 /* Job statistics */
 "Average speed:" = "Средна скорост:";
+
+/* Preferences -> Output Name Token */
+"Bit Depth" = "Битова дълбочина";
 
 /* Copy Protection Alert -> second button
 Delete preset alert -> second button
@@ -138,6 +153,12 @@ Preferences -> Output Name Token */
 
 /* Preferences -> Output Name Token */
 "Codec" = "Кодек";
+
+/* Audio quality */
+"Constant Quality" = "Постоянно качество";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "Постоянното качество променя побитовата скорост, за да остане визуалното качество относително еднакво в цялото видео.\n\nПреместете плъзгача за качество надясно, за да увеличите качеството, или наляво, за да го намалите, на малки стъпки от плюс или минус 1-2.";
 
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "Продължи кодиране";
@@ -196,7 +217,10 @@ Queue done notification failed message */
 "Encode ready" = "Кодирането е готово";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode working" = "Кодирането работи";
+"Encode working" = "Кодирането е в процес";
+
+/* Preferences -> Output Name Token */
+"Encoder" = "Енкодер";
 
 /* No comment provided by engineer. */
 "Encoding %lu Jobs" = "Кодиране на %lu задачи";
@@ -213,8 +237,14 @@ Queue done notification failed message */
 /* Export presets save panel title */
 "Export presets" = "Експортиране на шаблони";
 
+/* Default name for a newly added excluded file extension */
+"extension" = "разширение";
+
 /* File already exists alert -> message */
 "File already exists." = "Файлът вече съществува.";
+
+/* Preferences Output File Name Toolbar Item */
+"File name" = "Име на файл";
 
 /* HBRange -> display name */
 "Frames" = "Кадри";
@@ -232,7 +262,13 @@ Queue done notification failed message */
 "HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "HandBrake не може да възпроизведе тази комбинация от видео/аудио/контейнер. Искате ли да го отворите във външен плеър?";
 
 /* Main Window -> Same as source destination open panel */
-"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "HandBrake няма разрешение да записва в тази папка. За да разрешите на HandBrake да записва в тази папка, щракнете върху „Allow“.";
+"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "HandBrake няма разрешение да записва в тази папка. За да разрешите на HandBrake да записва в тази папка, щракнете върху „Разреши“.";
+
+/* Preferences -> Output Name Token */
+"Height" = "Височина";
+
+/* Queue -> sidebar menu */
+"Hide Sidebar" = "Скрий страничната лента";
 
 /* Quit Alert -> informative text */
 "If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Ако изключите HandBrake, текущото кодиране ще бъде добавено в опашката при следващото стартиране. Искате ли да излезете все пак?";
@@ -243,12 +279,21 @@ Queue done notification failed message */
 /* Chapters import -> invalid CSV line count description */
 "Incorrect line count" = "Неправилен брой редове";
 
+/* Chapters import -> invalid CSV description */
+"Invalid chapters CSV file" = "Невалиден CSV файл с глави";
+
 /* Queue Edit Alert -> stop and edit first button
 Queue Stop Alert -> stop and remove first button */
 "Keep Encoding" = "Продължавай да кодираш";
 
 /* Touch bar */
 "Live Preview" = "Визуализация в реално време";
+
+/* Preferences -> Output Name Token */
+"Modification-Date" = "Дата на промяна";
+
+/* Preferences -> Output Name Token */
+"Modification-Time" = "Час на промяна";
 
 /* Queue undo action name */
 "Move Job in Queue" = "Премести задача на опашката";
@@ -258,6 +303,9 @@ Queue Stop Alert -> stop and remove first button */
 
 /* Add preset window -> My Presets */
 "My Presets" = "Моите шаблони";
+
+/* Audio quality */
+"N/A" = "Н/П";
 
 /* Queue status */
 "No encode pending" = "Няма чакащи кодирания";
@@ -315,6 +363,9 @@ Touch bar */
 /* Video -> Framerate */
 "Peak Framerate (VFR)" = "Максимална кадрова честота (VFR)";
 
+/* Queue Window Action Toolbar Item */
+"Perform tasks with the selected items" = "Изпълни задачи с избраните елементи";
+
 /* Touch bar */
 "Play/Pause" = "Възпроизвеждане/Пауза";
 
@@ -323,11 +374,14 @@ Rename preset window -> name alert informative text */
 "Please enter a name." = "Моля, въведете име.";
 
 /* Copy Protection Alert -> informative text */
-"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "HandBrake не поддържа премахването на защитите на копие. Ако желаете, може да използвате друг софтуер за тази задача. Това предупреждение ще се показва само веднъж при всяко изпълнение на HandBrake.";
+"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "Имайте предвид, че HandBrake не поддържа премахване на защитата срещу копиране от DVD дискове. Ако желаете, може да използвате друг софтуер за тази задача. Това предупреждение ще се показва само веднъж при всяко стартиране на HandBrake.";
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Предпочитания...";
+"Preferences…" = "Предпочитания…";
+
+/* Preferences -> Output Name Token */
+"Preset" = "Шаблон";
 
 /* Main Window Presets Toolbar Item */
 "Presets" = "Шаблони";
@@ -349,7 +403,10 @@ Preview -> window title */
 "Put Computer to Sleep" = "Заспиване на компютъра";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Оставете коктейла...";
+"Put down that cocktail…" = "Оставете коктейла…";
+
+/* Preferences -> Output Name Token */
+"Quality Type" = "Тип качество";
 
 /* Preferences -> Output Name Token */
 "Quality/Bitrate" = "Качество/Побитова скорост";
@@ -371,6 +428,9 @@ Queue window title */
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "Изход от HandBrake";
 
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Препоръчителните стойности са %1$d-%2$d. По-високите настройки за качество може да създадат изключително големи файлове.";
+
 /* Touch bar */
 "Remaining Time" = "Оставащо време";
 
@@ -381,13 +441,13 @@ Queue window title */
 "Remove Completed Jobs" = "Премахване на завършените задачи";
 
 /* HBQueueItemView -> Remove button accessibility label */
-"Remove job" = "Махни задача";
+"Remove job" = "Премахни задача";
 
 /* Queue undo action name */
-"Remove Job From Queue" = "Махни задачата от опашката";
+"Remove Job From Queue" = "Премахни задачата от опашката";
 
 /* Queue undo action name */
-"Remove Jobs From Queue" = "Махни задачите от опашката";
+"Remove Jobs From Queue" = "Премахни задачите от опашката";
 
 /* HBQueueItemView -> Encode state accessibility label */
 "Rescanning for editing" = "Повторно сканиране за редакция";
@@ -396,7 +456,7 @@ Queue window title */
 "Reset All Jobs" = "Възстановяване на всички задачи";
 
 /* Queue Window Action Toolbar Item */
-"Reset Failed Jobs" = "Рестартирай провалени задачи";
+"Reset Failed Jobs" = "Възстановяване на провалените задачи";
 
 /* Toolbar Pause Item */
 "Resume" = "Продължи";
@@ -405,8 +465,11 @@ Queue window title */
 Toolbar Pause Item */
 "Resume Encoding" = "Продължи кодиране";
 
+/* HBQueueItemView -> Reveal button accessibility label */
+"Reveal destination in Finder" = "Покажи изхода във Finder";
+
 /* Job statistics */
-"Run time:" = "Врем за изпълнение:";
+"Run time:" = "Време за изпълнение:";
 
 /* Export presets panel prompt */
 "Save" = "Запазване";
@@ -418,8 +481,11 @@ Touch bar */
 /* HBRange -> display name */
 "Seconds" = "Секунди";
 
+/* Queue Window When Done Toolbar Item */
+"Select an action to run when the queue is done" = "Изберете действие, което да се изпълни, когато опашката приключи";
+
 /* Queue Alert -> cancel rip informative text */
-"Select Continue Encoding to dismiss this dialog without making changes." = "Изберете Continue Encoding (Продължи кодирането), за да прекратите този диалогов прозорец, без да правите промени.";
+"Select Continue Encoding to dismiss this dialog without making changes." = "Изберете „Продължи кодиране“, за да затворите този диалогов прозорец, без да правите промени.";
 
 /* Preferences -> send to app destination open panel */
 "Select the desired external application" = "Изберете желаното външно приложение";
@@ -443,6 +509,9 @@ Touch bar */
 
 /* Main Window Presets Toolbar Item */
 "Show Queue Window" = "Покажи прозорец на опашката";
+
+/* Queue -> sidebar menu */
+"Show Sidebar" = "Покажи страничната лента";
 
 /* Queue Window When Done Toolbar Item */
 "Shut Down Computer" = "Изключване на компютъра";
@@ -469,7 +538,7 @@ Toolbar Start/Stop Item */
 "Start Encoding" = "Започни кодиране";
 
 /* Toolbar Start/Stop Item */
-"Start Queue" = "Начало на опашката";
+"Start Queue" = "Стартиране на опашката";
 
 /* Main Window Start Toolbar Item
 Touch bar */
@@ -502,13 +571,16 @@ Toolbar Start/Stop Item */
 "Stop Encoding and Edit" = "Спиране на кодиране и редактиране";
 
 /* Queue Edit Alert -> stop and edit message */
-"Stop This Encode and Edit It?" = "Спрете това кодиране и го редактирайте?";
+"Stop This Encode and Edit It?" = "Да се спре ли това кодиране и да се редактира?";
 
 /* Queue Stop Alert -> stop and remove message */
-"Stop This Encode and Remove It?" = "Спрете това кодиране и го премахнете?";
+"Stop This Encode and Remove It?" = "Да се спре ли това кодиране и да се премахне?";
 
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Субтитри";
+
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Поведение при избор на субтитри";
 
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "Компютърът ще се изключи, след като кодирането е готово.";
@@ -517,10 +589,10 @@ Toolbar Start/Stop Item */
 "The computer will sleep after encoding is done." = "Компютърът ще заспи, след като кодирането е готово.";
 
 /* Chapters import -> invalid CSV recovery suggestion */
-"The CSV file is not a valid chapters CSV file." = "CSV файлът не е валиден CSV файл.";
+"The CSV file is not a valid chapters CSV file." = "CSV файлът не е валиден CSV файл с глави.";
 
 /* Destination same as source alert -> informative text */
-"The destination is the same as the source, you can not overwrite your source file!" = "Дестинацията е същата като източника, не можете да презаписвате изходния си файл!";
+"The destination is the same as the source, you can not overwrite your source file!" = "Изходът е същият като източника, не можете да презапишете файла източник!";
 
 /* Chapters import -> invalid CSV line count recovery suggestion */
 "The line count in the chapters CSV file does not match the number of chapters in the movie." = "Броят на редовете в CSV файла с глави не съвпада с броя на главите във филма.";
@@ -541,6 +613,9 @@ Rename preset window -> name alert message */
 /* Preferences -> Output Name Token */
 "Title" = "Заглавие";
 
+/* Queue Window Details Toolbar Item */
+"Toggle details sidebar" = "Превключи страничната лента с подробности";
+
 /* HBLanguage -> Unknown language */
 "Unknown" = "Неизвестно";
 
@@ -551,7 +626,10 @@ Rename preset window -> name alert message */
 "Warning!" = "Внимание!";
 
 /* Queue Window When Done Toolbar Item */
-"When Done" = " При завършване";
+"When Done" = "При завършване";
+
+/* Preferences -> Output Name Token */
+"Width" = "Ширина";
 
 /* No comment provided by engineer. */
 "Working" = "Работи";
@@ -566,13 +644,13 @@ Rename preset window -> name alert message */
 "You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Избрали сте да изключите компютъра след кодиране. За да спрете изключването, отидете в настройките на HandBrake.";
 
 /* Queue Done Alert -> sleep informative text */
-"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Избрали сте да приспите компютъра след кодиране.За да спрете приспиването, отидете в настройките на HandBrake.";
+"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Избрали сте да приспите компютъра след кодиране. За да спрете приспиването, отидете в настройките на HandBrake.";
 
 /* Queue -> disk almost full alert informative text */
 "You need to make more space available on your destination disk." = "Трябва да освободите повече пространство на изходния си диск.";
 
 /* Queue -> disk almost full alert message */
-"Your destination disk is almost full." = "Вашият изходен диск е почни пълен.";
+"Your destination disk is almost full." = "Вашият изходен диск е почти пълен.";
 
 /* Queue done notification message */
 "Your encode %@ couldn't be completed." = "Вашето кодиране %@ не можа да завърши.";
@@ -583,4 +661,7 @@ Rename preset window -> name alert message */
 /* Queue Edit Alert -> stop and edit informative text
 Queue Stop Alert -> stop and remove informative text */
 "Your movie will be lost if you don't continue encoding." = "Филмът ви ще бъде загубен, ако не продължите да кодирате.";
+
+/* Queue done notification message */
+"Your queue is done!" = "Опашката е завършена!";
 

@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "Capítulos";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
 "1mY-Wc-qrc.ibShadowedToolTip" = "Determina a granularidade do controle x264 de qualidade constante. Valores menores permitem incrementos de qualidade mais finos.";
 
@@ -11,7 +14,7 @@
 "5AX-Hp-nby.ibShadowedToolTip" = "Duração máxima do título em segundos. Os títulos mais longos serão ignorados";
 
 /* Class = "NSButtonCell"; title = "Keep preset edits when selecting a new title"; ObjectID = "6Sg-su-vLd"; */
-"6Sg-su-vLd.title" = "Mantenha a predefinição das edições ao selecionar um novo título";
+"6Sg-su-vLd.title" = "Manter edições da predefinição ao selecionar um novo título";
 
 /* Class = "NSButtonCell"; title = "Show preview images on summary tab"; ObjectID = "7CY-9s-SGl"; */
 "7CY-9s-SGl.title" = "Mostrar imagens de visualização na guia de resumo";
@@ -20,28 +23,28 @@
 "7hX-9H-spK.title" = "Nenhum";
 
 /* Class = "NSMenuItem"; title = "Quit HandBrake"; ObjectID = "7JH-3c-gwW"; */
-"7JH-3c-gwW.title" = "Desista do Freio de Mão";
+"7JH-3c-gwW.title" = "Encerrar HandBrake";
 
 /* Class = "NSMenuItem"; title = "Do Nothing"; ObjectID = "7Qh-m6-OUo"; */
-"7Qh-m6-OUo.title" = "Fazer nada";
+"7Qh-m6-OUo.title" = "Não fazer nada";
 
 /* Class = "NSTextFieldCell"; title = "When Done:"; ObjectID = "9yk-Cr-cB6"; */
 "9yk-Cr-cB6.title" = "Quando Concluído:";
 
 /* Class = "NSButtonCell"; title = "Automatically check for updates weekly"; ObjectID = "305"; */
-"305.title" = "Verifique automaticamente se há atualizações semanais";
+"305.title" = "Verificar atualizações automaticamente toda semana";
 
 /* Class = "NSTextFieldCell"; title = "At Launch:"; ObjectID = "307"; */
-"307.title" = "No lançamento:";
+"307.title" = "Ao iniciar:";
 
 /* Class = "NSButtonCell"; title = "Store Activity Logs in same location as video"; ObjectID = "348"; */
-"348.title" = "Registros de atividades da loja no mesmo local que o vídeo";
+"348.title" = "Armazenar logs de atividades no mesmo local do vídeo";
 
 /* Class = "NSTextFieldCell"; title = "Activity Logs:"; ObjectID = "351"; */
 "351.title" = "Logs de Atividade:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "352"; */
-"352.ibShadowedToolTip" = "Número de visualizações de imagens para digitalizar. Valores mais altos podem aumentar a precisão automática de corte em detrimento do tempo de varredura do título.";
+"352.ibShadowedToolTip" = "Número de prévias de imagem a analisar. Valores mais altos podem aumentar a precisão do corte automático em detrimento do tempo de varredura do título.";
 
 /* Class = "NSMenuItem"; title = "10"; ObjectID = "355"; */
 "355.title" = "10";
@@ -53,10 +56,10 @@
 "357.title" = "20";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "359"; */
-"359.ibShadowedToolTip" = "Número de visualizações de imagens para digitalizar. Valores mais altos podem aumentar a precisão automática de corte em detrimento do tempo de varredura do título.";
+"359.ibShadowedToolTip" = "Número de prévias de imagem a analisar. Valores mais altos podem aumentar a precisão do corte automático em detrimento do tempo de varredura do título.";
 
 /* Class = "NSTextFieldCell"; title = "Number of picture previews to scan:"; ObjectID = "360"; */
-"360.title" = "Número de visualizações de imagens para digitalizar:";
+"360.title" = "Número de prévias de imagem a analisar:";
 
 /* Class = "NSMenuItem"; title = "25"; ObjectID = "361"; */
 "361.title" = "25";
@@ -65,10 +68,10 @@
 "362.title" = "30";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "363"; */
-"363.ibShadowedToolTip" = "Nível de verbosidade. Verbosidade estendida registra mais informações técnicas no Registro de Atividades. Verbosidade mínima registra menos.";
+"363.ibShadowedToolTip" = "Nível de detalhamento. O detalhamento estendido registra mais informações técnicas no log de atividades. O detalhamento mínimo registra menos.";
 
 /* Class = "NSMenuItem"; title = "Extended"; ObjectID = "368"; */
-"368.title" = "Extendido";
+"368.title" = "Estendido";
 
 /* Class = "NSMenuItem"; title = "Standard"; ObjectID = "369"; */
 "369.title" = "Padrão";
@@ -77,10 +80,10 @@
 "370.title" = "Minimizado";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "371"; */
-"371.ibShadowedToolTip" = "Nível de verbosidade. Verbosidade estendida registra mais informações técnicas no Registro de Atividades. Verbosidade mínima registra menos.";
+"371.ibShadowedToolTip" = "Nível de detalhamento. O detalhamento estendido registra mais informações técnicas no log de atividades. O detalhamento mínimo registra menos.";
 
 /* Class = "NSTextFieldCell"; title = "Verbosity Level:"; ObjectID = "372"; */
-"372.title" = "Nível de Verbosidade:";
+"372.title" = "Nível de detalhamento:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "387"; */
 "387.ibShadowedToolTip" = "Determina a granularidade do controle x264 de qualidade constante. Valores menores permitem incrementos de qualidade mais finos.";
@@ -107,7 +110,7 @@
 "398.ibShadowedToolTip" = "Use libdvdnav para ler DVDs. Só desabilite isso para DVDs problemáticos onde libdvdread funciona melhor (raro).";
 
 /* Class = "NSButtonCell"; title = "Use libdvdnav (instead of libdvdread)"; ObjectID = "399"; */
-"399.title" = "Use libdvdnav (em vez de libdvdread)";
+"399.title" = "Usar libdvdnav (em vez de libdvdread)";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Minimum title duration in seconds. Shorter titles will be skipped"; ObjectID = "480"; */
 "480.ibShadowedToolTip" = "Duração mínima do título em segundos. Títulos mais curtos serão ignorados.";
@@ -155,13 +158,13 @@
 "cI9-ML-lqx.title" = "Codificar até";
 
 /* Class = "NSTextFieldCell"; title = "Encoder:"; ObjectID = "cqp-xU-GOe"; */
-"cqp-xU-GOe.title" = "%1$@ ▸ Codificador: %2$@";
+"cqp-xU-GOe.title" = "Codificador:";
 
 /* Class = "NSMenuItem"; title = "Auto"; ObjectID = "cZP-RL-fcB"; */
 "cZP-RL-fcB.title" = "Auto";
 
 /* Class = "NSButtonCell"; title = "Also use in combination with software encoders"; ObjectID = "d9B-Vd-jMM"; */
-"d9B-Vd-jMM.title" = "Use também em combinação com codificadores de software";
+"d9B-Vd-jMM.title" = "Usar também em combinação com codificadores de software";
 
 /* Class = "NSButtonCell"; title = "Pause queue when switching to battery power"; ObjectID = "dMs-sk-W4G"; */
 "dMs-sk-W4G.title" = "Pausar a fila ao mudar para a energia da bateria";
@@ -170,13 +173,13 @@
 "Doh-Ja-Gh7.ibShadowedToolTip" = "Os decodificadores de hardware reduzirão o uso da CPU e o uso da bateria quando combinados com um codificador de hardware. Dependendo da velocidade da CPU, eles podem melhorar ou diminuir a velocidade de codificação.";
 
 /* Class = "NSButtonCell"; title = "Reset to \"Do nothing\" on launch"; ObjectID = "f47-PN-ctH"; */
-"f47-PN-ctH.title" = "Reset para \"Não Fazer nada\" no lançamento";
+"f47-PN-ctH.title" = "Redefinir para \"Não fazer nada\" ao iniciar";
 
 /* Class = "NSMenuItem"; title = "4"; ObjectID = "FB2-Vr-VKP"; */
 "FB2-Vr-VKP.title" = "4";
 
 /* Class = "NSButtonCell"; title = "Show notification when each job is completed"; ObjectID = "fdI-zP-r7j"; */
-"fdI-zP-r7j.title" = "Mostrar notificação quando cada trabalho for concluído";
+"fdI-zP-r7j.title" = "Mostrar notificação quando cada tarefa for concluída";
 
 /* Class = "NSButtonCell"; title = "Keep duplicate titles"; ObjectID = "FOr-iY-GVl"; */
 "FOr-iY-GVl.title" = "Manter títulos duplicados";
@@ -194,13 +197,13 @@
 "j6w-xf-tC0.title" = "Decodificador:";
 
 /* Class = "NSButtonCell"; title = "Ignore titles shorter than:"; ObjectID = "jNT-vQ-h0c"; */
-"jNT-vQ-h0c.title" = "Ignore títulos menores que:";
+"jNT-vQ-h0c.title" = "Ignorar títulos menores que:";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "None"; ObjectID = "JZb-Vz-cY4"; */
 "JZb-Vz-cY4.ibShadowedIsNilPlaceholder" = "Nenhum";
 
 /* Class = "NSTextFieldCell"; title = "jobs simultaneously"; ObjectID = "kBl-mO-erf"; */
-"kBl-mO-erf.title" = "trabalhos simultaneamente";
+"kBl-mO-erf.title" = "tarefas simultaneamente";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "kCF-8e-gXS"; */
 "kCF-8e-gXS.title" = "Célula de Exibição da Tabela";
@@ -215,13 +218,16 @@
 "l9y-MS-HnS.title" = "Célula de Texto";
 
 /* Class = "NSButtonCell"; title = "Remove old logs from main Activity Logs folder after 7 days"; ObjectID = "lgn-RF-k0d"; */
-"lgn-RF-k0d.title" = "Remova os registros antigos da pasta principal Activity Logs após 7 dias";
+"lgn-RF-k0d.title" = "Remover logs antigos da pasta principal de logs de atividades após 7 dias";
 
 /* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
 "MSp-go-i1C.title" = "Arraste rótulos para Formato para compor um formato de nomeação.";
 
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "Quadros";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
-"ODf-uW-BrD.title" = "Pausa na fila se o espaço do disco for menor do que:";
+"ODf-uW-BrD.title" = "Pausar a fila se o espaço em disco for menor que:";
 
 /* Class = "NSTableColumn"; headerCell.title = "Extensions"; ObjectID = "p5b-EU-Y2V"; */
 "p5b-EU-Y2V.headerCell.title" = "Extensões";
@@ -233,7 +239,10 @@
 "phv-oU-WnC.title" = ".m4v";
 
 /* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
-"PoY-PD-tSq.title" = "Ignore títulos maiores que:";
+"PoY-PD-tSq.title" = "Ignorar títulos maiores que:";
+
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "Intervalo:";
 
 /* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
 "Qdg-Tw-rlf.title" = "Mostrar notificação quando a fila for concluída";
@@ -242,7 +251,7 @@
 "saX-n7-YV0.title" = "Opções:";
 
 /* Class = "NSButtonCell"; title = "Clear completed jobs after an encode completes"; ObjectID = "szf-YE-Wml"; */
-"szf-YE-Wml.title" = "Limpar trabalhos concluídos após a conclusão de uma codificação";
+"szf-YE-Wml.title" = "Limpar tarefas concluídas após o término de uma codificação";
 
 /* Class = "NSButtonCell"; title = "Use ISO Date Format (YYYY-MM-DD)"; ObjectID = "t9b-CO-ShI"; */
 "t9b-CO-ShI.title" = "Usar o formato de data ISO (AAAA-MM-DD)";
@@ -250,11 +259,14 @@
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "Substituir sublinhados por espaços";
 
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "Segundos";
+
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "Nomear automaticamente arquivos de saída";
 
 /* Class = "NSButtonCell"; title = "Clear completed jobs at launch"; ObjectID = "uIJ-tX-PEA"; */
-"uIJ-tX-PEA.title" = "Limpar trabalhos concluídos no lançamento";
+"uIJ-tX-PEA.title" = "Limpar tarefas concluídas ao iniciar";
 
 /* Class = "NSTextFieldCell"; title = "Default MP4 Extension:"; ObjectID = "v6r-mL-XmA"; */
 "v6r-mL-XmA.title" = "Extensão MP4 padrão:";
@@ -284,13 +296,13 @@
 "wOW-0q-lpT.ibShadowedToolTip" = "Valores mais altos podem contribuir para a plena utilização da CPU caso uma única codificação não puder ser distribuída para todos os núcleos disponíveis da CPU.";
 
 /* Class = "NSButtonCell"; title = "Use same destination folder as source when possible"; ObjectID = "wXE-Fz-Dru"; */
-"wXE-Fz-Dru.title" = "Use a mesma pasta de destino que a de origem quando possível";
+"wXE-Fz-Dru.title" = "Usar a mesma pasta da origem como destino quando possível";
 
 /* Class = "NSMenuItem"; title = "Put Computer To Sleep"; ObjectID = "x7i-WX-w6l"; */
-"x7i-WX-w6l.title" = "Colocar computador para dormir";
+"x7i-WX-w6l.title" = "Colocar o computador em repouso";
 
 /* Class = "NSButtonCell"; title = "Change case to Title Case"; ObjectID = "Y9B-ue-3sE"; */
-"Y9B-ue-3sE.title" = "Mudar caso para Caso de Título";
+"Y9B-ue-3sE.title" = "Colocar as iniciais em maiúsculas";
 
 /* Class = "NSTextFieldCell"; title = "seconds"; ObjectID = "zOc-PA-WQr"; */
 "zOc-PA-WQr.title" = "segundos";
@@ -299,7 +311,7 @@
 "zot-Bx-Ch3.title" = "Navegar…";
 
 /* Class = "NSButtonCell"; title = "Show Open Source panel"; ObjectID = "Zqz-Kn-xOS"; */
-"Zqz-Kn-xOS.title" = "Mostrar painel Código Aberto";
+"Zqz-Kn-xOS.title" = "Mostrar painel Abrir origem";
 
 /* Class = "NSTokenField"; ibShadowedToolTip = "Drag labels to the Format field to compose a naming format."; ObjectID = "Zvg-MF-RQF"; */
 "Zvg-MF-RQF.ibShadowedToolTip" = "Arraste rótulos para o campo Formato para compor um formato de nomeação.";

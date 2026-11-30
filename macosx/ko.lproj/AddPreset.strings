@@ -2,22 +2,22 @@
 "5Xb-gz-QEa.title" = "취소";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Enter a description for the new preset. The description will be shown when hovering the cursor over the preset in the presets list."; ObjectID = "8kl-Sh-Gh7"; */
-"8kl-Sh-Gh7.ibShadowedToolTip" = "새 사전설정을 위해 설명을 입력하십시오. 이 설명은 사전설정 목록에서 커서를 가져갈 때 표시됩니다.";
+"8kl-Sh-Gh7.ibShadowedToolTip" = "새 사전설정의 설명을 입력하십시오. 이 설명은 사전설정 목록에서 해당 사전설정 위에 커서를 올리면 표시됩니다.";
 
 /* Class = "NSTextFieldCell"; title = "Resolution Limit:"; ObjectID = "75B-xq-Qbe"; */
 "75B-xq-Qbe.title" = "해상도 제한:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "a0j-nw-n23"; */
-"a0j-nw-n23.title" = "동작 선택...";
+"a0j-nw-n23.title" = "선택 동작…";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "aez-2b-JXx"; */
-"aez-2b-JXx.ibShadowedToolTip" = "선택 동작은 프리셋을 선택할 때 사용되는 트랙과 설정을 결정합니다.";
+"aez-2b-JXx.ibShadowedToolTip" = "선택 동작은 사전설정을 선택할 때 사용되는 트랙과 설정을 결정합니다.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Enter a name for the new preset. This name will be displayed in the presets list."; ObjectID = "aKg-n4-OUS"; */
-"aKg-n4-OUS.ibShadowedToolTip" = "새 사전설정을 위해 이름을 입력하십시오. 이 이름은 사전설정 목록에 표시됩니다.";
+"aKg-n4-OUS.ibShadowedToolTip" = "새 사전설정의 이름을 입력하십시오. 이 이름은 사전설정 목록에 표시됩니다.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Picture Size controls how video dimensions are applied when selecting the preset.\n\nNone uses the currently set dimensions.\n\nCustom allows you to set a maximum width and/or height.\n\nSource maximum uses the full dimensions of each source."; ObjectID = "bma-pS-phM"; */
-"bma-pS-phM.ibShadowedToolTip" = "화면 크기는 사전 설정을 선택할 때 동영상 크기를 적용하는 방법을 제어합니다.\n\n없음은 현재 설정된 치수를 사용합니다.\n\n사용자 지정은 최대 너비 및/또는 높이를 설정할 수 있습니다.\n\n소스 최대는 각 소스의 전체 치수를 사용합니다.";
+"bma-pS-phM.ibShadowedToolTip" = "영상 크기는 사전설정을 선택할 때 비디오 크기를 적용하는 방법을 제어합니다.\n\n없음은 현재 설정된 크기를 사용합니다.\n\n사용자 지정은 최대 너비 및/또는 높이를 설정할 수 있습니다.\n\n원본 최대는 각 원본의 전체 크기를 사용합니다.";
 
 /* Class = "NSWindow"; title = "New Preset"; ObjectID = "dbZ-Wo-9nG"; */
 "dbZ-Wo-9nG.title" = "새 사전설정";
@@ -26,10 +26,10 @@
 "Deg-rS-mRc.title" = "추가";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Picture Width"; ObjectID = "gOg-oO-8ar"; */
-"gOg-oO-8ar.ibExternalAccessibilityDescription" = "사진 너비";
+"gOg-oO-8ar.ibExternalAccessibilityDescription" = "영상 너비";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Maximum video storage width in pixels allowed by the preset. Set to 0 for unlimited width."; ObjectID = "gOg-oO-8ar"; */
-"gOg-oO-8ar.ibShadowedToolTip" = "사전 설정에서 허용하는 비디오의 최대 가로값. 0으로 설정시 무제한.";
+"gOg-oO-8ar.ibShadowedToolTip" = "사전설정에서 허용하는 최대 비디오 저장 너비(픽셀). 0으로 설정하면 너비 제한이 없습니다.";
 
 /* Class = "NSTextFieldCell"; title = "Description:"; ObjectID = "hc8-1h-Jye"; */
 "hc8-1h-Jye.title" = "설명:";
@@ -44,26 +44,26 @@
 "jhj-Et-ncF.title" = "사전설정 이름:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "LPX-Rc-KLa"; */
-"LPX-Rc-KLa.title" = "동작 선택...";
+"LPX-Rc-KLa.title" = "선택 동작…";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Picture Height"; ObjectID = "Mga-dS-8BF"; */
-"Mga-dS-8BF.ibExternalAccessibilityDescription" = "사진 높이";
+"Mga-dS-8BF.ibExternalAccessibilityDescription" = "영상 높이";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Maximum video storage height in pixels allowed by the preset. Set to 0 for unlimited height."; ObjectID = "Mga-dS-8BF"; */
-"Mga-dS-8BF.ibShadowedToolTip" = "사전 설정에서 허용하는 비디오의 최대 세로값. 0으로 설정시 무제한";
+"Mga-dS-8BF.ibShadowedToolTip" = "사전설정에서 허용하는 최대 비디오 저장 높이(픽셀). 0으로 설정하면 높이 제한이 없습니다.";
 
 /* Class = "NSTextFieldCell"; title = "x"; ObjectID = "Nfk-ix-xIv"; */
 "Nfk-ix-xIv.title" = "x";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "nWJ-0b-fUA"; */
-"nWJ-0b-fUA.ibShadowedToolTip" = "선택 동작은 프리셋을 선택할 때 사용되는 트랙과 설정을 결정합니다.";
+"nWJ-0b-fUA.ibShadowedToolTip" = "선택 동작은 사전설정을 선택할 때 사용되는 트랙과 설정을 결정합니다.";
 
 /* Class = "NSTextFieldCell"; title = "Subtitles:"; ObjectID = "OYE-GG-Vo3"; */
 "OYE-GG-Vo3.title" = "자막:";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "Sf8-HP-mhE"; */
-"Sf8-HP-mhE.title" = "새로운 카테고리...";
+"Sf8-HP-mhE.title" = "새로운 카테고리…";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Resolution Limit allows you to set a maximum width and/or height."; ObjectID = "z6B-ig-ouq"; */
-"z6B-ig-ouq.ibShadowedToolTip" = "해상도 제한으로 가로 세로의 최대값을 설정할 수 있습니다.";
+"z6B-ig-ouq.ibShadowedToolTip" = "해상도 제한으로 최대 너비 및/또는 높이를 설정할 수 있습니다.";
 

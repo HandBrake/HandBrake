@@ -1,5 +1,5 @@
 /* Class = "NSWindow"; title = "Rename Preset"; ObjectID = "C4G-OG-ksc"; */
-"C4G-OG-ksc.title" = "Byt namn på förval";
+"C4G-OG-ksc.title" = "Byt namn på förinställning";
 
 /* Class = "NSTextFieldCell"; title = "New description:"; ObjectID = "GiC-Xi-NGv"; */
 "GiC-Xi-NGv.title" = "Ny beskrivning:";
@@ -11,7 +11,7 @@
 "NQn-fS-Rbd.title" = "Inget namn";
 
 /* Class = "NSTextFieldCell"; title = "New preset name:"; ObjectID = "Pe0-gr-Yv4"; */
-"Pe0-gr-Yv4.title" = "Nytt förvalsnamn:";
+"Pe0-gr-Yv4.title" = "Nytt förinställningsnamn:";
 
 /* Class = "NSButtonCell"; title = "Rename"; ObjectID = "Z9M-dc-5Ml"; */
 "Z9M-dc-5Ml.title" = "Byt namn";

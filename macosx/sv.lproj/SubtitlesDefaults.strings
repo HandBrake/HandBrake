@@ -1,90 +1,87 @@
-/* Class = "NSButtonCell"; title = "Add Closed Captions when available"; ObjectID = "66v-2g-DHn"; */
-"66v-2g-DHn.title" = "Lägg till dold bildtext när möjligt";
+/* Class = "NSButton"; ibShadowedToolTip = "Add Closed Caption subtitles as a soft subtitle track (not burned-in)."; ObjectID = "2YS-Sp-l3C"; */
+"2YS-Sp-l3C.ibShadowedToolTip" = "Lägg till Closed Caption-undertexter som ett valbart undertextspår (inte inbränt).";
 
-/* Class = "NSButtonCell"; title = "DVD Subtitles"; ObjectID = "69Q-xB-Vyq"; */
-"69Q-xB-Vyq.title" = "Dvd-undertexter";
+/* Class = "NSTextFieldCell"; title = "Only one subtitles burn-in option will be applied, starting with the first (top)."; ObjectID = "5yq-Cn-oOI"; */
+"5yq-Cn-oOI.title" = "Endast ett alternativ för inbränning av undertexter tillämpas, med början från det första (översta).";
 
-/* Class = "NSTextFieldCell"; title = "Burn-In Behavior:"; ObjectID = "640-NB-Uby"; */
-"640-NB-Uby.title" = "Beteende för inbränning:";
+/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "Arj-fH-lQr"; */
+"Arj-fH-lQr.title" = "Namn:";
 
-/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Subtitles Track Languages"; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibExternalAccessibilityDescription" = "Språk för undertextspår";
+/* Class = "NSButton"; ibShadowedToolTip = "Foreign Audio Search scans the source for short sequences of foreign or alien audio that are displayed by default."; ObjectID = "b16-q9-bqf"; */
+"b16-q9-bqf.ibShadowedToolTip" = "Sökning efter främmande ljud söker igenom källan efter korta sekvenser med främmande eller utomjordiskt ljud som ska visas som standard.";
 
-/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "aTC-39-h6S"; */
-"aTC-39-h6S.ibShadowedToolTip" = "Välj språken att använda med inställningen för spårvalsbeteende.";
+/* Class = "NSMenuItem"; title = "None"; ObjectID = "cA2-Ju-32n"; */
+"cA2-Ju-32n.title" = "Ingen";
 
-/* Class = "NSButtonCell"; title = "Blu-ray Subtitles"; ObjectID = "bfV-9D-6dh"; */
-"bfV-9D-6dh.title" = "Bluray-undertexter";
+/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "cto-Yi-fFq"; */
+"cto-Yi-fFq.title" = "Alla matchande valda språk";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded. Use this option if your playback software or device does not support DVD subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "ceZ-On-t5S"; */
-"ceZ-On-t5S.ibShadowedToolTip" = "Bränn in första valda dvd-undertextspåret. Alla andra dvd-undertextspår kommer att förkastas. Använd detta alternativ om din uppspelningsprogramvara eller -enhet inte har stöd för dvd-undertexter.\n\nEndast ett undertextspår kan brännas in.";
+/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "d9R-35-s5x"; */
+"d9R-35-s5x.title" = "Beteende för spårval:";
 
-/* Class = "NSMenuItem"; title = "Foreign Audio, then First Selected Track"; ObjectID = "d79-2j-fhc"; */
-"d79-2j-fhc.title" = "Utländskt ljud, sedan första valda spåret";
+/* Class = "NSButtonCell"; title = "Add Foreign Audio Search"; ObjectID = "ew9-7e-C13"; */
+"ew9-7e-C13.title" = "Lägg till sökning av utländskt ljud";
 
-/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "ego-rt-a64"; */
-"ego-rt-a64.title" = "Avbryt";
+/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "EYz-gw-JND"; */
+"EYz-gw-JND.title" = "Tabellvycell";
 
-/* Class = "NSMenuItem"; title = "None"; ObjectID = "ej8-4k-1vd"; */
-"ej8-4k-1vd.title" = "Ingen";
+/* Class = "NSButtonCell"; title = "Blu-ray Subtitles"; ObjectID = "fHe-Hc-hs6"; */
+"fHe-Hc-hs6.title" = "Blu-ray-undertexter";
 
-/* Class = "NSTextFieldCell"; title = "Track Selection Behavior:"; ObjectID = "GbM-vm-RC2"; */
-"GbM-vm-RC2.title" = "Beteende för spårval:";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Burn-In Behavior. Select which subtitles to make permanent by overlaying them onto the video track.\n\nOnly one subtitles track can be burned in."; ObjectID = "Fz3-EK-1bu"; */
+"Fz3-EK-1bu.ibShadowedToolTip" = "Beteende för inbränning. Välj vilka undertexter som ska göras permanenta genom att lägga dem över videospåret. Endast ett undertextspår kan brännas in.";
 
-/* Class = "NSMenuItem"; title = "All Matching Selected Languages"; ObjectID = "GZP-q7-SYy"; */
-"GZP-q7-SYy.title" = "Alla matchande valda språk";
+/* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "hbS-kz-SDH"; */
+"hbS-kz-SDH.title" = "Avbryt";
 
-/* Class = "NSButtonCell"; title = "OK"; ObjectID = "iLI-Nb-D7t"; */
-"iLI-Nb-D7t.title" = "Ok";
+/* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Subtitles Track Languages"; ObjectID = "hG9-BL-MgD"; */
+"hG9-BL-MgD.ibExternalAccessibilityDescription" = "Språk för undertextspår";
 
-/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "jDd-Ji-7Sm"; */
-"jDd-Ji-7Sm.title" = "Första matchande valda språken";
+/* Class = "NSScrollView"; ibShadowedToolTip = "Select the languages to use with the Track Selection Behavior setting."; ObjectID = "hG9-BL-MgD"; */
+"hG9-BL-MgD.ibShadowedToolTip" = "Välj språk som ska användas med inställningen för spårvalsbeteende.";
 
-/* Class = "NSWindow"; title = "Subtitles Selection Behaviour"; ObjectID = "kwM-lz-5lG"; */
-"kwM-lz-5lG.title" = "Beteende för undertextval";
+/* Class = "NSMenuItem"; title = "Foreign Audio, then First Selected Track"; ObjectID = "HnL-cN-cTA"; */
+"HnL-cN-cTA.title" = "Utländskt ljud, sedan första valda spåret";
 
-/* Class = "NSButtonCell"; title = "Passthru track name"; ObjectID = "KXY-tz-asI"; */
-"KXY-tz-asI.title" = "Passthru-spårnamn";
+/* Class = "NSButtonCell"; title = "OK"; ObjectID = "ktK-20-mxi"; */
+"ktK-20-mxi.title" = "OK";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Burn-In Behavior. Select which subtitles to make permanent by overlaying them onto the video track.\n\nOnly one subtitles track can be burned in."; ObjectID = "Lsa-kB-2BP"; */
-"Lsa-kB-2BP.ibShadowedToolTip" = "Beteende för inbränning. Välj vilka undertexter som ska göras permanenta genom att överlägga dem på videospåret.\n\nEndast ett undertextspår kan brännas in.";
+/* Class = "NSButtonCell"; title = "Passthru track name"; ObjectID = "KwV-zf-Ada"; */
+"KwV-zf-Ada.title" = "Genomströmningsspårnamn";
 
-/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "mAT-Jp-SG1"; */
-"mAT-Jp-SG1.title" = "Språk:";
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "L4u-cl-7nw"; */
+"L4u-cl-7nw.ibShadowedToolTip" = "Spårvalsbeteende. ”Ingen” väljer inga ljudspår som standard. ”Första matchande valda språk” lägger till det första ljudspåret som matchar vart och ett av de valda språken i källan. ”Alla matchande valda språk” lägger till alla ljudspår som matchar vart och ett av de valda språken i källan.";
 
-/* Class = "NSMenuItem"; title = "First Selected Track"; ObjectID = "mnl-P8-dtK"; */
-"mnl-P8-dtK.title" = "Första valda spåret";
+/* Class = "NSButtonCell"; title = "DVD Subtitles"; ObjectID = "LQn-Tx-Itg"; */
+"LQn-Tx-Itg.title" = "DVD-undertexter";
 
-/* Class = "NSMenuItem"; title = "None"; ObjectID = "mvw-Hg-JFM"; */
-"mvw-Hg-JFM.title" = "Ingen";
+/* Class = "NSTextFieldCell"; title = "Burn-In Behavior:"; ObjectID = "nbE-9M-KG4"; */
+"nbE-9M-KG4.title" = "Beteende för inbränning:";
 
-/* Class = "NSTextFieldCell"; title = "Only one subtitles burn-in option will be applied, starting with the first (top)."; ObjectID = "N4s-K9-RwM"; */
-"N4s-K9-RwM.title" = "Endast ett alternativ för inbränning av undertexter kommer att verkställa, börjar med första (överst).";
+/* Class = "NSMenuItem"; title = "First Selected Track"; ObjectID = "NYL-Tf-fS5"; */
+"NYL-Tf-fS5.title" = "Första valda spåret";
 
-/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "NJl-q3-zXL"; */
-"NJl-q3-zXL.title" = "Alternativ:";
+/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded. Use this option if your playback software or device does not support DVD subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "OyY-SA-aGd"; */
+"OyY-SA-aGd.ibShadowedToolTip" = "Bränn in första valda dvd-undertextspåret. Alla andra dvd-undertextspår kommer att förkastas. Använd detta alternativ om din uppspelningsprogramvara eller -enhet inte har stöd för dvd-undertexter.\n\nEndast ett undertextspår kan brännas in.";
 
-/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "Nks-nt-ePt"; */
-"Nks-nt-ePt.title" = "Namn:";
+/* Class = "NSTextFieldCell"; title = "Languages:"; ObjectID = "P5Q-yF-fLB"; */
+"P5Q-yF-fLB.title" = "Språk:";
 
-/* Class = "NSPopUpButton"; ibShadowedToolTip = "Track Selection Behavior.\n\nNone will not select any audio tracks by default.\n\nFirst Matching Selected Languages adds the first audio track matching each of the selected languages present in the source.\n\nAll Matching Selected Languages adds all audio tracks matching each of the selected languages present in the source."; ObjectID = "oiD-QI-wly"; */
-"oiD-QI-wly.ibShadowedToolTip" = "Spårvalsbeteende.\n\nIngen kommer inte att välja några ljudspår som standard.\n\nFörsta matchande valda språken lägger till första ljudspåret som matchar varje valt språk som finns i källan.\n\nAlla matchande valda språk lägger till alla ljudspår som matchar varenda av de valda språken som finns i källan.";
+/* Class = "NSButtonCell"; title = "Add Closed Captions when available"; ObjectID = "s9B-cy-uLG"; */
+"s9B-cy-uLG.title" = "Lägg till Closed Caption-undertexter när de är tillgängliga";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Foreign Audio Search scans the source for short sequences of foreign or alien audio that are displayed by default."; ObjectID = "OOC-GZ-OFA"; */
-"OOC-GZ-OFA.ibShadowedToolTip" = "Sökning efter utländska ljud söker igenom källan för kort sekvenser av utländska eller liknande ljud som visas som standard.";
+/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded. Use this option if your playback software or device does not support Blu-ray subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "TPY-sf-b96"; */
+"TPY-sf-b96.ibShadowedToolTip" = "Bränn in första valda Blu-ray-undertextspåret. Alla andra Blu-ray-undertextspår kommer att förkastas. Använd detta alternativ om din uppspelningsprogramvara eller -enhet inte har stöd för Blu-ray-undertexter.\n\nEndast ett undertextspår kan brännas in.";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Burn in the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded. Use this option if your playback software or device does not support Blu-ray subtitles.\n\nOnly one subtitles track can be burned in."; ObjectID = "Px8-G6-NVX"; */
-"Px8-G6-NVX.ibShadowedToolTip" = "Bränn in första valda Blu-ray-undertextspåret. Alla andra Blu-ray-undertextspår kommer att förkastas. Använd detta alternativ om din uppspelningsprogramvara eller -enhet inte har stöd för Blu-ray-undertexter.\n\nEndast ett undertextspår kan brännas in.";
+/* Class = "NSMenuItem"; title = "First Matching Selected Languages"; ObjectID = "VJK-C2-Nyu"; */
+"VJK-C2-Nyu.title" = "Första matchande valda språken";
 
-/* Class = "NSMenuItem"; title = "Foreign Audio Subtitles Track"; ObjectID = "QRd-XH-6TH"; */
-"QRd-XH-6TH.title" = "Undertextspår med utländskt ljud";
+/* Class = "NSMenuItem"; title = "Foreign Audio Subtitles Track"; ObjectID = "W9V-sQ-3qe"; */
+"W9V-sQ-3qe.title" = "Undertextspår med utländskt ljud";
 
-/* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "qVQ-fS-w1S"; */
-"qVQ-fS-w1S.title" = "Tabellvycell";
+/* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "WyJ-yM-NtQ"; */
+"WyJ-yM-NtQ.title" = "Alternativ:";
 
-/* Class = "NSButton"; ibShadowedToolTip = "Add Closed Caption subtitles as a soft subtitle track (not burned-in)."; ObjectID = "uF5-6E-EIe"; */
-"uF5-6E-EIe.ibShadowedToolTip" = "Lägg till dold undertext som ett mjukt undertextspår (inte inbränt).";
-
-/* Class = "NSButtonCell"; title = "Add Foreign Audio Search"; ObjectID = "vNY-OC-hTJ"; */
-"vNY-OC-hTJ.title" = "Lägg till sökning av utländskt ljud";
+/* Class = "NSMenuItem"; title = "None"; ObjectID = "YGA-Iw-5Qi"; */
+"YGA-Iw-5Qi.title" = "Ingen";
 

@@ -5,7 +5,7 @@
 "5Rl-P0-bhc.title" = "테이블 보기 셀";
 
 /* Class = "NSMenuItem"; title = "Show Destination in Finder"; ObjectID = "c1Z-ZC-b8b"; */
-"c1Z-ZC-b8b.title" = "Finder 에서 대상 보기";
+"c1Z-ZC-b8b.title" = "Finder에서 대상 보기";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "DTF-om-j0l"; */
 "DTF-om-j0l.title" = "편집";
@@ -25,11 +25,14 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "텍스트 셀";
 
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "중지 동작 추가";
+
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
 "NN5-Yq-Cth.title" = "맨 위로 이동";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "Pps-jm-zcd"; */
-"Pps-jm-zcd.title" = "Finder 에서 원본 보기";
+"Pps-jm-zcd.title" = "Finder에서 원본 보기";
 
 /* Class = "NSMenuItem"; title = "Reset"; ObjectID = "xMs-43-lL0"; */
 "xMs-43-lL0.title" = "재설정";

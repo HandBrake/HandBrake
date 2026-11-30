@@ -81,7 +81,7 @@ File already exists alert -> message */
 "Add Titles To Queue" = "添加标题到队列";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "添加标题到队列...";
+"Add Titles To Queue…" = "添加标题到队列…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -113,6 +113,12 @@ Touch bar */
 
 /* Player HUD -> audio menu */
 "Audio" = "音频";
+
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "音频选择行为";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "平均码率 (kbps)";
 
 /* Job statistics */
 "Average speed:" = "平均速度：";
@@ -146,7 +152,13 @@ Preferences -> Output Name Token */
 "Choose" = "选择";
 
 /* Preferences -> Output Name Token */
-"Codec" = "编码";
+"Codec" = "编解码器";
+
+/* Audio quality */
+"Constant Quality" = "恒定质量";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "恒定画质：通过调整码率，确保视频全程的视觉质量保持相对一致。\n\n画质滑动条滑块向右拖动可提高画质，向左拖动可降低画质，每次增减 1-2 个单位。";
 
 /* Queue Alert -> cancel rip first button */
 "Continue Encoding" = "继续编码";
@@ -292,6 +304,9 @@ Queue Stop Alert -> stop and remove first button */
 /* Add preset window -> My Presets */
 "My Presets" = "我的预设";
 
+/* Audio quality */
+"N/A" = "不适用";
+
 /* Queue status */
 "No encode pending" = "没有待处理的编码任务";
 
@@ -356,10 +371,10 @@ Touch bar */
 
 /* Add preset window -> name alert informative text
 Rename preset window -> name alert informative text */
-"Please enter a name." = "请输入一个名称。";
+"Please enter a name." = "请输入名称。";
 
 /* Copy Protection Alert -> informative text */
-"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "请注意，HandBrake 不支持去除 DVD 光盘的防拷贝保护。如果您想要实现这一功能，请自行使用任意的第三方软件进行处理。此警告在每次运行 HandBrake 时只会显示一次。";
+"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "请注意，HandBrake 不支持移除 DVD 光盘中的复制保护。如果需要此功能，您可以使用其他第三方软件进行处理。此警告将在每次启动 HandBrake 时仅显示一次。";
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
@@ -388,10 +403,10 @@ Preview -> window title */
 "Put Computer to Sleep" = "让电脑进入睡眠状态";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "您的佳酿已完成调制...";
+"Put down that cocktail…" = "您的佳酿已完成调制…";
 
 /* Preferences -> Output Name Token */
-"Quality Type" = "品质类型";
+"Quality Type" = "质量类型";
 
 /* Preferences -> Output Name Token */
 "Quality/Bitrate" = "品质/码率";
@@ -412,6 +427,9 @@ Queue window title */
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "退出 HandBrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "推荐值为 %1$d-%2$d。设置为更高画质可能会生成非常大的文件。";
 
 /* Touch bar */
 "Remaining Time" = "剩余时间";
@@ -561,6 +579,9 @@ Toolbar Start/Stop Item */
 /* Player HUD -> subtitles menu */
 "Subtitles" = "字幕";
 
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "字幕选择行为";
+
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "编码完成后将关闭计算机。";
 
@@ -642,5 +663,5 @@ Queue Stop Alert -> stop and remove informative text */
 "Your movie will be lost if you don't continue encoding." = "如果不继续编码，您的影片将会丢失。";
 
 /* Queue done notification message */
-"Your queue is done!" = "你的队列已完成！";
+"Your queue is done!" = "您的队列已完成！";
 

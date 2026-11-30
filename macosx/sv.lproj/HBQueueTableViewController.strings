@@ -20,10 +20,13 @@
 "gNj-D1-wa7.title" = "Ta bort färdiga jobb";
 
 /* Class = "NSMenuItem"; title = "Move to Bottom"; ObjectID = "HwR-LP-IK8"; */
-"HwR-LP-IK8.title" = "Flytta nederst";
+"HwR-LP-IK8.title" = "Flytta längst ner";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "Textcell";
+
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "Lägg till åtgärd vid stopp";
 
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
 "NN5-Yq-Cth.title" = "Flytta överst";

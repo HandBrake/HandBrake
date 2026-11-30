@@ -41,7 +41,7 @@
 "mLA-ei-4sK.ibExternalAccessibilityDescription" = "Воспроизвести/пауза";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Toggle Play/Pause"; ObjectID = "mLA-ei-4sK"; */
-"mLA-ei-4sK.ibShadowedToolTip" = "Переключить воспроизвести/пауза.";
+"mLA-ei-4sK.ibShadowedToolTip" = "Воспроизведение/пауза";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Time Remaining"; ObjectID = "PVD-pq-1ZG"; */
 "PVD-pq-1ZG.ibExternalAccessibilityDescription" = "Осталось времени";
@@ -56,7 +56,7 @@
 "uYx-2C-8et.ibShadowedToolTip" = "Текущее положение на временной шкале.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Tracks Selection"; ObjectID = "Vj1-Za-AUV"; */
-"Vj1-Za-AUV.ibExternalAccessibilityDescription" = "Выбор дорожки";
+"Vj1-Za-AUV.ibExternalAccessibilityDescription" = "Выбор дорожек";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Enable or disable tracks."; ObjectID = "Vj1-Za-AUV"; */
 "Vj1-Za-AUV.ibShadowedToolTip" = "Включает или выключает дорожки.";

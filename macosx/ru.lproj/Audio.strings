@@ -26,7 +26,7 @@
 "AMA-Ul-v2f.title" = "Добавить все дорожки";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "aYF-d5-Ya6"; */
-"aYF-d5-Ya6.title" = "Поведение выбора...";
+"aYF-d5-Ya6.title" = "Поведение выбора…";
 
 /* Class = "NSSliderCell"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "BBQ-FP-aQN"; */
 "BBQ-FP-aQN.ibExternalAccessibilityDescription" = "Усиление";
@@ -68,7 +68,7 @@
 "LLW-KN-65P.ibExternalAccessibilityDescription" = "Микширование";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Mixdown type. Controls how multi-channel audio is mixed into fewer channels, or whether the original channels are preserved.\n\nDolby Surround and Dolby Pro Logic II convert multi-channel audio to stereo and matrix encode additional channels for surround reproduction on compatible equipment, while maintaining stereo compatibility."; ObjectID = "LLW-KN-65P"; */
-"LLW-KN-65P.ibShadowedToolTip" = "Тип микширования. Определяет микшируется ли многоканальное аудио в меньшее число каналов или оригинальные каналы сохраняется.\n\nDolby Surround и Dolby Pro Logic II конвертируются многоканальное аудио в стерео и матрично кодируют дополнительные каналы для воспроизведения объемного звучания на поддерживаемом оборудовании, сохраняя при этом совместимости со стерео.";
+"LLW-KN-65P.ibShadowedToolTip" = "Тип микширования. Определяет, как многоканальное аудио микшируется в меньшее число каналов, или сохраняются ли оригинальные каналы.\n\nDolby Surround и Dolby Pro Logic II преобразуют многоканальное аудио в стерео и матрично кодируют дополнительные каналы для воспроизведения объемного звука на совместимом оборудовании, сохраняя при этом совместимость со стерео.";
 
 /* Class = "NSTableColumn"; headerCell.title = "Codec"; ObjectID = "lnO-sZ-6xv"; */
 "lnO-sZ-6xv.headerCell.title" = "Кодек";
@@ -80,10 +80,10 @@
 "nII-CW-aWc.ibExternalAccessibilityDescription" = "DRC";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "o3M-fP-6Ps"; */
-"o3M-fP-6Ps.ibShadowedToolTip" = "DRC (Сжатие Динамического Диапазона). Уменьшает объем данных о разнице между громкими и тихими звуками. Применимо только к аудио-источникам AC-3 при кодировании в другие форматы.\n\n0. Не использовать DRC\n1. Использовать DRC согласно встроенным подсказкам в исходной дорожке.\n\nЗначения выше 1 могут увеличить громкости тихих звуков. В значениях выше 2.5 обычно не необходимости, так как они могут привести к появлению звуковых искажений.";
+"o3M-fP-6Ps.ibShadowedToolTip" = "Компрессия динамического диапазона (DRC). Уменьшает разницу между самыми тихими и самыми громкими звуками. Применимо только к исходным дорожкам AC-3 при кодировании в другой формат.\n\n0 — не использовать DRC.\n1 — использовать DRC согласно подсказкам сжатия, встроенным в исходную дорожку.\n\nЗначения выше 1 дополнительно увеличивают громкость тихих звуков. Значения выше 2.5 обычно не нужны и могут вызвать слышимые искажения.";
 
-/* Class = "NSTableColumn"; headerCell.title = "Bitrate"; ObjectID = "obP-lK-sY0"; */
-"obP-lK-sY0.headerCell.title" = "Битрейт";
+/* Class = "NSTableColumn"; headerCell.title = "Quality"; ObjectID = "obP-lK-sY0"; */
+"obP-lK-sY0.headerCell.title" = "Качество";
 
 /* Class = "NSMenuItem"; title = "Tracks"; ObjectID = "Pfh-Bc-83k"; */
 "Pfh-Bc-83k.title" = "Дорожки";
@@ -98,7 +98,7 @@
 "QA9-1y-Pyj.ibExternalAccessibilityDescription" = "Частота дискретизации";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio sample rate in kilohertz (kHz). Auto is recommended."; ObjectID = "QA9-1y-Pyj"; */
-"QA9-1y-Pyj.ibShadowedToolTip" = "Частота сэмплирования аудио к килогерцах (кГц). Рекомендуется \"Авто\".";
+"QA9-1y-Pyj.ibShadowedToolTip" = "Частота дискретизации аудио в килогерцах (кГц). Рекомендуется значение «Автоматически».";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Bitrate"; ObjectID = "Qg1-iw-07b"; */
 "Qg1-iw-07b.ibExternalAccessibilityDescription" = "Битрейт";
@@ -113,7 +113,7 @@
 "sq7-Ux-T6D.title" = "Перезагрузить";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "TK6-fY-4Sk"; */
-"TK6-fY-4Sk.title" = "Поведение выбора...";
+"TK6-fY-4Sk.title" = "Поведение выбора…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "tYY-w7-ZIq"; */
 "tYY-w7-ZIq.ibExternalAccessibilityDescription" = "Кодек";
@@ -125,10 +125,10 @@
 "U4U-1b-rQF.title" = "Text Cell";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure audio tracks Selection Behavior. These settings affect which tracks will be added to the audio tracks list, and the settings used for each track."; ObjectID = "vFP-nq-IQg"; */
-"vFP-nq-IQg.ibShadowedToolTip" = "Настроить Поведение Выбора аудио-дорожек. Эти настройки повлияют на то, какие дорожки будут добавлены в список аудио-дорожек, и какие настройки будут выбраны для каждой.";
+"vFP-nq-IQg.ibShadowedToolTip" = "Настроить поведение выбора аудиодорожек. Эти настройки определяют, какие дорожки будут добавлены в список аудиодорожек и какие настройки будут использованы для каждой из них.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the audio tracks list using the configured Selection Behavior."; ObjectID = "wcL-rL-aYS"; */
-"wcL-rL-aYS.ibShadowedToolTip" = "Перезагрузить список аудио-дорожек используя настроенное Поведение Выбора.";
+"wcL-rL-aYS.ibShadowedToolTip" = "Перезагрузить список аудиодорожек, используя настроенное поведение выбора.";
 
 /* Class = "NSTableView"; ibExternalAccessibilityDescription = "Audio tracks"; ObjectID = "yix-PF-sqH"; */
 "yix-PF-sqH.ibExternalAccessibilityDescription" = "Аудио-дорожки";
@@ -140,8 +140,8 @@
 "yPh-4R-HRQ.ibExternalAccessibilityDescription" = "DRC";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "yPh-4R-HRQ"; */
-"yPh-4R-HRQ.ibShadowedToolTip" = "DRC (Сжатие Динамического Диапазона). Уменьшает объем данных о разнице между громкими и тихими звуками. Применимо только к аудио-источникам AC-3 при кодировании в другие форматы.\n\n0. Не использовать DRC\n1. Использовать DRC согласно встроенным подсказкам в исходной дорожке.\n\nЗначения выше 1 могут увеличить громкости тихих звуков. В значениях выше 2.5 обычно не необходимости, так как они могут привести к появлению звуковых искажений.";
+"yPh-4R-HRQ.ibShadowedToolTip" = "Компрессия динамического диапазона (DRC). Уменьшает разницу между самыми тихими и самыми громкими звуками. Применимо только к исходным дорожкам AC-3 при кодировании в другой формат.\n\n0 — не использовать DRC.\n1 — использовать DRC согласно подсказкам сжатия, встроенным в исходную дорожку.\n\nЗначения выше 1 дополнительно увеличивают громкость тихих звуков. Значения выше 2.5 обычно не нужны и могут вызвать слышимые искажения.";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Audio tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the audio Selection Behavior dialog."; ObjectID = "Yzu-Rk-hTv"; */
-"Yzu-Rk-hTv.ibShadowedToolTip" = "Список дорожек аудио. Поведение выбора дорожек и настройки загружаются из выбранного пресета, и могут быть настроены через диалог 'Выбор поведения' для аудио.";
+"Yzu-Rk-hTv.ibShadowedToolTip" = "Список аудиодорожек. Поведение выбора дорожек и настройки загружаются из выбранного пресета и могут быть изменены в диалоге «Поведение выбора» для аудио.";
 

@@ -20,10 +20,10 @@
 "dGi-LK-P1E.title" = "00:00:00";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Mute Volume"; ObjectID = "euL-Tg-dmT"; */
-"euL-Tg-dmT.ibExternalAccessibilityDescription" = "Tyst volym";
+"euL-Tg-dmT.ibExternalAccessibilityDescription" = "Stäng av ljudet";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Mute Volume"; ObjectID = "euL-Tg-dmT"; */
-"euL-Tg-dmT.ibShadowedToolTip" = "Tyst volym";
+"euL-Tg-dmT.ibShadowedToolTip" = "Stäng av ljudet";
 
 /* Class = "NSSlider"; ibExternalAccessibilityDescription = "Volume Control"; ObjectID = "gzA-no-jdv"; */
 "gzA-no-jdv.ibExternalAccessibilityDescription" = "Volymkontroll";
@@ -38,10 +38,10 @@
 "lBp-JT-ehn.ibShadowedToolTip" = "Dra för att ändra tidslinjens position.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Play/Pause"; ObjectID = "mLA-ei-4sK"; */
-"mLA-ei-4sK.ibExternalAccessibilityDescription" = "Spela upp/Paus";
+"mLA-ei-4sK.ibExternalAccessibilityDescription" = "Spela upp/pausa";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Toggle Play/Pause"; ObjectID = "mLA-ei-4sK"; */
-"mLA-ei-4sK.ibShadowedToolTip" = "Växla Spela upp/Paus";
+"mLA-ei-4sK.ibShadowedToolTip" = "Växla mellan uppspelning och paus";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Time Remaining"; ObjectID = "PVD-pq-1ZG"; */
 "PVD-pq-1ZG.ibExternalAccessibilityDescription" = "Återstående tid";

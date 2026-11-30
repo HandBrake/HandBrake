@@ -17,7 +17,7 @@
 "D2t-YG-Frn.title" = "设为默认";
 
 /* Class = "NSMenuItem"; title = "New Category"; ObjectID = "Io0-Vm-Qez"; */
-"Io0-Vm-Qez.title" = "新建类别";
+"Io0-Vm-Qez.title" = "新建分类";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
 "k6z-1U-qsp.title" = "重命名…";
@@ -26,10 +26,10 @@
 "LQk-kD-5sj.title" = "预设操作菜单";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "导入...";
+"LUl-ag-Iu6.title" = "导入…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
-"M33-MU-aWd.title" = "导出...";
+"M33-MU-aWd.title" = "导出…";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "oBC-Nh-TwB"; */
 "oBC-Nh-TwB.title" = "Table View Cell";
@@ -47,7 +47,7 @@
 "uad-bt-uKD.ibShadowedToolTip" = "预设是一组针对特定运用场景设计的编码设置。请选择最符合您意图的一项。\n\n这将覆盖所有编码设置。选择预设后，可进一步调整设置。";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
-"xEQ-Un-J0n.title" = "导出...";
+"xEQ-Un-J0n.title" = "导出…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
 "xtN-lj-fJP.title" = "删除…";

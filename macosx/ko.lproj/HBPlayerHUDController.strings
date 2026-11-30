@@ -7,6 +7,9 @@
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "End Live Preview"; ObjectID = "84p-08-fGK"; */
 "84p-08-fGK.ibExternalAccessibilityDescription" = "실시간 미리보기 종료";
 
+/* Class = "NSButton"; ibShadowedToolTip = "Exit player and return to still image previews."; ObjectID = "84p-08-fGK"; */
+"84p-08-fGK.ibShadowedToolTip" = "재생기를 종료하고 정지 이미지 미리보기로 돌아갑니다.";
+
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Go To End"; ObjectID = "CQ0-pk-SFk"; */
 "CQ0-pk-SFk.ibExternalAccessibilityDescription" = "끝으로 이동";
 
@@ -28,6 +31,12 @@
 /* Class = "NSSlider"; ibShadowedToolTip = "Drag to change volume."; ObjectID = "gzA-no-jdv"; */
 "gzA-no-jdv.ibShadowedToolTip" = "드래그해서 볼륨 조절.";
 
+/* Class = "NSSlider"; ibExternalAccessibilityDescription = "Timeline"; ObjectID = "lBp-JT-ehn"; */
+"lBp-JT-ehn.ibExternalAccessibilityDescription" = "타임라인";
+
+/* Class = "NSSlider"; ibShadowedToolTip = "Drag to change timeline position."; ObjectID = "lBp-JT-ehn"; */
+"lBp-JT-ehn.ibShadowedToolTip" = "드래그하여 타임라인 위치를 변경합니다.";
+
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Play/Pause"; ObjectID = "mLA-ei-4sK"; */
 "mLA-ei-4sK.ibExternalAccessibilityDescription" = "재생/일시중지";
 
@@ -39,6 +48,12 @@
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Time remaining."; ObjectID = "PVD-pq-1ZG"; */
 "PVD-pq-1ZG.ibShadowedToolTip" = "남은 시간.";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Current Timeline Position"; ObjectID = "uYx-2C-8et"; */
+"uYx-2C-8et.ibExternalAccessibilityDescription" = "현재 타임라인 위치";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Current timeline position."; ObjectID = "uYx-2C-8et"; */
+"uYx-2C-8et.ibShadowedToolTip" = "현재 타임라인 위치.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Tracks Selection"; ObjectID = "Vj1-Za-AUV"; */
 "Vj1-Za-AUV.ibExternalAccessibilityDescription" = "트랙 선택";

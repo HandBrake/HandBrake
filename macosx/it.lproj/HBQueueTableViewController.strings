@@ -25,6 +25,9 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "Text Cell";
 
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "Aggiunge azione di interruzione";
+
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
 "NN5-Yq-Cth.title" = "Sposta in alto";
 

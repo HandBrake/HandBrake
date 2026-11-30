@@ -2,7 +2,7 @@
 " (%@ %% of the source file)" = " (%@ %% вихідного файлу)";
 
 /* Preview -> size info label */
-" Scaled To Screen" = "Масштабувати до екрану";
+" Scaled To Screen" = " Масштабовано до розміру екрана";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -11,7 +11,7 @@
 "--:--" = "--:--";
 
 /* Preview -> size info label */
-"(%.0f%% actual size)" = "(%.0f%% поточного розміру)";
+"(%.0f%% actual size)" = "(%.0f%% фактичного розміру)";
 
 /* Preview -> size info label */
 "(Actual size)" = "(Фактичний розмір)";
@@ -66,7 +66,7 @@ File already exists alert -> message */
 "Actual Scale" = "Фактичний масштаб";
 
 /* Main Window Add Toolbar Item */
-"Add All Titles To Queue" = "Додати всі назви до черги";
+"Add All Titles To Queue" = "Додати всі заголовки до черги";
 
 /* Queue undo action name */
 "Add Job To Queue" = "Додати завдання в чергу";
@@ -78,10 +78,10 @@ File already exists alert -> message */
 "Add Preset" = "Додати шаблон";
 
 /* Touch bar */
-"Add Titles To Queue" = "Додати назви до черги";
+"Add Titles To Queue" = "Додати заголовки до черги";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Додати назви до черги...";
+"Add Titles To Queue…" = "Додати заголовки до черги…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
@@ -94,7 +94,7 @@ Touch bar */
 "Allow" = "Дозволити";
 
 /* Preferences -> Output Name Token */
-"Angle" = "Кут.";
+"Angle" = "Кут";
 
 /* HBLanguage -> Any language */
 "Any" = "Будь-який";
@@ -109,16 +109,22 @@ Touch bar */
 "Are you sure you want to quit HandBrake?" = "Ви впевнені, що хочете завершити HandBrake?";
 
 /* Copy Protection Alert -> first button */
-"Attempt Scan Anyway" = "Все одно спробуйте відсканувати";
+"Attempt Scan Anyway" = "Все одно спробувати сканувати";
 
 /* Player HUD -> audio menu */
 "Audio" = "Аудіо";
+
+/* Audio Selection Behaviour view title */
+"Audio Selection Behaviour" = "Поведінка вибору аудіо";
+
+/* Audio bitrates */
+"Average Bitrate (kbps)" = "Середній бітрейт (кбіт/с)";
 
 /* Job statistics */
 "Average speed:" = "Середня швидкість:";
 
 /* Preferences -> Output Name Token */
-"Bit Depth" = "Глибина біта";
+"Bit Depth" = "Бітова глибина";
 
 /* Copy Protection Alert -> second button
 Delete preset alert -> second button
@@ -136,20 +142,26 @@ Touch bar */
 "Cancel Scan" = "Скасувати сканування";
 
 /* Toolbar Open/Cancel Item */
-"Cancel Scanning Source" = "Скасувати вибір джерела сканування";
+"Cancel Scanning Source" = "Скасувати сканування джерела";
 
 /* HBRange -> display name
 Preferences -> Output Name Token */
 "Chapters" = "Розділи";
 
 /* Main Window -> Destination open panel */
-"Choose" = "Оберіть";
+"Choose" = "Обрати";
 
 /* Preferences -> Output Name Token */
 "Codec" = "Кодек";
 
+/* Audio quality */
+"Constant Quality" = "Постійна якість";
+
+/* Video -> Quality slider tooltip */
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "Постійна якість змінює бітрейт, щоб візуальна якість залишалася відносно сталою протягом усього відео.\n\nПереміщуйте повзунок якості праворуч, щоб підвищити якість, або ліворуч, щоб знизити її, невеликими кроками по 1–2 одиниці.";
+
 /* Queue Alert -> cancel rip first button */
-"Continue Encoding" = "Продовжити кодування";
+"Continue Encoding" = "Продовжити перетворення";
 
 /* Copy Protection Alert -> message */
 "Copy-Protected sources are not supported." = "Джерела із захистом від копіювання не підтримуються.";
@@ -208,16 +220,16 @@ Queue done notification failed message */
 "Encode working" = "Перетворення триває";
 
 /* Preferences -> Output Name Token */
-"Encoder" = "Перетворювач.";
+"Encoder" = "Перетворювач";
 
 /* No comment provided by engineer. */
 "Encoding %lu Jobs" = "Перетворення %lu завдань";
 
 /* No comment provided by engineer. */
-"Encoding Job: %@" = "Перетворення завдання: %@.";
+"Encoding Job: %@" = "Завдання перетворення: %@";
 
 /* Job statistics */
-"Ended at:" = "Закінчується на:";
+"Ended at:" = "Завершено о:";
 
 /* Export presets save panel title */
 "Export preset" = "Експорт шаблону";
@@ -284,13 +296,16 @@ Queue Stop Alert -> stop and remove first button */
 "Modification-Time" = "Час зміни";
 
 /* Queue undo action name */
-"Move Job in Queue" = "Додати завдання в чергу";
+"Move Job in Queue" = "Перемістити завдання в черзі";
 
 /* Queue undo action name */
 "Move Jobs in Queue" = "Перемістити завдання в черзі";
 
 /* Add preset window -> My Presets */
 "My Presets" = "Мої шаблони";
+
+/* Audio quality */
+"N/A" = "Н/Д";
 
 /* Queue status */
 "No encode pending" = "В очікуванні на перетворення нічого немає";
@@ -305,7 +320,7 @@ Queue Stop Alert -> stop and remove first button */
 "No Valid Preset" = "Немає дійсного шаблону";
 
 /* Main Window -> Info text */
-"No Valid Source Found" = "Не знайдено жодного джерела";
+"No Valid Source Found" = "Не знайдено дійсного джерела";
 
 /* Add preset window -> picture setting */
 "None" = "Немає";
@@ -363,7 +378,7 @@ Rename preset window -> name alert informative text */
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Налаштування...";
+"Preferences…" = "Налаштування…";
 
 /* Preferences -> Output Name Token */
 "Preset" = "Шаблон";
@@ -388,7 +403,7 @@ Preview -> window title */
 "Put Computer to Sleep" = "Переведення комп'ютера в режим сну";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Постав коктейль...";
+"Put down that cocktail…" = "Відставте коктейль…";
 
 /* Preferences -> Output Name Token */
 "Quality Type" = "Тип якості";
@@ -402,7 +417,7 @@ Queue window title */
 "Queue" = "Черга";
 
 /* Queue window title */
-"Queue (%@)" = "Черга. (%@)";
+"Queue (%@)" = "Черга (%@)";
 
 /* Queue Window Quick Look Toolbar Item */
 "Quick Look" = "Швидкий перегляд";
@@ -412,6 +427,9 @@ Queue window title */
 
 /* Queue Window When Done Toolbar Item */
 "Quit HandBrake" = "Вийти з HandBrake";
+
+/* Video -> Quality slider tooltip */
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "Рекомендовані значення: %1$d-%2$d. Вищі налаштування якості можуть створювати надзвичайно великі файли.";
 
 /* Touch bar */
 "Remaining Time" = "Час, що залишився";
@@ -432,7 +450,7 @@ Queue window title */
 "Remove Jobs From Queue" = "Видалити завдання з черги";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Rescanning for editing" = "Сканування для редагування";
+"Rescanning for editing" = "Повторне сканування для редагування";
 
 /* Queue Window Action Toolbar Item */
 "Reset All Jobs" = "Скинути всі завдання";
@@ -448,17 +466,17 @@ Toolbar Pause Item */
 "Resume Encoding" = "Відновити перетворення";
 
 /* HBQueueItemView -> Reveal button accessibility label */
-"Reveal destination in Finder" = "Відкрийте пункт призначення у Finder";
+"Reveal destination in Finder" = "Показати місце призначення у Finder";
 
 /* Job statistics */
-"Run time:" = "Час запуску:";
+"Run time:" = "Час роботи:";
 
 /* Export presets panel prompt */
 "Save" = "Зберегти";
 
 /* Picture HUD -> scale button
 Touch bar */
-"Scale To Screen" = "Масштабувати до екрану";
+"Scale To Screen" = "Масштабувати до розміру екрана";
 
 /* HBRange -> display name */
 "Seconds" = "Секунди";
@@ -467,7 +485,7 @@ Touch bar */
 "Select an action to run when the queue is done" = "Виберіть дію, яку потрібно виконати після завершення черги";
 
 /* Queue Alert -> cancel rip informative text */
-"Select Continue Encoding to dismiss this dialog without making changes." = "Виберіть Продовжити кодування, щоб закрити це діалогове вікно без внесення змін.";
+"Select Continue Encoding to dismiss this dialog without making changes." = "Виберіть «Продовжити перетворення», щоб закрити це діалогове вікно без внесення змін.";
 
 /* Preferences -> send to app destination open panel */
 "Select the desired external application" = "Виберіть потрібну зовнішню програму";
@@ -476,7 +494,7 @@ Touch bar */
 "Select the titles to add to the queue using the %@ preset:" = "Виберіть заголовки, які потрібно додати до черги, за допомогою шаблону %@:";
 
 /* Notification -> Show in Finder */
-"Show" = "показати";
+"Show" = "Показати";
 
 /* Main Window Activity Toolbar Item
 Touch bar */
@@ -520,14 +538,14 @@ Toolbar Start/Stop Item */
 "Start Encoding" = "Почати перетворення";
 
 /* Toolbar Start/Stop Item */
-"Start Queue" = "Стартова черга";
+"Start Queue" = "Запустити чергу";
 
 /* Main Window Start Toolbar Item
 Touch bar */
 "Start/Stop Encoding" = "Почати/зупинити перетворення";
 
 /* Job statistics */
-"Started at:" = "Почати з:";
+"Started at:" = "Почато о:";
 
 /* Queue -> Stop action
 Toolbar Start/Stop Item */
@@ -561,6 +579,9 @@ Toolbar Start/Stop Item */
 /* Player HUD -> subtitles menu */
 "Subtitles" = "Субтитри";
 
+/* Subtitles Selection Behaviour view title */
+"Subtitles Selection Behaviour" = "Поведінка при виборі субтитрів";
+
 /* Queue Done Alert -> shut down message */
 "The computer will shut down after encoding is done." = "Після завершення перетворення комп'ютер вимкнеться.";
 
@@ -574,11 +595,11 @@ Toolbar Start/Stop Item */
 "The destination is the same as the source, you can not overwrite your source file!" = "Місце призначення те ж саме, що і джерело, ви не можете перезаписати вихідний файл!";
 
 /* Chapters import -> invalid CSV line count recovery suggestion */
-"The line count in the chapters CSV file does not match the number of chapters in the movie." = "Кількість рядків у CSV-файлі chapters не відповідає кількості розділів у фільмі.";
+"The line count in the chapters CSV file does not match the number of chapters in the movie." = "Кількість рядків у CSV-файлі розділів не відповідає кількості розділів у фільмі.";
 
 /* Add preset window -> name alert message
 Rename preset window -> name alert message */
-"The preset name cannot be empty." = "Ім'я не може бути порожнім.";
+"The preset name cannot be empty." = "Ім'я шаблону не може бути порожнім.";
 
 /* File already exists in queue alert -> message */
 "There is already a queue item for this destination." = "Для цього пункту призначення вже існує елемент черги.";
@@ -593,7 +614,7 @@ Rename preset window -> name alert message */
 "Title" = "Назва";
 
 /* Queue Window Details Toolbar Item */
-"Toggle details sidebar" = "Переключити бічну панель деталей";
+"Toggle details sidebar" = "Перемкнути бічну панель деталей";
 
 /* HBLanguage -> Unknown language */
 "Unknown" = "Невідомо";
@@ -602,7 +623,7 @@ Rename preset window -> name alert message */
 "Variable Framerate" = "Змінна частота кадрів";
 
 /* Invalid destination alert -> message */
-"Warning!" = "Обережно!";
+"Warning!" = "Попередження!";
 
 /* Queue Window When Done Toolbar Item */
 "When Done" = "Коли буде готово";
@@ -642,5 +663,5 @@ Queue Stop Alert -> stop and remove informative text */
 "Your movie will be lost if you don't continue encoding." = "Ваш фільм буде втрачено, якщо ви не продовжите перетворення.";
 
 /* Queue done notification message */
-"Your queue is done!" = "Ваша черга закінчилася!";
+"Your queue is done!" = "Черга завершена!";
 

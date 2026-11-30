@@ -1,8 +1,8 @@
 /* Class = "NSMenu"; title = "Services"; ObjectID = "0te-ai-fgD"; */
-"0te-ai-fgD.title" = "Послуги";
+"0te-ai-fgD.title" = "Служби";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "1GQ-n3-jfY"; */
-"1GQ-n3-jfY.title" = "Перейменувати...";
+"1GQ-n3-jfY.title" = "Перейменувати…";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "4VH-Mt-RSo"; */
 "4VH-Mt-RSo.title" = "Показати джерело в Finder";
@@ -47,7 +47,7 @@
 "1192.title" = "Вікно";
 
 /* Class = "NSMenuItem"; title = "Open Source…"; ObjectID = "1198"; */
-"1198.title" = "Відкрити файл...";
+"1198.title" = "Відкрити файл…";
 
 /* Class = "NSMenuItem"; title = "File"; ObjectID = "1200"; */
 "1200.title" = "Файл";
@@ -56,10 +56,10 @@
 "1209.title" = "Файл";
 
 /* Class = "NSMenu"; title = "Help"; ObjectID = "1429"; */
-"1429.title" = "Підтримка";
+"1429.title" = "Довідка";
 
 /* Class = "NSMenuItem"; title = "Help"; ObjectID = "1431"; */
-"1431.title" = "Підтримка";
+"1431.title" = "Довідка";
 
 /* Class = "NSMenuItem"; title = "HandBrake Website"; ObjectID = "1432"; */
 "1432.title" = "Веб-сайт HandBrake";
@@ -68,7 +68,7 @@
 "1433.title" = "Онлайн-форуми спільноти";
 
 /* Class = "NSMenuItem"; title = "Preferences…"; ObjectID = "1445"; */
-"1445.title" = "Налаштування...";
+"1445.title" = "Налаштування…";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "1795"; */
 "1795.title" = "Змінити";
@@ -86,7 +86,7 @@
 "1799.title" = "Скасувати";
 
 /* Class = "NSMenuItem"; title = "Redo"; ObjectID = "1801"; */
-"1801.title" = "Повернути";
+"1801.title" = "Повторити";
 
 /* Class = "NSMenuItem"; title = "Find"; ObjectID = "1802"; */
 "1802.title" = "Знайти";
@@ -98,13 +98,13 @@
 "1804.title" = "Перейти до вибраного";
 
 /* Class = "NSMenuItem"; title = "Find…"; ObjectID = "1805"; */
-"1805.title" = "Знайти...";
+"1805.title" = "Знайти…";
 
 /* Class = "NSMenuItem"; title = "Find Next"; ObjectID = "1806"; */
-"1806.title" = "Знайти наступні";
+"1806.title" = "Знайти наступне";
 
 /* Class = "NSMenuItem"; title = "Find Previous"; ObjectID = "1807"; */
-"1807.title" = "Знайти попередні";
+"1807.title" = "Знайти попереднє";
 
 /* Class = "NSMenuItem"; title = "Use Selection for Find"; ObjectID = "1808"; */
 "1808.title" = "Використовувати виділене для пошуку";
@@ -122,7 +122,7 @@
 "1813.title" = "Перевірка правопису";
 
 /* Class = "NSMenuItem"; title = "Check Spelling as You Type"; ObjectID = "1814"; */
-"1814.title" = "Перевіряйте правопис під час введення";
+"1814.title" = "Перевіряти правопис під час введення";
 
 /* Class = "NSMenuItem"; title = "Cut"; ObjectID = "1815"; */
 "1815.title" = "Вирізати";
@@ -131,16 +131,16 @@
 "1816.title" = "Скопіювати";
 
 /* Class = "NSMenuItem"; title = "Speech"; ObjectID = "1817"; */
-"1817.title" = "Промова";
+"1817.title" = "Мовлення";
 
 /* Class = "NSMenu"; title = "Speech"; ObjectID = "1818"; */
-"1818.title" = "Промова";
+"1818.title" = "Мовлення";
 
 /* Class = "NSMenuItem"; title = "Stop Speaking"; ObjectID = "1819"; */
-"1819.title" = "Мовчіть";
+"1819.title" = "Зупинити мовлення";
 
 /* Class = "NSMenuItem"; title = "Start Speaking"; ObjectID = "1820"; */
-"1820.title" = "Говоріть";
+"1820.title" = "Почати мовлення";
 
 /* Class = "NSMenuItem"; title = "Paste"; ObjectID = "1821"; */
 "1821.title" = "Вставити";
@@ -161,7 +161,7 @@
 "1950.title" = "Скинути офіційні шаблони";
 
 /* Class = "NSMenuItem"; title = "New Preset…"; ObjectID = "1955"; */
-"1955.title" = "Новий шаблон...";
+"1955.title" = "Новий шаблон…";
 
 /* Class = "NSMenuItem"; title = "Online Documentation"; ObjectID = "1985"; */
 "1985.title" = "Документація онлайн";
@@ -179,34 +179,34 @@
 "2443.title" = "Додати в чергу";
 
 /* Class = "NSMenuItem"; title = "Start Encoding"; ObjectID = "2444"; */
-"2444.title" = "Почати кодування";
+"2444.title" = "Почати перетворення";
 
 /* Class = "NSMenuItem"; title = "Queue"; ObjectID = "2445"; */
 "2445.title" = "Черга";
 
 /* Class = "NSMenuItem"; title = "Pause Encoding"; ObjectID = "2494"; */
-"2494.title" = "Призупинити Кодування";
+"2494.title" = "Призупинити перетворення";
 
 /* Class = "NSMenuItem"; title = "Close Window"; ObjectID = "2508"; */
 "2508.title" = "Закрити вікно";
 
 /* Class = "NSMenuItem"; title = "Check for Updates…"; ObjectID = "4964"; */
-"4964.title" = "Перевірити оновлення...";
+"4964.title" = "Перевірити оновлення…";
 
 /* Class = "NSMenuItem"; title = "Preview"; ObjectID = "5157"; */
 "5157.title" = "Огляд";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "5188"; */
-"5188.title" = "Експорт...";
+"5188.title" = "Експорт…";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "5192"; */
-"5192.title" = "Імпорт...";
+"5192.title" = "Імпорт…";
 
 /* Class = "NSMenuItem"; title = "Show All"; ObjectID = "5280"; */
 "5280.title" = "Показати всі";
 
 /* Class = "NSMenuItem"; title = "Add Titles To Queue…"; ObjectID = "5897"; */
-"5897.title" = "Додати назви до черги...";
+"5897.title" = "Додати заголовки до черги…";
 
 /* Class = "NSMenuItem"; title = "Audio"; ObjectID = "brQ-mu-8JM"; */
 "brQ-mu-8JM.title" = "Аудіо";
@@ -227,7 +227,7 @@
 "frQ-v5-pRa.title" = "Зробити за замовчуванням";
 
 /* Class = "NSMenuItem"; title = "View"; ObjectID = "Hzp-jb-hme"; */
-"Hzp-jb-hme.title" = "Перегляд";
+"Hzp-jb-hme.title" = "Вигляд";
 
 /* Class = "NSMenuItem"; title = "Show Toolbar"; ObjectID = "IsV-5A-bqx"; */
 "IsV-5A-bqx.title" = "Показати панель інструментів";
@@ -239,7 +239,7 @@
 "khp-X3-3Ws.title" = "Показати бічну панель";
 
 /* Class = "NSMenuItem"; title = "Customize Toolbar…"; ObjectID = "KKV-n0-Fmr"; */
-"KKV-n0-Fmr.title" = "Налаштувати панель інструментів...";
+"KKV-n0-Fmr.title" = "Налаштувати панель інструментів…";
 
 /* Class = "NSMenuItem"; title = "Save"; ObjectID = "lab-Ly-3p3"; */
 "lab-Ly-3p3.title" = "Зберегти";
@@ -248,13 +248,13 @@
 "lCU-PH-gal.title" = "Розділи";
 
 /* Class = "NSMenuItem"; title = "Enter Full Screen"; ObjectID = "mGX-7Z-siB"; */
-"mGX-7Z-siB.title" = "Увімкнути на весь екран";
+"mGX-7Z-siB.title" = "Увімкнути повноекранний режим";
 
 /* Class = "NSMenu"; title = "View"; ObjectID = "ndG-Ig-Yol"; */
 "ndG-Ig-Yol.title" = "Вигляд";
 
 /* Class = "NSMenuItem"; title = "Add All Titles To Queue"; ObjectID = "oYh-V7-kbx"; */
-"oYh-V7-kbx.title" = "Додати всі назви до черги";
+"oYh-V7-kbx.title" = "Додати всі заголовки до черги";
 
 /* Class = "NSMenuItem"; title = "Dimension"; ObjectID = "shS-hb-XSI"; */
 "shS-hb-XSI.title" = "Розміри";
@@ -266,20 +266,20 @@
 "viv-aA-SoB.title" = "Перейти до наступного заголовку";
 
 /* Class = "NSMenuItem"; title = "Show Destination in Finder"; ObjectID = "Vka-FP-wZE"; */
-"Vka-FP-wZE.title" = "Показати пункт призначення у Finder";
+"Vka-FP-wZE.title" = "Показати місце призначення у Finder";
 
 /* Class = "NSMenuItem"; title = "Clear Menu"; ObjectID = "wPw-Uj-Gxi"; */
 "wPw-Uj-Gxi.title" = "Очистити меню";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "wvb-60-cWL"; */
-"wvb-60-cWL.title" = "Нова категорія...";
+"wvb-60-cWL.title" = "Нова категорія…";
 
 /* Class = "NSMenuItem"; title = "Services"; ObjectID = "XcG-Aw-Gdb"; */
 "XcG-Aw-Gdb.title" = "Служби";
 
 /* Class = "NSMenuItem"; title = "Scale to Screen"; ObjectID = "xXN-Ui-Jyv"; */
-"xXN-Ui-Jyv.title" = "Масштабувати до розмірів екрану";
+"xXN-Ui-Jyv.title" = "Масштабувати до розміру екрана";
 
 /* Class = "NSMenuItem"; title = "Switch to Previous Title"; ObjectID = "zgj-Iv-4xJ"; */
-"zgj-Iv-4xJ.title" = "Перейти до попередньої назви";
+"zgj-Iv-4xJ.title" = "Перейти до попереднього заголовку";
 

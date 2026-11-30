@@ -5,25 +5,25 @@
 "6BQ-wU-p2C.title" = "Faixas";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "End Live Preview"; ObjectID = "84p-08-fGK"; */
-"84p-08-fGK.ibExternalAccessibilityDescription" = "Visualização ao vivo final";
+"84p-08-fGK.ibExternalAccessibilityDescription" = "Encerrar visualização ao vivo";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Exit player and return to still image previews."; ObjectID = "84p-08-fGK"; */
-"84p-08-fGK.ibShadowedToolTip" = "Sair do jogador e retornar às visualizações de imagem.";
+"84p-08-fGK.ibShadowedToolTip" = "Sair do reprodutor e voltar às visualizações de imagens estáticas.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Go To End"; ObjectID = "CQ0-pk-SFk"; */
-"CQ0-pk-SFk.ibExternalAccessibilityDescription" = "Vá para o fim";
+"CQ0-pk-SFk.ibExternalAccessibilityDescription" = "Ir para o fim";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Go To End"; ObjectID = "CQ0-pk-SFk"; */
-"CQ0-pk-SFk.ibShadowedToolTip" = "Vá para o fim";
+"CQ0-pk-SFk.ibShadowedToolTip" = "Ir para o fim";
 
 /* Class = "NSTextFieldCell"; title = "00:00:00"; ObjectID = "dGi-LK-P1E"; */
 "dGi-LK-P1E.title" = "00:00:00";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Mute Volume"; ObjectID = "euL-Tg-dmT"; */
-"euL-Tg-dmT.ibExternalAccessibilityDescription" = "Volume mudo";
+"euL-Tg-dmT.ibExternalAccessibilityDescription" = "Silenciar";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Mute Volume"; ObjectID = "euL-Tg-dmT"; */
-"euL-Tg-dmT.ibShadowedToolTip" = "Volume mudo";
+"euL-Tg-dmT.ibShadowedToolTip" = "Silenciar";
 
 /* Class = "NSSlider"; ibExternalAccessibilityDescription = "Volume Control"; ObjectID = "gzA-no-jdv"; */
 "gzA-no-jdv.ibExternalAccessibilityDescription" = "Controle de Volume";
@@ -38,10 +38,10 @@
 "lBp-JT-ehn.ibShadowedToolTip" = "Arraste para alterar a posição da linha do tempo.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Play/Pause"; ObjectID = "mLA-ei-4sK"; */
-"mLA-ei-4sK.ibExternalAccessibilityDescription" = "Tocar/Pausar";
+"mLA-ei-4sK.ibExternalAccessibilityDescription" = "Reproduzir/Pausar";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Toggle Play/Pause"; ObjectID = "mLA-ei-4sK"; */
-"mLA-ei-4sK.ibShadowedToolTip" = "Mudar Tocar/Pausar";
+"mLA-ei-4sK.ibShadowedToolTip" = "Alternar reproduzir/pausar";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Time Remaining"; ObjectID = "PVD-pq-1ZG"; */
 "PVD-pq-1ZG.ibExternalAccessibilityDescription" = "Tempo Restante";
@@ -59,11 +59,11 @@
 "Vj1-Za-AUV.ibExternalAccessibilityDescription" = "Seleção de Faixas";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Enable or disable tracks."; ObjectID = "Vj1-Za-AUV"; */
-"Vj1-Za-AUV.ibShadowedToolTip" = "Habilite ou desabilitar faixas.";
+"Vj1-Za-AUV.ibShadowedToolTip" = "Ativar ou desativar faixas.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Go To Beginning"; ObjectID = "WuP-9l-8AN"; */
-"WuP-9l-8AN.ibExternalAccessibilityDescription" = "Vá para o começo";
+"WuP-9l-8AN.ibExternalAccessibilityDescription" = "Ir para o início";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Go To Beginning"; ObjectID = "WuP-9l-8AN"; */
-"WuP-9l-8AN.ibShadowedToolTip" = "Vá para o começo";
+"WuP-9l-8AN.ibShadowedToolTip" = "Ir para o início";
 

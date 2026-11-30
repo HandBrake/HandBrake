@@ -1,14 +1,14 @@
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[0] = "Create a new custom preset based on the currently selected settings."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[0]" = "Skapa ett nytt anpassat förval baserat på de aktuellt valda inställningarna.";
+"0di-xq-jgi.ibShadowedToolTips[0]" = "Skapa en ny anpassad förinställning baserad på de aktuellt valda inställningarna.";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[1]" = "Ta bort det valda förvalet.";
+"0di-xq-jgi.ibShadowedToolTips[1]" = "Ta bort den valda förinställningen.";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "4tC-UE-40G"; */
 "4tC-UE-40G.title" = "Textcell";
 
 /* Class = "NSMenuItem"; title = "Reset Official Presets"; ObjectID = "cm5-Kl-dB3"; */
-"cm5-Kl-dB3.title" = "Nollställ officiella förval";
+"cm5-Kl-dB3.title" = "Nollställ officiella förinställningar";
 
 /* Class = "NSMenuItem"; title = "Make Default"; ObjectID = "cUW-79-8BY"; */
 "cUW-79-8BY.title" = "Gör till standard";
@@ -20,10 +20,10 @@
 "Io0-Vm-Qez.title" = "Ny kategori";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "Byt namn...";
+"k6z-1U-qsp.title" = "Byt namn…";
 
 /* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
-"LQk-kD-5sj.title" = "Åtgärdsmeny för förval";
+"LQk-kD-5sj.title" = "Åtgärdsmeny för förinställningar";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
 "LUl-ag-Iu6.title" = "Importera…";
@@ -35,22 +35,22 @@
 "oBC-Nh-TwB.title" = "Tabellvycell";
 
 /* Class = "NSTextFieldCell"; title = "Presets"; ObjectID = "r4V-6L-SO8"; */
-"r4V-6L-SO8.title" = "Förval";
+"r4V-6L-SO8.title" = "Förinställningar";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "Byt namn...";
+"ryC-EH-q4k.title" = "Byt namn…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
-"uad-bt-uKD.ibExternalAccessibilityDescription" = "Förval";
+"uad-bt-uKD.ibExternalAccessibilityDescription" = "Förinställningar";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Presets are groups of encode settings tailored for specific scenarios. Select the one closest matching your intent.\n\nOverrides all encode settings. Settings may be further adjusted after selecting a preset."; ObjectID = "uad-bt-uKD"; */
-"uad-bt-uKD.ibShadowedToolTip" = "Förval är grupper av kodarinställningar anpassade för specifika scenarior. Välj den som närmast matchar dina önskemål.\n\nÅsidosätter alla kodarinställningar. Inställningar kan justeras ytterligare efter att ett förval valts.";
+"uad-bt-uKD.ibShadowedToolTip" = "Förinställningar är grupper av kodningsinställningar anpassade för specifika scenarier. Välj den som bäst motsvarar ditt syfte.\n\nÅsidosätter alla kodningsinställningar. Inställningarna kan justeras ytterligare efter att en förinställning har valts.";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
 "xEQ-Un-J0n.title" = "Exportera…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
-"xtN-lj-fJP.title" = "Ta bort...";
+"xtN-lj-fJP.title" = "Ta bort…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "Ytterligare alternativ";

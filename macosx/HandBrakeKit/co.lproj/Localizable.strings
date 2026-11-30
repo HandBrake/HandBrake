@@ -17,8 +17,14 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d traccie audio";
+
+/* Audio description */
+", %d kbps" = ", %d kbps";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d traccie di sottutituli";
@@ -53,11 +59,17 @@ HBStateFormatter -> work time format */
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(esplurazione di i sottutituli)";
 
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
+
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ Cudificatore : %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@Esciuta : %2$dx%3$d";
@@ -67,6 +79,9 @@ HBStateFormatter -> work time format */
 
 /* HBPicture -> short info */
 "%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Esciuta : %2$dx%3$d, Anamorficu : %4$dx%5$d Persunalizatu";
+
+/* Video description */
+"%d kbps" = "%d kbps";
 
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$dx%2$d";
@@ -90,13 +105,19 @@ HBStateFormatter -> work time format */
 "1 Foreign Language Search Pass - " = "1 passu di ricerca di lingua straniera - ";
 
 /* HBAudio -> Mixdown */
+"3.0 Channels" = "Canali 3.0";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "Canali 4.0";
+
+/* HBAudio -> Mixdown */
 "5.1 Channels" = "Canali 5.1";
 
 /* HBAudio -> Mixdown */
 "6.1 Channels" = "Canali 6.1";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "Canali 7.1";
@@ -107,13 +128,13 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "Autumaticu";
 
-/* Video description */
-"Bitrate: %d kbps" = "Flussu binariu : %d kbps";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "Intarsiati";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -129,19 +150,17 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "Capituli da %1$d fin’à %2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Chroma Smooth" = "Allisciata cromatica";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "Spaziu culorimetricu";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "Avventata di pettinera";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "Qualità custente : %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "Cumpressore";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "Persunalizatu";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "Deband";
+
+/* Detelecine filter */
 "Deblock" = "Sblucchime";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Decomb" = "Dipettinera";
 
 /* HBFilters -> default display name
@@ -167,14 +188,16 @@ Subtitles description */
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
 "Default: " = "Predefinizione : ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "Disintricciamentu";
+
+/* HBFilter */
 "Denoise" = "Riduzzione di trostu";
 
 /* Destination description */
 "Destination:" = "Destinazione :";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "Detelesinema";
 
 /* Dimensions description */
@@ -187,10 +210,7 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC : %.2f";
-
-/* Video description */
-"Encoder: %@, " = "Cudificatore : %@, ";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
 "Encoding %@ " = "Cudificazione %@ ";
@@ -207,9 +227,6 @@ HBJob -> filters short description */
 /* Format description */
 "Format:" = "Furmatu :";
 
-/* Video description */
-"Framerate: " = "Frequenza di fiure : ";
-
 /* HBRange -> display name */
 "Frames" = "Fiure";
 
@@ -217,47 +234,19 @@ HBJob -> filters short description */
 "Frames %d through %d" = "Fiure da %1$d fin’à %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "Guadagnu : %.2f";
+"Gain (%.2f)" = "Guadagnu (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "Scala di grisgiu";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
-
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "Parametri persunalizati Bwdif inaccettevule.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "Parametri persunalizati d’allisciata cromatica inaccettevule.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "Parametri persunalizati di spaziu culorimetricu inaccettevule.";
 
 /* HBPicture -> invalid pad custom string description */
 "Invalid custom border color." = "Culore persunalizatu di u bordu inaccettevule.";
 
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "Parametri persunalizati di pettinera inaccettevule.";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "Parametri persunalizati di detelesinema inaccettevule.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "Parametri persunalizati HQDN3D inaccettevule";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "Parametri persunalizati NLMeans inaccettevule";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "Parametri persunalizati di sblucchime inaccettevule.";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "Parametri persunalizati di dipettinera inaccettevule.";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "Parametri persunalizati lapsharp inaccettevule.";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "Parametri persunalizati inaccettevule.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "Nome inaccettevule";
@@ -265,20 +254,14 @@ HBJob -> filters short description */
 /* HBJob -> invalid preset */
 "Invalid preset" = "Prerigatura inaccettevule";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "Parametri persunalizati unsharp inaccettevule.";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "Valore inaccettevule d’intervallu di tempu.";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "Parametri persunalizati Yadif inaccettevule.";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "Livellu : %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Mischiera : %1$@, Frequenza di campiunariu : %2$@, Flussu binariu : %3$d kbps";
 
 /* HBAudio -> Mixdown */
 "Mono" = "Mono";
@@ -298,8 +281,11 @@ HBJob -> filters short description */
 /* HBStateFormatter -> pass display name */
 "Muxing…" = "Mischiu multiple…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "Porta di trostu";
 
 /* HBVideo -> tune */
 "none" = "nisunu";
@@ -310,8 +296,7 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "Nisunu";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "Nò";
 
 /* Video description */
@@ -330,10 +315,10 @@ HBFilters -> off display name */
 "Paused" = "In pausa";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "Cresta %@ (frequenza di fiure custente)";
+"Peak framerate %@ (constant)" = "Frequenza di fiure di cresta %@ (custente)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "Cresta %@ (pò esse inferiore)";
+"Peak framerate %@ (may be lower)" = "Frequenza di fiure di cresta %@ (pò esse inferiore)";
 
 /* Preset description */
 "Preset:" = "Prerigatura :";
@@ -344,6 +329,9 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "Prufilu : %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "Quadrifonicu";
+
 /* Range description */
 "Range:" = "Intervallu :";
 
@@ -351,10 +339,10 @@ HBFilters -> off display name */
 "Same as source" = "Listessa chì a fonte";
 
 /* Video description */
-"Same as source (constant)" = "Listessa chì a fonte (custente)";
+"Same as source framerate (constant)" = "Listessa frequenza di fiure chì a fonte (custente)";
 
 /* Video description */
-"Same as source (variable)" = "Listessa chì a fonte (variabile)";
+"Same as source framerate (variable)" = "Listessa frequenza di fiure chì a fonte (variabile)";
 
 /* HBStateFormatter -> scan pass format */
 "Scanning title %d of %d, preview %d…" = "Esplurazione di u titulu %1$d nant’à %2$d fighjulata %3$d…";
@@ -371,7 +359,7 @@ HBFilters -> off display name */
 /* Title description */
 "Seconds %d through %d" = "Seconde %1$d fin’à %2$d";
 
-/* Filters description */
+/* HBFilter */
 "Sharpen" = "Arrutà";
 
 /* Source description */
@@ -424,7 +412,7 @@ Subtitles track title description */
 Video description */
 "Unknown" = "Scunnisciutu";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
@@ -436,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "Video :";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

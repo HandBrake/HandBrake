@@ -8,7 +8,7 @@
 "4VH-Mt-RSo.title" = "在访达中打开源文件";
 
 /* Class = "NSMenuItem"; title = "Filters"; ObjectID = "6rE-SM-AGi"; */
-"6rE-SM-AGi.title" = "过滤";
+"6rE-SM-AGi.title" = "滤镜";
 
 /* Class = "NSMenuItem"; title = "Summary"; ObjectID = "9ie-b7-RaS"; */
 "9ie-b7-RaS.title" = "概览";
@@ -98,7 +98,7 @@
 "1804.title" = "跳转到所选";
 
 /* Class = "NSMenuItem"; title = "Find…"; ObjectID = "1805"; */
-"1805.title" = "查找...";
+"1805.title" = "查找…";
 
 /* Class = "NSMenuItem"; title = "Find Next"; ObjectID = "1806"; */
 "1806.title" = "查找下一个";
@@ -116,7 +116,7 @@
 "1811.title" = "拼写检查";
 
 /* Class = "NSMenuItem"; title = "Spelling…"; ObjectID = "1812"; */
-"1812.title" = "拼写检查...";
+"1812.title" = "拼写检查…";
 
 /* Class = "NSMenuItem"; title = "Check Spelling"; ObjectID = "1813"; */
 "1813.title" = "拼写检查";
@@ -161,7 +161,7 @@
 "1950.title" = "重置官方预设";
 
 /* Class = "NSMenuItem"; title = "New Preset…"; ObjectID = "1955"; */
-"1955.title" = "新的预设...";
+"1955.title" = "新的预设…";
 
 /* Class = "NSMenuItem"; title = "Online Documentation"; ObjectID = "1985"; */
 "1985.title" = "在线文档";
@@ -191,22 +191,22 @@
 "2508.title" = "关闭窗口";
 
 /* Class = "NSMenuItem"; title = "Check for Updates…"; ObjectID = "4964"; */
-"4964.title" = "检查更新...";
+"4964.title" = "检查更新…";
 
 /* Class = "NSMenuItem"; title = "Preview"; ObjectID = "5157"; */
 "5157.title" = "预览";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "5188"; */
-"5188.title" = "导出...";
+"5188.title" = "导出…";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "5192"; */
-"5192.title" = "导入...";
+"5192.title" = "导入…";
 
 /* Class = "NSMenuItem"; title = "Show All"; ObjectID = "5280"; */
 "5280.title" = "显示全部";
 
 /* Class = "NSMenuItem"; title = "Add Titles To Queue…"; ObjectID = "5897"; */
-"5897.title" = "添加标题到队列...";
+"5897.title" = "添加标题到队列…";
 
 /* Class = "NSMenuItem"; title = "Audio"; ObjectID = "brQ-mu-8JM"; */
 "brQ-mu-8JM.title" = "音频";
@@ -239,7 +239,7 @@
 "khp-X3-3Ws.title" = "显示侧边栏";
 
 /* Class = "NSMenuItem"; title = "Customize Toolbar…"; ObjectID = "KKV-n0-Fmr"; */
-"KKV-n0-Fmr.title" = "自定义工具栏...";
+"KKV-n0-Fmr.title" = "自定义工具栏…";
 
 /* Class = "NSMenuItem"; title = "Save"; ObjectID = "lab-Ly-3p3"; */
 "lab-Ly-3p3.title" = "保存";
@@ -272,7 +272,7 @@
 "wPw-Uj-Gxi.title" = "清除菜单";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "wvb-60-cWL"; */
-"wvb-60-cWL.title" = "新建类别...";
+"wvb-60-cWL.title" = "新建分类…";
 
 /* Class = "NSMenuItem"; title = "Services"; ObjectID = "XcG-Aw-Gdb"; */
 "XcG-Aw-Gdb.title" = "服务";

@@ -1,5 +1,5 @@
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[0] = "Create a new custom preset based on the currently selected settings."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[0]" = "Создать собственных пресет основываясь на выбранных в данный момент настройках.";
+"0di-xq-jgi.ibShadowedToolTips[0]" = "Создать собственный пресет на основе выбранных в данный момент настроек.";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
 "0di-xq-jgi.ibShadowedToolTips[1]" = "Удалить выбранный пресет";
@@ -20,16 +20,16 @@
 "Io0-Vm-Qez.title" = "Новая категория";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "Переименовать...";
+"k6z-1U-qsp.title" = "Переименовать…";
 
 /* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
 "LQk-kD-5sj.title" = "Меню действий с пресетами";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "Импортировать...";
+"LUl-ag-Iu6.title" = "Импортировать…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
-"M33-MU-aWd.title" = "Экспортировать...";
+"M33-MU-aWd.title" = "Экспортировать…";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "oBC-Nh-TwB"; */
 "oBC-Nh-TwB.title" = "Table View Cell";
@@ -38,7 +38,7 @@
 "r4V-6L-SO8.title" = "Пресеты";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "Переименовать...";
+"ryC-EH-q4k.title" = "Переименовать…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
 "uad-bt-uKD.ibExternalAccessibilityDescription" = "Пресеты";
@@ -47,10 +47,10 @@
 "uad-bt-uKD.ibShadowedToolTip" = "Пресеты - группы настроек кодирования, созданные под определенные сценарии. Выберите тот, который больше всего подходит для ваших целей.\n\nЗаменяет все настройки кодировщика. Настройки могут быть детальнее настроены после выбора пресета.";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
-"xEQ-Un-J0n.title" = "Экспортировать...";
+"xEQ-Un-J0n.title" = "Экспортировать…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
-"xtN-lj-fJP.title" = " Удалить...";
+"xtN-lj-fJP.title" = "Удалить…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "Дополнительные опции";

@@ -8,16 +8,16 @@
 "BHq-Mt-3eA.ibExternalAccessibilityDescription" = "Сводка по фильтрам";
 
 /* Class = "NSButtonCell"; title = "Passthru Common Metadata"; ObjectID = "CZZ-bW-jZc"; */
-"CZZ-bW-jZc.title" = "Общие Метаданные Passthru";
+"CZZ-bW-jZc.title" = "Переносить общие метаданные «как есть»";
 
 /* Class = "NSButtonCell"; title = "Align A/V Start"; ObjectID = "De0-Je-MAm"; */
 "De0-Je-MAm.title" = "Выравнять начало A/V";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Copy metadata from source to output"; ObjectID = "eJx-BO-rhL"; */
-"eJx-BO-rhL.ibShadowedToolTip" = "Копировать метаданные из источника в выход";
+"eJx-BO-rhL.ibShadowedToolTip" = "Копировать метаданные из источника в выходной файл";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Aligns the initial timestamps of all audio and video streams by inserting blank frames or dropping frames. May improve audio/video sync for broken players that do not honor MP4 edit lists."; ObjectID = "fPv-Vw-I89"; */
-"fPv-Vw-I89.ibShadowedToolTip" = "Выравнивает начальные временные метки всех аудио- и видео-потоков путем добавления пустых кадров или пропуска кадров. Может улучшить синхронизацию аудио/видео для сломанных проигрывателей, которые игнорируют списки редактирования MP4.";
+"fPv-Vw-I89.ibShadowedToolTip" = "Выравнивает начальные временные метки всех аудио- и видеопотоков путем добавления пустых кадров или пропуска кадров. Может улучшить синхронизацию аудио/видео для некорректно работающих проигрывателей, которые игнорируют списки редактирования MP4.";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Size summary"; ObjectID = "Jaw-pH-rhf"; */
 "Jaw-pH-rhf.ibExternalAccessibilityDescription" = "Сводка по размеру";
@@ -44,7 +44,7 @@
 "txV-1R-WoD.ibShadowedToolTip" = "Формат контейнера. Видео-, аудио- и другие дорожки объединяются в один файл данного формата. Влияет на совместимость.";
 
 /* Class = "NSButtonCell"; title = "Web Optimized"; ObjectID = "wcc-5d-Dgj"; */
-"wcc-5d-Dgj.title" = "Оптимизирован для Веб";
+"wcc-5d-Dgj.title" = "Оптимизирован для веба";
 
 /* Class = "NSTextFieldCell"; title = "None"; ObjectID = "xmy-Jl-mR4"; */
 "xmy-Jl-mR4.title" = "Нет";
@@ -53,7 +53,7 @@
 "xzc-qg-AMn.title" = "Нет";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Tracks summary"; ObjectID = "yRE-5c-FhX"; */
-"yRE-5c-FhX.ibExternalAccessibilityDescription" = "Сводка по дорожке";
+"yRE-5c-FhX.ibExternalAccessibilityDescription" = "Сводка по дорожкам";
 
 /* Class = "NSButtonCell"; title = "iPod 5G Support"; ObjectID = "zz5-qY-GSA"; */
 "zz5-qY-GSA.title" = "Поддержка iPod 5G";

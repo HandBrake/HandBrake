@@ -5,7 +5,7 @@
 "B4a-co-0ly.title" = "尺寸：";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Filters summary"; ObjectID = "BHq-Mt-3eA"; */
-"BHq-Mt-3eA.ibExternalAccessibilityDescription" = "过滤概览";
+"BHq-Mt-3eA.ibExternalAccessibilityDescription" = "滤镜概览";
 
 /* Class = "NSButtonCell"; title = "Passthru Common Metadata"; ObjectID = "CZZ-bW-jZc"; */
 "CZZ-bW-jZc.title" = "保留源文件常用元数据";
@@ -29,7 +29,7 @@
 "m5a-0z-QQ4.ibExternalAccessibilityDescription" = "预览";
 
 /* Class = "NSTextFieldCell"; title = "Filters:"; ObjectID = "OCw-f6-uA0"; */
-"OCw-f6-uA0.title" = "过滤：";
+"OCw-f6-uA0.title" = "滤镜：";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Add a special MP4 marker to allow playback on vintage iPod 5th Generation devices circa 2006. Other settings may affect compatibility."; ObjectID = "QKv-GR-d2g"; */
 "QKv-GR-d2g.ibShadowedToolTip" = "添加一个特殊的 MP4 标记，以便在 2006 年前后上市的第五代老款 iPod 设备上播放。其他设置可能会影响此兼容性。";

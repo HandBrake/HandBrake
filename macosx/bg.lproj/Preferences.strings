@@ -1,11 +1,23 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "Глави";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
-"1mY-Wc-qrc.ibShadowedToolTip" = "Определя грануларността на x264 постоянното качество. По-малки стойности позволяват по-фин контрол над качеството.";
+"1mY-Wc-qrc.ibShadowedToolTip" = "Определя стъпката на контрола за постоянно качество на x264. По-малките стойности позволяват по-фина настройка на качеството.";
 
 /* Class = "NSMenuItem"; title = "Shut Down Computer"; ObjectID = "2Js-R4-g0K"; */
 "2Js-R4-g0K.title" = "Изключване на компютъра";
 
 /* Class = "NSWindow"; title = "Preferences"; ObjectID = "5"; */
 "5.title" = "Предпочитания";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Maximum title duration in seconds. Longer titles will be skipped"; ObjectID = "5AX-Hp-nby"; */
+"5AX-Hp-nby.ibShadowedToolTip" = "Максимална продължителност на заглавието в секунди. По-дългите заглавия ще бъдат пропуснати";
+
+/* Class = "NSButtonCell"; title = "Keep preset edits when selecting a new title"; ObjectID = "6Sg-su-vLd"; */
+"6Sg-su-vLd.title" = "Запази промените в шаблона при избор на ново заглавие";
+
+/* Class = "NSButtonCell"; title = "Show preview images on summary tab"; ObjectID = "7CY-9s-SGl"; */
+"7CY-9s-SGl.title" = "Показвай изображения за преглед в раздела „Обобщение“";
 
 /* Class = "NSTextFieldCell"; title = "None"; ObjectID = "7hX-9H-spK"; */
 "7hX-9H-spK.title" = "Няма";
@@ -26,13 +38,13 @@
 "307.title" = "При стартиране:";
 
 /* Class = "NSButtonCell"; title = "Store Activity Logs in same location as video"; ObjectID = "348"; */
-"348.title" = "Запазване на дневника на активностите на същото място като видеото";
+"348.title" = "Запазване на дневника на дейностите на същото място като видеото";
 
 /* Class = "NSTextFieldCell"; title = "Activity Logs:"; ObjectID = "351"; */
 "351.title" = "Дневници на дейностите:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "352"; */
-"352.ibShadowedToolTip" = "Брой на визуализациите на картините за сканиране. По-високите стойности могат да увеличат точността на автоматичното изрязване за сметка на времето за сканиране на заглавието.";
+"352.ibShadowedToolTip" = "Брой изображения за визуализация при сканиране. По-високите стойности могат да увеличат точността на автоматичното изрязване за сметка на времето за сканиране на заглавието.";
 
 /* Class = "NSMenuItem"; title = "10"; ObjectID = "355"; */
 "355.title" = "10";
@@ -44,10 +56,10 @@
 "357.title" = "20";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "359"; */
-"359.ibShadowedToolTip" = "Брой на визуализациите на картините за сканиране. По-високите стойности могат да увеличат точността на автоматичното изрязване за сметка на времето за сканиране на заглавието.";
+"359.ibShadowedToolTip" = "Брой изображения за визуализация при сканиране. По-високите стойности могат да увеличат точността на автоматичното изрязване за сметка на времето за сканиране на заглавието.";
 
 /* Class = "NSTextFieldCell"; title = "Number of picture previews to scan:"; ObjectID = "360"; */
-"360.title" = "Брой визуализации на снимки за сканиране:";
+"360.title" = "Брой изображения за визуализация при сканиране:";
 
 /* Class = "NSMenuItem"; title = "25"; ObjectID = "361"; */
 "361.title" = "25";
@@ -74,7 +86,7 @@
 "372.title" = "Ниво на подробност:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "387"; */
-"387.ibShadowedToolTip" = "Определя грануларността на x264 постоянното качество. По-малки стойности позволяват по-фин контрол над качеството.";
+"387.ibShadowedToolTip" = "Определя стъпката на контрола за постоянно качество на x264. По-малките стойности позволяват по-фина настройка на качеството.";
 
 /* Class = "NSMenuItem"; title = "0.20"; ObjectID = "390"; */
 "390.title" = "0.20";
@@ -89,10 +101,10 @@
 "394.title" = "1.0";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "395"; */
-"395.ibShadowedToolTip" = "Определя грануларността на x264 постоянното качество. По-малки стойности позволяват по-фин контрол над качеството.";
+"395.ibShadowedToolTip" = "Определя стъпката на контрола за постоянно качество на x264. По-малките стойности позволяват по-фина настройка на качеството.";
 
 /* Class = "NSTextFieldCell"; title = "Constant Quality fractional granularity:"; ObjectID = "396"; */
-"396.title" = "Постоянно качество дробна грануларност:";
+"396.title" = "Дробна стъпка на постоянното качество:";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Use libdvdnav to read DVDs. Only disable this for problematic DVDs where libdvdread works better (rare)."; ObjectID = "398"; */
 "398.ibShadowedToolTip" = "Използване на libdvdnav за четене на DVD. Изключи това само при проблемни DVD дискове, където libdvdread работи по-добре (рядко).";
@@ -121,8 +133,14 @@
 /* Class = "NSMenuItem"; title = "60"; ObjectID = "519"; */
 "519.title" = "60";
 
+/* Class = "NSTableView"; ibShadowedToolTip = "The following file extensions will be ignored when scanning a folder. The list is case insensitive"; ObjectID = "ax0-hR-WPq"; */
+"ax0-hR-WPq.ibShadowedToolTip" = "Следните файлови разширения ще бъдат игнорирани при сканиране на папка. Списъкът не различава главни и малки букви";
+
 /* Class = "NSButton"; ibShadowedToolTip = "Keep all the titles to match the titles numbers of a Blu-ray player"; ObjectID = "AYI-kG-it2"; */
-"AYI-kG-it2.ibShadowedToolTip" = "Запазете всички заглавия, за да съответстват на номерата на заглавията на Blu-ray плейъра";
+"AYI-kG-it2.ibShadowedToolTip" = "Запази всички заглавия, за да съответстват на номерата на заглавията в Blu-ray плейър";
+
+/* Class = "NSTextFieldCell"; title = "DVD and Blu-ray:"; ObjectID = "bG9-Tu-YsZ"; */
+"bG9-Tu-YsZ.title" = "DVD и Blu-ray:";
 
 /* Class = "NSButtonCell"; title = "Enable the VideoToolbox hardware decoders"; ObjectID = "BHK-QU-DwS"; */
 "BHK-QU-DwS.title" = "Активиране на хардуерните декодери на VideoToolbox";
@@ -136,11 +154,20 @@
 /* Class = "NSMenuItem"; title = "2"; ObjectID = "Cge-hb-Nh8"; */
 "Cge-hb-Nh8.title" = "2";
 
+/* Class = "NSTextFieldCell"; title = "Encode up to"; ObjectID = "cI9-ML-lqx"; */
+"cI9-ML-lqx.title" = "Кодирай до";
+
 /* Class = "NSTextFieldCell"; title = "Encoder:"; ObjectID = "cqp-xU-GOe"; */
 "cqp-xU-GOe.title" = "Енкодер:";
 
 /* Class = "NSMenuItem"; title = "Auto"; ObjectID = "cZP-RL-fcB"; */
 "cZP-RL-fcB.title" = "Автоматично";
+
+/* Class = "NSButtonCell"; title = "Also use in combination with software encoders"; ObjectID = "d9B-Vd-jMM"; */
+"d9B-Vd-jMM.title" = "Използвай и в комбинация със софтуерни енкодери";
+
+/* Class = "NSButtonCell"; title = "Pause queue when switching to battery power"; ObjectID = "dMs-sk-W4G"; */
+"dMs-sk-W4G.title" = "Пауза на опашката при преминаване към захранване от батерия";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Hardware decoders will reduce CPU usage and lower battery usage when combined with an hardware encoder. Depending on the CPU speed, they could either improve or decrease encoding speed."; ObjectID = "Doh-Ja-Gh7"; */
 "Doh-Ja-Gh7.ibShadowedToolTip" = "Хардуерните декодери ще намалят използването на процесора и ще намалят консумацията на батерията, когато се комбинират с хардуерен енкодер. В зависимост от скоростта на процесора те могат да подобрят или да намалят скоростта на кодиране.";
@@ -151,14 +178,32 @@
 /* Class = "NSMenuItem"; title = "4"; ObjectID = "FB2-Vr-VKP"; */
 "FB2-Vr-VKP.title" = "4";
 
+/* Class = "NSButtonCell"; title = "Show notification when each job is completed"; ObjectID = "fdI-zP-r7j"; */
+"fdI-zP-r7j.title" = "Показвай известие при завършване на всяка задача";
+
+/* Class = "NSButtonCell"; title = "Keep duplicate titles"; ObjectID = "FOr-iY-GVl"; */
+"FOr-iY-GVl.title" = "Запази дублиращите се заглавия";
+
+/* Class = "NSButtonCell"; title = "Play notification sound"; ObjectID = "GFD-Ju-1n9"; */
+"GFD-Ju-1n9.title" = "Възпроизвеждай звук при известие";
+
 /* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "ImU-Vn-SGr"; */
 "ImU-Vn-SGr.title" = "Опции:";
 
 /* Class = "NSMenuItem"; title = "3"; ObjectID = "IWj-tu-UhC"; */
 "IWj-tu-UhC.title" = "3";
 
+/* Class = "NSTextFieldCell"; title = "Decoder:"; ObjectID = "j6w-xf-tC0"; */
+"j6w-xf-tC0.title" = "Декодер:";
+
+/* Class = "NSButtonCell"; title = "Ignore titles shorter than:"; ObjectID = "jNT-vQ-h0c"; */
+"jNT-vQ-h0c.title" = "Игнорирай заглавия, по-кратки от:";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "None"; ObjectID = "JZb-Vz-cY4"; */
 "JZb-Vz-cY4.ibShadowedIsNilPlaceholder" = "Няма";
+
+/* Class = "NSTextFieldCell"; title = "jobs simultaneously"; ObjectID = "kBl-mO-erf"; */
+"kBl-mO-erf.title" = "задачи едновременно";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "kCF-8e-gXS"; */
 "kCF-8e-gXS.title" = "Table View Cell";
@@ -172,8 +217,20 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "l9y-MS-HnS"; */
 "l9y-MS-HnS.title" = "Text Cell";
 
+/* Class = "NSButtonCell"; title = "Remove old logs from main Activity Logs folder after 7 days"; ObjectID = "lgn-RF-k0d"; */
+"lgn-RF-k0d.title" = "Премахвай старите дневници от основната папка с дневници на дейностите след 7 дни";
+
+/* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
+"MSp-go-i1C.title" = "Плъзнете етикетите във „Формат“, за да съставите формат за именуване.";
+
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "Кадри";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
 "ODf-uW-BrD.title" = "Паузирай опашката, ако дисковото пространство е под:";
+
+/* Class = "NSTableColumn"; headerCell.title = "Extensions"; ObjectID = "p5b-EU-Y2V"; */
+"p5b-EU-Y2V.headerCell.title" = "Разширения";
 
 /* Class = "NSButtonCell"; title = "Send file to:"; ObjectID = "P5f-Vq-TeL"; */
 "P5f-Vq-TeL.title" = "Изпрати файла в:";
@@ -181,8 +238,20 @@
 /* Class = "NSMenuItem"; title = ".m4v"; ObjectID = "phv-oU-WnC"; */
 "phv-oU-WnC.title" = ".m4v";
 
+/* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
+"PoY-PD-tSq.title" = "Игнорирай заглавия, по-дълги от:";
+
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "Интервал:";
+
+/* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
+"Qdg-Tw-rlf.title" = "Показвай известие при завършване на опашката";
+
 /* Class = "NSTextFieldCell"; title = "Options:"; ObjectID = "saX-n7-YV0"; */
 "saX-n7-YV0.title" = "Опции:";
+
+/* Class = "NSButtonCell"; title = "Clear completed jobs after an encode completes"; ObjectID = "szf-YE-Wml"; */
+"szf-YE-Wml.title" = "Изчисти завършените задачи след приключване на кодирането";
 
 /* Class = "NSButtonCell"; title = "Use ISO Date Format (YYYY-MM-DD)"; ObjectID = "t9b-CO-ShI"; */
 "t9b-CO-ShI.title" = "Използване на формат за дата по ISO (YYYY-MM-DD)";
@@ -190,8 +259,14 @@
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "Замени долните черти с интервали";
 
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "Секунди";
+
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "Автоматично именувай изходните файлове";
+
+/* Class = "NSButtonCell"; title = "Clear completed jobs at launch"; ObjectID = "uIJ-tX-PEA"; */
+"uIJ-tX-PEA.title" = "Изчисти завършените задачи при стартиране";
 
 /* Class = "NSTextFieldCell"; title = "Default MP4 Extension:"; ObjectID = "v6r-mL-XmA"; */
 "v6r-mL-XmA.title" = "MP4 разширение по подразбиране:";
@@ -205,11 +280,23 @@
 /* Class = "NSMenuItem"; title = "1"; ObjectID = "WAI-Bu-jIu"; */
 "WAI-Bu-jIu.title" = "1";
 
+/* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[0] = "Add Extension"; ObjectID = "wbU-4j-344"; */
+"wbU-4j-344.ibShadowedToolTips[0]" = "Добави разширение";
+
+/* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[1] = "Remove Selected Extension"; ObjectID = "wbU-4j-344"; */
+"wbU-4j-344.ibShadowedToolTips[1]" = "Премахни избраното разширение";
+
+/* Class = "NSTextFieldCell"; title = "Excluded file extensions:"; ObjectID = "wFM-UD-vzS"; */
+"wFM-UD-vzS.title" = "Изключени файлови разширения:";
+
 /* Class = "NSMenuItem"; title = ".mp4"; ObjectID = "wgg-7I-LBB"; */
 "wgg-7I-LBB.title" = ".mp4";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Higher values may help to fully utilize the CPU if a single encode can't scale to all available CPU cores."; ObjectID = "wOW-0q-lpT"; */
 "wOW-0q-lpT.ibShadowedToolTip" = "По-високи стойности може да помогнат за пълното използване на процесора, ако едно кодиране не се възползва от всички достъпни ядра на процесора.";
+
+/* Class = "NSButtonCell"; title = "Use same destination folder as source when possible"; ObjectID = "wXE-Fz-Dru"; */
+"wXE-Fz-Dru.title" = "Използвай същата изходна папка като на източника, когато е възможно";
 
 /* Class = "NSMenuItem"; title = "Put Computer To Sleep"; ObjectID = "x7i-WX-w6l"; */
 "x7i-WX-w6l.title" = "Заспиване на компютъра";
@@ -221,8 +308,11 @@
 "zOc-PA-WQr.title" = "секунди";
 
 /* Class = "NSButtonCell"; title = "Browse…"; ObjectID = "zot-Bx-Ch3"; */
-"zot-Bx-Ch3.title" = "Прелистване...";
+"zot-Bx-Ch3.title" = "Прелистване…";
 
 /* Class = "NSButtonCell"; title = "Show Open Source panel"; ObjectID = "Zqz-Kn-xOS"; */
 "Zqz-Kn-xOS.title" = "Покажи панел за отваряне на източник";
+
+/* Class = "NSTokenField"; ibShadowedToolTip = "Drag labels to the Format field to compose a naming format."; ObjectID = "Zvg-MF-RQF"; */
+"Zvg-MF-RQF.ibShadowedToolTip" = "Плъзнете етикетите в полето „Формат“, за да съставите формат за именуване.";
 

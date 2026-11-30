@@ -2,7 +2,7 @@
 "0UB-bG-kwS.label" = "Filter";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Save New Preset…"; ObjectID = "2vD-zN-YMe"; */
-"2vD-zN-YMe.ibShadowedToolTip" = "Spara nytt förval...";
+"2vD-zN-YMe.ibShadowedToolTip" = "Spara ny förinställning…";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Title to scan."; ObjectID = "3w9-Iu-3u2"; */
 "3w9-Iu-3u2.ibShadowedToolTip" = "Titel att läsa in.";
@@ -53,10 +53,10 @@
 "1561.ibExternalAccessibilityDescription" = "Filnamn för utdata";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "File name. This is what your new video will be named."; ObjectID = "1561"; */
-"1561.ibShadowedToolTip" = "Filnamn. Detta är vad din nya video kommer att ha för namn.";
+"1561.ibShadowedToolTip" = "Filnamn. Så här får din nya video sitt namn.";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Browse Destination"; ObjectID = "1562"; */
-"1562.ibExternalAccessibilityDescription" = "Bläddra målet";
+"1562.ibExternalAccessibilityDescription" = "Bläddra till mål";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Browse to select a new destination path for your encode."; ObjectID = "1562"; */
 "1562.ibShadowedToolTip" = "Bläddra för att välja en ny målsökväg för din kodning.";
@@ -65,7 +65,7 @@
 "1989.label" = "Kapitel";
 
 /* Class = "NSTextFieldCell"; title = "Encoding Job 1: Test.mp4"; ObjectID = "4846"; */
-"4846.title" = "Kodar jobb 1: Test.mp4";
+"4846.title" = "Kodningsjobb 1: Test.mp4";
 
 /* Class = "NSTextFieldCell"; title = "Source:"; ObjectID = "4905"; */
 "4905.title" = "Källa:";
@@ -83,10 +83,10 @@
 "4915.title" = "00:00:00";
 
 /* Class = "NSButtonCell"; title = "Browse…"; ObjectID = "4920"; */
-"4920.title" = "Bläddra...";
+"4920.title" = "Bläddra…";
 
 /* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "4923"; */
-"4923.title" = "Förval:";
+"4923.title" = "Förinställning:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Video angle to encode. Only applicable to multi-angle DVD and Blu-ray."; ObjectID = "5181"; */
 "5181.ibShadowedToolTip" = "Videovinkel att koda. Gäller endast för dvd och Blu-ray med flera vinklar.";
@@ -131,7 +131,7 @@
 "5523.ibShadowedToolTip" = "Sista bildrutan att koda.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the encoding settings for the currently selected preset. Modifications will be discarded."; ObjectID = "AhR-pK-Oz4"; */
-"AhR-pK-Oz4.ibShadowedToolTip" = "Läs om kodningsinställningarna för det valda förvalet. Ändringar kommer att förkastas.";
+"AhR-pK-Oz4.ibShadowedToolTip" = "Läs om kodningsinställningarna för den valda förinställningen. Ändringar förkastas.";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = " "; ObjectID = "aID-g7-zTF"; */
 "aID-g7-zTF.ibShadowedIsNilPlaceholder" = "";
@@ -140,7 +140,7 @@
 "BA0-eg-2Ka.label" = "Sammandrag";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Preset selection"; ObjectID = "bWH-Lp-mKY"; */
-"bWH-Lp-mKY.ibExternalAccessibilityDescription" = "Förvalsväljare";
+"bWH-Lp-mKY.ibExternalAccessibilityDescription" = "Förinställningsväljare";
 
 /* Class = "NSButtonCell"; title = "Reload"; ObjectID = "cgS-BU-Nfd"; */
 "cgS-BU-Nfd.title" = "Läs om";
@@ -164,7 +164,7 @@
 "Iat-pL-ttI.ibShadowedIsNilPlaceholder" = "";
 
 /* Class = "NSButtonCell"; title = "Save New Preset…"; ObjectID = "IOU-3L-nvB"; */
-"IOU-3L-nvB.title" = "Spara nytt förval...";
+"IOU-3L-nvB.title" = "Spara ny förinställning…";
 
 /* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "IxV-PW-oYh"; */
 "IxV-PW-oYh.title" = "Omfång:";
@@ -173,7 +173,7 @@
 "KUR-YZ-Da8.title" = "Förlopp";
 
 /* Class = "NSMenuItem"; title = "Selected Preset"; ObjectID = "OYP-3T-FnA"; */
-"OYP-3T-FnA.title" = "Valt förval";
+"OYP-3T-FnA.title" = "Vald förinställning";
 
 /* Class = "NSPathControl"; ibExternalAccessibilityDescription = "Destination folder path"; ObjectID = "PJi-21-hie"; */
 "PJi-21-hie.ibExternalAccessibilityDescription" = "Sökväg till målmapp";

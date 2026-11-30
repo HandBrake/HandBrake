@@ -2,23 +2,23 @@
 "aCP-yp-iZy.title" = "Estatísticas";
 
 /* Class = "NSTextFieldCell"; title = "Summary"; ObjectID = "cx1-rC-AMC"; */
-"cx1-rC-AMC.title" = "Sumário";
+"cx1-rC-AMC.title" = "Resumo";
 
 /* Class = "NSButtonCell"; title = "Edit"; ObjectID = "erY-5X-50l"; */
 "erY-5X-50l.title" = "Editar";
 
 /* Class = "NSTextFieldCell"; title = "Summary"; ObjectID = "GaR-qk-UW7"; */
-"GaR-qk-UW7.title" = "Sumário";
+"GaR-qk-UW7.title" = "Resumo";
 
 /* Class = "NSButtonCell"; title = "Reset"; ObjectID = "hgl-N3-x4S"; */
-"hgl-N3-x4S.title" = "Reiniciar";
+"hgl-N3-x4S.title" = "Redefinir";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reset the job state"; ObjectID = "oq4-g0-srt"; */
-"oq4-g0-srt.ibShadowedToolTip" = "Redefina o estado do trabalho";
+"oq4-g0-srt.ibShadowedToolTip" = "Redefinir o estado da tarefa";
 
 /* Class = "NSTextFieldCell"; title = "Statistics"; ObjectID = "S15-bh-qKU"; */
 "S15-bh-qKU.title" = "Estatísticas";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Open the job in the main window for editing"; ObjectID = "Z14-gh-hWn"; */
-"Z14-gh-hWn.ibShadowedToolTip" = "Para editar, abra o trabalho na janela principal";
+"Z14-gh-hWn.ibShadowedToolTip" = "Abrir a tarefa na janela principal para edição";
 

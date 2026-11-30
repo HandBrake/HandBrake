@@ -5,7 +5,7 @@
 "11.title" = "메뉴";
 
 /* Class = "NSMenuItem"; title = "Clear Window Contents"; ObjectID = "12"; */
-"12.title" = "창 내용 제거";
+"12.title" = "창 내용 지우기";
 
 /* Class = "NSMenuItem"; title = "Copy Window Contents"; ObjectID = "24"; */
 "24.title" = "창 내용 복사";

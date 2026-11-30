@@ -47,10 +47,10 @@
 "5Vi-N9-9kM.title" = "Съотношение на страните:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Запълване отгоре";
+"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "Рамка отгоре";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge border amount in pixels"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibShadowedToolTip" = "Размер на границата на горния край в пиксели";
+"6Jp-gt-DbX.ibShadowedToolTip" = "Размер на рамката на горния край в пиксели";
 
 /* Class = "NSMenuItem"; title = "None"; ObjectID = "6Qy-ik-hiE"; */
 "6Qy-ik-hiE.title" = "Няма";
@@ -62,7 +62,7 @@
 "8vS-Mw-bny.title" = "Анаморфотен:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "09f-sT-7la"; */
-"09f-sT-7la.ibExternalAccessibilityDescription" = "Запълване отгоре";
+"09f-sT-7la.ibExternalAccessibilityDescription" = "Рамка отгоре";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Scaled Width"; ObjectID = "9hH-As-JSa"; */
 "9hH-As-JSa.ibExternalAccessibilityDescription" = "Мащабирана ширина";
@@ -82,6 +82,9 @@
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Custom border color"; ObjectID = "aby-WS-tzS"; */
 "aby-WS-tzS.ibExternalAccessibilityDescription" = "Персонализиран цвят на рамка";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Custom border color in English, or a 0xRRGGBB sequence"; ObjectID = "aby-WS-tzS"; */
+"aby-WS-tzS.ibShadowedToolTip" = "Персонализиран цвят на рамка на английски или поредица 0xRRGGBB";
+
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "Ag1-Tk-hCm"; */
 "Ag1-Tk-hCm.ibExternalAccessibilityDescription" = "Ширина на екрана";
 
@@ -89,7 +92,7 @@
 "aVx-b3-2AK.title" = "Разделителна способност и мащабиране";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Color of the border added around the video"; ObjectID = "BjH-qa-mJM"; */
-"BjH-qa-mJM.ibShadowedToolTip" = "Оцвети рамката около видеото";
+"BjH-qa-mJM.ibShadowedToolTip" = "Цвят на рамката, добавена около видеото";
 
 /* Class = "NSTextFieldCell"; title = "0 x 0"; ObjectID = "byr-LI-ap5"; */
 "byr-LI-ap5.title" = "0 x 0";
@@ -101,13 +104,13 @@
 "c9F-IW-Rln.title" = "0 x 0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "ck0-Gu-lGg"; */
-"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "Запълване отдясно";
+"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "Рамка отдясно";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Right edge border amount in pixels"; ObjectID = "ck0-Gu-lGg"; */
-"ck0-Gu-lGg.ibShadowedToolTip" = "Размер на границата на десния край в пиксели";
+"ck0-Gu-lGg.ibShadowedToolTip" = "Размер на рамката на десния край в пиксели";
 
 /* Class = "NSTextFieldCell"; title = "Resolution Limit:"; ObjectID = "d0T-QG-WXU"; */
-"d0T-QG-WXU.title" = "Лимит на разделителна способност";
+"d0T-QG-WXU.title" = "Лимит на разделителна способност:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "Ddg-4D-el9"; */
 "Ddg-4D-el9.ibExternalAccessibilityDescription" = "Изрязване вдясно";
@@ -188,7 +191,7 @@
 "iuc-JG-bhU.ibExternalAccessibilityDescription" = "Ширина в хранилище";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "iZc-Ks-efB"; */
-"iZc-Ks-efB.ibExternalAccessibilityDescription" = "Запълване отляво";
+"iZc-Ks-efB.ibExternalAccessibilityDescription" = "Рамка отляво";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "jru-UG-Rf6"; */
 "jru-UG-Rf6.ibExternalAccessibilityDescription" = "Ширина на екрана";
@@ -209,7 +212,10 @@
 "krD-da-wuz.ibShadowedIsNilPlaceholder" = "0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "l2V-GK-BgU"; */
-"l2V-GK-BgU.ibExternalAccessibilityDescription" = "Запълване отляво";
+"l2V-GK-BgU.ibExternalAccessibilityDescription" = "Рамка отляво";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Left edge border amount in pixels"; ObjectID = "l2V-GK-BgU"; */
+"l2V-GK-BgU.ibShadowedToolTip" = "Размер на рамката на левия край в пиксели";
 
 /* Class = "NSTextFieldCell"; title = "Scaled Size:"; ObjectID = "L7V-2e-qf9"; */
 "L7V-2e-qf9.title" = "Мащабиран размер:";
@@ -230,7 +236,7 @@
 "LWv-Y9-b0S.ibExternalAccessibilityDescription" = "Числител на съотношението на пикселите";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "LWv-Y9-b0S"; */
-"LWv-Y9-b0S.ibShadowedToolTip" = "Съотношението на пикселите дефинира формата на пикселите.\n\nСъотношение 1:1 дефинира квадратен пиксел. Други стойности дефинират правоъгълни форми.\nПлеърите ще мащабират изображението да получат желаното съотношение.";
+"LWv-Y9-b0S.ibShadowedToolTip" = "Съотношението на пикселите дефинира формата на пикселите.\n\nСъотношение 1:1 дефинира квадратен пиксел. Други стойности дефинират правоъгълни форми.\nПлеърите ще мащабират изображението, за да получат зададеното съотношение.";
 
 /* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "Lz1-Cx-d30"; */
 "Lz1-Cx-d30.title" = "Съотношение на страните:";
@@ -245,7 +251,7 @@
 "nQe-Vq-Og2.ibExternalAccessibilityDescription" = "Знаменател на съотношението на пикселите";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "nQe-Vq-Og2"; */
-"nQe-Vq-Og2.ibShadowedToolTip" = "Съотношението на пикселите дефинира формата на пикселите.\n\nСъотношение 1:1 дефинира квадратен пиксел. Други стойности дефинират правоъгълни форми.\nПлеърите ще мащабират изображението да получат желаното съотношение.";
+"nQe-Vq-Og2.ibShadowedToolTip" = "Съотношението на пикселите дефинира формата на пикселите.\n\nСъотношение 1:1 дефинира квадратен пиксел. Други стойности дефинират правоъгълни форми.\nПлеърите ще мащабират изображението, за да получат зададеното съотношение.";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum width"; ObjectID = "NRy-vc-8qX"; */
 "NRy-vc-8qX.ibExternalAccessibilityDescription" = "Максимална ширина";
@@ -308,7 +314,7 @@
 "u2U-SJ-szy.title" = "Ориентация и изрязване";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "uoH-Hv-lNp"; */
-"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "Запълване отдясно";
+"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "Рамка отдясно";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = " "; ObjectID = "uqQ-uA-3xF"; */
 "uqQ-uA-3xF.ibExternalAccessibilityDescription" = "0b36a71978ca057bf0594fec41410ec0_tr";
@@ -347,13 +353,16 @@
 "WBD-tH-x3h.title" = "Размер на екран:";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Запълване отдолу";
+"WfM-tx-rC5.ibExternalAccessibilityDescription" = "Рамка отдолу";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge border amount in pixels"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibShadowedToolTip" = "Размер на границата на долния край в пиксели";
+"WfM-tx-rC5.ibShadowedToolTip" = "Размер на рамката на долния край в пиксели";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "wsq-TS-cC6"; */
 "wsq-TS-cC6.ibExternalAccessibilityDescription" = "Изрязване вдясно";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Right edge cropping amount in pixels"; ObjectID = "wsq-TS-cC6"; */
+"wsq-TS-cC6.ibShadowedToolTip" = "Размер на изрязване на десния край в пиксели";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "x0H-9t-WiF"; */
 "x0H-9t-WiF.ibShadowedIsNilPlaceholder" = "0";
@@ -371,7 +380,7 @@
 "yue-jq-T1X.title" = "576p PAL SD";
 
 /* Class = "NSTextFieldCell"; title = "Borders"; ObjectID = "ywF-EG-IYr"; */
-"ywF-EG-IYr.title" = "Граници";
+"ywF-EG-IYr.title" = "Рамки";
 
 /* Class = "NSTextFieldCell"; title = "Cropping:"; ObjectID = "zsq-Le-41g"; */
 "zsq-Le-41g.title" = "Изрязване:";
@@ -380,7 +389,7 @@
 "ZTy-fJ-cDa.title" = "0 x 0";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "zVm-0W-Jxg"; */
-"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Запълване отдолу";
+"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "Рамка отдолу";
 
 /* Class = "NSTextFieldCell"; title = "Storage Size:"; ObjectID = "ZZ9-XW-Uib"; */
 "ZZ9-XW-Uib.title" = "Размер в хранилище:";

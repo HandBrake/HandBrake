@@ -1,35 +1,35 @@
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[0] = "Create a new custom preset based on the currently selected settings."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[0]" = "Створіть новий власний шаблон заснований на поточних налаштуваннях.";
+"0di-xq-jgi.ibShadowedToolTips[0]" = "Створити новий власний шаблон на основі поточних налаштувань.";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[1]" = "Видаліть вибраний пресет.";
+"0di-xq-jgi.ibShadowedToolTips[1]" = "Видалити вибраний шаблон.";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "4tC-UE-40G"; */
 "4tC-UE-40G.title" = "Text Cell";
 
 /* Class = "NSMenuItem"; title = "Reset Official Presets"; ObjectID = "cm5-Kl-dB3"; */
-"cm5-Kl-dB3.title" = "Скинути офіційні пресети";
+"cm5-Kl-dB3.title" = "Скинути офіційні шаблони";
 
 /* Class = "NSMenuItem"; title = "Make Default"; ObjectID = "cUW-79-8BY"; */
-"cUW-79-8BY.title" = "За замовчуванням";
+"cUW-79-8BY.title" = "Зробити за замовчуванням";
 
 /* Class = "NSMenuItem"; title = "Make Default"; ObjectID = "D2t-YG-Frn"; */
-"D2t-YG-Frn.title" = "За замовчуванням";
+"D2t-YG-Frn.title" = "Зробити за замовчуванням";
 
 /* Class = "NSMenuItem"; title = "New Category"; ObjectID = "Io0-Vm-Qez"; */
-"Io0-Vm-Qez.title" = "Нова Категорія";
+"Io0-Vm-Qez.title" = "Нова категорія";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "Перейменувати...";
+"k6z-1U-qsp.title" = "Перейменувати…";
 
 /* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
-"LQk-kD-5sj.title" = "Меню дій з пресетами";
+"LQk-kD-5sj.title" = "Меню дій з шаблонами";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "Імпорт...";
+"LUl-ag-Iu6.title" = "Імпорт…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
-"M33-MU-aWd.title" = "Експорт...";
+"M33-MU-aWd.title" = "Експорт…";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "oBC-Nh-TwB"; */
 "oBC-Nh-TwB.title" = "Table View Cell";
@@ -38,7 +38,7 @@
 "r4V-6L-SO8.title" = "Шаблони";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "Перейменувати...";
+"ryC-EH-q4k.title" = "Перейменувати…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
 "uad-bt-uKD.ibExternalAccessibilityDescription" = "Шаблони";
@@ -47,10 +47,10 @@
 "uad-bt-uKD.ibShadowedToolTip" = "Шаблони - це групи налаштувань перетворення, призначені для певних сценаріїв. Виберіть той, який найбільше відповідає вашим намірам.\n\nПеревизначає всі налаштування перетворення. Після вибору шаблону налаштування можна змінити.";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
-"xEQ-Un-J0n.title" = "Експорт...";
+"xEQ-Un-J0n.title" = "Експорт…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
-"xtN-lj-fJP.title" = "Видалити...";
+"xtN-lj-fJP.title" = "Видалити…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "Додаткові опції";

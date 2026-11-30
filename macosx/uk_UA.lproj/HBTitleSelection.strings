@@ -2,7 +2,7 @@
 "4XY-C0-SwE.headerCell.title" = "Заголовок";
 
 /* Class = "NSTextFieldCell"; title = "Select the titles to add to the queue:"; ObjectID = "5tD-fg-g4t"; */
-"5tD-fg-g4t.title" = "Виберіть фільми, які потрібно додати до черги:";
+"5tD-fg-g4t.title" = "Виберіть заголовки, які потрібно додати до черги:";
 
 /* Class = "NSTableColumn"; headerCell.title = "Duration"; ObjectID = "a6r-ky-REh"; */
 "a6r-ky-REh.headerCell.title" = "Тривалість";
@@ -50,7 +50,7 @@
 "tp1-g5-7XN.title" = "Інвертований стан";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedDisplayPattern = "%{value1}@"; ObjectID = "xTt-zi-wf0"; */
-"xTt-zi-wf0.ibShadowedDisplayPattern" = "%{значення1}@";
+"xTt-zi-wf0.ibShadowedDisplayPattern" = "%{value1}@";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "zwi-rc-q6x"; */
 "zwi-rc-q6x.title" = "Text Cell";

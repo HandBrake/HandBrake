@@ -2,13 +2,13 @@
 "1.title" = "Erro interno";
 
 /* Class = "NSTextFieldCell"; title = "An internal error has occurred. You can choose to continue in an unstable state, or crash."; ObjectID = "10"; */
-"10.title" = "Ocorreu um erro interno. Você pode optar por continuar em um estado instável, ou cair.";
+"10.title" = "Ocorreu um erro interno. Você pode optar por continuar em um estado instável ou travar.";
 
 /* Class = "NSTextFieldCell"; title = "Reason contents go here."; ObjectID = "12"; */
-"12.title" = "O conteúdo da razão vai aqui.";
+"12.title" = "O motivo aparecerá aqui.";
 
 /* Class = "NSButtonCell"; title = "Crash"; ObjectID = "14"; */
-"14.title" = "Acidente";
+"14.title" = "Travar";
 
 /* Class = "NSButtonCell"; title = "Continue"; ObjectID = "16"; */
 "16.title" = "Continuar";

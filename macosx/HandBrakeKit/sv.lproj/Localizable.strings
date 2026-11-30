@@ -17,8 +17,14 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d ljudspår";
+
+/* Audio description */
+", %d kbps" = ", %d kbps";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d undertextspår";
@@ -33,7 +39,7 @@ HBStateFormatter -> work time format */
 ", Align A/V Start" = ", Justera ljud-/videostart";
 
 /* HBPicture -> summary */
-", Border: %d/%d/%d/%d" = ", Sorgkant: %1$d/%2$d/%3$d/%4$d";
+", Border: %d/%d/%d/%d" = ", Kant: %1$d/%2$d/%3$d/%4$d";
 
 /* HBJob -> subtitles short description */
 ", Burned" = ", Inbränd";
@@ -53,11 +59,17 @@ HBStateFormatter -> work time format */
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(undertextsökning)";
 
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
+
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g bilder/s";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ Kodare: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@Utdata: %2$dx%3$d";
@@ -68,11 +80,14 @@ HBStateFormatter -> work time format */
 /* HBPicture -> short info */
 "%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Utdata: %2$dx%3$d, Anamorfisk: %4$dx%5$d Anpassad";
 
+/* Video description */
+"%d kbps" = "%d kbps";
+
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$dx%2$d";
 
 /* HBPicture -> short info */
-"%dx%d Storage, %dx%d Display" = "%1$dx%2$d Lagring, %3$dx%4$d Skärm";
+"%dx%d Storage, %dx%d Display" = "%1$dx%2$d lagring, %3$dx%4$d visning";
 
 /* HBJob -> audio short description */
 "+ %lu additional audio tracks" = "+ %lu ytterligare ljudspår";
@@ -87,7 +102,13 @@ HBStateFormatter -> work time format */
 "+ 1 additional subtitles track" = "+ 1 ytterligare undertextspår";
 
 /* Title description */
-"1 Foreign Language Search Pass - " = "1 Sökpass för utländskt ljud - ";
+"1 Foreign Language Search Pass - " = "1 sökpass efter främmande ljud – ";
+
+/* HBAudio -> Mixdown */
+"3.0 Channels" = "3.0 kanaler";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "4.0 kanaler";
 
 /* HBAudio -> Mixdown */
 "5.1 Channels" = "5.1 kanaler";
@@ -96,7 +117,7 @@ HBStateFormatter -> work time format */
 "6.1 Channels" = "6.1 kanaler";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "7.1 kanaler";
@@ -107,13 +128,13 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "Automatisk";
 
-/* Video description */
-"Bitrate: %d kbps" = "Bitfrekvens: %d kbps";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "Inbränd";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -129,19 +150,17 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "Kapitel %1$d till %2$d";
 
-/* Filters description
-HBJob -> filters short description */
-"Chroma Smooth" = "Chroma Smooth";
+/* Detelecine filter */
+"Chroma Smooth" = "Kromautjämning";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "Färgrymd";
 
-/* HBJob -> filters short description */
-"Comb Detect" = "Comb Detect";
+/* Detelecine filter */
+"Comb Detect" = "Comb-identifiering";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "Konstant kvalitet: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "Kompressor";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "Anpassad";
 
-/* Filters description
-HBJob -> filters short description */
-"Deblock" = "Deblock";
+/* Detelecine filter */
+"Deband" = "Minska bandning";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
+"Deblock" = "Blockborttagning";
+
+/* Detelecine filter */
 "Decomb" = "Decomb";
 
 /* HBFilters -> default display name
@@ -167,14 +188,16 @@ Subtitles description */
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
 "Default: " = "Standard:";
 
-/* Filters description */
-"Denoise" = "Denoise";
+/* HBFilter */
+"Deinterlace" = "Avflätning";
+
+/* HBFilter */
+"Denoise" = "Brusreducering";
 
 /* Destination description */
 "Destination:" = "Mål:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "Detelecine";
 
 /* Dimensions description */
@@ -187,10 +210,7 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "Kodare: %@, ";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
 "Encoding %@ " = "Kodar %@ ";
@@ -199,16 +219,13 @@ HBJob -> filters short description */
 "Filters:" = "Filter:";
 
 /* Subtitles description */
-"Forced Only" = "Endast tvingad";
+"Forced Only" = "Endast tvingade";
 
 /* HBSubtitles -> search pass name */
 "Foreign Audio Search" = "Utländsk ljudsökning";
 
 /* Format description */
 "Format:" = "Format:";
-
-/* Video description */
-"Framerate: " = "Bildfrekvens:";
 
 /* HBRange -> display name */
 "Frames" = "Bildrutor";
@@ -217,65 +234,34 @@ HBJob -> filters short description */
 "Frames %d through %d" = "Bildrutor %1$d till %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "Gain: %.2f";
+"Gain (%.2f)" = "Förstärkning (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "Gråskala";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
 
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "Ogiltiga anpassade inställningar för Bwdif.";
+/* HBPicture -> invalid pad custom string description */
+"Invalid custom border color." = "Ogiltig anpassad kantfärg.";
 
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "Ogiltiga anpassade inställningar för chroma smooth.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "Ogiltiga anpassade inställningar för färgrymd.";
-
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "Ogiltiga anpassade inställningar för comb.";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "Ogiltiga anpassade inställningar för detelecine.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "Ogiltiga anpassade inställningar för HQDN3D.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "Ogiltiga anpassade inställningar för NLMeans.";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "Ogiltiga anpassade inställningar för deblock.";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "Ogiltiga anpassade inställningar för Decomb.";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "Ogiltiga anpassade inställningar för lapsharp.";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "Ogiltiga anpassade inställningar.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "Ogiltigt namn";
 
 /* HBJob -> invalid preset */
-"Invalid preset" = "Ogiltigt förval";
+"Invalid preset" = "Ogiltig förinställning";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "Ogiltiga anpassade inställningar för unsharp.";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "Ogiltigt värde för tidsintervall.";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "Ogiltiga anpassade inställningar för Yadif.";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "Nivå: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Mixa om: %1$@, Samplingsfrekvens: %2$@, Bifrekvens: %3$d kbps";
 
 /* HBAudio -> Mixdown */
 "Mono" = "Mono";
@@ -287,16 +273,19 @@ HBJob -> filters short description */
 "Mono (Right Only)" = "Mono (endast höger)";
 
 /* Title description */
-"Multi Passes" = "Flerpass";
+"Multi Passes" = "Flera pass";
 
 /* Title description */
-"Multi Passes Turbo" = "Flerpass med turbo";
+"Multi Passes Turbo" = "Flera pass med turbo";
 
 /* HBStateFormatter -> pass display name */
-"Muxing…" = "Muxar…";
+"Muxing…" = "Muxning…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "Brusgrind";
 
 /* HBVideo -> tune */
 "none" = "ingen";
@@ -307,8 +296,7 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "Ingen";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "Av";
 
 /* Video description */
@@ -327,19 +315,22 @@ HBFilters -> off display name */
 "Paused" = "Pausad";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "Högsta %@ (konstant bildfrekvens)";
+"Peak framerate %@ (constant)" = "Maximal bildfrekvens %@ (konstant)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "Högsta %@ (kan vara lägre)";
+"Peak framerate %@ (may be lower)" = "Maximal bildfrekvens %@ (kan vara lägre)";
 
 /* Preset description */
-"Preset:" = "Förval:";
+"Preset:" = "Förinställning:";
 
 /* Video description */
-"Preset: %@" = "Förval: %@";
+"Preset: %@" = "Förinställning: %@";
 
 /* Video description */
 "Profile: %@" = "Profil: %@";
+
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "Kvadrofonisk";
 
 /* Range description */
 "Range:" = "Omfång:";
@@ -348,13 +339,13 @@ HBFilters -> off display name */
 "Same as source" = "Samma som källa";
 
 /* Video description */
-"Same as source (constant)" = "Samma som källa (konstant)";
+"Same as source framerate (constant)" = "Samma som källans bildfrekvens (konstant)";
 
 /* Video description */
-"Same as source (variable)" = "Samma som källa (variabel)";
+"Same as source framerate (variable)" = "Samma som källans bildfrekvens (variabel)";
 
 /* HBStateFormatter -> scan pass format */
-"Scanning title %d of %d, preview %d…" = "Läs in titel %1$d av %2$d, förhandsvisning %3$d…";
+"Scanning title %d of %d, preview %d…" = "Läser in titel %1$d av %2$d, förhandsvisning %3$d…";
 
 /* HBStateFormatter -> scan pass format */
 "Scanning title %d of %d…" = "Läser in titel %1$d av %2$d…";
@@ -368,8 +359,8 @@ HBFilters -> off display name */
 /* Title description */
 "Seconds %d through %d" = "Sekunder %1$d till %2$d";
 
-/* Filters description */
-"Sharpen" = "Sharpen";
+/* HBFilter */
+"Sharpen" = "Skärpa";
 
 /* Source description */
 "Source:" = "Källa:";
@@ -393,16 +384,16 @@ HBFilters -> off display name */
 "The file name can't contain the / character." = "Filnamnet får inte innehålla /-tecknet.";
 
 /* Preset -> import error description */
-"The preset \"%@\" could not be imported." = "Förvalet \"%@\" kunde inte importeras.";
+"The preset \"%@\" could not be imported." = "Förinställningen \"%@\" kunde inte importeras.";
 
 /* Job preset -> invalid preset recovery suggestion */
-"The preset is not a valid, try to select a different one." = "Förvalet är inte giltigt. Prova att välja ett annat.";
+"The preset is not a valid, try to select a different one." = "Förinställningen är inte giltig. Prova att välja en annan.";
 
 /* Preset -> import error reason */
-"The selected preset is invalid." = "Det valda förvalet är inte giltigt.";
+"The selected preset is invalid." = "Den valda förinställningen är ogiltig.";
 
 /* Preset -> import error reason */
-"The selected preset was created with a newer version of HandBrake." = "Det valda förvalet skapades med en nyare version av HandBrake.";
+"The selected preset was created with a newer version of HandBrake." = "Den valda förinställningen skapades med en nyare version av HandBrake.";
 
 /* Title description */
 "Title %d, %@" = "Titel %1$d, %2$@";
@@ -421,8 +412,8 @@ Subtitles track title description */
 Video description */
 "Unknown" = "Okänt";
 
-/* HBFilters -> filter display name */
-"Unsharp" = "Unsharp";
+/* Detelecine filter */
+"Unsharp" = "Oskarp mask";
 
 /* HBJob -> video short description framerate */
 "VFR" = "VFR";
@@ -433,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "Video:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

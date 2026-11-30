@@ -20,5 +20,5 @@
 "S15-bh-qKU.title" = "Статистика";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Open the job in the main window for editing"; ObjectID = "Z14-gh-hWn"; */
-"Z14-gh-hWn.ibShadowedToolTip" = "Відкрийте завдання в головному вікні для редагування";
+"Z14-gh-hWn.ibShadowedToolTip" = "Відкрити завдання в головному вікні для редагування";
 

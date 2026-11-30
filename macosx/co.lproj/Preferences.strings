@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "Capituli";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
 "1mY-Wc-qrc.ibShadowedToolTip" = "Determineghja a granularità di u cuntrollu di qualità custente di x264. I chjuchi valori permettenu aumenti più fini di qualità.";
 
@@ -220,6 +223,9 @@
 /* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
 "MSp-go-i1C.title" = "Fate trascinà l’etichette in Furmatu per cumpone un furmatu di dinuminazione.";
 
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "Fiure";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
 "ODf-uW-BrD.title" = "Interrompe a fila d’attesa s’è u spaziu di discu hè inferiore à :";
 
@@ -235,6 +241,9 @@
 /* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
 "PoY-PD-tSq.title" = "Tralascià i tituli più longhi chè :";
 
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "Intervallu :";
+
 /* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
 "Qdg-Tw-rlf.title" = "Affissà una nutificazione quandu a fila d’attesa hè compia";
 
@@ -249,6 +258,9 @@
 
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "Rimpiazzà i spazii sottulineati da spazii classichi";
+
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "Seconde";
 
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "Numinà autumaticamente i schedarii d’esciuta";

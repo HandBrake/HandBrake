@@ -17,8 +17,14 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d tracce audio";
+
+/* Audio description */
+", %d kbps" = ", %d kbps";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d tracce sottotitoli";
@@ -53,11 +59,17 @@ HBStateFormatter -> work time format */
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(scansione sottotitoli)";
 
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
+
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ Codificatore: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@Uscita: %2$dx%3$d";
@@ -67,6 +79,9 @@ HBStateFormatter -> work time format */
 
 /* HBPicture -> short info */
 "%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Uscita: %2$dx%3$d, Anamorfico: %4$dx%5$d Personalizzato";
+
+/* Video description */
+"%d kbps" = "%d kbps";
 
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$dx%2$d";
@@ -90,13 +105,19 @@ HBStateFormatter -> work time format */
 "1 Foreign Language Search Pass - " = "1 passaggio di ricerca lingua straniera";
 
 /* HBAudio -> Mixdown */
+"3.0 Channels" = "3.0 Canali";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "4.0 Canali";
+
+/* HBAudio -> Mixdown */
 "5.1 Channels" = "5.1 Canali";
 
 /* HBAudio -> Mixdown */
 "6.1 Channels" = "6.1 Canali";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "7.1 Canali";
@@ -107,13 +128,13 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "Automatico";
 
-/* Video description */
-"Bitrate: %d kbps" = "Frequenza dati: %d kbps";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "Sovraimpressi";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -129,19 +150,17 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "Capitoli da %1$d a %2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Chroma Smooth" = "Chroma Smooth";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "Spazio di colore";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "Individuazione interlacciamento";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "Qualità costante: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "Compressore";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "Personalizzato";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "Deband";
+
+/* Detelecine filter */
 "Deblock" = "Deblock";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Decomb" = "Decomb";
 
 /* HBFilters -> default display name
@@ -167,14 +188,16 @@ Subtitles description */
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
 "Default: " = "Default: ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "Deinterlaccia";
+
+/* HBFilter */
 "Denoise" = "Denoise";
 
 /* Destination description */
 "Destination:" = "Destinazione:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "Detelecine";
 
 /* Dimensions description */
@@ -187,10 +210,7 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "Codificatore: %@, ";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
 "Encoding %@ " = "Converto %@ ";
@@ -207,9 +227,6 @@ HBJob -> filters short description */
 /* Format description */
 "Format:" = "Formato:";
 
-/* Video description */
-"Framerate: " = "Frequenza fotogrammi: ";
-
 /* HBRange -> display name */
 "Frames" = "Fotogrammi";
 
@@ -217,47 +234,19 @@ HBJob -> filters short description */
 "Frames %d through %d" = "Fotogrammi da %1$d a %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "Guadagno: %.2f";
+"Gain (%.2f)" = "Guadagno (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "Scala di grigi";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
-
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "Impostazioni personalizzate Bwdif non valide.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "Impostazioni personalizzate Chroma Smooth non valide.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "Impostazioni personalizzate spazio di colore non valide.";
 
 /* HBPicture -> invalid pad custom string description */
 "Invalid custom border color." = "Colore del bordo personalizzato non valido.";
 
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "Impostazioni personalizzate di rilevazione interlacciato non valide.";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "Impostazioni personalizzate detelecine non valide.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "Impostazioni personalizzate HQDN3D non valide.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "Impostazioni personalizzate NLMeans non valide.";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "Impostazioni personalizzate deblock non valide.";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "Impostazioni personalizzate Decomb non valide.";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "Impostazioni personalizzate lapsharp non valide.";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "Impostazioni personalizzate non valide.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "Nome non valido";
@@ -265,20 +254,14 @@ HBJob -> filters short description */
 /* HBJob -> invalid preset */
 "Invalid preset" = "Preset non valido";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "Impostazioni personalizzate unsharp non valide.";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "Valore dell'intervallo di tempo non valido.";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "Impostazioni personalizzate Yadif non valide.";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "Livello: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Missaggio: %1$@, Frequenza di campionamento: %2$@, Frequenza dati: %3$d kbps";
 
 /* HBAudio -> Mixdown */
 "Mono" = "Mono";
@@ -298,8 +281,11 @@ HBJob -> filters short description */
 /* HBStateFormatter -> pass display name */
 "Muxing…" = "Unisco…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "Noise Gate";
 
 /* HBVideo -> tune */
 "none" = "nessuna";
@@ -310,8 +296,7 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "Nessuno";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "Spento";
 
 /* Video description */
@@ -330,10 +315,10 @@ HBFilters -> off display name */
 "Paused" = "In pausa";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "Picco %@ (frame rate costante)";
+"Peak framerate %@ (constant)" = "Picco frequenza fotogrammi %@ (costante)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "Picco %@ (può essere minore)";
+"Peak framerate %@ (may be lower)" = "Picco frequenza fotogrammi %@ (può essere inferiore)";
 
 /* Preset description */
 "Preset:" = "Preset:";
@@ -344,6 +329,9 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "Profilo: %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "Quadrifonico";
+
 /* Range description */
 "Range:" = "Intervallo:";
 
@@ -351,10 +339,10 @@ HBFilters -> off display name */
 "Same as source" = "Uguale alla sorgente";
 
 /* Video description */
-"Same as source (constant)" = "Uguale alla sorgente (costante)";
+"Same as source framerate (constant)" = "Frequenza fotogrammi uguale alla sorgente (costante)";
 
 /* Video description */
-"Same as source (variable)" = "Uguale alla sorgente (variabile)";
+"Same as source framerate (variable)" = "Frequenza fotogrammi uguale alla sorgente (variabile)";
 
 /* HBStateFormatter -> scan pass format */
 "Scanning title %d of %d, preview %d…" = "Scansione titolo %1$d di %2$d, anteprima %3$d…";
@@ -371,7 +359,7 @@ HBFilters -> off display name */
 /* Title description */
 "Seconds %d through %d" = "Secondi da %1$d a %2$d";
 
-/* Filters description */
+/* HBFilter */
 "Sharpen" = "Sharpen";
 
 /* Source description */
@@ -424,7 +412,7 @@ Subtitles track title description */
 Video description */
 "Unknown" = "Sconosciuto";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
@@ -436,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "Video:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

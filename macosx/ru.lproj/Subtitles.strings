@@ -17,7 +17,7 @@
 "aJi-zQ-0cg.ibShadowedToolTip" = "Положительное или отрицательное смещение в миллисекундах (мс) для выбранной исходной дорожки формата SRT/SSA. Не применяется к другим форматам.";
 
 /* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "cSW-OC-qKA"; */
-"cSW-OC-qKA.title" = "Всплывающее Окно";
+"cSW-OC-qKA.title" = "Всплывающее меню";
 
 /* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "dap-ee-kor"; */
 "dap-ee-kor.title" = "Item 1";
@@ -35,7 +35,7 @@
 "fvq-pE-sOC.headerCell.title" = "По умолчанию";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "fXD-7h-jMl"; */
-"fXD-7h-jMl.title" = "Добавить внешнюю дорожку субтитров...";
+"fXD-7h-jMl.title" = "Добавить внешнюю дорожку субтитров…";
 
 /* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "g4b-FM-qX4"; */
 "g4b-FM-qX4.title" = "Item 2";
@@ -50,7 +50,7 @@
 "HC5-ql-Vcr.ibExternalAccessibilityDescription" = "Только принудительные субтитры";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Forced Only. Use only subtitles marked as “forced” in the selected source track."; ObjectID = "HC5-ql-Vcr"; */
-"HC5-ql-Vcr.ibShadowedToolTip" = "Только принудительно. Использовать только субтитры, отмеченные как \"принудительно\" в выбранной исходной дорожке.";
+"HC5-ql-Vcr.ibShadowedToolTip" = "Только принудительные. Использовать только субтитры, отмеченные как «принудительные» в выбранной исходной дорожке.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "hhH-c3-gD0"; */
 "hhH-c3-gD0.title" = "0";
@@ -62,13 +62,13 @@
 "HW0-PS-t0U.ibShadowedToolTip" = "Добавить новые SRT/SSA субтитры в список.";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.title" = "Добавить Внешнюю Дорожку Субтитров...";
+"HW0-PS-t0U.title" = "Добавить внешнюю дорожку субтитров…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Language"; ObjectID = "Inz-O5-B8g"; */
 "Inz-O5-B8g.ibExternalAccessibilityDescription" = "Язык SRT/SSA";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Language of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "Inz-O5-B8g"; */
-"Inz-O5-B8g.ibShadowedToolTip" = "Язык выбранной аудио-дорожки в формате SRT/SSA. Не применяется к другим форматам.";
+"Inz-O5-B8g.ibShadowedToolTip" = "Язык выбранной исходной дорожки формата SRT/SSA. Не применяется к другим форматам.";
 
 /* Class = "NSMenuItem"; title = "Reload"; ObjectID = "jcM-HL-QJ6"; */
 "jcM-HL-QJ6.title" = "Перезагрузить";
@@ -80,13 +80,13 @@
 "JLr-Qi-X0X.title" = "Выбрать";
 
 /* Class = "NSTableColumn"; headerCell.title = "Forced Only"; ObjectID = "klV-Gy-igk"; */
-"klV-Gy-igk.headerCell.title" = "Только принудительно";
+"klV-Gy-igk.headerCell.title" = "Только принудительные";
 
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Default"; ObjectID = "mdO-Qu-3Pb"; */
 "mdO-Qu-3Pb.ibExternalAccessibilityDescription" = "По умолчанию";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Default flag. Mark the selected subtitles track as the default to be displayed on playback."; ObjectID = "mdO-Qu-3Pb"; */
-"mdO-Qu-3Pb.ibShadowedToolTip" = "Стандартный флаг. Пометить выбранные дорожки субтитров как по умолчанию для показа при воспроизведении.";
+"mdO-Qu-3Pb.ibShadowedToolTip" = "Флаг по умолчанию. Помечает выбранную дорожку субтитров как отображаемую по умолчанию при воспроизведении.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "mVi-zH-KUq"; */
 "mVi-zH-KUq.title" = "Удалить все дорожки";
@@ -98,22 +98,22 @@
 "ooy-Sh-Edm.title" = "Выбрать";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "Поведение выбора...";
+"oxg-bs-1si.title" = "Поведение выбора…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "Поведение выбора...";
+"pwm-PV-1x4.title" = "Поведение выбора…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
 "QRj-KI-a03.title" = "Текст";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure subtitle tracks Selection Behavior. These settings affect which tracks will be added to the subtitle tracks list, and the settings used for each track."; ObjectID = "QsM-28-Pya"; */
-"QsM-28-Pya.ibShadowedToolTip" = "Настроить Поведение Выбора субтитров. Эти настройки повлияют на то, какие дорожки будут добавлены в список дорожек субтитров, и какие настройки будут выбраны для каждой дорожки.";
+"QsM-28-Pya.ibShadowedToolTip" = "Настроить поведение выбора дорожек субтитров. Эти настройки определяют, какие дорожки будут добавлены в список дорожек субтитров и какие настройки будут использованы для каждой из них.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Character Encoding"; ObjectID = "QV0-kE-4yR"; */
 "QV0-kE-4yR.ibExternalAccessibilityDescription" = "Кодировка символов SRT/SSA";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Character encoding/codeset of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "QV0-kE-4yR"; */
-"QV0-kE-4yR.ibShadowedToolTip" = "Кодирование/кодировка символов выбранной исходной дорожки формата SRT/SSA. Не применяется к другим форматам.";
+"QV0-kE-4yR.ibShadowedToolTip" = "Кодировка (набор символов) выбранной исходной дорожки формата SRT/SSA. Не применяется к другим форматам.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "R8a-qg-ASg"; */
 "R8a-qg-ASg.title" = "Удалить все дорожки";
@@ -128,7 +128,7 @@
 "S2I-Jd-Lyg.title" = "Добавить все дорожки";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Subtitle tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the subtitle Selection Behavior dialog."; ObjectID = "Syo-rH-vof"; */
-"Syo-rH-vof.ibShadowedToolTip" = "Список дорожек субтитров. Поведение выбора и настройки загружаются их выбранного пресета, и могут быть настроены в диалоге Поведение Выбора субтитров.";
+"Syo-rH-vof.ibShadowedToolTip" = "Список дорожек субтитров. Поведение выбора дорожек и настройки загружаются из выбранного пресета и могут быть изменены в диалоге «Поведение выбора» для субтитров.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Selected track"; ObjectID = "Tf3-cP-TGw"; */
 "Tf3-cP-TGw.ibExternalAccessibilityDescription" = "Выбранная дорожка";
@@ -143,10 +143,10 @@
 "TJO-RZ-jgb.title" = "Дорожки";
 
 /* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "vHW-fn-RSG"; */
-"vHW-fn-RSG.title" = "Всплывающее окно";
+"vHW-fn-RSG.title" = "Всплывающее меню";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the subtitles tracks list using the configured Selection Behavior."; ObjectID = "Vxx-gk-9kY"; */
-"Vxx-gk-9kY.ibShadowedToolTip" = "Перезагрузить список дорожек субтитров используя настроенное поведение выбора.";
+"Vxx-gk-9kY.ibShadowedToolTip" = "Перезагрузить список дорожек субтитров, используя настроенное поведение выбора.";
 
 /* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "yDg-DK-z5D"; */
 "yDg-DK-z5D.title" = "Item 1";

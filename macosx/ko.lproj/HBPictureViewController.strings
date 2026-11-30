@@ -1,6 +1,9 @@
 /* Class = "NSButtonCell"; title = "Allow Upscaling"; ObjectID = "0kU-Uy-P4P"; */
 "0kU-Uy-P4P.title" = "업스케일 허용";
 
+/* Class = "NSTextFieldCell"; title = "Display Size:"; ObjectID = "1AB-bM-qTs"; */
+"1AB-bM-qTs.title" = "표시 크기:";
+
 /* Class = "NSMenuItem"; title = "Off"; ObjectID = "1O3-th-4M5"; */
 "1O3-th-4M5.title" = "끔";
 
@@ -9,6 +12,9 @@
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "1Z0-JT-vst"; */
 "1Z0-JT-vst.ibExternalAccessibilityDescription" = "아래쪽 자르기";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge cropping amount in pixels"; ObjectID = "1Z0-JT-vst"; */
+"1Z0-JT-vst.ibShadowedToolTip" = "지정한 픽셀만큼 아래쪽 모서리를 잘라냅니다";
 
 /* Class = "NSMenuItem"; title = "2160p 4K Ultra HD"; ObjectID = "1Zm-mM-8Tb"; */
 "1Zm-mM-8Tb.title" = "2160p 4K Ultra HD";
@@ -25,14 +31,23 @@
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "-"; ObjectID = "2jg-kg-z9e"; */
 "2jg-kg-z9e.ibShadowedIsNilPlaceholder" = "-";
 
+/* Class = "NSStepper"; ibExternalAccessibilityDescription = "Storage Height"; ObjectID = "2s0-5k-fjU"; */
+"2s0-5k-fjU.ibExternalAccessibilityDescription" = "저장 높이";
+
+/* Class = "NSStepper"; ibExternalAccessibilityDescription = "Storage Height"; ObjectID = "3HN-8C-yAS"; */
+"3HN-8C-yAS.ibExternalAccessibilityDescription" = "저장 높이";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "-"; ObjectID = "3Ze-5A-gL3"; */
 "3Ze-5A-gL3.ibShadowedIsNilPlaceholder" = "-";
 
 /* Class = "NSTextFieldCell"; title = "x"; ObjectID = "5Tj-xw-QuU"; */
 "5Tj-xw-QuU.title" = "x";
 
+/* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "5Vi-N9-9kM"; */
+"5Vi-N9-9kM.title" = "화면 비율:";
+
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "6Jp-gt-DbX"; */
-"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "위쪽 채움";
+"6Jp-gt-DbX.ibExternalAccessibilityDescription" = "위쪽 경계";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Top edge border amount in pixels"; ObjectID = "6Jp-gt-DbX"; */
 "6Jp-gt-DbX.ibShadowedToolTip" = "맨 위쪽 모서리 경계 픽셀 크기";
@@ -41,22 +56,43 @@
 "6Qy-ik-hiE.title" = "없음";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop bottom"; ObjectID = "6W6-RI-fBx"; */
-"6W6-RI-fBx.ibExternalAccessibilityDescription" = "아래쪽 잘라내기";
+"6W6-RI-fBx.ibExternalAccessibilityDescription" = "아래쪽 자르기";
+
+/* Class = "NSTextFieldCell"; title = "Anamorphic:"; ObjectID = "8vS-Mw-bny"; */
+"8vS-Mw-bny.title" = "아나모픽:";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad top"; ObjectID = "09f-sT-7la"; */
-"09f-sT-7la.ibExternalAccessibilityDescription" = "위쪽 채움";
+"09f-sT-7la.ibExternalAccessibilityDescription" = "위쪽 경계";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Scaled Width"; ObjectID = "9hH-As-JSa"; */
+"9hH-As-JSa.ibExternalAccessibilityDescription" = "조정된 너비";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Video scaled width. This is the number of pixels wide to be encoded. Scaled width may differ from display width depending on anamorphic settings and fill settings"; ObjectID = "9hH-As-JSa"; */
+"9hH-As-JSa.ibShadowedToolTip" = "비디오의 조정된 너비입니다. 인코딩될 가로 픽셀 수입니다. 아나모픽 설정과 채우기 설정에 따라 조정된 너비는 표시 너비와 다를 수 있습니다";
 
 /* Class = "NSMenuItem"; title = "480p NTSC SD"; ObjectID = "21C-Hg-mk4"; */
 "21C-Hg-mk4.title" = "480p NTSC SD";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "41c-48-2XJ"; */
-"41c-48-2XJ.ibExternalAccessibilityDescription" = "윗쪽 잘라내기";
+"41c-48-2XJ.ibExternalAccessibilityDescription" = "위쪽 자르기";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Top edge cropping amount in pixels"; ObjectID = "41c-48-2XJ"; */
+"41c-48-2XJ.ibShadowedToolTip" = "지정한 픽셀만큼 위쪽 모서리를 잘라냅니다";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Custom border color"; ObjectID = "aby-WS-tzS"; */
 "aby-WS-tzS.ibExternalAccessibilityDescription" = "사용자 정의 경계색";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Custom border color in English, or a 0xRRGGBB sequence"; ObjectID = "aby-WS-tzS"; */
+"aby-WS-tzS.ibShadowedToolTip" = "사용자 정의 경계색 (영어 색상 이름 또는 0xRRGGBB 형식)";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "Ag1-Tk-hCm"; */
+"Ag1-Tk-hCm.ibExternalAccessibilityDescription" = "표시 너비";
+
+/* Class = "NSTextFieldCell"; title = "Resolution & Scaling"; ObjectID = "aVx-b3-2AK"; */
+"aVx-b3-2AK.title" = "해상도 및 크기 조정";
+
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Color of the border added around the video"; ObjectID = "BjH-qa-mJM"; */
-"BjH-qa-mJM.ibShadowedToolTip" = "비디오 주위에 더해지는 경계의 색깔";
+"BjH-qa-mJM.ibShadowedToolTip" = "비디오 주위에 추가되는 경계의 색상";
 
 /* Class = "NSTextFieldCell"; title = "0 x 0"; ObjectID = "byr-LI-ap5"; */
 "byr-LI-ap5.title" = "0 x 0";
@@ -68,7 +104,10 @@
 "c9F-IW-Rln.title" = "0 x 0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "ck0-Gu-lGg"; */
-"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "오른쪽 채움";
+"ck0-Gu-lGg.ibExternalAccessibilityDescription" = "오른쪽 경계";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Right edge border amount in pixels"; ObjectID = "ck0-Gu-lGg"; */
+"ck0-Gu-lGg.ibShadowedToolTip" = "맨 오른쪽 모서리 경계 픽셀 크기";
 
 /* Class = "NSTextFieldCell"; title = "Resolution Limit:"; ObjectID = "d0T-QG-WXU"; */
 "d0T-QG-WXU.title" = "해상도 제한:";
@@ -84,6 +123,12 @@
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = " "; ObjectID = "E5O-kn-GYm"; */
 "E5O-kn-GYm.ibExternalAccessibilityDescription" = "ceaa80fca5ba3e8646366fa50fbb4322_tr";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display height"; ObjectID = "eEF-b3-4o9"; */
+"eEF-b3-4o9.ibExternalAccessibilityDescription" = "표시 높이";
+
+/* Class = "NSMenuItem"; title = "Black"; ObjectID = "EM5-tR-x3U"; */
+"EM5-tR-x3U.title" = "검정";
 
 /* Class = "NSButtonCell"; title = "Automatic"; ObjectID = "eOi-50-jLK"; */
 "eOi-50-jLK.title" = "자동";
@@ -103,17 +148,35 @@
 /* Class = "NSMenuItem"; title = "None"; ObjectID = "fau-iA-M1E"; */
 "fau-iA-M1E.title" = "없음";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments"; ObjectID = "ffe-SL-kPm"; */
+"ffe-SL-kPm.ibShadowedToolTip" = "영상을 시계 방향으로 90도씩 회전합니다";
+
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum height"; ObjectID = "FGm-oJ-FVW"; */
-"FGm-oJ-FVW.ibExternalAccessibilityDescription" = "최대 세로 크기";
+"FGm-oJ-FVW.ibExternalAccessibilityDescription" = "최대 높이";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "The maximum height that the video will be stored at."; ObjectID = "FGm-oJ-FVW"; */
-"FGm-oJ-FVW.ibShadowedToolTip" = "비디오를 저장할 최대 세로값";
+"FGm-oJ-FVW.ibShadowedToolTip" = "비디오가 저장될 최대 높이.";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Use highest resolution permitted by above settings"; ObjectID = "fjj-ZH-nqb"; */
+"fjj-ZH-nqb.ibShadowedToolTip" = "위 설정에서 허용하는 최대 해상도 사용";
+
+/* Class = "NSMenuItem"; title = "White"; ObjectID = "fQM-vV-sUg"; */
+"fQM-vV-sUg.title" = "흰색";
 
 /* Class = "NSButtonCell"; title = "Optimal Size"; ObjectID = "FUA-5p-imC"; */
 "FUA-5p-imC.title" = "최적의 크기";
 
+/* Class = "NSStepper"; ibExternalAccessibilityDescription = "Storage Width"; ObjectID = "FwZ-6T-zJe"; */
+"FwZ-6T-zJe.ibExternalAccessibilityDescription" = "저장 너비";
+
 /* Class = "NSMenuItem"; title = "None"; ObjectID = "gWL-mx-RIK"; */
 "gWL-mx-RIK.title" = "없음";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Storage Height"; ObjectID = "Hkl-7Z-J2e"; */
+"Hkl-7Z-J2e.ibExternalAccessibilityDescription" = "저장 높이";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Video scaled height. This is the number of pixels tall to be encoded. Scaled height may differ from display height depending on anamorphic settings and fill settings"; ObjectID = "Hkl-7Z-J2e"; */
+"Hkl-7Z-J2e.ibShadowedToolTip" = "비디오의 조정된 높이입니다. 인코딩될 세로 픽셀 수입니다. 아나모픽 설정과 채우기 설정에 따라 조정된 높이는 표시 높이와 다를 수 있습니다";
 
 /* Class = "NSTextFieldCell"; title = "x"; ObjectID = "hN1-S9-zl8"; */
 "hN1-S9-zl8.title" = "x";
@@ -124,23 +187,38 @@
 /* Class = "NSTextFieldCell"; title = "Fill:"; ObjectID = "iqM-GW-fCe"; */
 "iqM-GW-fCe.title" = "채우기:";
 
+/* Class = "NSStepper"; ibExternalAccessibilityDescription = "Storage Width"; ObjectID = "iuc-JG-bhU"; */
+"iuc-JG-bhU.ibExternalAccessibilityDescription" = "저장 너비";
+
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "iZc-Ks-efB"; */
-"iZc-Ks-efB.ibExternalAccessibilityDescription" = "왼쪽 채움";
+"iZc-Ks-efB.ibExternalAccessibilityDescription" = "왼쪽 경계";
+
+/* Class = "NSStepper"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "jru-UG-Rf6"; */
+"jru-UG-Rf6.ibExternalAccessibilityDescription" = "표시 너비";
 
 /* Class = "NSMenuItem"; title = "Automatic"; ObjectID = "JyN-AK-Hae"; */
 "JyN-AK-Hae.title" = "자동";
+
+/* Class = "NSMenuItem"; title = "Gray"; ObjectID = "K6n-ea-Zty"; */
+"K6n-ea-Zty.title" = "회색";
 
 /* Class = "NSMenuItem"; title = "Automatic"; ObjectID = "Kay-sv-ssX"; */
 "Kay-sv-ssX.title" = "자동";
 
 /* Class = "NSTextFieldCell"; title = "Storage Size:"; ObjectID = "kOg-k4-0N2"; */
-"kOg-k4-0N2.title" = "저장 크기";
+"kOg-k4-0N2.title" = "저장 크기:";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "krD-da-wuz"; */
 "krD-da-wuz.ibShadowedIsNilPlaceholder" = "0";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad left"; ObjectID = "l2V-GK-BgU"; */
-"l2V-GK-BgU.ibExternalAccessibilityDescription" = "왼쪽 채움";
+"l2V-GK-BgU.ibExternalAccessibilityDescription" = "왼쪽 경계";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Left edge border amount in pixels"; ObjectID = "l2V-GK-BgU"; */
+"l2V-GK-BgU.ibShadowedToolTip" = "맨 왼쪽 모서리 경계 픽셀 크기";
+
+/* Class = "NSTextFieldCell"; title = "Scaled Size:"; ObjectID = "L7V-2e-qf9"; */
+"L7V-2e-qf9.title" = "조정된 크기:";
 
 /* Class = "NSTextFieldCell"; title = "1:1"; ObjectID = "lIt-eN-Uyd"; */
 "lIt-eN-Uyd.title" = "1:1";
@@ -151,17 +229,35 @@
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "LTu-ic-Ty9"; */
 "LTu-ic-Ty9.ibExternalAccessibilityDescription" = "왼쪽 자르기";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Left edge cropping amount in pixels"; ObjectID = "LTu-ic-Ty9"; */
+"LTu-ic-Ty9.ibShadowedToolTip" = "지정한 픽셀만큼 왼쪽 모서리를 잘라냅니다";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Numerator"; ObjectID = "LWv-Y9-b0S"; */
+"LWv-Y9-b0S.ibExternalAccessibilityDescription" = "픽셀 비율 분자";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "LWv-Y9-b0S"; */
+"LWv-Y9-b0S.ibShadowedToolTip" = "픽셀 비율은 픽셀의 모양을 정의합니다.\n\n1:1 비율은 정사각형 픽셀을 의미합니다. 다른 값은 직사각형 모양을 의미합니다.\n재생기는 지정된 비율이 되도록 이미지 크기를 조정합니다.";
+
+/* Class = "NSTextFieldCell"; title = "Aspect Ratio:"; ObjectID = "Lz1-Cx-d30"; */
+"Lz1-Cx-d30.title" = "화면 비율:";
+
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop top"; ObjectID = "Mke-9L-LvB"; */
-"Mke-9L-LvB.ibExternalAccessibilityDescription" = "윗쪽 잘라내기";
+"Mke-9L-LvB.ibExternalAccessibilityDescription" = "위쪽 자르기";
 
 /* Class = "NSMenuItem"; title = "Width & Height"; ObjectID = "N5d-nG-TZV"; */
-"N5d-nG-TZV.title" = "가로 & 세로";
+"N5d-nG-TZV.title" = "너비 및 높이";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pixel Aspect Denominator"; ObjectID = "nQe-Vq-Og2"; */
+"nQe-Vq-Og2.ibExternalAccessibilityDescription" = "픽셀 비율 분모";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Pixel aspect defines the shape of the pixels.\n\nA 1:1 ratio defines a square pixel. Other values define rectangulars shapers.\nPlayers will scale the image in order to achieve the specified aspect."; ObjectID = "nQe-Vq-Og2"; */
+"nQe-Vq-Og2.ibShadowedToolTip" = "픽셀 비율은 픽셀의 모양을 정의합니다.\n\n1:1 비율은 정사각형 픽셀을 의미합니다. 다른 값은 직사각형 모양을 의미합니다.\n재생기는 지정된 비율이 되도록 이미지 크기를 조정합니다.";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Maximum width"; ObjectID = "NRy-vc-8qX"; */
-"NRy-vc-8qX.ibExternalAccessibilityDescription" = "최대 가로 크기";
+"NRy-vc-8qX.ibExternalAccessibilityDescription" = "최대 너비";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "The maximum width that the video will be stored at."; ObjectID = "NRy-vc-8qX"; */
-"NRy-vc-8qX.ibShadowedToolTip" = "비디오를 저장할 최대 가로값";
+"NRy-vc-8qX.ibShadowedToolTip" = "비디오가 저장될 최대 너비.";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "ob5-QF-mOC"; */
 "ob5-QF-mOC.ibShadowedIsNilPlaceholder" = "0";
@@ -171,6 +267,9 @@
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "owa-gb-koC"; */
 "owa-gb-koC.title" = "사용자 지정";
+
+/* Class = "NSMenuItem"; title = "Height (Letterbox)"; ObjectID = "p7U-Ee-kt4"; */
+"p7U-Ee-kt4.title" = "높이 (레터박스)";
 
 /* Class = "NSMenuItem"; title = "Dark Gray"; ObjectID = "pWs-NL-FVO"; */
 "pWs-NL-FVO.title" = "어두운 회색";
@@ -187,26 +286,44 @@
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Crop left"; ObjectID = "r9l-cH-pFW"; */
 "r9l-cH-pFW.ibExternalAccessibilityDescription" = "왼쪽 자르기";
 
+/* Class = "NSButton"; ibShadowedToolTip = "If not enabled, scaled dimensions will be limited to source dimensions"; ObjectID = "ROS-UT-TiG"; */
+"ROS-UT-TiG.ibShadowedToolTip" = "활성화하지 않으면 조정된 크기가 원본 크기로 제한됩니다";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "sg1-tR-fnw"; */
 "sg1-tR-fnw.ibShadowedIsNilPlaceholder" = "0";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "-"; ObjectID = "SGn-b9-JVZ"; */
 "SGn-b9-JVZ.ibShadowedIsNilPlaceholder" = "-";
 
+/* Class = "NSTextFieldCell"; title = "Pixel Aspect:"; ObjectID = "SPg-s0-Oh0"; */
+"SPg-s0-Oh0.title" = "픽셀 비율:";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "0"; ObjectID = "sut-JO-hwX"; */
 "sut-JO-hwX.ibShadowedIsNilPlaceholder" = "0";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Changing the displays size will stretch the video"; ObjectID = "tHu-FW-tzx"; */
+"tHu-FW-tzx.ibShadowedToolTip" = "표시 크기를 변경하면 비디오가 늘어납니다";
 
 /* Class = "NSMenuItem"; title = "270°"; ObjectID = "tIU-4H-3Xm"; */
 "tIU-4H-3Xm.title" = "270°";
 
+/* Class = "NSTextFieldCell"; title = "Source Dimensions"; ObjectID = "Trk-C5-Npx"; */
+"Trk-C5-Npx.title" = "원본 크기";
+
+/* Class = "NSTextFieldCell"; title = "Orientation & Cropping"; ObjectID = "u2U-SJ-szy"; */
+"u2U-SJ-szy.title" = "방향 및 자르기";
+
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "uoH-Hv-lNp"; */
-"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "오른쪽 채움";
+"uoH-Hv-lNp.ibExternalAccessibilityDescription" = "오른쪽 경계";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = " "; ObjectID = "uqQ-uA-3xF"; */
 "uqQ-uA-3xF.ibExternalAccessibilityDescription" = "0b36a71978ca057bf0594fec41410ec0_tr";
 
 /* Class = "NSTextFieldCell"; title = ":"; ObjectID = "uuL-JR-73C"; */
 "uuL-JR-73C.title" = ":";
+
+/* Class = "NSTextFieldCell"; title = "Final Dimensions"; ObjectID = "Ux1-Pc-XSD"; */
+"Ux1-Pc-XSD.title" = "최종 크기";
 
 /* Class = "NSMenuItem"; title = "90°"; ObjectID = "V1G-sQ-eqd"; */
 "V1G-sQ-eqd.title" = "90°";
@@ -217,14 +334,29 @@
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "How to apply crop settings"; ObjectID = "vfx-ON-9ys"; */
 "vfx-ON-9ys.ibShadowedToolTip" = "자르기 설정을 적용하는 방법";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Add a border around the video"; ObjectID = "vKr-fn-Ujh"; */
+"vKr-fn-Ujh.ibShadowedToolTip" = "비디오 주위에 경계 추가";
+
 /* Class = "NSMenuItem"; title = "4320p 8K Ultra HD"; ObjectID = "Vrx-BH-ry2"; */
 "Vrx-BH-ry2.title" = "4320p 8K Ultra HD";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "vzz-ej-1nx"; */
 "vzz-ej-1nx.title" = "사용자 지정";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Anamorphic allows arbitrary storage dimensions while preserving the original aspect during playback.\n\nAutomatic maximizes storage resolution while preserving the original display aspect ratio. Recommended.\n\nNone disables anamorphic. Video storage dimensions and display dimensions will be identical. Only useful for compatibility with certain legacy devices.\n\nCustom allows manually setting all parameters. Useful for correcting an incorrect source display aspect and for professionals needing advanced control in post-production."; ObjectID = "w1f-3S-up0"; */
+"w1f-3S-up0.ibShadowedToolTip" = "아나모픽은 재생 시 원래 화면 비율을 유지하면서 임의의 저장 크기를 사용할 수 있게 합니다.\n\n자동은 원본 표시 화면 비율을 유지하면서 저장 해상도를 최대화합니다. 권장.\n\n없음은 아나모픽을 사용하지 않습니다. 비디오 저장 크기와 표시 크기가 동일해집니다. 일부 구형 장치와의 호환성을 위해서만 유용합니다.\n\n사용자 지정은 모든 매개변수를 직접 설정할 수 있습니다. 잘못된 원본 표시 비율을 수정하거나 후반 작업에서 고급 제어가 필요한 전문가에게 유용합니다.";
+
+/* Class = "NSMenuItem"; title = "Width (Pillarbox)"; ObjectID = "W5p-nd-4WK"; */
+"W5p-nd-4WK.title" = "너비 (필러박스)";
+
+/* Class = "NSTextFieldCell"; title = "Display Size:"; ObjectID = "WBD-tH-x3h"; */
+"WBD-tH-x3h.title" = "표시 크기:";
+
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "WfM-tx-rC5"; */
-"WfM-tx-rC5.ibExternalAccessibilityDescription" = "아래쪽 채움";
+"WfM-tx-rC5.ibExternalAccessibilityDescription" = "아래쪽 경계";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Bottom edge border amount in pixels"; ObjectID = "WfM-tx-rC5"; */
+"WfM-tx-rC5.ibShadowedToolTip" = "맨 아래쪽 모서리 경계 픽셀 크기";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Crop right"; ObjectID = "wsq-TS-cC6"; */
 "wsq-TS-cC6.ibExternalAccessibilityDescription" = "오른쪽 자르기";
@@ -237,6 +369,9 @@
 
 /* Class = "NSMenuItem"; title = "720p HD"; ObjectID = "Xao-1P-xPT"; */
 "Xao-1P-xPT.title" = "720p HD";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Flips (mirrors) the picture on the horizontal axis"; ObjectID = "xNB-9k-4uD"; */
+"xNB-9k-4uD.ibShadowedToolTip" = "영상을 수평 방향으로 뒤집습니다(미러링)";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "Xun-U2-N6F"; */
 "Xun-U2-N6F.title" = "사용자 지정";
@@ -254,8 +389,8 @@
 "ZTy-fJ-cDa.title" = "0 x 0";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad bottom"; ObjectID = "zVm-0W-Jxg"; */
-"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "아래쪽 채움";
+"zVm-0W-Jxg.ibExternalAccessibilityDescription" = "아래쪽 경계";
 
 /* Class = "NSTextFieldCell"; title = "Storage Size:"; ObjectID = "ZZ9-XW-Uib"; */
-"ZZ9-XW-Uib.title" = "저장 크기";
+"ZZ9-XW-Uib.title" = "저장 크기:";
 

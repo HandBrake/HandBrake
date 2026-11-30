@@ -38,7 +38,7 @@
 "k84-a6-eZ7.title" = "Выбрать";
 
 /* Class = "NSMenuItem"; title = "Disable All"; ObjectID = "MIb-bL-Z6i"; */
-"MIb-bL-Z6i.title" = "Включить все";
+"MIb-bL-Z6i.title" = "Выключить все";
 
 /* Class = "NSButtonCell"; title = "Add"; ObjectID = "mOe-XL-tl1"; */
 "mOe-XL-tl1.title" = "Добавить";

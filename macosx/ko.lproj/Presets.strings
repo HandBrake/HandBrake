@@ -1,5 +1,5 @@
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[0] = "Create a new custom preset based on the currently selected settings."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[0]" = "현재 선택한 설정을 바탕으로 새로운 사전 설정 생성";
+"0di-xq-jgi.ibShadowedToolTips[0]" = "현재 선택한 설정을 바탕으로 새 사용자 사전설정을 생성합니다.";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
 "0di-xq-jgi.ibShadowedToolTips[1]" = "선택된 사전설정을 삭제합니다.";
@@ -8,7 +8,7 @@
 "4tC-UE-40G.title" = "텍스트 셀";
 
 /* Class = "NSMenuItem"; title = "Reset Official Presets"; ObjectID = "cm5-Kl-dB3"; */
-"cm5-Kl-dB3.title" = "공식 사전설정 재설정 ";
+"cm5-Kl-dB3.title" = "공식 사전설정 초기화";
 
 /* Class = "NSMenuItem"; title = "Make Default"; ObjectID = "cUW-79-8BY"; */
 "cUW-79-8BY.title" = "기본값으로 설정";
@@ -20,16 +20,16 @@
 "Io0-Vm-Qez.title" = "새로운 카테고리";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "k6z-1U-qsp"; */
-"k6z-1U-qsp.title" = "이름바꾸기...";
+"k6z-1U-qsp.title" = "이름 변경…";
 
 /* Class = "NSMenu"; title = "Presets Action Menu"; ObjectID = "LQk-kD-5sj"; */
 "LQk-kD-5sj.title" = "사전설정 작업 메뉴";
 
 /* Class = "NSMenuItem"; title = "Import…"; ObjectID = "LUl-ag-Iu6"; */
-"LUl-ag-Iu6.title" = "가져오기...";
+"LUl-ag-Iu6.title" = "가져오기…";
 
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "M33-MU-aWd"; */
-"M33-MU-aWd.title" = "내보내기...";
+"M33-MU-aWd.title" = "내보내기…";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "oBC-Nh-TwB"; */
 "oBC-Nh-TwB.title" = "테이블 보기 셀";
@@ -38,13 +38,19 @@
 "r4V-6L-SO8.title" = "사전설정";
 
 /* Class = "NSMenuItem"; title = "Rename…"; ObjectID = "ryC-EH-q4k"; */
-"ryC-EH-q4k.title" = "이름바꾸기...";
+"ryC-EH-q4k.title" = "이름 변경…";
 
 /* Class = "NSScrollView"; ibExternalAccessibilityDescription = "Presets"; ObjectID = "uad-bt-uKD"; */
 "uad-bt-uKD.ibExternalAccessibilityDescription" = "사전설정";
 
+/* Class = "NSScrollView"; ibShadowedToolTip = "Presets are groups of encode settings tailored for specific scenarios. Select the one closest matching your intent.\n\nOverrides all encode settings. Settings may be further adjusted after selecting a preset."; ObjectID = "uad-bt-uKD"; */
+"uad-bt-uKD.ibShadowedToolTip" = "사전설정은 특정 상황에 맞춘 인코딩 설정 묶음입니다. 목적에 가장 가까운 사전설정을 선택하십시오.\n\n모든 인코딩 설정을 덮어씁니다. 사전설정을 선택한 후에도 설정을 추가로 조정할 수 있습니다.";
+
 /* Class = "NSMenuItem"; title = "Export…"; ObjectID = "xEQ-Un-J0n"; */
-"xEQ-Un-J0n.title" = "내보내기...";
+"xEQ-Un-J0n.title" = "내보내기…";
+
+/* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
+"xtN-lj-fJP.title" = "삭제…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "추가 옵션";

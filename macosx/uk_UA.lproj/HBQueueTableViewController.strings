@@ -2,10 +2,10 @@
 "5AR-we-iHC.title" = "Видалити всі завдання";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "5Rl-P0-bhc"; */
-"5Rl-P0-bhc.title" = "Текстова комірка таблиці";
+"5Rl-P0-bhc.title" = "Table View Cell";
 
 /* Class = "NSMenuItem"; title = "Show Destination in Finder"; ObjectID = "c1Z-ZC-b8b"; */
-"c1Z-ZC-b8b.title" = "Показати місце збереження у Finder";
+"c1Z-ZC-b8b.title" = "Показати місце призначення у Finder";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "DTF-om-j0l"; */
 "DTF-om-j0l.title" = "Редагувати";
@@ -23,10 +23,13 @@
 "HwR-LP-IK8.title" = "Перемістити донизу";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
-"K6c-HW-um8.title" = "Текстова комірка";
+"K6c-HW-um8.title" = "Text Cell";
+
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "Додати дію зупинки";
 
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
-"NN5-Yq-Cth.title" = "Перейти вгору";
+"NN5-Yq-Cth.title" = "Перемістити вгору";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "Pps-jm-zcd"; */
 "Pps-jm-zcd.title" = "Показати джерело в Finder";
@@ -35,7 +38,7 @@
 "xMs-43-lL0.title" = "Скинути";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "xSd-Hl-5Qk"; */
-"xSd-Hl-5Qk.title" = "Текстова комірка таблиці";
+"xSd-Hl-5Qk.title" = "Table View Cell";
 
 /* Class = "NSMenuItem"; title = "Show Activity Log in Finder"; ObjectID = "zA7-r8-i4L"; */
 "zA7-r8-i4L.title" = "Показати журнал активності в Finder";

@@ -1,5 +1,5 @@
 /* Video description */
-" - fastdecode" = " - швидке перетворення";
+" - fastdecode" = " - fastdecode";
 
 /* HBStateFormatter -> work time format */
 " (%.2f fps, avg %.2f fps, ETA %@)" = " (%1$.2f fps, avg %2$.2f fps, ETA %3$@)";
@@ -17,56 +17,71 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d аудіо доріжок";
+
+/* Audio description */
+", %d kbps" = ", %d кбіт/с";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d доріжок субтитрів";
 
 /* Title short description -> audio format */
-", 1 audio track" = ", 1 аудіо доріжка";
+", 1 audio track" = ", 1 аудіодоріжка";
 
 /* Title short description -> subtitles format */
 ", 1 subtitles track" = ", 1 доріжка субтитрів";
 
 /* Format description */
-", Align A/V Start" = ", Вирівняти Початок A/V";
+", Align A/V Start" = ", Вирівняти початок A/V";
 
 /* HBPicture -> summary */
-", Border: %d/%d/%d/%d" = ", Межа: %1$d/%2$d/%3$d/%4$d";
+", Border: %d/%d/%d/%d" = ", Рамка: %1$d/%2$d/%3$d/%4$d";
 
 /* HBJob -> subtitles short description */
 ", Burned" = ", Вшито";
 
 /* Format description */
-", Chapter Markers" = ", Відмітки Розділу";
+", Chapter Markers" = ", Маркери розділів";
 
 /* HBPicture -> summary */
-", Crop: %@ %d/%d/%d/%d" = ", Обітнути: %1$@ %2$d/%3$d/%4$d/%5$d";
+", Crop: %@ %d/%d/%d/%d" = ", Обтинання: %1$@ %2$d/%3$d/%4$d/%5$d";
 
 /* Format description */
 ", iPod 5G Support" = ", Підтримка iPod 5G";
 
 /* Format description */
-", Web Optimized" = ", Оптимізовано для Вебу";
+", Web Optimized" = ", Оптимізовано для Інтернету";
 
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(сканування субтитрів)";
+
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
 
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ Перетворювач: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
-"%@Output: %dx%d" = "%1$@Вихід:%2$dx%3$d";
+"%@Output: %dx%d" = "%1$@Вихід: %2$dx%3$d";
 
 /* HBPicture -> short info */
-"%@Output: %dx%d, Anamorphic: %dx%d Automatic" = "%1$@Вихід: %2$dx%3$d, Анаморфний:  %4$dx%5$d Автоматично";
+"%@Output: %dx%d, Anamorphic: %dx%d Automatic" = "%1$@Вихід: %2$dx%3$d, Анаморфний: %4$dx%5$d Автоматично";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@Вихід: %2$dx%3$d, Анаморфний: %4$dx%5$d Власний";
+
+/* Video description */
+"%d kbps" = "%d кбіт/с";
 
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$dx%2$d";
@@ -81,13 +96,19 @@ HBStateFormatter -> work time format */
 "+ %lu additional subtitles tracks" = "+ %lu додаткових доріжок субтитрів";
 
 /* HBJob -> audio short description */
-"+ 1 additional audio track" = "+ 1 додаткова аудіо доріжка";
+"+ 1 additional audio track" = "+ 1 додаткова аудіодоріжка";
 
 /* HBJob -> subtitles short description */
 "+ 1 additional subtitles track" = "+ 1 додаткова доріжка субтитрів";
 
 /* Title description */
-"1 Foreign Language Search Pass - " = "1 Прохід Пошуку Іноземної Мови -";
+"1 Foreign Language Search Pass - " = "1 прохід пошуку іноземної мови - ";
+
+/* HBAudio -> Mixdown */
+"3.0 Channels" = "Канали 3.0";
+
+/* HBAudio -> Mixdown */
+"4.0 Channels" = "Канали 4.0";
 
 /* HBAudio -> Mixdown */
 "5.1 Channels" = "Канали 5.1";
@@ -96,7 +117,7 @@ HBStateFormatter -> work time format */
 "6.1 Channels" = "Канали 6.1";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"7.1 (SDDS)" = "7.1 (SDDS)";
 
 /* HBAudio -> Mixdown */
 "7.1 Channels" = "Канали 7.1";
@@ -107,13 +128,13 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "Автоматично";
 
-/* Video description */
-"Bitrate: %d kbps" = "Бітрейт: %d кбіт/с";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "Вшита";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -121,7 +142,7 @@ Title description */
 "Chapter %d" = "Розділ %d";
 
 /* HBJob -> chapters short description */
-"Chapter Markers" = "Відмітки Розділу";
+"Chapter Markers" = "Маркери розділів";
 
 /* HBRange -> display name */
 "Chapters" = "Розділи";
@@ -129,19 +150,17 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "Розділи з %1$d по %2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Chroma Smooth" = "Плавність кольору";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "Кольоровий простір";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "Comb Detect";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "Постійна Якість: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "Компресор";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "Власний";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "Усунення бандингу";
+
+/* Detelecine filter */
 "Deblock" = "Deblock";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Decomb" = "Decomb";
 
 /* HBFilters -> default display name
@@ -165,16 +186,18 @@ Subtitles description */
 "default settings" = "налаштування за замовчуванням";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Default: " = "За замовчуванням:";
+"Default: " = "За замовчуванням: ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "Деінтерлейсинг";
+
+/* HBFilter */
 "Denoise" = "Знешумлення";
 
 /* Destination description */
-"Destination:" = "Пункт Призначення:";
+"Destination:" = "Призначення:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "Виправлення телекінопроєкції";
 
 /* Dimensions description */
@@ -187,28 +210,22 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "Перетворювач: %@,";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
-"Encoding %@ " = "Кодування %@";
+"Encoding %@ " = "Перетворення %@ ";
 
 /* Filters description */
 "Filters:" = "Фільтри:";
 
 /* Subtitles description */
-"Forced Only" = "Тільки Примусово";
+"Forced Only" = "Тільки примусові";
 
 /* HBSubtitles -> search pass name */
-"Foreign Audio Search" = "Пошук Стороннього Аудіо";
+"Foreign Audio Search" = "Пошук іноземного аудіо";
 
 /* Format description */
 "Format:" = "Формат:";
-
-/* Video description */
-"Framerate: " = "Частота Кадрів:";
 
 /* HBRange -> display name */
 "Frames" = "Кадри";
@@ -217,44 +234,19 @@ HBJob -> filters short description */
 "Frames %d through %d" = "Кадри з %1$d до %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "Gain: %.2f";
+"Gain (%.2f)" = "Підсилення (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "Відтінки сірого";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
 
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "Хибні власні налаштування Bwdif.";
+/* HBPicture -> invalid pad custom string description */
+"Invalid custom border color." = "Хибний власний колір рамки.";
 
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "Хибні власні налаштування плавності кольору.";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "Хибні власні налаштування простору кольорів.";
-
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "Хибні власні налаштування comb detect.";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "Власні налаштування виправлення артефактів телекінопроєкції хибні.";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "Хибні власні налаштування HQDN3D";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "Хибні власні налаштування NLMeans";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "Хибні власні налаштування deblock.";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "Хибні власні налаштування Decomb.";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "Хибні власні налаштування lapsharp.";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "Хибні власні налаштування.";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "Хибне ім'я";
@@ -262,20 +254,14 @@ HBJob -> filters short description */
 /* HBJob -> invalid preset */
 "Invalid preset" = "Хибний шаблон";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "Хибні власні налаштування мʼякості.";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "Хибне значення часового діапазону.";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "Хибні власні налаштування Yadif.";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "Рівень: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "Змішування: %1$@, Частота дискретизації: %2$@, Бітрейт: %3$d кбіт/с";
 
 /* HBAudio -> Mixdown */
 "Mono" = "Моно";
@@ -287,16 +273,19 @@ HBJob -> filters short description */
 "Mono (Right Only)" = "Моно (тільки правий канал)";
 
 /* Title description */
-"Multi Passes" = "Багатопрохідні";
+"Multi Passes" = "Багатопрохідне";
 
 /* Title description */
 "Multi Passes Turbo" = "Multi Passes Turbo";
 
 /* HBStateFormatter -> pass display name */
-"Muxing…" = "Мультиплексування...";
+"Muxing…" = "Мультиплексування…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
+
+/* Gate filter */
+"Noise Gate" = "Шумовий гейт";
 
 /* HBVideo -> tune */
 "none" = "нічого";
@@ -307,15 +296,14 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "Відсутня";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
-"Off" = "Вимкнути";
+/* HBFilters -> off display name */
+"Off" = "Вимкнено";
 
 /* Video description */
 "Options: %@" = "Параметри: %@";
 
 /* HBStateFormatter -> work pass number format */
-"Pass %d %@ of %d, %.2f %%" = "Прохід %1$d%2$@ з %3$d, %4$.2f %%";
+"Pass %d %@ of %d, %.2f %%" = "Прохід %1$d %2$@ з %3$d, %4$.2f %%";
 
 /* HBStateFormatter -> work pass number format */
 "Pass %d of %d, %.2f %%" = "Прохід %1$d з %2$d, %3$.2f %%";
@@ -327,10 +315,10 @@ HBFilters -> off display name */
 "Paused" = "Призупинено";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "Пік %@ (постійна частота кадрів)";
+"Peak framerate %@ (constant)" = "Пікова частота кадрів %@ (постійна)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "Пік %@ (може бути нижчим)";
+"Peak framerate %@ (may be lower)" = "Пікова частота кадрів %@ (може бути нижчою)";
 
 /* Preset description */
 "Preset:" = "Шаблон:";
@@ -341,6 +329,9 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "Профіль: %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "Квадрофонія";
+
 /* Range description */
 "Range:" = "Діапазон:";
 
@@ -348,16 +339,16 @@ HBFilters -> off display name */
 "Same as source" = "Так як у джерелі";
 
 /* Video description */
-"Same as source (constant)" = "Так як в джерелі (постійна)";
+"Same as source framerate (constant)" = "Частота кадрів як у джерелі (постійна)";
 
 /* Video description */
-"Same as source (variable)" = "Так як в джерелі (змінна)";
+"Same as source framerate (variable)" = "Частота кадрів як у джерелі (змінна)";
 
 /* HBStateFormatter -> scan pass format */
-"Scanning title %d of %d, preview %d…" = "Сканування заголовку %1$dз %2$d, огляд %3$d...";
+"Scanning title %d of %d, preview %d…" = "Сканування заголовку %1$d з %2$d, огляд %3$d…";
 
 /* HBStateFormatter -> scan pass format */
-"Scanning title %d of %d…" = "Сканування заголовку %1$dз %2$d...";
+"Scanning title %d of %d…" = "Сканування заголовку %1$d з %2$d…";
 
 /* HBStateFormatter -> search pass display name */
 "Searching for start point:  %.2f %%" = "Пошук початкової точки: %.2f%%";
@@ -368,8 +359,8 @@ HBFilters -> off display name */
 /* Title description */
 "Seconds %d through %d" = "З %1$d до %2$d секунди";
 
-/* Filters description */
-"Sharpen" = "Підвищення різкості:";
+/* HBFilter */
+"Sharpen" = "Підвищення різкості";
 
 /* Source description */
 "Source:" = "Джерело:";
@@ -384,7 +375,7 @@ HBFilters -> off display name */
 "Subtitles:" = "Субтитри:";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Syntax: " = "Синтаксис:";
+"Syntax: " = "Синтаксис: ";
 
 /* HBJob -> invalid name error recovery suggestion */
 "The file name can't be empty." = "Ім'я файлу не може бути порожнім.";
@@ -415,14 +406,14 @@ Subtitles track title description */
 "Title: %@" = "Заголовок: %@";
 
 /* Video description */
-"Tune: " = "Налаштування:";
+"Tune: " = "Налаштування: ";
 
 /* HBJob -> video short description encoder name
 Video description */
 "Unknown" = "Невідомо";
 
-/* HBFilters -> filter display name */
-"Unsharp" = "Нерізкий";
+/* Detelecine filter */
+"Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
 "VFR" = "VFR";
@@ -433,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "Відео:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

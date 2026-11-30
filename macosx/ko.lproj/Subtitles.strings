@@ -10,6 +10,15 @@
 /* Class = "NSTableColumn"; headerCell.title = "Language"; ObjectID = "9ka-9O-WDj"; */
 "9ka-9O-WDj.headerCell.title" = "언어";
 
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "SRT/SSA Offset"; ObjectID = "aJi-zQ-0cg"; */
+"aJi-zQ-0cg.ibExternalAccessibilityDescription" = "SRT/SSA 오프셋";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Positive or negative offset in milliseconds (ms) for the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "aJi-zQ-0cg"; */
+"aJi-zQ-0cg.ibShadowedToolTip" = "선택한 SRT/SSA 형식 원본 트랙의 양수 또는 음수 오프셋(밀리초, ms). 다른 형식에는 적용되지 않습니다.";
+
+/* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "cSW-OC-qKA"; */
+"cSW-OC-qKA.title" = "팝업";
+
 /* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "dap-ee-kor"; */
 "dap-ee-kor.title" = "항목 1";
 
@@ -26,7 +35,7 @@
 "fvq-pE-sOC.headerCell.title" = "기본값";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "fXD-7h-jMl"; */
-"fXD-7h-jMl.title" = "외부 자막 트랙 추가...";
+"fXD-7h-jMl.title" = "외부 자막 트랙 추가…";
 
 /* Class = "NSMenuItem"; title = "Item 2"; ObjectID = "g4b-FM-qX4"; */
 "g4b-FM-qX4.title" = "항목 2";
@@ -36,6 +45,12 @@
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "gYk-0C-2tR"; */
 "gYk-0C-2tR.title" = "텍스트 셀";
+
+/* Class = "NSButton"; ibExternalAccessibilityDescription = "Forced subtitles only"; ObjectID = "HC5-ql-Vcr"; */
+"HC5-ql-Vcr.ibExternalAccessibilityDescription" = "강제 자막만";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Forced Only. Use only subtitles marked as “forced” in the selected source track."; ObjectID = "HC5-ql-Vcr"; */
+"HC5-ql-Vcr.ibShadowedToolTip" = "강제 자막만. 선택한 원본 트랙에서 “강제”로 표시된 자막만 사용합니다.";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "hhH-c3-gD0"; */
 "hhH-c3-gD0.title" = "0";
@@ -47,22 +62,31 @@
 "HW0-PS-t0U.ibShadowedToolTip" = "목록에 새 SRT/SSA 자막을 추가합니다.";
 
 /* Class = "NSMenuItem"; title = "Add External Subtitles Track…"; ObjectID = "HW0-PS-t0U"; */
-"HW0-PS-t0U.title" = "외부 자막 트랙 추가...";
+"HW0-PS-t0U.title" = "외부 자막 트랙 추가…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Language"; ObjectID = "Inz-O5-B8g"; */
 "Inz-O5-B8g.ibExternalAccessibilityDescription" = "SRT/SSA 언어";
 
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Language of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "Inz-O5-B8g"; */
+"Inz-O5-B8g.ibShadowedToolTip" = "선택한 SRT/SSA 형식 원본 트랙의 언어. 다른 형식에는 적용되지 않습니다.";
+
 /* Class = "NSMenuItem"; title = "Reload"; ObjectID = "jcM-HL-QJ6"; */
-"jcM-HL-QJ6.title" = "다시 로드";
+"jcM-HL-QJ6.title" = "다시 불러오기";
 
 /* Class = "NSButtonCell"; title = "Reload"; ObjectID = "jG8-uo-1tv"; */
-"jG8-uo-1tv.title" = "다시 로드";
+"jG8-uo-1tv.title" = "다시 불러오기";
 
 /* Class = "NSButtonCell"; title = "Check"; ObjectID = "JLr-Qi-X0X"; */
 "JLr-Qi-X0X.title" = "검사";
 
+/* Class = "NSTableColumn"; headerCell.title = "Forced Only"; ObjectID = "klV-Gy-igk"; */
+"klV-Gy-igk.headerCell.title" = "강제 자막만";
+
 /* Class = "NSButton"; ibExternalAccessibilityDescription = "Default"; ObjectID = "mdO-Qu-3Pb"; */
 "mdO-Qu-3Pb.ibExternalAccessibilityDescription" = "기본값";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Default flag. Mark the selected subtitles track as the default to be displayed on playback."; ObjectID = "mdO-Qu-3Pb"; */
+"mdO-Qu-3Pb.ibShadowedToolTip" = "기본 플래그. 선택한 자막 트랙을 재생 시 기본으로 표시할 트랙으로 지정합니다.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "mVi-zH-KUq"; */
 "mVi-zH-KUq.title" = "모든 트랙 제거";
@@ -74,13 +98,22 @@
 "ooy-Sh-Edm.title" = "검사";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "고급 선택...";
+"oxg-bs-1si.title" = "선택 동작…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "고급 선택...";
+"pwm-PV-1x4.title" = "선택 동작…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
-"QRj-KI-a03.title" = "문자";
+"QRj-KI-a03.title" = "텍스트";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Configure subtitle tracks Selection Behavior. These settings affect which tracks will be added to the subtitle tracks list, and the settings used for each track."; ObjectID = "QsM-28-Pya"; */
+"QsM-28-Pya.ibShadowedToolTip" = "자막 트랙 선택 동작을 구성합니다. 이 설정은 자막 트랙 목록에 추가될 트랙과 각 트랙에 사용될 설정에 영향을 줍니다.";
+
+/* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "SRT/SSA Character Encoding"; ObjectID = "QV0-kE-4yR"; */
+"QV0-kE-4yR.ibExternalAccessibilityDescription" = "SRT/SSA 문자 인코딩";
+
+/* Class = "NSPopUpButton"; ibShadowedToolTip = "Character encoding/codeset of the selected SRT/SSA format source track. Not applicable to other formats."; ObjectID = "QV0-kE-4yR"; */
+"QV0-kE-4yR.ibShadowedToolTip" = "선택한 SRT/SSA 형식 원본 트랙의 문자 인코딩/코드셋. 다른 형식에는 적용되지 않습니다.";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "R8a-qg-ASg"; */
 "R8a-qg-ASg.title" = "모든 트랙 제거";
@@ -94,17 +127,26 @@
 /* Class = "NSMenuItem"; title = "Add All Tracks"; ObjectID = "S2I-Jd-Lyg"; */
 "S2I-Jd-Lyg.title" = "모든 트랙 추가";
 
+/* Class = "NSScrollView"; ibShadowedToolTip = "Subtitle tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the subtitle Selection Behavior dialog."; ObjectID = "Syo-rH-vof"; */
+"Syo-rH-vof.ibShadowedToolTip" = "자막 트랙 목록. 트랙 선택 동작과 설정은 선택한 사전설정에서 불러오며, 자막 선택 동작 대화상자에서 구성할 수 있습니다.";
+
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Selected track"; ObjectID = "Tf3-cP-TGw"; */
 "Tf3-cP-TGw.ibExternalAccessibilityDescription" = "선택한 트랙";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Subtitles language and type."; ObjectID = "Tf3-cP-TGw"; */
-"Tf3-cP-TGw.ibShadowedToolTip" = "자막 언어와 종류";
+"Tf3-cP-TGw.ibShadowedToolTip" = "자막 언어와 종류.";
 
 /* Class = "NSMenuItem"; title = "Item 3"; ObjectID = "ThR-Cn-Vfr"; */
 "ThR-Cn-Vfr.title" = "항목 3";
 
 /* Class = "NSMenuItem"; title = "Tracks"; ObjectID = "TJO-RZ-jgb"; */
 "TJO-RZ-jgb.title" = "트랙";
+
+/* Class = "NSMenuItem"; title = "Pop Up"; ObjectID = "vHW-fn-RSG"; */
+"vHW-fn-RSG.title" = "팝업";
+
+/* Class = "NSButton"; ibShadowedToolTip = "Reload the subtitles tracks list using the configured Selection Behavior."; ObjectID = "Vxx-gk-9kY"; */
+"Vxx-gk-9kY.ibShadowedToolTip" = "구성된 선택 동작을 사용하여 자막 트랙 목록을 다시 불러옵니다.";
 
 /* Class = "NSMenuItem"; title = "Item 1"; ObjectID = "yDg-DK-z5D"; */
 "yDg-DK-z5D.title" = "항목 1";

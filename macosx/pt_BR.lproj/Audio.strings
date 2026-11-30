@@ -11,7 +11,7 @@
 "6iN-2G-JDF.ibExternalAccessibilityDescription" = "Faixa selecionada";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio language and type."; ObjectID = "6iN-2G-JDF"; */
-"6iN-2G-JDF.ibShadowedToolTip" = "Tipo e Idioma do Audio.";
+"6iN-2G-JDF.ibShadowedToolTip" = "Idioma e tipo do áudio.";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "6Iz-D8-zzz"; */
 "6Iz-D8-zzz.title" = "Célula de Texto";
@@ -26,19 +26,19 @@
 "AMA-Ul-v2f.title" = "Adicionar Todas as Faixas";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "aYF-d5-Ya6"; */
-"aYF-d5-Ya6.title" = "Comportamento de seleção...";
+"aYF-d5-Ya6.title" = "Comportamento de seleção…";
 
 /* Class = "NSSliderCell"; ibExternalAccessibilityDescription = "Gain"; ObjectID = "BBQ-FP-aQN"; */
 "BBQ-FP-aQN.ibExternalAccessibilityDescription" = "Ganho";
 
 /* Class = "NSTableColumn"; headerCell.title = "DRC"; ObjectID = "eAS-E5-fip"; */
-"eAS-E5-fip.headerCell.title" = "Rdc";
+"eAS-E5-fip.headerCell.title" = "DRC";
 
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "eFn-1M-3hk"; */
 "eFn-1M-3hk.title" = "Célula de Texto";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "fqs-Q8-hNY"; */
-"fqs-Q8-hNY.title" = "Remova todas as faixas";
+"fqs-Q8-hNY.title" = "Remover todas as faixas";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Audio gain in decibels (dB). Increases or decreases audio volume."; ObjectID = "gtC-MM-esd"; */
 "gtC-MM-esd.ibShadowedToolTip" = "Ganho de áudio em decibéis (dB). Aumenta ou diminui o volume de áudio.";
@@ -68,7 +68,7 @@
 "LLW-KN-65P.ibExternalAccessibilityDescription" = "Mixagem";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Mixdown type. Controls how multi-channel audio is mixed into fewer channels, or whether the original channels are preserved.\n\nDolby Surround and Dolby Pro Logic II convert multi-channel audio to stereo and matrix encode additional channels for surround reproduction on compatible equipment, while maintaining stereo compatibility."; ObjectID = "LLW-KN-65P"; */
-"LLW-KN-65P.ibShadowedToolTip" = "Tipo de mistura. Controla como o áudio multicanal é misturado em menos canais ou se os canais originais são preservados.\n\nDolby Surround e Dolby Pro Logic II convertem áudio multicanal em canais estéreo e matriz codificam canais adicionais para reprodução surround em equipamentos compatíveis, mantendo a compatibilidade estéreo.";
+"LLW-KN-65P.ibShadowedToolTip" = "Tipo de mixagem. Controla como o áudio multicanal é mixado em menos canais ou se os canais originais são preservados.\n\nDolby Surround e Dolby Pro Logic II convertem o áudio multicanal em estéreo e codificam em matriz os canais adicionais para reprodução surround em equipamentos compatíveis, mantendo a compatibilidade com estéreo.";
 
 /* Class = "NSTableColumn"; headerCell.title = "Codec"; ObjectID = "lnO-sZ-6xv"; */
 "lnO-sZ-6xv.headerCell.title" = "Codec";
@@ -77,13 +77,13 @@
 "MZ7-W1-uGl.title" = "Célula de Texto";
 
 /* Class = "NSSliderCell"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "nII-CW-aWc"; */
-"nII-CW-aWc.ibExternalAccessibilityDescription" = "Rdc";
+"nII-CW-aWc.ibExternalAccessibilityDescription" = "DRC";
 
 /* Class = "NSSlider"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "o3M-fP-6Ps"; */
-"o3M-fP-6Ps.ibShadowedToolTip" = "Compressão dinâmica de alcance. Reduz a diferença de volume entre sons altos e silenciosos. Só se aplica às faixas de origem AC-3 ao codificar para outro formato.\n\n0: Não aplique RDC.\n1: Aplique RDC de acordo com as dicas de compressão incorporadas na faixa de origem.\n\nValores maiores que 1 aumentam ainda mais o volume de sons silenciosos. Valores superiores a 2,5 são tipicamente desnecessários e podem introduzir distorção audível.";
+"o3M-fP-6Ps.ibShadowedToolTip" = "Compressão de faixa dinâmica. Reduz a diferença de volume entre sons altos e baixos. Aplica-se apenas a faixas de origem AC-3 ao codificar para outro formato.\n\n0: Não aplicar DRC.\n1: Aplicar DRC de acordo com as indicações de compressão incorporadas na faixa de origem.\n\nValores maiores que 1 aumentam ainda mais o volume dos sons baixos. Valores acima de 2,5 geralmente são desnecessários e podem introduzir distorção audível.";
 
-/* Class = "NSTableColumn"; headerCell.title = "Bitrate"; ObjectID = "obP-lK-sY0"; */
-"obP-lK-sY0.headerCell.title" = "Bitrate";
+/* Class = "NSTableColumn"; headerCell.title = "Quality"; ObjectID = "obP-lK-sY0"; */
+"obP-lK-sY0.headerCell.title" = "Qualidade";
 
 /* Class = "NSMenuItem"; title = "Tracks"; ObjectID = "Pfh-Bc-83k"; */
 "Pfh-Bc-83k.title" = "Faixas";
@@ -98,7 +98,7 @@
 "QA9-1y-Pyj.ibExternalAccessibilityDescription" = "Taxa de amostragem";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Audio sample rate in kilohertz (kHz). Auto is recommended."; ObjectID = "QA9-1y-Pyj"; */
-"QA9-1y-Pyj.ibShadowedToolTip" = "Taxa de amostra de áudio em kilohertz (kHz). Auto é recomendado.";
+"QA9-1y-Pyj.ibShadowedToolTip" = "Taxa de amostragem de áudio em quilohertz (kHz). Auto é recomendado.";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Bitrate"; ObjectID = "Qg1-iw-07b"; */
 "Qg1-iw-07b.ibExternalAccessibilityDescription" = "Bitrate";
@@ -113,7 +113,7 @@
 "sq7-Ux-T6D.title" = "Recarregar";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "TK6-fY-4Sk"; */
-"TK6-fY-4Sk.title" = "Comportamento de seleção...";
+"TK6-fY-4Sk.title" = "Comportamento de seleção…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Codec"; ObjectID = "tYY-w7-ZIq"; */
 "tYY-w7-ZIq.ibExternalAccessibilityDescription" = "Codec";
@@ -125,23 +125,23 @@
 "U4U-1b-rQF.title" = "Célula de Texto";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Configure audio tracks Selection Behavior. These settings affect which tracks will be added to the audio tracks list, and the settings used for each track."; ObjectID = "vFP-nq-IQg"; */
-"vFP-nq-IQg.ibShadowedToolTip" = "Configurar faixas de áudio Comportamento de seleção. Essas configurações afetam quais faixas serão adicionadas à lista de faixas de áudio e às configurações usadas para cada faixa.";
+"vFP-nq-IQg.ibShadowedToolTip" = "Configurar o comportamento de seleção das faixas de áudio. Essas configurações afetam quais faixas serão adicionadas à lista de faixas de áudio e as configurações usadas para cada faixa.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Reload the audio tracks list using the configured Selection Behavior."; ObjectID = "wcL-rL-aYS"; */
-"wcL-rL-aYS.ibShadowedToolTip" = "Recarregue a lista de faixas de áudio usando o comportamento de seleção configurado.";
+"wcL-rL-aYS.ibShadowedToolTip" = "Recarregar a lista de faixas de áudio usando o comportamento de seleção configurado.";
 
 /* Class = "NSTableView"; ibExternalAccessibilityDescription = "Audio tracks"; ObjectID = "yix-PF-sqH"; */
 "yix-PF-sqH.ibExternalAccessibilityDescription" = "Faixas de áudio";
 
 /* Class = "NSMenuItem"; title = "Remove All Tracks"; ObjectID = "YlA-ue-5oE"; */
-"YlA-ue-5oE.title" = "Remova todas as faixas";
+"YlA-ue-5oE.title" = "Remover todas as faixas";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "DRC"; ObjectID = "yPh-4R-HRQ"; */
-"yPh-4R-HRQ.ibExternalAccessibilityDescription" = "Rdc";
+"yPh-4R-HRQ.ibExternalAccessibilityDescription" = "DRC";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Dynamic Range Compression. Reduces the volume difference between loud and quiet sounds. Only applies to AC-3 source tracks when encoding to another format.\n\n0: Do not apply DRC.\n1: Apply DRC according to the compression hints embedded in the source track.\n\nValues greater than 1 further increase the volume of quiet sounds. Values greater than 2.5 are typically unnecessary and may introduce audible distortion."; ObjectID = "yPh-4R-HRQ"; */
-"yPh-4R-HRQ.ibShadowedToolTip" = "Compressão dinâmica de alcance. Reduz a diferença de volume entre sons altos e silenciosos. Só se aplica às faixas de origem AC-3 ao codificar para outro formato.\n\n0: Não aplique RDC.\n1: Aplique RDC de acordo com as dicas de compressão incorporadas na faixa de origem.\n\nValores maiores que 1 aumentam ainda mais o volume de sons silenciosos. Valores superiores a 2,5 são tipicamente desnecessários e podem introduzir distorção audível.";
+"yPh-4R-HRQ.ibShadowedToolTip" = "Compressão de faixa dinâmica. Reduz a diferença de volume entre sons altos e baixos. Aplica-se apenas a faixas de origem AC-3 ao codificar para outro formato.\n\n0: Não aplicar DRC.\n1: Aplicar DRC de acordo com as indicações de compressão incorporadas na faixa de origem.\n\nValores maiores que 1 aumentam ainda mais o volume dos sons baixos. Valores acima de 2,5 geralmente são desnecessários e podem introduzir distorção audível.";
 
 /* Class = "NSScrollView"; ibShadowedToolTip = "Audio tracks list. Track selection behavior and settings are loaded from the selected preset, and may be configured using the audio Selection Behavior dialog."; ObjectID = "Yzu-Rk-hTv"; */
-"Yzu-Rk-hTv.ibShadowedToolTip" = "Lista de faixas de áudio. O comportamento e as configurações de seleção de faixa são carregados a partir da pré-definição selecionada e podem ser configurados usando a caixa de diálogo Comportamento de Seleção de áudio.";
+"Yzu-Rk-hTv.ibShadowedToolTip" = "Lista de faixas de áudio. O comportamento e as configurações de seleção de faixa são carregados a partir da predefinição selecionada e podem ser configurados usando a caixa de diálogo Comportamento de Seleção de áudio.";
 

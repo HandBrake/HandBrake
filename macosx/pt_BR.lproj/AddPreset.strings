@@ -2,22 +2,22 @@
 "5Xb-gz-QEa.title" = "Cancelar";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Enter a description for the new preset. The description will be shown when hovering the cursor over the preset in the presets list."; ObjectID = "8kl-Sh-Gh7"; */
-"8kl-Sh-Gh7.ibShadowedToolTip" = "Digite uma descrição para a nova predefinição. A descrição será mostrada ao pairar o cursor sobre a predefinição na lista predefinições.";
+"8kl-Sh-Gh7.ibShadowedToolTip" = "Digite uma descrição para a nova predefinição. A descrição será mostrada ao passar o cursor sobre a predefinição na lista de predefinições.";
 
 /* Class = "NSTextFieldCell"; title = "Resolution Limit:"; ObjectID = "75B-xq-Qbe"; */
-"75B-xq-Qbe.title" = "Limite de Resolução:";
+"75B-xq-Qbe.title" = "Limite de resolução:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "a0j-nw-n23"; */
-"a0j-nw-n23.title" = "Comportamento de seleção...";
+"a0j-nw-n23.title" = "Comportamento de seleção…";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "aez-2b-JXx"; */
-"aez-2b-JXx.ibShadowedToolTip" = "O Comportamento de Seleção determina as faixas e as configurações usadas quando a pré-configuração é selecionada.";
+"aez-2b-JXx.ibShadowedToolTip" = "O comportamento de seleção determina as faixas e as configurações usadas quando a predefinição é selecionada.";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Enter a name for the new preset. This name will be displayed in the presets list."; ObjectID = "aKg-n4-OUS"; */
-"aKg-n4-OUS.ibShadowedToolTip" = "Digite um nome para a nova predefinição. Este nome será exibido na lista predefinições.";
+"aKg-n4-OUS.ibShadowedToolTip" = "Digite um nome para a nova predefinição. Este nome será exibido na lista de predefinições.";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Picture Size controls how video dimensions are applied when selecting the preset.\n\nNone uses the currently set dimensions.\n\nCustom allows you to set a maximum width and/or height.\n\nSource maximum uses the full dimensions of each source."; ObjectID = "bma-pS-phM"; */
-"bma-pS-phM.ibShadowedToolTip" = "O Tamanho da imagem controla como as dimensões do vídeo são aplicadas ao selecionar a predefinição.\n\nNenhum deles usa as dimensões atualmente definidas.\n\nO personalizado permite definir uma largura máxima e/ou altura.\n\nO máximo de origem usa todas as dimensões de cada fonte.";
+"bma-pS-phM.ibShadowedToolTip" = "Tamanho da imagem controla como as dimensões do vídeo são aplicadas ao selecionar a predefinição.\n\nNenhum usa as dimensões definidas atualmente.\n\nPersonalizado permite definir uma largura e/ou altura máxima.\n\nMáximo da origem usa as dimensões completas de cada origem.";
 
 /* Class = "NSWindow"; title = "New Preset"; ObjectID = "dbZ-Wo-9nG"; */
 "dbZ-Wo-9nG.title" = "Nova Predefinição";
@@ -29,7 +29,7 @@
 "gOg-oO-8ar.ibExternalAccessibilityDescription" = "Largura de imagem";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Maximum video storage width in pixels allowed by the preset. Set to 0 for unlimited width."; ObjectID = "gOg-oO-8ar"; */
-"gOg-oO-8ar.ibShadowedToolTip" = "Largura máxima de armazenamento de vídeo em pixels permitida pela predefinição. Definido para 0 para largura ilimitada.";
+"gOg-oO-8ar.ibShadowedToolTip" = "Largura máxima de armazenamento do vídeo em pixels permitida pela predefinição. Defina como 0 para largura ilimitada.";
 
 /* Class = "NSTextFieldCell"; title = "Description:"; ObjectID = "hc8-1h-Jye"; */
 "hc8-1h-Jye.title" = "Descrição:";
@@ -41,28 +41,28 @@
 "IyE-Lz-32s.title" = "Categoria:";
 
 /* Class = "NSTextFieldCell"; title = "Preset Name:"; ObjectID = "jhj-Et-ncF"; */
-"jhj-Et-ncF.title" = "Nome Atual:";
+"jhj-Et-ncF.title" = "Nome da predefinição:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "LPX-Rc-KLa"; */
-"LPX-Rc-KLa.title" = "Comportamento de seleção...";
+"LPX-Rc-KLa.title" = "Comportamento de seleção…";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Picture Height"; ObjectID = "Mga-dS-8BF"; */
 "Mga-dS-8BF.ibExternalAccessibilityDescription" = "Altura da imagem";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Maximum video storage height in pixels allowed by the preset. Set to 0 for unlimited height."; ObjectID = "Mga-dS-8BF"; */
-"Mga-dS-8BF.ibShadowedToolTip" = "Altura máxima de armazenamento de vídeo em pixels permitida pela predefinição. Ajuste para 0 para altura ilimitada.";
+"Mga-dS-8BF.ibShadowedToolTip" = "Altura máxima de armazenamento do vídeo em pixels permitida pela predefinição. Defina como 0 para altura ilimitada.";
 
 /* Class = "NSTextFieldCell"; title = "x"; ObjectID = "Nfk-ix-xIv"; */
 "Nfk-ix-xIv.title" = "x";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "nWJ-0b-fUA"; */
-"nWJ-0b-fUA.ibShadowedToolTip" = "O Comportamento de Seleção determina as faixas e as configurações usadas quando a pré-configuração é selecionada.";
+"nWJ-0b-fUA.ibShadowedToolTip" = "O comportamento de seleção determina as faixas e as configurações usadas quando a predefinição é selecionada.";
 
 /* Class = "NSTextFieldCell"; title = "Subtitles:"; ObjectID = "OYE-GG-Vo3"; */
 "OYE-GG-Vo3.title" = "Legendas:";
 
 /* Class = "NSMenuItem"; title = "New Category…"; ObjectID = "Sf8-HP-mhE"; */
-"Sf8-HP-mhE.title" = "Nova categoria...";
+"Sf8-HP-mhE.title" = "Nova categoria…";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Resolution Limit allows you to set a maximum width and/or height."; ObjectID = "z6B-ig-ouq"; */
 "z6B-ig-ouq.ibShadowedToolTip" = "O limite de resolução permite que você defina o limite máximo de largura e de altura.";

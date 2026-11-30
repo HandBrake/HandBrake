@@ -5,7 +5,7 @@
 "10.title" = "Възникна вътрешна грешка. Можете да изберете да продължите в нестабилно състояние или да изберете срив.";
 
 /* Class = "NSTextFieldCell"; title = "Reason contents go here."; ObjectID = "12"; */
-"12.title" = "Причината стои тук.";
+"12.title" = "Тук ще бъде посочена причината.";
 
 /* Class = "NSButtonCell"; title = "Crash"; ObjectID = "14"; */
 "14.title" = "Срив";

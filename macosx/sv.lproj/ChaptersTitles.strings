@@ -2,7 +2,7 @@
 "0iF-eL-NOC.headerCell.title" = "Index";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Export the list of chapter names to a CSV file."; ObjectID = "3SP-6e-RPS"; */
-"3SP-6e-RPS.ibShadowedToolTip" = "Exportera listan för kapitelnamn till en csv-fil.";
+"3SP-6e-RPS.ibShadowedToolTip" = "Exportera listan med kapitelnamn till en CSV-fil.";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Add a chapter markers track to the video."; ObjectID = "7Xf-c0-jsr"; */
 "7Xf-c0-jsr.ibShadowedToolTip" = "Lägg till ett spår för kapitelmarkörer till videon.";
@@ -41,7 +41,7 @@
 "QVB-Cw-DJD.headerCell.title" = "Speltid";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Import a list of chapter names from a CSV file."; ObjectID = "Ron-3B-rYg"; */
-"Ron-3B-rYg.ibShadowedToolTip" = "Importera en lista för kapitelnamn från en csv-fil.";
+"Ron-3B-rYg.ibShadowedToolTip" = "Importera en lista med kapitelnamn från en CSV-fil.";
 
 /* Class = "NSTextFieldCell"; title = "Title"; ObjectID = "UjY-nz-uSt"; */
 "UjY-nz-uSt.title" = "Titel";

@@ -344,7 +344,7 @@
 "vzz-ej-1nx.title" = "自定义";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Anamorphic allows arbitrary storage dimensions while preserving the original aspect during playback.\n\nAutomatic maximizes storage resolution while preserving the original display aspect ratio. Recommended.\n\nNone disables anamorphic. Video storage dimensions and display dimensions will be identical. Only useful for compatibility with certain legacy devices.\n\nCustom allows manually setting all parameters. Useful for correcting an incorrect source display aspect and for professionals needing advanced control in post-production."; ObjectID = "w1f-3S-up0"; */
-"w1f-3S-up0.ibShadowedToolTip" = "变形：允许使用任意的存储尺寸，并在播放时保持原始宽高比。\n\n无：禁用变形功能。视频的存储尺寸和显示尺寸将完全相同。仅用于兼容某些老旧设备。\n\n自动：在保留原始显示宽高比的同时，最大化存储分辨率。推荐使用。\n\n自定义：允许手动设置所有参数。适用于纠正源文件的显示宽高比错误，或在后期制作中需要高级控制的专业人士。";
+"w1f-3S-up0.ibShadowedToolTip" = "变形：允许使用任意存储尺寸，同时在播放时保持原始宽高比。\n\n自动：在保持原始显示宽高比的同时，最大化存储分辨率。推荐使用。\n\n无：禁用变形模式。视频存储尺寸与显示尺寸将保持一致。仅适用于兼容某些老旧设备。\n\n自定义：允许手动设置全部参数。适用于修正源视频显示宽高比错误的情况，以及需要在后期制作中进行高级控制的专业用户。";
 
 /* Class = "NSMenuItem"; title = "Width (Pillarbox)"; ObjectID = "W5p-nd-4WK"; */
 "W5p-nd-4WK.title" = "宽度 (左右黑边)";

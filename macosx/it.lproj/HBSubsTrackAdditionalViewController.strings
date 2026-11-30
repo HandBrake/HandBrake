@@ -1,0 +1,21 @@
+/* Class = "NSMenuItem"; title = "Remove all"; ObjectID = "4yK-81-w0w"; */
+"4yK-81-w0w.title" = "Rimuovi tutti";
+
+/* Class = "NSTextFieldCell"; title = "Name:"; ObjectID = "eBw-qE-Hyb"; */
+"eBw-qE-Hyb.title" = "Nome:";
+
+/* Class = "NSTextFieldCell"; title = "Metadata"; ObjectID = "efq-ic-w8O"; */
+"efq-ic-w8O.title" = "Metadata";
+
+/* Class = "NSTextField"; ibExternalAccessibilityDescription = "Track name"; ObjectID = "FpM-Jx-vLD"; */
+"FpM-Jx-vLD.ibExternalAccessibilityDescription" = "Nome traccia";
+
+/* Class = "NSTextField"; ibShadowedToolTip = "Players may use this in the audio/subtitles selection list."; ObjectID = "FpM-Jx-vLD"; */
+"FpM-Jx-vLD.ibShadowedToolTip" = "I riproduttori potrebbero usare questo nome nell'elenco per selezionare l'audio o i sottotitoli.";
+
+/* Class = "NSMenuItem"; title = "Remove"; ObjectID = "IGd-NX-U1l"; */
+"IGd-NX-U1l.title" = "Rimuovi";
+
+/* Class = "NSButtonCell"; title = "Done"; ObjectID = "Vzr-yd-VKe"; */
+"Vzr-yd-VKe.title" = "OK";
+
