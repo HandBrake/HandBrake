@@ -82,6 +82,9 @@
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Custom border color"; ObjectID = "aby-WS-tzS"; */
 "aby-WS-tzS.ibExternalAccessibilityDescription" = "カスタムボーダーカラー";
 
+/* Class = "NSTextField"; ibShadowedToolTip = "Custom border color in English, or a 0xRRGGBB sequence"; ObjectID = "aby-WS-tzS"; */
+"aby-WS-tzS.ibShadowedToolTip" = "カスタムボーダーカラー（英語の色名、または 0xRRGGBB 形式）";
+
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Display width"; ObjectID = "Ag1-Tk-hCm"; */
 "Ag1-Tk-hCm.ibExternalAccessibilityDescription" = "表示幅";
 
@@ -308,7 +311,7 @@
 "Trk-C5-Npx.title" = "ソース解像度";
 
 /* Class = "NSTextFieldCell"; title = "Orientation & Cropping"; ObjectID = "u2U-SJ-szy"; */
-"u2U-SJ-szy.title" = "回転 & 切り抜き";
+"u2U-SJ-szy.title" = "回転 & 切り取り";
 
 /* Class = "NSStepper"; ibExternalAccessibilityDescription = "Pad right"; ObjectID = "uoH-Hv-lNp"; */
 "uoH-Hv-lNp.ibExternalAccessibilityDescription" = "右を埋める";
@@ -329,7 +332,7 @@
 "vb2-DA-Pgr.title" = "回転:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "How to apply crop settings"; ObjectID = "vfx-ON-9ys"; */
-"vfx-ON-9ys.ibShadowedToolTip" = "切り抜き設定をどう適用するかです";
+"vfx-ON-9ys.ibShadowedToolTip" = "切り取り設定をどう適用するかです";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Add a border around the video"; ObjectID = "vKr-fn-Ujh"; */
 "vKr-fn-Ujh.ibShadowedToolTip" = "映像の周りに縁を追加します";

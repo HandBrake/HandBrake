@@ -8,7 +8,7 @@
 "75B-xq-Qbe.title" = "解像度制限:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "a0j-nw-n23"; */
-"a0j-nw-n23.title" = "選択の振る舞い…";
+"a0j-nw-n23.title" = "自動選択…";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Selection Behavior determines the track(s) and settings used when the preset is selected."; ObjectID = "aez-2b-JXx"; */
 "aez-2b-JXx.ibShadowedToolTip" = "このプリセットが選択された際にどのトラックや設定を使用するかを決めます。";
@@ -17,7 +17,7 @@
 "aKg-n4-OUS.ibShadowedToolTip" = "新しいプリセットの名前を入力してください。この名前はプリセットリストに表示されます。";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Picture Size controls how video dimensions are applied when selecting the preset.\n\nNone uses the currently set dimensions.\n\nCustom allows you to set a maximum width and/or height.\n\nSource maximum uses the full dimensions of each source."; ObjectID = "bma-pS-phM"; */
-"bma-pS-phM.ibShadowedToolTip" = "ピクチャーサイズは選択されたプリセットでビデオ解像度をどのように適用するかを決めます。\n\nNone は現在の解像度設定を使います。\n\nCustom は幅/高さを最大に設定できるようになります。\n\nSource maximum はソースごとの最大解像度を使用します。";
+"bma-pS-phM.ibShadowedToolTip" = "ピクチャーサイズは、プリセット選択時にビデオ解像度をどのように適用するかを決めます。\n\n「なし」は現在設定されている解像度を使います。\n\n「カスタム」は最大の幅や高さを設定できます。\n\n「ソースの最大」はソースごとの最大解像度を使用します。";
 
 /* Class = "NSWindow"; title = "New Preset"; ObjectID = "dbZ-Wo-9nG"; */
 "dbZ-Wo-9nG.title" = "新規プリセット";
@@ -44,7 +44,7 @@
 "jhj-Et-ncF.title" = "プリセット名:";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "LPX-Rc-KLa"; */
-"LPX-Rc-KLa.title" = "選択の振る舞い…";
+"LPX-Rc-KLa.title" = "自動選択…";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Picture Height"; ObjectID = "Mga-dS-8BF"; */
 "Mga-dS-8BF.ibExternalAccessibilityDescription" = "画像高さ";

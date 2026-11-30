@@ -1,5 +1,5 @@
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[0] = "Create a new custom preset based on the currently selected settings."; ObjectID = "0di-xq-jgi"; */
-"0di-xq-jgi.ibShadowedToolTips[0]" = "現在選択されている設定をもとに新しいか住むプリセットを作成します。";
+"0di-xq-jgi.ibShadowedToolTips[0]" = "現在選択されている設定をもとに新しいカスタムプリセットを作成します。";
 
 /* Class = "NSSegmentedCell"; 0di-xq-jgi.ibShadowedToolTips[1] = "Delete the selected preset."; ObjectID = "0di-xq-jgi"; */
 "0di-xq-jgi.ibShadowedToolTips[1]" = "選択されたプリセットを消去します。";
@@ -50,7 +50,7 @@
 "xEQ-Un-J0n.title" = "エクスポート…";
 
 /* Class = "NSMenuItem"; title = "Delete…"; ObjectID = "xtN-lj-fJP"; */
-"xtN-lj-fJP.title" = "削除...";
+"xtN-lj-fJP.title" = "削除…";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Additional Options"; ObjectID = "Ybq-Zt-sta"; */
 "Ybq-Zt-sta.ibExternalAccessibilityDescription" = "追加のオプション";

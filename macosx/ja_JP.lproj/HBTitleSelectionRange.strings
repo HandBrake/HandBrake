@@ -8,7 +8,7 @@
 "5mE-y0-UqZ.ibShadowedToolTip" = "エンコードする最初の秒です。";
 
 /* Class = "NSMenuItem"; title = "To"; ObjectID = "6gI-bi-QlH"; */
-"6gI-bi-QlH.title" = " まで";
+"6gI-bi-QlH.title" = "まで";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "End time in seconds"; ObjectID = "7ug-HX-q9j"; */
 "7ug-HX-q9j.ibExternalAccessibilityDescription" = "秒で示す終了地点";
@@ -17,7 +17,7 @@
 "7ug-HX-q9j.ibShadowedToolTip" = "この秒数までエンコードします。";
 
 /* Class = "NSMenuItem"; title = "Trim end"; ObjectID = "9A3-Zn-guz"; */
-"9A3-Zn-guz.title" = " トリムエンド";
+"9A3-Zn-guz.title" = "末尾をトリム";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "End time in frames"; ObjectID = "aeA-ul-8yt"; */
 "aeA-ul-8yt.ibExternalAccessibilityDescription" = "フレームで示す終了地点";
@@ -32,7 +32,7 @@
 "aM2-P8-m4w.ibShadowedToolTip" = "ソースの範囲選択です。既定では、全てのチャプターが選択されソース全体がエンコードされます。";
 
 /* Class = "NSMenuItem"; title = "To"; ObjectID = "eap-Rn-0qW"; */
-"eap-Rn-0qW.title" = " まで";
+"eap-Rn-0qW.title" = "まで";
 
 /* Class = "NSPopUpButton"; ibExternalAccessibilityDescription = "Start Chapter"; ObjectID = "eoO-dc-hc3"; */
 "eoO-dc-hc3.ibExternalAccessibilityDescription" = "開始チャプター";
@@ -41,7 +41,7 @@
 "eoO-dc-hc3.ibShadowedToolTip" = "エンコードする最初のチャプターです。";
 
 /* Class = "NSMenuItem"; title = "Trim end"; ObjectID = "gKJ-mm-7Zy"; */
-"gKJ-mm-7Zy.title" = " トリムエンド";
+"gKJ-mm-7Zy.title" = "末尾をトリム";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Start time in frames"; ObjectID = "guU-KE-TeY"; */
 "guU-KE-TeY.ibExternalAccessibilityDescription" = "フレームで示す開始地点";
@@ -56,8 +56,8 @@
 "OHn-dK-gFi.ibShadowedToolTip" = "このチャプターまでエンコードします。";
 
 /* Class = "NSMenuItem"; title = "Trim end"; ObjectID = "tOX-Dr-TiC"; */
-"tOX-Dr-TiC.title" = " トリムエンド";
+"tOX-Dr-TiC.title" = "末尾をトリム";
 
 /* Class = "NSMenuItem"; title = "To"; ObjectID = "YpG-jj-qV2"; */
-"YpG-jj-qV2.title" = " まで";
+"YpG-jj-qV2.title" = "まで";
 

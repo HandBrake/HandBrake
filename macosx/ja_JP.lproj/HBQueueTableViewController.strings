@@ -5,7 +5,7 @@
 "5Rl-P0-bhc.title" = "テーブルビューセル";
 
 /* Class = "NSMenuItem"; title = "Show Destination in Finder"; ObjectID = "c1Z-ZC-b8b"; */
-"c1Z-ZC-b8b.title" = "出力先をファインダーで表示する";
+"c1Z-ZC-b8b.title" = "出力先をFinderで表示する";
 
 /* Class = "NSMenuItem"; title = "Edit"; ObjectID = "DTF-om-j0l"; */
 "DTF-om-j0l.title" = "編集";
@@ -25,11 +25,14 @@
 /* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "K6c-HW-um8"; */
 "K6c-HW-um8.title" = "テキストボックス";
 
+/* Class = "NSMenuItem"; title = "Add Stop Action"; ObjectID = "ME3-iE-UEr"; */
+"ME3-iE-UEr.title" = "停止アクションを追加";
+
 /* Class = "NSMenuItem"; title = "Move to Top"; ObjectID = "NN5-Yq-Cth"; */
 "NN5-Yq-Cth.title" = "一番上に移動";
 
 /* Class = "NSMenuItem"; title = "Show Source in Finder"; ObjectID = "Pps-jm-zcd"; */
-"Pps-jm-zcd.title" = "ソースをファインダーで表示する";
+"Pps-jm-zcd.title" = "ソースをFinderで表示する";
 
 /* Class = "NSMenuItem"; title = "Reset"; ObjectID = "xMs-43-lL0"; */
 "xMs-43-lL0.title" = "リセット";
@@ -38,5 +41,5 @@
 "xSd-Hl-5Qk.title" = "テーブルビューセル";
 
 /* Class = "NSMenuItem"; title = "Show Activity Log in Finder"; ObjectID = "zA7-r8-i4L"; */
-"zA7-r8-i4L.title" = "アクティビティログをファインダーで表示する";
+"zA7-r8-i4L.title" = "アクティビティログをFinderで表示する";
 

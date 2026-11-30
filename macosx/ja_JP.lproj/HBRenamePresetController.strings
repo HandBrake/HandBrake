@@ -2,13 +2,13 @@
 "C4G-OG-ksc.title" = "プリセット名変更";
 
 /* Class = "NSTextFieldCell"; title = "New description:"; ObjectID = "GiC-Xi-NGv"; */
-"GiC-Xi-NGv.title" = "新しい説明だ：";
+"GiC-Xi-NGv.title" = "新しい説明:";
 
 /* Class = "NSButtonCell"; title = "Cancel"; ObjectID = "N2f-jz-YyX"; */
 "N2f-jz-YyX.title" = "キャンセル";
 
 /* Class = "NSTextFieldCell"; title = "Untitled"; ObjectID = "NQn-fS-Rbd"; */
-"NQn-fS-Rbd.title" = "タイトルなし";
+"NQn-fS-Rbd.title" = "名称未設定";
 
 /* Class = "NSTextFieldCell"; title = "New preset name:"; ObjectID = "Pe0-gr-Yv4"; */
 "Pe0-gr-Yv4.title" = "新しいプリセット名:";

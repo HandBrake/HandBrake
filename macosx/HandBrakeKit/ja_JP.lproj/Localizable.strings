@@ -17,8 +17,14 @@ HBStateFormatter -> work time format */
 /* HBJob -> video short description framerate */
 " FPS PFR" = " FPS PFR";
 
+/* Audio description */
+", %@ CQ" = ", %@ CQ";
+
 /* Title short description -> audio format */
 ", %d audio tracks" = ", %d 音声トラック";
+
+/* Audio description */
+", %d kbps" = ", %d kbps";
 
 /* Title short description -> subtitles format */
 ", %d subtitles tracks" = ", %d 字幕トラック";
@@ -33,7 +39,7 @@ HBStateFormatter -> work time format */
 ", Align A/V Start" = ", A/V開始地点の同期";
 
 /* HBPicture -> summary */
-", Border: %d/%d/%d/%d" = ", 境界: %1$d/%2$d/%3$d/%4$d";
+", Border: %d/%d/%d/%d" = ", 縁: %1$d/%2$d/%3$d/%4$d";
 
 /* HBJob -> subtitles short description */
 ", Burned" = ", 焼き込み";
@@ -42,7 +48,7 @@ HBStateFormatter -> work time format */
 ", Chapter Markers" = ", チャプターマーカー";
 
 /* HBPicture -> summary */
-", Crop: %@ %d/%d/%d/%d" = ", 切り抜き: %1$@ %2$d/%3$d/%4$d/%5$d";
+", Crop: %@ %d/%d/%d/%d" = ", 切り取り: %1$@ %2$d/%3$d/%4$d/%5$d";
 
 /* Format description */
 ", iPod 5G Support" = ", iPod 5G サポート";
@@ -53,11 +59,17 @@ HBStateFormatter -> work time format */
 /* HBStateFormatter -> work pass type format */
 "(subtitle scan)" = "(字幕スキャン)";
 
+/* Video description */
+"%.2f %s" = "%1$.2f %2$s";
+
 /* Title short description -> video format */
 "%.6g FPS" = "%.6g FPS";
 
 /* Audio description */
-"%@ ▸ Encoder: %@" = "%1$@ ▸ エンコーダー: %2$@";
+"%@ ▸ %@" = "%1$@ ▸ %2$@";
+
+/* Audio description */
+"%@, %@" = "%1$@, %2$@";
 
 /* HBPicture -> short info */
 "%@Output: %dx%d" = "%1$@出力: %2$dx%3$d";
@@ -67,6 +79,9 @@ HBStateFormatter -> work time format */
 
 /* HBPicture -> short info */
 "%@Output: %dx%d, Anamorphic: %dx%d Custom" = "%1$@出力: %2$dx%3$d, アナモルフィック: %4$dx%5$d カスタム";
+
+/* Video description */
+"%d kbps" = "%d kbps";
 
 /* HBPicture -> short non anamorphic info */
 "%dx%d" = "%1$dx%2$d";
@@ -87,19 +102,25 @@ HBStateFormatter -> work time format */
 "+ 1 additional subtitles track" = "+ 1 つの追加字幕トラック";
 
 /* Title description */
-"1 Foreign Language Search Pass - " = "1パス吹き替え字幕スキャン -";
+"1 Foreign Language Search Pass - " = "1パス吹き替え字幕スキャン - ";
 
 /* HBAudio -> Mixdown */
-"5.1 Channels" = "5.1 Channels";
+"3.0 Channels" = "3.0 チャンネル";
 
 /* HBAudio -> Mixdown */
-"6.1 Channels" = "6.1 Channels";
+"4.0 Channels" = "4.0 チャンネル";
 
 /* HBAudio -> Mixdown */
-"7.1 (5F/2R/LFE)" = "7.1 (5F/2R/LFE)";
+"5.1 Channels" = "5.1 チャンネル";
 
 /* HBAudio -> Mixdown */
-"7.1 Channels" = "7.1 Channels";
+"6.1 Channels" = "6.1 チャンネル";
+
+/* HBAudio -> Mixdown */
+"7.1 (SDDS)" = "7.1 (SDDS)";
+
+/* HBAudio -> Mixdown */
+"7.1 Channels" = "7.1 チャンネル";
 
 /* Audio description */
 "Audio:" = "音声:";
@@ -107,13 +128,13 @@ HBStateFormatter -> work time format */
 /* HBPicture -> summary */
 "Automatic" = "自動";
 
-/* Video description */
-"Bitrate: %d kbps" = "ビットレート: %d kbps";
+/* Detelecine filter */
+"BM3D" = "BM3D";
 
 /* Subtitles description */
 "Burned In" = "焼き込み";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Bwdif" = "Bwdif";
 
 /* Title -> chapter name
@@ -129,19 +150,17 @@ Title description */
 /* Title description */
 "Chapters %d through %d" = "チャプター %1$d から %2$d";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Chroma Smooth" = "クロマスムーズ";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Colorspace" = "色空間";
 
-/* HBJob -> filters short description */
+/* Detelecine filter */
 "Comb Detect" = "Comb検出";
 
-/* Video description */
-"Constant Quality: %.2f %s" = "固定品質: %1$.2f %2$s";
+/* Compressor filter */
+"Compressor" = "コンプレッサー";
 
 /* HBJob -> video short description framerate */
 "CRF" = "CRF";
@@ -150,11 +169,13 @@ HBJob -> filters short description */
 HBPicture -> summary */
 "Custom" = "カスタム";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
+"Deband" = "デバンド";
+
+/* Detelecine filter */
 "Deblock" = "デブロック";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Decomb" = "Decomb";
 
 /* HBFilters -> default display name
@@ -165,16 +186,18 @@ Subtitles description */
 "default settings" = "既定の設定";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Default: " = "既定:";
+"Default: " = "既定: ";
 
-/* Filters description */
+/* HBFilter */
+"Deinterlace" = "インターレース解除";
+
+/* HBFilter */
 "Denoise" = "デノイズ";
 
 /* Destination description */
 "Destination:" = "出力先:";
 
-/* Dimensions description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Detelecine" = "逆テレシネ";
 
 /* Dimensions description */
@@ -187,10 +210,7 @@ HBJob -> filters short description */
 "Dolby Surround" = "Dolby Surround";
 
 /* Audio description */
-"DRC: %.2f" = "DRC: %.2f";
-
-/* Video description */
-"Encoder: %@, " = "エンコーダー: %@, ";
+"DRC (%.2f)" = "DRC (%.2f)";
 
 /* HBStateFormatter -> work pass display name */
 "Encoding %@ " = "エンコード中 %@ ";
@@ -207,9 +227,6 @@ HBJob -> filters short description */
 /* Format description */
 "Format:" = "形式:";
 
-/* Video description */
-"Framerate: " = "フレームレート:";
-
 /* HBRange -> display name */
 "Frames" = "フレーム";
 
@@ -217,44 +234,19 @@ HBJob -> filters short description */
 "Frames %d through %d" = "フレーム %1$d から %2$d";
 
 /* Audio description */
-"Gain: %.2f" = "ゲイン: %.2f";
+"Gain (%.2f)" = "ゲイン (%.2f)";
 
-/* Filters description
-HBJob -> filters short description */
+/* Detelecine filter */
 "Grayscale" = "グレースケール";
 
-/* HBFilters -> filter display name */
+/* HQDN3D filter */
 "HQDN3D" = "HQDN3D";
 
-/* HBFilters -> invalid Bwdif custom string description */
-"Invalid Bwdif custom settings." = "無効なBwdifカスタム設定です。";
+/* HBPicture -> invalid pad custom string description */
+"Invalid custom border color." = "無効なカスタムボーダーカラーです。";
 
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid chroma smooth custom settings." = "無効なクロマスムーズカスタム設定です。";
-
-/* HBFilters -> invalid chroma smooth custom string description */
-"Invalid colorspace custom settings." = "無効な色空間カスタム設定です。";
-
-/* HBFilters -> invalid comb detect custom string description */
-"Invalid custom comb detect settings." = "無効なcomb検出カスタム設定です。";
-
-/* HBFilters -> invalid detelecine custom string description */
-"Invalid custom detelecine settings." = "無効な逆テレシネカスタム設定です。";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom HQDN3D settings" = "無効なHQDN3Dカスタム設定です。";
-
-/* HBFilters -> invalid denoise custom string description */
-"Invalid custom NLMeans settings" = "無効なNLMeansカスタム設定です。";
-
-/* HBFilters -> invalid deblock custom string description */
-"Invalid deblock custom settings." = "無効なデブロックカスタム設定です。";
-
-/* HBFilters -> invalid Decomb custom string description */
-"Invalid Decomb custom settings." = "無効なDecombカスタム設定です。";
-
-/* HBFilters -> invalid lapsharp custom string description */
-"Invalid lapsharp custom settings." = "無効なlapsharpカスタム設定です。";
+/* HBFilters -> invalid custom string description */
+"Invalid custom settings." = "無効なカスタム設定です。";
 
 /* HBJob -> invalid name error description */
 "Invalid name" = "無効な名前です";
@@ -262,20 +254,14 @@ HBJob -> filters short description */
 /* HBJob -> invalid preset */
 "Invalid preset" = "無効なプリセットです";
 
-/* HBFilters -> invalid unsharp custom string description */
-"Invalid unsharp custom settings." = "無効なunsharpカスタム設定です。";
+/* HBRange -> invalid time range value */
+"Invalid time range value." = "無効な時間範囲の値です。";
 
-/* HBFilters -> invalid Yadif custom string description */
-"Invalid Yadif custom settings." = "無効なYadifカスタム設定です。";
-
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Lapsharp" = "Lapsharp";
 
 /* Video description */
 "Level: %@" = "レベル: %@";
-
-/* Audio description */
-"Mixdown: %@, Samplerate: %@, Bitrate: %d kbps" = "ミックスダウン: %1$@, サンプリングレート: %2$@, ビットレート: %3$d kbps";
 
 /* HBAudio -> Mixdown */
 "Mono" = "モノラル";
@@ -293,13 +279,16 @@ HBJob -> filters short description */
 "Multi Passes Turbo" = "複数パスターボ";
 
 /* HBStateFormatter -> pass display name */
-"Muxing…" = "結合中...";
+"Muxing…" = "結合中…";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "NLMeans" = "NLMeans";
 
+/* Gate filter */
+"Noise Gate" = "ノイズゲート";
+
 /* HBVideo -> tune */
-"none" = "none";
+"none" = "なし";
 
 /* HBAudio -> Mixdown
 HBAudio -> none track name
@@ -307,15 +296,14 @@ HBJob -> filters short description
 HBSubtitles -> none track name */
 "None" = "なし";
 
-/* HBFilters -> filter display name
-HBFilters -> off display name */
+/* HBFilters -> off display name */
 "Off" = "オフ";
 
 /* Video description */
 "Options: %@" = "オプション: %@";
 
 /* HBStateFormatter -> work pass number format */
-"Pass %d %@ of %d, %.2f %%" = "%3$d パス中 %1$d パス目, %4$.2f %%";
+"Pass %d %@ of %d, %.2f %%" = "%3$d パス中 %1$d パス目 %2$@, %4$.2f %%";
 
 /* HBStateFormatter -> work pass number format */
 "Pass %d of %d, %.2f %%" = "%2$d パス中 %1$d パス目, %3$.2f %%";
@@ -327,10 +315,10 @@ HBFilters -> off display name */
 "Paused" = "一時停止中";
 
 /* Video description */
-"Peak %@ (constant frame rate)" = "最高 %@ (固定フレームレート)";
+"Peak framerate %@ (constant)" = "ピークフレームレート %@ (固定)";
 
 /* Video description */
-"Peak %@ (may be lower)" = "最高 %@ (またはそれ以下)";
+"Peak framerate %@ (may be lower)" = "ピークフレームレート %@ (これより低くなる場合あり)";
 
 /* Preset description */
 "Preset:" = "プリセット:";
@@ -341,6 +329,9 @@ HBFilters -> off display name */
 /* Video description */
 "Profile: %@" = "プロファイル: %@";
 
+/* HBAudio -> Mixdown */
+"Quadrophonic" = "クアドラフォニック";
+
 /* Range description */
 "Range:" = "範囲:";
 
@@ -348,10 +339,10 @@ HBFilters -> off display name */
 "Same as source" = "ソースと同じ";
 
 /* Video description */
-"Same as source (constant)" = "ソースと同じ(固定)";
+"Same as source framerate (constant)" = "ソースと同じフレームレート (固定)";
 
 /* Video description */
-"Same as source (variable)" = "ソースと同じ (可変)";
+"Same as source framerate (variable)" = "ソースと同じフレームレート (可変)";
 
 /* HBStateFormatter -> scan pass format */
 "Scanning title %d of %d, preview %d…" = "%2$d 中 %1$d つ目のタイトルをスキャン中, プレビュー %3$d …";
@@ -368,7 +359,7 @@ HBFilters -> off display name */
 /* Title description */
 "Seconds %d through %d" = "%1$d 秒から %2$d 秒";
 
-/* Filters description */
+/* HBFilter */
 "Sharpen" = "シャープ化";
 
 /* Source description */
@@ -384,7 +375,7 @@ HBFilters -> off display name */
 "Subtitles:" = "字幕:";
 
 /* HBFilters -> invalid filter custom settings error recovery suggestion */
-"Syntax: " = "シンタックス:";
+"Syntax: " = "シンタックス: ";
 
 /* HBJob -> invalid name error recovery suggestion */
 "The file name can't be empty." = "ファイル名は空にできません。";
@@ -421,7 +412,7 @@ Subtitles track title description */
 Video description */
 "Unknown" = "不明";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Unsharp" = "Unsharp";
 
 /* HBJob -> video short description framerate */
@@ -433,6 +424,6 @@ Video description */
 /* Video description */
 "Video:" = "映像:";
 
-/* HBFilters -> filter display name */
+/* Detelecine filter */
 "Yadif" = "Yadif";
 

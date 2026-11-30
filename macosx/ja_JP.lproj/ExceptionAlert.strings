@@ -5,7 +5,7 @@
 "10.title" = "内部エラーが発生しました。クラッシュしたり、不安定な状態でも続行することができます。";
 
 /* Class = "NSTextFieldCell"; title = "Reason contents go here."; ObjectID = "12"; */
-"12.title" = "内容の説明をここに。";
+"12.title" = "理由がここに表示されます。";
 
 /* Class = "NSButtonCell"; title = "Crash"; ObjectID = "14"; */
 "14.title" = "クラッシュ";

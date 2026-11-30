@@ -17,7 +17,7 @@
 "Cp5-xz-x1h.ibShadowedToolTip" = "ピクセル数で表される上部縁の切り取り量です。";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Rotate the picture clockwise in 90 degree increments."; ObjectID = "cWv-q0-EN9"; */
-"cWv-q0-EN9.ibShadowedToolTip" = "画像を90度ごとに回転させます。";
+"cWv-q0-EN9.ibShadowedToolTip" = "画像を時計回りに90度ごとに回転させます。";
 
 /* Class = "NSMenuItem"; title = "Custom"; ObjectID = "dD5-og-dxx"; */
 "dD5-og-dxx.title" = "カスタム";

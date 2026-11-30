@@ -17,7 +17,7 @@
 "eJx-BO-rhL.ibShadowedToolTip" = "ソースからメタデータをコピーして出力します";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Aligns the initial timestamps of all audio and video streams by inserting blank frames or dropping frames. May improve audio/video sync for broken players that do not honor MP4 edit lists."; ObjectID = "fPv-Vw-I89"; */
-"fPv-Vw-I89.ibShadowedToolTip" = "空のフレームやドロップフレームを挿入することによりすべての音声/映像のタイムスタンプを調整します。MP4編集リストを使用しないプレイヤーでの音声/映像を同期させます。";
+"fPv-Vw-I89.ibShadowedToolTip" = "空のフレームを挿入するかフレームをドロップすることで、すべての音声/映像ストリームの開始タイムスタンプを揃えます。MP4編集リストに従わないプレーヤーで音声/映像の同期が改善される場合があります。";
 
 /* Class = "NSTextField"; ibExternalAccessibilityDescription = "Size summary"; ObjectID = "Jaw-pH-rhf"; */
 "Jaw-pH-rhf.ibExternalAccessibilityDescription" = "サイズ概要";

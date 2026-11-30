@@ -17,5 +17,5 @@
 "35.title" = "このセッションのアクティビティログをクリア";
 
 /* Class = "NSMenuItem"; title = "Open Activity Logs Directory In Finder"; ObjectID = "43"; */
-"43.title" = "アクティビティログディレクトリをファインダーで開く";
+"43.title" = "アクティビティログディレクトリをFinderで開く";
 

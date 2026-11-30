@@ -98,10 +98,10 @@
 "ooy-Sh-Edm.title" = "確認";
 
 /* Class = "NSButtonCell"; title = "Selection Behavior…"; ObjectID = "oxg-bs-1si"; */
-"oxg-bs-1si.title" = "選択の振る舞い…";
+"oxg-bs-1si.title" = "自動選択…";
 
 /* Class = "NSMenuItem"; title = "Selection Behavior…"; ObjectID = "pwm-PV-1x4"; */
-"pwm-PV-1x4.title" = "選択の振る舞い…";
+"pwm-PV-1x4.title" = "自動選択…";
 
 /* Class = "NSTextFieldCell"; title = "Text"; ObjectID = "QRj-KI-a03"; */
 "QRj-KI-a03.title" = "テキスト";

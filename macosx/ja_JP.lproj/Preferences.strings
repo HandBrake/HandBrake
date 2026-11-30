@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Chapters"; ObjectID = "0IC-Pt-OeM"; */
+"0IC-Pt-OeM.title" = "チャプター";
+
 /* Class = "NSTextField"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "1mY-Wc-qrc"; */
 "1mY-Wc-qrc.ibShadowedToolTip" = "x264固定品質設定のステップを決めます。小さい値にするとより細かく品質を変えられます。";
 
@@ -41,7 +44,7 @@
 "351.title" = "アクティビティログ:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "352"; */
-"352.ibShadowedToolTip" = "スキャンするプレビュー画像の数です。高い値にするとタイトルスキャンの時間と引き換えに自動切り抜きの正確性が上がります。";
+"352.ibShadowedToolTip" = "スキャンするプレビュー画像の数です。高い値にするとタイトルスキャンの時間と引き換えに自動切り取りの正確性が上がります。";
 
 /* Class = "NSMenuItem"; title = "10"; ObjectID = "355"; */
 "355.title" = "10";
@@ -53,7 +56,7 @@
 "357.title" = "20";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Number of picture previews to scan. Higher values may increase automatic cropping accuracy at the expense of title scan time."; ObjectID = "359"; */
-"359.ibShadowedToolTip" = "スキャンするプレビュー画像の数です。高い値にするとタイトルスキャンの時間と引き換えに自動切り抜きの正確性が上がります。";
+"359.ibShadowedToolTip" = "スキャンするプレビュー画像の数です。高い値にするとタイトルスキャンの時間と引き換えに自動切り取りの正確性が上がります。";
 
 /* Class = "NSTextFieldCell"; title = "Number of picture previews to scan:"; ObjectID = "360"; */
 "360.title" = "スキャンするプレビュー画像数:";
@@ -65,7 +68,7 @@
 "362.title" = "30";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "363"; */
-"363.ibShadowedToolTip" = "冗長性レベルです。拡張レベルではアクティビティログにより技術的な情報を記録します。最小では少なくなります。";
+"363.ibShadowedToolTip" = "ログの詳細レベルです。「拡張」ではより多くの技術情報をアクティビティログに記録します。「最小」では記録が少なくなります。";
 
 /* Class = "NSMenuItem"; title = "Extended"; ObjectID = "368"; */
 "368.title" = "拡張";
@@ -77,10 +80,10 @@
 "370.title" = "最小";
 
 /* Class = "NSTextField"; ibShadowedToolTip = "Verbosity Level. Extended verbosity records more technical information to the Activity Log. Minimal verbosity records less."; ObjectID = "371"; */
-"371.ibShadowedToolTip" = "冗長性レベルです。拡張レベルではアクティビティログにより技術的な情報を記録します。最小では少なくなります。";
+"371.ibShadowedToolTip" = "ログの詳細レベルです。「拡張」ではより多くの技術情報をアクティビティログに記録します。「最小」では記録が少なくなります。";
 
 /* Class = "NSTextFieldCell"; title = "Verbosity Level:"; ObjectID = "372"; */
-"372.title" = "冗長性レベル:";
+"372.title" = "ログの詳細レベル:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Determines the granularity of the x264 Constant Quality control. Smaller values allow for finer quality increments."; ObjectID = "387"; */
 "387.ibShadowedToolTip" = "x264固定品質設定のステップを決めます。小さい値にするとより細かく品質を変えられます。";
@@ -134,10 +137,10 @@
 "ax0-hR-WPq.ibShadowedToolTip" = "次のファイル拡張子はフォルダスキャン時に無視されます。大文字小文字は問われません。";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Keep all the titles to match the titles numbers of a Blu-ray player"; ObjectID = "AYI-kG-it2"; */
-"AYI-kG-it2.ibShadowedToolTip" = "ブルーレイプレーヤーのタイトル番号に合わせて、すべてのタイトルを保持する。";
+"AYI-kG-it2.ibShadowedToolTip" = "Blu-rayプレーヤーのタイトル番号に合わせて、すべてのタイトルを保持する。";
 
 /* Class = "NSTextFieldCell"; title = "DVD and Blu-ray:"; ObjectID = "bG9-Tu-YsZ"; */
-"bG9-Tu-YsZ.title" = "DVDとブルーレイ：";
+"bG9-Tu-YsZ.title" = "DVDとBlu-ray:";
 
 /* Class = "NSButtonCell"; title = "Enable the VideoToolbox hardware decoders"; ObjectID = "BHK-QU-DwS"; */
 "BHK-QU-DwS.title" = "VideoToolboxハードウェアデコーダーを有効化";
@@ -152,7 +155,7 @@
 "Cge-hb-Nh8.title" = "2";
 
 /* Class = "NSTextFieldCell"; title = "Encode up to"; ObjectID = "cI9-ML-lqx"; */
-"cI9-ML-lqx.title" = "最大エンコード";
+"cI9-ML-lqx.title" = "最大";
 
 /* Class = "NSTextFieldCell"; title = "Encoder:"; ObjectID = "cqp-xU-GOe"; */
 "cqp-xU-GOe.title" = "エンコーダー:";
@@ -161,7 +164,7 @@
 "cZP-RL-fcB.title" = "自動";
 
 /* Class = "NSButtonCell"; title = "Also use in combination with software encoders"; ObjectID = "d9B-Vd-jMM"; */
-"d9B-Vd-jMM.title" = "またソフトウェアエンコーダーとの組み合わせでも使用します";
+"d9B-Vd-jMM.title" = "ソフトウェアエンコーダーとの組み合わせでも使用する";
 
 /* Class = "NSButtonCell"; title = "Pause queue when switching to battery power"; ObjectID = "dMs-sk-W4G"; */
 "dMs-sk-W4G.title" = "バッテリー駆動に切り替わった時にキューを一時停止する";
@@ -179,7 +182,7 @@
 "fdI-zP-r7j.title" = "ジョブが完了するごとに通知を表示する";
 
 /* Class = "NSButtonCell"; title = "Keep duplicate titles"; ObjectID = "FOr-iY-GVl"; */
-"FOr-iY-GVl.title" = "タイトルの重複を防ぐ";
+"FOr-iY-GVl.title" = "重複したタイトルを保持する";
 
 /* Class = "NSButtonCell"; title = "Play notification sound"; ObjectID = "GFD-Ju-1n9"; */
 "GFD-Ju-1n9.title" = "通知音を再生する";
@@ -194,13 +197,13 @@
 "j6w-xf-tC0.title" = "デコーダー:";
 
 /* Class = "NSButtonCell"; title = "Ignore titles shorter than:"; ObjectID = "jNT-vQ-h0c"; */
-"jNT-vQ-h0c.title" = "より短いタイトルは無視する：";
+"jNT-vQ-h0c.title" = "より短いタイトルは無視する:";
 
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "None"; ObjectID = "JZb-Vz-cY4"; */
 "JZb-Vz-cY4.ibShadowedIsNilPlaceholder" = "なし";
 
 /* Class = "NSTextFieldCell"; title = "jobs simultaneously"; ObjectID = "kBl-mO-erf"; */
-"kBl-mO-erf.title" = "同時ジョブ数";
+"kBl-mO-erf.title" = "ジョブを同時にエンコード";
 
 /* Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "kCF-8e-gXS"; */
 "kCF-8e-gXS.title" = "テーブルビューセル";
@@ -220,11 +223,14 @@
 /* Class = "NSTextFieldCell"; title = "Drag labels to Format to compose a naming format."; ObjectID = "MSp-go-i1C"; */
 "MSp-go-i1C.title" = "ラベルをフォーマットにドラッグして名前形式を作ります。";
 
+/* Class = "NSMenuItem"; title = "Frames"; ObjectID = "NpM-AY-FCi"; */
+"NpM-AY-FCi.title" = "フレーム";
+
 /* Class = "NSButtonCell"; title = "Pause queue if disk space is lower than:"; ObjectID = "ODf-uW-BrD"; */
 "ODf-uW-BrD.title" = "キューを一時停止するディスク容量:";
 
 /* Class = "NSTableColumn"; headerCell.title = "Extensions"; ObjectID = "p5b-EU-Y2V"; */
-"p5b-EU-Y2V.headerCell.title" = "拡張機能";
+"p5b-EU-Y2V.headerCell.title" = "拡張子";
 
 /* Class = "NSButtonCell"; title = "Send file to:"; ObjectID = "P5f-Vq-TeL"; */
 "P5f-Vq-TeL.title" = "ファイルを送る:";
@@ -233,7 +239,10 @@
 "phv-oU-WnC.title" = ".m4v";
 
 /* Class = "NSButtonCell"; title = "Ignore titles longer than:"; ObjectID = "PoY-PD-tSq"; */
-"PoY-PD-tSq.title" = "より長いタイトルは無視する：";
+"PoY-PD-tSq.title" = "より長いタイトルは無視する:";
+
+/* Class = "NSTextFieldCell"; title = "Range:"; ObjectID = "QAp-Jz-wAZ"; */
+"QAp-Jz-wAZ.title" = "範囲:";
 
 /* Class = "NSButtonCell"; title = "Show notification when queue is completed"; ObjectID = "Qdg-Tw-rlf"; */
 "Qdg-Tw-rlf.title" = "キューが完了したら通知を表示する";
@@ -249,6 +258,9 @@
 
 /* Class = "NSButtonCell"; title = "Replace underscores with spaces"; ObjectID = "tAb-w4-Xwt"; */
 "tAb-w4-Xwt.title" = "アンダースコアをスペースに置き換え";
+
+/* Class = "NSMenuItem"; title = "Seconds"; ObjectID = "Tl4-IL-nRB"; */
+"Tl4-IL-nRB.title" = "秒";
 
 /* Class = "NSButtonCell"; title = "Automatically name output files"; ObjectID = "UCC-tm-0Sa"; */
 "UCC-tm-0Sa.title" = "自動で出力ファイルに名前を付ける";
@@ -269,10 +281,10 @@
 "WAI-Bu-jIu.title" = "1";
 
 /* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[0] = "Add Extension"; ObjectID = "wbU-4j-344"; */
-"wbU-4j-344.ibShadowedToolTips[0]" = "拡張機能を追加";
+"wbU-4j-344.ibShadowedToolTips[0]" = "拡張子を追加";
 
 /* Class = "NSSegmentedCell"; wbU-4j-344.ibShadowedToolTips[1] = "Remove Selected Extension"; ObjectID = "wbU-4j-344"; */
-"wbU-4j-344.ibShadowedToolTips[1]" = "選択した拡張機能を削除";
+"wbU-4j-344.ibShadowedToolTips[1]" = "選択した拡張子を削除";
 
 /* Class = "NSTextFieldCell"; title = "Excluded file extensions:"; ObjectID = "wFM-UD-vzS"; */
 "wFM-UD-vzS.title" = "除外するファイル拡張子:";

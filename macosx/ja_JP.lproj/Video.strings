@@ -1,3 +1,6 @@
+/* Class = "NSMenuItem"; title = "Limited"; ObjectID = "0jj-Au-RHD"; */
+"0jj-Au-RHD.title" = "限定";
+
 /* Class = "CocoaBindingsConnection"; ibShadowedIsNilPlaceholder = "auto"; ObjectID = "4Hq-BG-Ulb"; */
 "4Hq-BG-Ulb.ibShadowedIsNilPlaceholder" = "自動";
 
@@ -5,7 +8,7 @@
 "6Dd-IP-Pwt.title" = "固定フレームレート";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder level. Sets and ensures compliance with the specified video compression standard level. Overrides all other settings."; ObjectID = "8CM-4G-oId"; */
-"8CM-4G-oId.ibShadowedToolTip" = "ビデオエンコーダーのレベルです。指定の圧縮標準プロファイルを設定してそれに従います。他の設定を全て上書きします。";
+"8CM-4G-oId.ibShadowedToolTip" = "ビデオエンコーダーのレベルです。指定の圧縮標準レベルを設定してそれに従います。他の設定を全て上書きします。";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Framerate (Frames Per Second). Number of pictures displayed during each second of video."; ObjectID = "9tc-EO-QMd"; */
 "9tc-EO-QMd.ibShadowedToolTip" = "フレームレート(フレーム毎秒)。1秒の映像で表示される画像の枚数です。";
@@ -14,7 +17,7 @@
 "A3o-Zx-OfM.ibShadowedToolTip" = "平均ビットレートは映像の全てを通して比較的同じデータレートを保つように品質を調整します。";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Multi-pass encoding analyzes the entire source video before encoding. The information gathered enables the encoder to make more informed decisions about quality and data rate in Average Bitrate mode."; ObjectID = "bnV-aE-FVh"; */
-"bnV-aE-FVh.ibShadowedToolTip" = "複数エンコードはエンコード前にソース全体を解析します。その情報は平均ビットレートモードでエンコードするときの品質とデータレートの情報として使用されます。";
+"bnV-aE-FVh.ibShadowedToolTip" = "複数パスエンコードはエンコード前にソース全体を解析します。その情報は平均ビットレートモードでエンコードするときの品質とデータレートの判断に使用されます。";
 
 /* Class = "NSTextFieldCell"; title = "0"; ObjectID = "bvD-W7-O0N"; */
 "bvD-W7-O0N.title" = "0";
@@ -49,9 +52,6 @@
 /* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "fzT-im-zKN"; */
 "fzT-im-zKN.title" = "チューニング:";
 
-/* Class = "NSSlider"; ibShadowedToolTip = "Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2.\n\nRecommended values for the x264 and x265 encoders are RF 18-28. Higher quality settings may produce extremely large files.\n\nx264 is lossless at RF 0."; ObjectID = "GPu-Ht-bKg"; */
-"GPu-Ht-bKg.ibShadowedToolTip" = "固定品質は映像の全てを通して比較的同じ品質を保つようにビットレートを調整します。\n\n品質スライダーを右に調節すると品質が上がり左では下がり、1から2ごとに増減できます。\n\nx264とx265エンコーダーでの推奨値はRF 18-28です。高い品質の設定は非常に大きなファイルサイズになることがあります。\n\nx264はRF 0でロスレスです。";
-
 /* Class = "NSTextFieldCell"; title = "Profile:"; ObjectID = "Hho-GY-qOR"; */
 "Hho-GY-qOR.title" = "プロファイル:";
 
@@ -74,7 +74,7 @@
 "QWu-rv-zfM.title" = "プリセット:";
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Color Range. Determines the values of the reference black and white. Set to limited to maximize compatibility."; ObjectID = "R00-pj-eFX"; */
-"R00-pj-eFX.ibShadowedToolTip" = "カラー・レンジ。基準となる黒と白の値を決定する。互換性を最大にするためにlimitedに設定する。";
+"R00-pj-eFX.ibShadowedToolTip" = "カラーレンジです。基準となる黒と白の値を決定します。互換性を最大にするには「限定」に設定してください。";
 
 /* Class = "NSMenu"; title = "OtherViews"; ObjectID = "r18-GT-7jT"; */
 "r18-GT-7jT.title" = "他のビュー";
@@ -89,10 +89,13 @@
 "SJc-tv-AMH.title" = "フレームレート (FPS):";
 
 /* Class = "NSTextFieldCell"; title = "Level:"; ObjectID = "sTM-lk-DBC"; */
-"sTM-lk-DBC.title" = "Level:";
+"sTM-lk-DBC.title" = "レベル:";
 
 /* Class = "NSButton"; ibShadowedToolTip = "Fast Decode uses settings that reduce CPU usage during playback of the encoded video. Useful for devices that struggle to play video without stuttering."; ObjectID = "stU-Fo-Avu"; */
 "stU-Fo-Avu.ibShadowedToolTip" = "高速デコードはエンコードされたビデオの再生中にCPU使用率を減らす設定を使います。ビデオをコマ落ちせずに再生させることが難しいデバイスに便利です。";
+
+/* Class = "NSMenuItem"; title = "Full"; ObjectID = "TVE-3O-C2l"; */
+"TVE-3O-C2l.title" = "フル";
 
 /* Class = "NSButtonCell"; title = "Average Bitrate (kbps):"; ObjectID = "VQe-CK-YDR"; */
 "VQe-CK-YDR.title" = "平均ビットレート (kbps):";
@@ -102,6 +105,9 @@
 
 /* Class = "NSPopUpButton"; ibShadowedToolTip = "Video encoder. Determines video type and settings used during encoding."; ObjectID = "xwK-Yu-a1e"; */
 "xwK-Yu-a1e.ibShadowedToolTip" = "ビデオエンコーダーです。エンコードに使用するビデオのタイプや設定を決めます。";
+
+/* Class = "NSTextFieldCell"; title = "Color Range:"; ObjectID = "yBk-7V-j1G"; */
+"yBk-7V-j1G.title" = "カラーレンジ:";
 
 /* Class = "NSButtonCell"; title = "Constant Quality"; ObjectID = "ZjL-cY-O5f"; */
 "ZjL-cY-O5f.title" = "固定品質";
