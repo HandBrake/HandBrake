@@ -1,8 +1,8 @@
 /* Job statistics */
-" (%@ %% of the source file)" = " (%@%% del file originale)";
+" (%@ %% of the source file)" = " (%@ %%/ソースファイル )";
 
 /* Preview -> size info label */
-" Scaled To Screen" = " Adattata allo schermo";
+" Scaled To Screen" = " 画面に合わせる";
 
 /* No comment provided by engineer. */
 "- --:--" = "- --:--";
@@ -11,25 +11,25 @@
 "--:--" = "--:--";
 
 /* Preview -> size info label */
-"(%.0f%% actual size)" = "(%.0f%% dimensione reale)";
+"(%.0f%% actual size)" = "(%.0f%% 実際のサイズ)";
 
 /* Preview -> size info label */
-"(Actual size)" = "(Dimensione reale)";
+"(Actual size)" = "(実際のサイズ)";
 
 /* Main Window -> preset modified */
-"(Modified)" = "(Modificato)";
+"(Modified)" = "(編集済み)";
 
 /* Job statistics */
 "%@ fps" = "%@ fps";
 
 /* Queue status */
-"%lu encode pending" = "%lu conversione in sospeso";
+"%lu encode pending" = "%lu つのエンコードが待機中";
 
 /* Queue status */
-"%lu encodes pending" = "%lu conversioni in sospeso";
+"%lu encodes pending" = "%lu つのエンコードが待機中";
 
 /* No comment provided by engineer. */
-"%lu jobs selected" = "%lu lavori selezionati";
+"%lu jobs selected" = "%lu つのジョブが選択中";
 
 /* Add preset window -> picture setting */
 "480p NTSC SD" = "480p NTSC SD";
@@ -54,77 +54,77 @@
 
 /* Destination same as source alert -> message
 File already exists alert -> message */
-"A file already exists at the selected destination." = "Un documento esiste già nella destinazione selezionata.";
+"A file already exists at the selected destination." = "出力先に既にファイルが存在します。";
 
 /* Queue Window Action Toolbar Item */
-"Action" = "Azione";
+"Action" = "アクション";
 
 /* Main Window Activity Toolbar Item */
-"Activity" = "Attività";
+"Activity" = "アクティビティ";
 
 /* Picture HUD -> scale button */
-"Actual Scale" = "Dimensione reale";
+"Actual Scale" = "実際の大きさ";
 
 /* Main Window Add Toolbar Item */
-"Add All Titles To Queue" = "Aggiungi tutti i titoli alla coda";
+"Add All Titles To Queue" = "全タイトルをキューに追加";
 
 /* Queue undo action name */
-"Add Job To Queue" = "aggiungi lavoro alla coda";
+"Add Job To Queue" = "ジョブをキューに追加";
 
 /* Queue undo action name */
-"Add Jobs To Queue" = "aggiungi lavori alla coda";
+"Add Jobs To Queue" = "ジョブをキューに追加";
 
 /* Touch bar */
-"Add Preset" = "Aggiungi preset";
+"Add Preset" = "プリセットを追加";
 
 /* Touch bar */
-"Add Titles To Queue" = "Aggiungi titoli alla coda";
+"Add Titles To Queue" = "タイトルをキューに追加";
 
 /* Main Window Add Toolbar Item */
-"Add Titles To Queue…" = "Aggiungi titoli alla coda…";
+"Add Titles To Queue…" = "タイトルをキューに追加…";
 
 /* Main Window Add Toolbar Item
 Touch bar */
-"Add To Queue" = "Aggiungi in coda";
+"Add To Queue" = "キューに追加";
 
 /* Preferences Advanced Toolbar Item */
-"Advanced" = "Avanzate";
+"Advanced" = "高度";
 
 /* Main Window -> Same as source destination open panel */
-"Allow" = "Consenti";
+"Allow" = "許可";
 
 /* Preferences -> Output Name Token */
-"Angle" = "Angolazione";
+"Angle" = "アングル";
 
 /* HBLanguage -> Any language */
-"Any" = "Qualsiasi";
+"Any" = "全て";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected preset?" = "Sei sicuro di voler eliminare permanentemente il preset selezionato?";
+"Are you sure you want to permanently delete the selected preset?" = "選択したプリセットを完全に消去しますか？";
 
 /* Delete preset alert -> message */
-"Are you sure you want to permanently delete the selected presets?" = "Sei sicuro di voler eliminare permanentemente i preset selezionati?";
+"Are you sure you want to permanently delete the selected presets?" = "選択したプリセットを完全に消去しますか？";
 
 /* Quit Alert -> message */
-"Are you sure you want to quit HandBrake?" = "Sei sicuro di volere uscire da HandBrake?";
+"Are you sure you want to quit HandBrake?" = "本当にHandBrakeを終了しますか？";
 
 /* Copy Protection Alert -> first button */
-"Attempt Scan Anyway" = "Prova comunque la scansione";
+"Attempt Scan Anyway" = "構わずスキャンする";
 
 /* Player HUD -> audio menu */
-"Audio" = "Audio";
+"Audio" = "音声";
 
 /* Audio Selection Behaviour view title */
-"Audio Selection Behaviour" = "Comportamento di selezione audio";
+"Audio Selection Behaviour" = "音声自動選択";
 
 /* Audio bitrates */
-"Average Bitrate (kbps)" = "Frequenza dati media (kbps):";
+"Average Bitrate (kbps)" = "平均ビットレート (kbps)";
 
 /* Job statistics */
-"Average speed:" = "Velocità media:";
+"Average speed:" = "平均速度:";
 
 /* Preferences -> Output Name Token */
-"Bit Depth" = "Profondità di bit";
+"Bit Depth" = "ビット深度";
 
 /* Copy Protection Alert -> second button
 Delete preset alert -> second button
@@ -132,536 +132,536 @@ File already exists alert -> first button
 File already exists in queue alert -> first button
 Preview -> live preview alert alternate button
 Touch bar */
-"Cancel" = "Annulla";
+"Cancel" = "キャンセル";
 
 /* Touch bar */
-"Cancel Encoding" = "Annulla conversione";
+"Cancel Encoding" = "エンコードを中止";
 
 /* Toolbar Open/Cancel Item
 Touch bar */
-"Cancel Scan" = "Annulla scansione";
+"Cancel Scan" = "スキャンを中止";
 
 /* Toolbar Open/Cancel Item */
-"Cancel Scanning Source" = "Annulla scansione della sorgente";
+"Cancel Scanning Source" = "ソースのスキャンを中止";
 
 /* HBRange -> display name
 Preferences -> Output Name Token */
-"Chapters" = "Capitoli";
+"Chapters" = "チャプター";
 
 /* Main Window -> Destination open panel */
-"Choose" = "Scegli";
+"Choose" = "選択";
 
 /* Preferences -> Output Name Token */
-"Codec" = "Codec";
+"Codec" = "コーデック";
 
 /* Audio quality */
-"Constant Quality" = "Qualità costante";
+"Constant Quality" = "固定品質";
 
 /* Video -> Quality slider tooltip */
-"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "La qualità costante varia la frequenza dati per garantire che la qualità visiva rimanga relativamente costante in tutto il video.\n\nRegola il cursore della qualità a destra per aumentare la qualità o verso sinistra per diminuire la qualità, in incrementi più piccoli di più o meno 1-2.";
+"Constant Quality varies bitrate to ensure visual quality remains relatively consistent throughout the video.\n\nAdjust the quality slider to the right to increase quality or to the left to decrease quality, in small increments of plus or minus 1-2." = "固定品質は、映像全体を通して画質が比較的一定に保たれるようにビットレートを変化させます。\n\n品質スライダーを右に動かすと品質が上がり、左に動かすと品質が下がります。プラスマイナス1〜2程度ずつ少しずつ調整してください。";
 
 /* Queue Alert -> cancel rip first button */
-"Continue Encoding" = "Continua conversione";
+"Continue Encoding" = "エンコードを続ける";
 
 /* Copy Protection Alert -> message */
-"Copy-Protected sources are not supported." = "Sorgenti protette da sistemi di protezione dei contenuti non sono supportate. ";
+"Copy-Protected sources are not supported." = "コピープロテクトのかかったソースはサポートされていません。";
 
 /* Preferences -> Output Name Token */
-"Creation-Date" = "Data di creazione";
+"Creation-Date" = "作成日";
 
 /* Preferences -> Output Name Token */
-"Creation-Time" = "Orario di creazione";
+"Creation-Time" = "作成時刻";
 
 /* Touch bar */
-"Current Time" = "Tempo attuale";
+"Current Time" = "現在の時間";
 
 /* Add preset window -> picture setting */
-"Custom" = "Personalizzato";
+"Custom" = "カスタム";
 
 /* Preferences -> Output Name Token */
-"Date" = "Data";
+"Date" = "日時";
 
 /* Delete preset alert -> first button */
-"Delete Preset" = "Elimina preset";
+"Delete Preset" = "プリセット削除";
 
 /* Delete preset alert -> first button */
-"Delete Presets" = "Elimina";
+"Delete Presets" = "プリセット削除";
 
 /* Queue Window Details Toolbar Item */
-"Details" = "Dettagli";
+"Details" = "詳細";
 
 /* Queue Window When Done Toolbar Item */
-"Do Nothing" = "Non far nulla";
+"Do Nothing" = "何もしない";
 
 /* File already exists alert -> informative text
 File already exists in queue alert -> informative text */
-"Do you want to overwrite %@?" = "Vuoi sostituire %@?";
+"Do you want to overwrite %@?" = "%@ を上書きしますか？";
 
 /* Quit Alert -> second button */
-"Don't Quit" = "Non uscire";
+"Don't Quit" = "終了しない";
 
 /* Touch bar */
-"Done" = "OK";
+"Done" = "完了";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode canceled" = "Conversione annullata";
+"Encode canceled" = "エンコード中止";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode complete" = "Conversione completata";
+"Encode complete" = "エンコード完了";
 
 /* HBQueueItemView -> Encode state accessibility label
 Queue done notification failed message */
-"Encode failed" = "Conversione fallita";
+"Encode failed" = "エンコード失敗";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode ready" = "Conversione pronta";
+"Encode ready" = "エンコード準備完了";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Encode working" = "Conversione in corso";
+"Encode working" = "エンコード処理中";
 
 /* Preferences -> Output Name Token */
-"Encoder" = "Codificatore";
+"Encoder" = "エンコーダー";
 
 /* No comment provided by engineer. */
-"Encoding %lu Jobs" = "Converto %lu lavori";
+"Encoding %lu Jobs" = "%lu つのジョブをエンコード中";
 
 /* No comment provided by engineer. */
-"Encoding Job: %@" = "Converto lavoro: %@";
+"Encoding Job: %@" = "エンコード中のジョブ: %@";
 
 /* Job statistics */
-"Ended at:" = "Completato il:";
+"Ended at:" = "完了:";
 
 /* Export presets save panel title */
-"Export preset" = "Esporta";
+"Export preset" = "プリセットをエクスポート";
 
 /* Export presets save panel title */
-"Export presets" = "Esporta preset";
+"Export presets" = "プリセットをエクスポート";
 
 /* Default name for a newly added excluded file extension */
-"extension" = "estensione";
+"extension" = "拡張子";
 
 /* File already exists alert -> message */
-"File already exists." = "Il documente esiste già.";
+"File already exists." = "ファイルが既に存在します。";
 
 /* Preferences Output File Name Toolbar Item */
-"File name" = "Nome documento";
+"File name" = "ファイル名";
 
 /* HBRange -> display name */
-"Frames" = "Fotogrammi";
+"Frames" = "フレーム";
 
 /* Preferences General Toolbar Item */
-"General" = "Generali";
+"General" = "一般";
 
 /* Main Window -> title */
 "HandBrake" = "HandBrake";
 
 /* Preview -> live preview alert message */
-"HandBrake can't open the preview." = "HandBrake non può aprire l'anteprima.";
+"HandBrake can't open the preview." = "HandBrakeはプレビューを開けません。";
 
 /* Preview -> live preview alert informative text */
-"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "HandBrake non può riprodurre questa combinazione di formati video/audio/contenitore. Vuoi aprirlo in un riproduttore esterno?";
+"HandBrake can't playback this combination of video/audio/container format. Do you want to open it in an external player?" = "HandBrakeはこのビデオ/音声/コンテナ形式の組み合わせでは再生できません。外部プレーヤーを開きますか？";
 
 /* Main Window -> Same as source destination open panel */
-"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "HandBrake non dispone dei permessi per scrivere in questa cartella. Per consentire ad HandBrake di scrivere in questa cartella, premi \"Consenti\"";
+"HandBrake does not have permission to write to this folder. To allow HandBrake to write to this folder, click \"Allow\"" = "HandBrakeにはこのフォルダーに書き込む権限がありません。このフォルダーに書き込むには、\"許可\"をクリックしてください";
 
 /* Preferences -> Output Name Token */
-"Height" = "Altezza";
+"Height" = "高さ";
 
 /* Queue -> sidebar menu */
-"Hide Sidebar" = "Nascondi la barra laterale";
+"Hide Sidebar" = "サイドバーを隠す";
 
 /* Quit Alert -> informative text */
-"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "Se esci da Handbrake la tua conversione attuale sarà ricaricata in coda al prossimo avvio. Confermi di voler uscire?";
+"If you quit HandBrake your current encode will be reloaded into your queue at next launch. Do you want to quit anyway?" = "HandBrakeを終了すると現在のエンコードは次回起動時にキューに再読み込みされます。本当に終了しますか？";
 
 /* Import preset open panel title */
-"Import presets" = "Importa preset";
+"Import presets" = "プリセットをインポート";
 
 /* Chapters import -> invalid CSV line count description */
-"Incorrect line count" = "Numero di righe non corretto";
+"Incorrect line count" = "行数が正しくありません";
 
 /* Chapters import -> invalid CSV description */
-"Invalid chapters CSV file" = "Documento di capitoli CSV non valido";
+"Invalid chapters CSV file" = "無効なチャプターCSVファイルです";
 
 /* Queue Edit Alert -> stop and edit first button
 Queue Stop Alert -> stop and remove first button */
-"Keep Encoding" = "Continua la conversione";
+"Keep Encoding" = "エンコード続行";
 
 /* Touch bar */
-"Live Preview" = "Anteprima Live";
+"Live Preview" = "ライブプレビュー";
 
 /* Preferences -> Output Name Token */
-"Modification-Date" = "Data di modifica";
+"Modification-Date" = "更新日";
 
 /* Preferences -> Output Name Token */
-"Modification-Time" = "Ora di modifica";
+"Modification-Time" = "更新時刻";
 
 /* Queue undo action name */
-"Move Job in Queue" = "sposta lavoro nella coda";
+"Move Job in Queue" = "キュー内のジョブを移動";
 
 /* Queue undo action name */
-"Move Jobs in Queue" = "sposta lavori nella coda";
+"Move Jobs in Queue" = "キュー内のジョブを移動";
 
 /* Add preset window -> My Presets */
-"My Presets" = "Personalizzati";
+"My Presets" = "マイプリセット";
 
 /* Audio quality */
-"N/A" = "N/D";
+"N/A" = "N/A";
 
 /* Queue status */
-"No encode pending" = "Nessuna conversione in sospeso";
+"No encode pending" = "待機中のエンコードなし";
 
 /* Preview -> accessibility label */
-"No image" = "Nessuna immagine";
+"No image" = "画像なし";
 
 /* No comment provided by engineer. */
-"No job selected" = "Nessun lavoro selezionato";
+"No job selected" = "ジョブ未選択";
 
 /* Main Window -> Info text */
-"No Valid Preset" = "Nessun preset valido";
+"No Valid Preset" = "無効なプリセット";
 
 /* Main Window -> Info text */
-"No Valid Source Found" = "Nessuna sorgente valida trovata";
+"No Valid Source Found" = "有効なソースが見つかりません";
 
 /* Add preset window -> picture setting */
-"None" = "Nessuno";
+"None" = "なし";
 
 /* Queue Done Alert -> shut down first button
 Queue Done Alert -> sleep first button */
 "OK" = "OK";
 
 /* File already exists alert -> informative text */
-"One or more file already exists. Do you want to overwrite?" = "Uno o più documenti preesistenti. Vuoi sovrascrivere?";
+"One or more file already exists. Do you want to overwrite?" = "1つ以上のファイルが既に存在します。本当に上書きしますか？";
 
 /* Preview -> live preview alert default button */
-"Open in external player" = "Apri in un riproduttore esterno";
+"Open in external player" = "外部プレイヤーで開く";
 
 /* Main Window Open Toolbar Item
 Toolbar Open/Cancel Item
 Touch bar */
-"Open Source" = "Apri sorgente";
+"Open Source" = "ソースを開く";
 
 /* File already exists alert -> second button
 File already exists in queue alert -> second button */
-"Overwrite" = "Sostituisci";
+"Overwrite" = "上書き";
 
 /* Main Window Pause Toolbar Item
 Toolbar Pause Item */
-"Pause" = "Sospendi";
+"Pause" = "一時停止";
 
 /* Queue -> pause/resume menu
 Toolbar Pause Item
 Touch bar */
-"Pause Encoding" = "Metti la conversione in pausa";
+"Pause Encoding" = "エンコードを一時停止";
 
 /* Main Window Pause Toolbar Item
 Touch bar */
-"Pause/Resume Encoding" = "Sospendi/Riprendi conversione";
+"Pause/Resume Encoding" = "エンコード一時停止/再開";
 
 /* Job statistics */
-"Paused time:" = "Tempo in pausa:";
+"Paused time:" = "一時停止時間:";
 
 /* Video -> Framerate */
-"Peak Framerate (VFR)" = "Picco freq. fotogrammi (VFR)";
+"Peak Framerate (VFR)" = "ピークフレームレート (VFR)";
 
 /* Queue Window Action Toolbar Item */
-"Perform tasks with the selected items" = "Esegui azioni con gli elementi selezionati";
+"Perform tasks with the selected items" = "選択した項目でタスクを実行";
 
 /* Touch bar */
-"Play/Pause" = "Riproduci/Sospendi";
+"Play/Pause" = "再生/一時停止";
 
 /* Add preset window -> name alert informative text
 Rename preset window -> name alert informative text */
-"Please enter a name." = "Inserisci un nome.";
+"Please enter a name." = "名前を入力してください。";
 
 /* Copy Protection Alert -> informative text */
-"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "Tieni conto che HandBrake non supporta la rimozioni di sistemi di protezione dei contenuti dai dischi DVD. Se preferisci puoi usare altri software di terze parti per questa funzione. Questo avviso verrà mostrato solamente una volta ogni volta che HandBrake è avviato.";
+"Please note that HandBrake does not support the removal of copy-protection from DVD Discs. You can if you wish use any other 3rd party software for this function. This warning will be shown only once each time HandBrake is run." = "HandBrakeはDVDディスクのコピープロテクト除去はサポートしていないことに留意してください。他のサードパーティソフトウェアを使ってすることはできます。この警告はHandBrake起動ごと1回のみ表示されます。";
 
 /* Queue Done Alert -> shut down second button
 Queue Done Alert -> sleep second button */
-"Preferences…" = "Preferenze…";
+"Preferences…" = "設定…";
 
 /* Preferences -> Output Name Token */
-"Preset" = "Preset";
+"Preset" = "プリセット";
 
 /* Main Window Presets Toolbar Item */
-"Presets" = "Preset";
+"Presets" = "プリセット";
 
 /* Preview -> progress formatter title */
-"preview" = "anteprima";
+"preview" = "プレビュー";
 
 /* Main Window Preview Toolbar Item
 Preview -> window title */
-"Preview" = "Anteprima";
+"Preview" = "プレビュー";
 
 /* Preview -> window title format */
-"Preview - %@ %@" = "Anteprima - %1$@ %2$@";
+"Preview - %@ %@" = "プレビュー - %1$@ %2$@";
 
 /* Preview -> accessibility label */
-"Preview Image, Size: %f x %f, Scale: %.0f%%" = "Immagine di anteprima, Dimensione: %1$f x %2$f, Scala: %3$.0f%%";
+"Preview Image, Size: %f x %f, Scale: %.0f%%" = "プレビュー画像, サイズ: %1$f x %2$f, 倍率: %3$.0f%%";
 
 /* Queue Window When Done Toolbar Item */
-"Put Computer to Sleep" = "Metti il computer in stop";
+"Put Computer to Sleep" = "コンピューターをスリープ";
 
 /* Queue notification alert message */
-"Put down that cocktail…" = "Appoggia quel cocktail…";
+"Put down that cocktail…" = "カクテルを置いて…";
 
 /* Preferences -> Output Name Token */
-"Quality Type" = "Tipo di qualità";
+"Quality Type" = "品質タイプ";
 
 /* Preferences -> Output Name Token */
-"Quality/Bitrate" = "Qualità/Frequenza dati";
+"Quality/Bitrate" = "品質/ビットレート";
 
 /* Main Window Presets Toolbar Item
 Preferences Queue Toolbar Item
 Queue window title */
-"Queue" = "Coda";
+"Queue" = "キュー";
 
 /* Queue window title */
-"Queue (%@)" = "Coda (%@)";
+"Queue (%@)" = "キュー (%@)";
 
 /* Queue Window Quick Look Toolbar Item */
-"Quick Look" = "Visualizzazione rapida";
+"Quick Look" = "クイックルック";
 
 /* Quit Alert -> first button */
-"Quit" = "Esci";
+"Quit" = "終了";
 
 /* Queue Window When Done Toolbar Item */
-"Quit HandBrake" = "Esci da HandBrake";
+"Quit HandBrake" = "HandBrakeを終了";
 
 /* Video -> Quality slider tooltip */
-"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "I valori consigliati sono %1$d-%2$d. Impostazioni di qualità più elevate possono produrre file estremamente grandi.";
+"Recommended values are %d-%d. Higher quality settings may produce extremely large files." = "推奨値は %1$d-%2$d です。品質を高く設定すると、ファイルサイズが非常に大きくなる場合があります。";
 
 /* Touch bar */
-"Remaining Time" = "Tempo rimanente";
+"Remaining Time" = "残り時間";
 
 /* Queue Window Action Toolbar Item */
-"Remove All Jobs" = "Rimuovi tutti i lavori";
+"Remove All Jobs" = "全ジョブ削除";
 
 /* Queue Window Action Toolbar Item */
-"Remove Completed Jobs" = "Rimuovi i lavori completati";
+"Remove Completed Jobs" = "完了したジョブを削除";
 
 /* HBQueueItemView -> Remove button accessibility label */
-"Remove job" = "Rimuovi lavoro";
+"Remove job" = "ジョブを削除";
 
 /* Queue undo action name */
-"Remove Job From Queue" = "rimuovi lavoro dalla coda";
+"Remove Job From Queue" = "ジョブをキューから削除";
 
 /* Queue undo action name */
-"Remove Jobs From Queue" = "rimuovi lavori dalla coda";
+"Remove Jobs From Queue" = "ジョブをキューから削除";
 
 /* HBQueueItemView -> Encode state accessibility label */
-"Rescanning for editing" = "Analizzo per rendere modificabile";
+"Rescanning for editing" = "編集のために再スキャン中";
 
 /* Queue Window Action Toolbar Item */
-"Reset All Jobs" = "Ripristina tutti i lavori";
+"Reset All Jobs" = "全ジョブリセット";
 
 /* Queue Window Action Toolbar Item */
-"Reset Failed Jobs" = "Ripristina i lavori falliti";
+"Reset Failed Jobs" = "失敗したジョブをリセット";
 
 /* Toolbar Pause Item */
-"Resume" = "Riprendi";
+"Resume" = "再開";
 
 /* Queue -> pause/resume men
 Toolbar Pause Item */
-"Resume Encoding" = "Riprendi conversione";
+"Resume Encoding" = "エンコード再開";
 
 /* HBQueueItemView -> Reveal button accessibility label */
-"Reveal destination in Finder" = "Mostra destinazione nel Finder";
+"Reveal destination in Finder" = "Finderで出力先を表示";
 
 /* Job statistics */
-"Run time:" = "Tempo:";
+"Run time:" = "実行時間:";
 
 /* Export presets panel prompt */
-"Save" = "Salva";
+"Save" = "保存";
 
 /* Picture HUD -> scale button
 Touch bar */
-"Scale To Screen" = "Adatta allo schermo";
+"Scale To Screen" = "画面に合わせる";
 
 /* HBRange -> display name */
-"Seconds" = "Secondi";
+"Seconds" = "秒";
 
 /* Queue Window When Done Toolbar Item */
-"Select an action to run when the queue is done" = "Seleziona un'azione da eseguire quando la coda è terminata";
+"Select an action to run when the queue is done" = "キュー完了時に実行するアクションを選択";
 
 /* Queue Alert -> cancel rip informative text */
-"Select Continue Encoding to dismiss this dialog without making changes." = "Seleziona \"Continua conversione\" per mandare via questo avviso senza fare modifiche.";
+"Select Continue Encoding to dismiss this dialog without making changes." = "変更せずにこのダイアログを閉じるにはエンコードを続行を選択してください。";
 
 /* Preferences -> send to app destination open panel */
-"Select the desired external application" = "Seleziona l'applicazione desiderata";
+"Select the desired external application" = "希望する外部アプリケーションを選択してください";
 
 /* Titles selection sheet -> informative text */
-"Select the titles to add to the queue using the %@ preset:" = "Seleziona i titoli da aggiungere alla coda usando il preset %@:";
+"Select the titles to add to the queue using the %@ preset:" = "プリセット %@ を使用してキューに追加するタイトルを選択:";
 
 /* Notification -> Show in Finder */
-"Show" = "Mostra";
+"Show" = "表示";
 
 /* Main Window Activity Toolbar Item
 Touch bar */
-"Show Activity Window" = "Mostra finestra di attività";
+"Show Activity Window" = "アクティビティウインドウを表示";
 
 /* Main Window Presets Toolbar Item */
-"Show Presets List" = "Mostra elenco preset";
+"Show Presets List" = "プリセットリストを表示";
 
 /* Main Window Preview Toolbar Item
 Touch bar */
-"Show Preview Window" = "Mostra finestra di anteprima";
+"Show Preview Window" = "プレビューウインドウを表示";
 
 /* Main Window Presets Toolbar Item */
-"Show Queue Window" = "Mostra finestra della coda";
+"Show Queue Window" = "キューウインドウを表示";
 
 /* Queue -> sidebar menu */
-"Show Sidebar" = "Mostra la barra laterale";
+"Show Sidebar" = "サイドバーを表示する";
 
 /* Queue Window When Done Toolbar Item */
-"Shut Down Computer" = "Spegni il computer";
+"Shut Down Computer" = "コンピューターをシャットダウン";
 
 /* Job statistics */
-"Size:" = "Dimensione:";
+"Size:" = "サイズ:";
 
 /* Queue Alert -> cancel rip second button */
-"Skip Current Job" = "Salta lavoro attuale";
+"Skip Current Job" = "現在のジョブをスキップ";
 
 /* Touch bar */
-"Slider" = "Slider";
+"Slider" = "スライダー";
 
 /* Preferences -> Output Name Token */
-"Source" = "Sorgente";
+"Source" = "ソース";
 
 /* Main Window Start Toolbar Item
 Toolbar Start/Stop Item */
-"Start" = "Avvia";
+"Start" = "開始";
 
 /* Menu Start/Stop Item
 Queue -> start/stop menu
 Toolbar Start/Stop Item */
-"Start Encoding" = "Avvia conversione";
+"Start Encoding" = "エンコードを開始";
 
 /* Toolbar Start/Stop Item */
-"Start Queue" = "Avvia coda";
+"Start Queue" = "キューを開始";
 
 /* Main Window Start Toolbar Item
 Touch bar */
-"Start/Stop Encoding" = "Avvia/Interrompi conversione";
+"Start/Stop Encoding" = "エンコードを開始/停止";
 
 /* Job statistics */
-"Started at:" = "Avviato il:";
+"Started at:" = "開始時刻:";
 
 /* Queue -> Stop action
 Toolbar Start/Stop Item */
-"Stop" = "Interrompi";
+"Stop" = "停止";
 
 /* Queue -> Stop action */
-"Stop action." = "Azione di interruzione.";
+"Stop action." = "動作を停止。";
 
 /* Queue Alert -> cancel rip third button */
-"Stop After Current Job" = "Interrompi dopo il lavoro attuale";
+"Stop After Current Job" = "現在のジョブの後に停止";
 
 /* Queue Alert -> cancel rip fourth button */
-"Stop All" = "Interrompi tutto";
+"Stop All" = "全て停止";
 
 /* Queue -> start/stop menu
 Toolbar Start/Stop Item */
-"Stop Encoding" = "Interrompi conversione";
+"Stop Encoding" = "エンコード停止";
 
 /* Queue Stop Alert -> stop and remove second button */
-"Stop Encoding and Delete" = "Interrompi conversione ed elimina";
+"Stop Encoding and Delete" = "エンコードを停止して削除";
 
 /* Queue Edit Alert -> stop and edit second button */
-"Stop Encoding and Edit" = "Interrompi conversione e modifica";
+"Stop Encoding and Edit" = "エンコードを停止して編集";
 
 /* Queue Edit Alert -> stop and edit message */
-"Stop This Encode and Edit It?" = "Interrompere e modifica questa conversione?";
+"Stop This Encode and Edit It?" = "このエンコードを停止して編集しますか？";
 
 /* Queue Stop Alert -> stop and remove message */
-"Stop This Encode and Remove It?" = "Interrompere e rimuovere questa conversione?";
+"Stop This Encode and Remove It?" = "このエンコードを停止して削除しますか？";
 
 /* Player HUD -> subtitles menu */
-"Subtitles" = "Sottotitoli";
+"Subtitles" = "字幕";
 
 /* Subtitles Selection Behaviour view title */
-"Subtitles Selection Behaviour" = "Comportamento di selezione sottotitoli";
+"Subtitles Selection Behaviour" = "字幕自動選択";
 
 /* Queue Done Alert -> shut down message */
-"The computer will shut down after encoding is done." = "Il computer verrà spento al completamento della conversione.";
+"The computer will shut down after encoding is done." = "エンコードの完了後にコンピューターをシャットダウンします。";
 
 /* Queue Done Alert -> sleep message */
-"The computer will sleep after encoding is done." = "Il computer entrerà in stop al completamento della conversione.";
+"The computer will sleep after encoding is done." = "エンコードの完了後にコンピューターをスリープにします。";
 
 /* Chapters import -> invalid CSV recovery suggestion */
-"The CSV file is not a valid chapters CSV file." = "Il document CSV non è un documento CSV di capitoli valido.";
+"The CSV file is not a valid chapters CSV file." = "このCSVファイルは正しいチャプターCSVファイルではありません。";
 
 /* Destination same as source alert -> informative text */
-"The destination is the same as the source, you can not overwrite your source file!" = "La destinazione è uguale alla sorgente, non è possibile sovrascrivere il documento sorgente!";
+"The destination is the same as the source, you can not overwrite your source file!" = "出力先がソースと同じです。ソースファイルを上書きすることはできません！";
 
 /* Chapters import -> invalid CSV line count recovery suggestion */
-"The line count in the chapters CSV file does not match the number of chapters in the movie." = "Il numero di righe nel CSV dei capitoli non corrisponde al numero dei capitoli nel filmato.";
+"The line count in the chapters CSV file does not match the number of chapters in the movie." = "CSVファイルの行数が映像のチャプター数と一致しません。";
 
 /* Add preset window -> name alert message
 Rename preset window -> name alert message */
-"The preset name cannot be empty." = "Il nome del preset non può essere vuoto.";
+"The preset name cannot be empty." = "プリセット名は空にできません。";
 
 /* File already exists in queue alert -> message */
-"There is already a queue item for this destination." = "Un elemento della coda è già presente per questa destinazione.";
+"There is already a queue item for this destination." = "この出力先にはすでにキューのアイテムがあります。";
 
 /* Invalid destination alert -> informative text */
-"This is not a valid destination directory!" = "La cartella di destinazione non è valida!";
+"This is not a valid destination directory!" = "これは正しい出力先ディレクトリではありません！";
 
 /* Preferences -> Output Name Token */
-"Time" = "Orario";
+"Time" = "時間";
 
 /* Preferences -> Output Name Token */
-"Title" = "Titolo";
+"Title" = "タイトル";
 
 /* Queue Window Details Toolbar Item */
-"Toggle details sidebar" = "Mostra/Nascondi la barra laterale";
+"Toggle details sidebar" = "詳細サイドバーの切り替え";
 
 /* HBLanguage -> Unknown language */
-"Unknown" = "Sconosciuta";
+"Unknown" = "不明";
 
 /* Video -> Framerate */
-"Variable Framerate" = "Freq. fotogrammi variabile";
+"Variable Framerate" = "可変フレームレート";
 
 /* Invalid destination alert -> message */
-"Warning!" = "Attenzione!";
+"Warning!" = "警告！";
 
 /* Queue Window When Done Toolbar Item */
-"When Done" = "Al completamento";
+"When Done" = "完了時";
 
 /* Preferences -> Output Name Token */
-"Width" = "Larghezza";
+"Width" = "幅";
 
 /* No comment provided by engineer. */
-"Working" = "Lavoro";
+"Working" = "処理中";
 
 /* Queue Alert -> cancel rip message */
-"You are currently encoding. What would you like to do?" = "Attualmente stai convertendo. Come preferisci continuare?";
+"You are currently encoding. What would you like to do?" = "現在エンコードしています。どうしますか？";
 
 /* Delete preset alert -> informative text */
-"You can't undo this action." = "Non puoi annullare questa azione.";
+"You can't undo this action." = "この操作をすると戻すことができません。";
 
 /* Queue Done Alert -> shut down informative text */
-"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "Hai impostato di spegnere il computer dopo la conversione.";
+"You have selected to shut down the computer after encoding. To turn off shut down, go to the HandBrake preferences." = "エンコード後にシャットダウンすることが選択されました。これをオフにするには、HandBrake設定に行ってください。";
 
 /* Queue Done Alert -> sleep informative text */
-"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "Hai impostato di mettere il computer in stop dopo la conversione.";
+"You have selected to sleep the computer after encoding. To turn off sleeping, go to the HandBrake preferences." = "エンコード後にスリープすることが選択されました。これをオフにするには、HandBrake設定に行ってください。";
 
 /* Queue -> disk almost full alert informative text */
-"You need to make more space available on your destination disk." = "È necessario liberare più spazio sul disco di destinazione.";
+"You need to make more space available on your destination disk." = "出力先ディスクの空き容量を増やす必要があります。";
 
 /* Queue -> disk almost full alert message */
-"Your destination disk is almost full." = "Il disco di destinazione è quasi pieno.";
+"Your destination disk is almost full." = "出力先ディスクがほぼいっぱいです。";
 
 /* Queue done notification message */
-"Your encode %@ couldn't be completed." = "Non è stato possibile convertire %@ .";
+"Your encode %@ couldn't be completed." = "エンコード %@ は完了しませんでした。";
 
 /* Queue done notification message */
-"Your encode %@ is done!" = "La tua conversione %@ è completa!";
+"Your encode %@ is done!" = "エンコード %@ は完了しました！";
 
 /* Queue Edit Alert -> stop and edit informative text
 Queue Stop Alert -> stop and remove informative text */
-"Your movie will be lost if you don't continue encoding." = "Il tuo filmato andrà perso se non continui la conversione.";
+"Your movie will be lost if you don't continue encoding." = "エンコードを実行しなければ処理中の映画は失われます。";
 
 /* Queue done notification message */
-"Your queue is done!" = "La tua coda è stata completata!";
+"Your queue is done!" = "キューが完了しました！";
 
