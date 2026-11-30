@@ -3693,15 +3693,6 @@
 			name = ExceptionAlert.xib;
 			sourceTree = "<group>";
 		};
-		A9F5AD6830BD9C8500C6DD4B /* Localizable.strings */ = {
-			isa = PBXVariantGroup;
-			children = (
-				A9F5AD6930BD9C8500C6DD4B /* ja_JP */,
-			);
-			name = Localizable.strings;
-			path = "build/release-sandbox/external/macosx";
-			sourceTree = "<group>";
-		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
