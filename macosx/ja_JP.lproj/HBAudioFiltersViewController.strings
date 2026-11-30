@@ -1,0 +1,33 @@
+/* Class = "NSTextFieldCell"; title = "Custom:"; ObjectID = "0Ut-zg-zW0"; */
+"0Ut-zg-zW0.title" = "カスタム:";
+
+/* Class = "NSMenuItem"; title = "Remove all"; ObjectID = "4yK-81-w0w"; */
+"4yK-81-w0w.title" = "全て削除";
+
+/* Class = "NSTableView"; ibExternalAccessibilityDescription = "Filters"; ObjectID = "ars-Tz-UZN"; */
+"ars-Tz-UZN.ibExternalAccessibilityDescription" = "フィルター";
+
+/* Class = "NSTextFieldCell"; title = "Filter"; ObjectID = "cqc-si-0CR"; */
+"cqc-si-0CR.title" = "フィルター";
+
+/* Class = "NSTextFieldCell"; title = "Tune:"; ObjectID = "czd-P0-8ai"; */
+"czd-P0-8ai.title" = "チューニング:";
+
+/* Class = "NSMenuItem"; title = "Remove"; ObjectID = "IGd-NX-U1l"; */
+"IGd-NX-U1l.title" = "削除";
+
+/* Class = "NSMenuItem"; title = "Remove All"; ObjectID = "jDU-Mj-R1Y"; */
+"jDU-Mj-R1Y.title" = "全て削除";
+
+/* Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "Kyv-Vm-7RC"; */
+"Kyv-Vm-7RC.title" = "テキストボックス";
+
+/* Class = "NSMenuItem"; title = "Filters"; ObjectID = "mXM-Vc-HkU"; */
+"mXM-Vc-HkU.title" = "フィルター";
+
+/* Class = "NSTextFieldCell"; title = "Preset:"; ObjectID = "Nj1-Lv-TBY"; */
+"Nj1-Lv-TBY.title" = "プリセット:";
+
+/* Class = "NSButtonCell"; title = "Done"; ObjectID = "Vzr-yd-VKe"; */
+"Vzr-yd-VKe.title" = "完了";
+
