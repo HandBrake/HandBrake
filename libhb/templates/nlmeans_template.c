@@ -1,5 +1,6 @@
-/* common.c
+/* nlmeans_template.c
 
+   Copyright (c) 2013 Dirk Farin
    Copyright (c) 2003-2026 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
