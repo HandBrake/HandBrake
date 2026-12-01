@@ -49,6 +49,7 @@ struct hb_filter_private_s
     int bps;
     int max_value;
     int half_value;
+    int sample_shift;
 
     // comb detect parameters
     int                mode;
@@ -1098,6 +1099,7 @@ static int comb_detect_init(hb_filter_object_t *filter,
     pv->bps        = pv->depth > 8 ? 2 : 1;
     pv->max_value  = (1 << pv->depth) - 1;
     pv->half_value = (1 << pv->depth) / 2;
+    pv->sample_shift = desc->comp[0].shift;
 
     pv->gamma_lut = malloc(sizeof(float) * (pv->max_value + 1));
     if (pv->gamma_lut == NULL)
