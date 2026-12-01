@@ -1732,6 +1732,11 @@ static void log_decoder_capabilities(const int log_level, const hb_qsv_adapter_d
         strcat(buffer, " av1 (8bit: yes, 10bit: yes)");
     }
 
+    if (hb_qsv_decode_vp9_is_supported(adapter_details->index))
+    {
+        strcat(buffer, " vp9 (8bit: yes, 10bit: yes)");
+    }
+
     if (hb_qsv_decode_vvc_is_supported(adapter_details->index))
     {
         strcat(buffer, " vvc (8bit: yes, 10bit: yes)");
@@ -2017,6 +2022,9 @@ const char* hb_qsv_decode_get_codec_name(enum AVCodecID codec_id)
         case AV_CODEC_ID_AV1:
             return "av1_qsv";
 
+        case AV_CODEC_ID_VP9:
+            return "vp9_qsv";
+
         case AV_CODEC_ID_VVC:
             return "vvc_qsv";
 
@@ -2054,6 +2062,12 @@ int hb_qsv_decode_h265_10_bit_is_supported(int adapter_index)
 int hb_qsv_decode_av1_is_supported(int adapter_index)
 {
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G8;
+}
+
+int hb_qsv_decode_vp9_is_supported(int adapter_index)
+{
+    // Fixed function VP9 decode (8 and 10 bit 4:2:0) starts with Kaby Lake
+    return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G6;
 }
 
 int hb_qsv_decode_vvc_is_supported(int adapter_index)
@@ -2098,6 +2112,16 @@ int hb_qsv_decode_is_codec_supported(int adapter_index, int video_codec_param, i
                 pix_fmt == AV_PIX_FMT_YUV420P10)
             {
                 return hb_qsv_decode_av1_is_supported(adapter_index);
+            }
+            break;
+        case AV_CODEC_ID_VP9:
+            if (pix_fmt == AV_PIX_FMT_NV12     ||
+                pix_fmt == AV_PIX_FMT_P010LE   ||
+                pix_fmt == AV_PIX_FMT_YUV420P  ||
+                pix_fmt == AV_PIX_FMT_YUVJ420P ||
+                pix_fmt == AV_PIX_FMT_YUV420P10)
+            {
+                return hb_qsv_decode_vp9_is_supported(adapter_index);
             }
             break;
         case AV_CODEC_ID_VVC:
