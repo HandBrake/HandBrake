@@ -277,24 +277,28 @@ static void FUNC(detect_gamma_combed_segment)(hb_filter_private_t *pv,
                 vcgtq_f32(vminq_f32(up_diff1, down_diff1), v_athresh),
                 vcltq_f32(vmaxq_f32(up_diff1, down_diff1), v_athresh_neg));
 
-            if(vmaxvq_u32(condition) > 0)
+            if (vmaxvq_u32(condition) > 0)
             {
                 uint32x4_t motion = vdupq_n_u32(0);
                 uint32x4_t motion1 = vdupq_n_u32(0);
                 if (mthresh > 0)
                 {
-                    float32x4_t prev_vec = {pv->gamma_lut[prev[0]], pv->gamma_lut[prev[1]], pv->gamma_lut[prev[2]], pv->gamma_lut[prev[3]]};
-                    float32x4_t next_vec = {pv->gamma_lut[next[0]], pv->gamma_lut[next[1]], pv->gamma_lut[next[2]], pv->gamma_lut[next[3]]};
-                    float32x4_t next_up_1_vec =  {pv->gamma_lut[next[up_1_next + 0]], pv->gamma_lut[next[up_1_next + 1]], pv->gamma_lut[next[up_1_next + 2]], pv->gamma_lut[next[up_1_next + 3]]};
-                    float32x4_t next_down_1_vec =  {pv->gamma_lut[next[down_1_next + 0]], pv->gamma_lut[next[down_1_next + 1]], pv->gamma_lut[next[down_1_next + 2]], pv->gamma_lut[next[down_1_next + 3]]};
+                    float32x4_t prev_vec = {lut[prev[0]], lut[prev[1]], lut[prev[2]], lut[prev[3]]};
+                    float32x4_t next_vec = {lut[next[0]], lut[next[1]], lut[next[2]], lut[next[3]]};
+                    float32x4_t next_up_1_vec =  {lut[next[up_1_next + 0]], lut[next[up_1_next + 1]],
+                                                  lut[next[up_1_next + 2]], lut[next[up_1_next + 3]]};
+                    float32x4_t next_down_1_vec =  {lut[next[down_1_next + 0]], lut[next[down_1_next + 1]],
+                                                    lut[next[down_1_next + 2]], lut[next[down_1_next + 3]]};
                     float32x4_t abs_diff1 = vabdq_f32(prev_vec, cur_vec);
                     float32x4_t abs_diff2 = vabdq_f32(cur_up1_vec, next_up_1_vec);
                     float32x4_t abs_diff3 = vabdq_f32(cur_down1_vec, next_down_1_vec);
 
                     motion = vcgtq_f32(vminq_f32(vminq_f32(abs_diff1, abs_diff2), abs_diff3), v_mthresh);
 
-                    float32x4_t prev_up_1_vec =  {pv->gamma_lut[prev[up_1_prev + 0]], pv->gamma_lut[prev[up_1_prev + 1]], pv->gamma_lut[prev[up_1_prev + 2]], pv->gamma_lut[prev[up_1_prev + 3]]};
-                    float32x4_t prev_down_1_vec =  {pv->gamma_lut[prev[down_1_prev + 0]], pv->gamma_lut[prev[down_1_prev + 1]], pv->gamma_lut[prev[down_1_prev + 2]], pv->gamma_lut[prev[down_1_prev + 3]]};
+                    float32x4_t prev_up_1_vec =  {lut[prev[up_1_prev + 0]], lut[prev[up_1_prev + 1]],
+                                                  lut[prev[up_1_prev + 2]], lut[prev[up_1_prev + 3]]};
+                    float32x4_t prev_down_1_vec =  {lut[prev[down_1_prev + 0]], lut[prev[down_1_prev + 1]],
+                                                    lut[prev[down_1_prev + 2]], lut[prev[down_1_prev + 3]]};
                     float32x4_t abs_diff4 = vabdq_f32(next_vec, cur_vec);
                     float32x4_t abs_diff5 = vabdq_f32(prev_up_1_vec, cur_up1_vec);
                     float32x4_t abs_diff6 = vabdq_f32(prev_down_1_vec, cur_down1_vec);
@@ -381,6 +385,7 @@ static void FUNC(detect_gamma_combed_segment)(hb_filter_private_t *pv,
     }
 
     // These are just to make the buffer locations easier to read.
+    const float *lut = pv->gamma_lut;
     const int up_1_prev    = -1 * stride_prev;
     const int down_1_prev  =      stride_prev;
 
@@ -405,8 +410,8 @@ static void FUNC(detect_gamma_combed_segment)(hb_filter_private_t *pv,
 
         for (int x = 0; x < width; x++)
         {
-            const float up_diff    = pv->gamma_lut[cur[0]] - pv->gamma_lut[cur[up_1]];
-            const float down_diff  = pv->gamma_lut[cur[0]] - pv->gamma_lut[cur[down_1]];
+            const float up_diff    = lut[cur[0]] - lut[cur[up_1]];
+            const float down_diff  = lut[cur[0]] - lut[cur[down_1]];
 
             if ((up_diff >  athresh && down_diff >  athresh) ||
                 (up_diff < -athresh && down_diff < -athresh))
@@ -417,15 +422,15 @@ static void FUNC(detect_gamma_combed_segment)(hb_filter_private_t *pv,
                 if (mthresh > 0)
                 {
                     // Make sure there's sufficient motion between frame t-1 to frame t+1.
-                    if (fabs(pv->gamma_lut[prev[0]]     - pv->gamma_lut[cur[0]]           ) > mthresh &&
-                        fabs(pv->gamma_lut[cur[up_1]]   - pv->gamma_lut[next[up_1_next]]  ) > mthresh &&
-                        fabs(pv->gamma_lut[cur[down_1]] - pv->gamma_lut[next[down_1_next]]) > mthresh)
+                    if (fabs(lut[prev[0]]     - lut[cur[0]]           ) > mthresh &&
+                        fabs(lut[cur[up_1]]   - lut[next[up_1_next]]  ) > mthresh &&
+                        fabs(lut[cur[down_1]] - lut[next[down_1_next]]) > mthresh)
                     {
                         motion++;
                     }
-                    if (fabs(pv->gamma_lut[next[0]]           - pv->gamma_lut[cur[0]]     ) > mthresh &&
-                        fabs(pv->gamma_lut[prev[up_1_prev]]   - pv->gamma_lut[cur[up_1]]  ) > mthresh &&
-                        fabs(pv->gamma_lut[prev[down_1_prev]] - pv->gamma_lut[cur[down_1]]) > mthresh)
+                    if (fabs(lut[next[0]]           - lut[cur[0]]     ) > mthresh &&
+                        fabs(lut[prev[up_1_prev]]   - lut[cur[up_1]]  ) > mthresh &&
+                        fabs(lut[prev[down_1_prev]] - lut[cur[down_1]]) > mthresh)
                     {
                         motion++;
                     }
@@ -441,11 +446,11 @@ static void FUNC(detect_gamma_combed_segment)(hb_filter_private_t *pv,
                 {
                     // Tritical's noise-resistant combing scorer.
                     // The check is done on a bob+blur convolution.
-                    float combing = fabs(pv->gamma_lut[cur[up_2]] +
-                                         (4 * pv->gamma_lut[cur[0]]) +
-                                         pv->gamma_lut[cur[down_2]] -
-                                         (3 * (pv->gamma_lut[cur[up_1]] +
-                                               pv->gamma_lut[cur[down_1]])));
+                    float combing = fabs(lut[cur[up_2]] +
+                                         (4 * lut[cur[0]]) +
+                                         lut[cur[down_2]] -
+                                         (3 * (lut[cur[up_1]] +
+                                               lut[cur[down_1]])));
                     // If the frame is sufficiently combed,
                     // then mark it down on the mask as 1.
                     if (combing > athresh6)
@@ -640,7 +645,8 @@ static void FUNC(detect_combed_segment)(hb_filter_private_t *pv,
                     }
                     case 2:
                     {
-                        int32x4_t combing1 = vabsq_s32(vsubq_s32(vaddq_s32(vaddq_s32(cur_up2_vec, vmulq_s32(cur_vec, v_four)),cur_down2_vec), vmulq_s32(vaddq_s32(cur_up1_vec, cur_down1_vec), v_three)));
+                        int32x4_t combing1 = vabsq_s32(vsubq_s32(vaddq_s32(vaddq_s32(cur_up2_vec, vmulq_s32(cur_vec, v_four)),cur_down2_vec),
+                                                                 vmulq_s32(vaddq_s32(cur_up1_vec, cur_down1_vec), v_three)));
                         uint32x4_t s_metric_2_vec = vcgtq_s32(combing1, v_athresh6);
 
                         mask_vec = vandq_u32(s_metric_2_vec, motion_check);
