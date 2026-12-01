@@ -553,4 +553,14 @@ A taxa de bits variará segundo a fonte.</value>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Rango de cor. Determina os valores de referencia do negro e do branco. Axústao a limitado para maximizar a compatibilidade.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menu - Amosar un menú simplificado de predefinicións.
+Superposición - Un panel que permite un maior control sobre as predefinicións.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Xerar automaticamente un nome para a pista de saída en función dos axustes de saída. Isto pode aplicarse ás pistas que quedan sen nome despois do paso directo ou a tódalas pistas.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Se a pista da fonte non coincide cos códecs seleccionados anteriormente, podes escoller o comportamento alternativo.</value>
+  </data>
 </root>

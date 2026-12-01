@@ -571,4 +571,14 @@ HB_EXIT_CODE
   <data name="Video_ColourRange" xml:space="preserve">
     <value>颜色范围。用于指定参考黑点与白点的值。设为有限可最大限度提高兼容性。</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>菜单 - 显示预设的简化菜单。
+叠加层 - 可更精细地控制预设的面板。</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>根据输出设置自动为输出轨道生成名称。这可用于在直通后仍然未命名的轨道，也可用于所有轨道。</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>如果源轨道与上述所选编解码器不匹配，您可以选择备用行为。</value>
+  </data>
 </root>

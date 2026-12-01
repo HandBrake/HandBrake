@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Save Image As...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Unable to save the cover art: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>The original cover art is no longer available to save.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Scale: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>Kodetzailearen parametroen zerrenda osoa:
 {0}</value>
@@ -441,7 +453,7 @@ Aktibitateen erregistroak informazio gehiago izan dezake.</value>
     <value>Akats ezezagun bat gertatu da.</value>
   </data>
   <data name="OptionsViewModel_NewUpdate" xml:space="preserve">
-    <value>HandBrake {0} is now Available! Please check the website for release notes.</value>
+    <value>HandBrake {0} eskuragarri dago! Mesedez, begiratu webgunea bertsioari buruzko informazioa ikusteko.</value>
   </data>
   <data name="OptionsViewModel_NoNewUpdates" xml:space="preserve">
     <value>Une honetan ez dago eguneratze berririk.</value>
@@ -743,9 +755,6 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Neurriak:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Iturburu pista hautatu</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Baimendu hauen pasabidea:</value>
   </data>
@@ -896,6 +905,9 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Zorrozte tonua</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Tune</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Gehitu</value>
   </data>
@@ -909,7 +921,7 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
     <value>Itxi</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Kopiatu arbelera</value>
+    <value>Copy</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Mugitu ezkerrera</value>
@@ -921,7 +933,7 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
     <value>Gorde</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Kopiatu arbelera</value>
+    <value>Copy</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Kodetze erregistroa</value>
@@ -1029,7 +1041,7 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
     <value>Aurrebista</value>
   </data>
   <data name="MainView_ProgressStatusWithTask" xml:space="preserve">
-    <value>{0}, {1:00.00}%, Time Remaining: {2}</value>
+    <value>{0}, %{1:00.00}, Geratzen den denbora: {2}</value>
   </data>
   <data name="MainView_Range" xml:space="preserve">
     <value>Sorta:</value>
@@ -1113,7 +1125,7 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
     <value>Metadatuak</value>
   </data>
   <data name="OptionsView_EnableDirectXDecoding" xml:space="preserve">
-    <value>Allow use of DirectX Decoding</value>
+    <value>Baimendu DirectX dekodetzea erabiltzea</value>
   </data>
   <data name="OptionsView_InvalidFileFormatChars" xml:space="preserve">
     <value>Sartutako fitxategi formatuak karaktere baliogabeak zituen. Hauek kendu egin dira.</value>
@@ -1212,7 +1224,7 @@ Aholkua: fitxategiak gainidazteko portaera hobespenetatik kontrola daiteke.</val
     <value>DVD eta Blu-rayen tituluen gutxieneko iraupena segundotan. Titulu laburragoak saltatu egingo dira:</value>
   </data>
   <data name="Options_KeepDuplicateTitles" xml:space="preserve">
-    <value>Keep duplicate titles on Blu-ray sources (Requires Restart)</value>
+    <value>Gorde izenburu bikoiztuak Blu-ray iturrietan (Berrabiarazi behar da)</value>
   </data>
   <data name="Options_MP4FileExtension" xml:space="preserve">
     <value>MP4 fitxategien luzapena:</value>
@@ -1353,6 +1365,15 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Aukeratu izenburuak:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Max Duration:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Min Duration:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Displaying {0} of {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Ilarara gehitu</value>
   </data>
@@ -1382,6 +1403,18 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Helmuga:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Content</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Ez egin ezer</value>
@@ -1492,7 +1525,7 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
     <value>Eskuragarri dauden hizkuntzak:</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>Aukeratu hizkuntzak:</value>
+    <value>Select Languages:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>Aukeratutako hizkuntzak:</value>
@@ -1636,7 +1669,7 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
     <value>Bideo-kodetzailea:</value>
   </data>
   <data name="VideoView_ColourRange" xml:space="preserve">
-    <value>Color Range:</value>
+    <value>Kolore-gama:</value>
   </data>
   <data name="VideoView_ConstantFramerate" xml:space="preserve">
     <value>Fotograma tasa konstantea</value>
@@ -1696,7 +1729,7 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
     <value>Edo arrastatu hona fitxategi, fitxategi-multzo edo karpeta bat ...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Laguntza</value>
+    <value>User Guide</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Ezarpenak</value>
@@ -1738,7 +1771,7 @@ VLC eta MPC-HC onartzen dira. Beste errepdroduktore batzuek ere egin dezakete, b
     <value>_Fitxategia</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_HandBrake-ren dokumentazioa (HTTPS)</value>
+    <value>_HandBrake User Guide (Online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>_Laguntza</value>
@@ -2196,16 +2229,16 @@ Mesedez, aukeratu beste aurrezarpen bat.</value>
     <value>Pertsonalizatua (mugarik ez)</value>
   </data>
   <data name="PaddingMode_Fill" xml:space="preserve">
-    <value>Width &amp; Height</value>
+    <value>Zabalera eta altuera</value>
   </data>
   <data name="PaddingMode_Height" xml:space="preserve">
-    <value>Height (Letterbox)</value>
+    <value>Altuera (Letterbox)</value>
   </data>
   <data name="PaddingMode_None" xml:space="preserve">
     <value>Bat ere ez</value>
   </data>
   <data name="PaddingMode_Width" xml:space="preserve">
-    <value>Width (Pillarbox)</value>
+    <value>Zabalera (Pillarbox)</value>
   </data>
   <data name="PictureSettingsView_Padding" xml:space="preserve">
     <value>Bete:</value>
@@ -2289,7 +2322,7 @@ Mesedez, aukeratu beste aurrezarpen bat.</value>
     <value>Gelditu</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>Sartu duzun kategoria-izena dagoeneko badago. Mesedez, aukeratu beste izen bat.</value>
@@ -2330,6 +2363,12 @@ Mesedez, aukeratu beste aurrezarpen bat.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Erakutsi mozketa kontrolak.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Show Crop Boundaries</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Error: Unable to Generate Image</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Erabili iluna</value>
   </data>
@@ -2341,6 +2380,15 @@ Mesedez, aukeratu beste aurrezarpen bat.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Gaia:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icons:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Match Theme</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Colour</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(Berrabiarazi behar da)</value>
@@ -2447,8 +2495,8 @@ Zure aukera edonoiz alda dezakezu hemen: Ezarpenak -&gt; Orokorra -&gt; Bilatu e
     <value>Eguneratzeak bilatu?</value>
   </data>
   <data name="OptionsViewModel_UpdateNotice" xml:space="preserve">
-    <value>- Make sure there are no pending encodes in the queue. 
-- Backup or make a note of any custom presets you have created as they may not be fully compatible with newer versions.</value>
+    <value>- Ziurtatu ez dagoela kodetzerik zain ilaran.
+- Egin sortu dituzun aurrezarpen pertsonalizatuen babeskopia bat edo ohar bat idatzi, baliteke bertsio berriagoekin guztiz bateragarriak ez izatea.</value>
   </data>
   <data name="Preset_Default" xml:space="preserve">
     <value>(Lehenetsia)</value>
@@ -2593,7 +2641,7 @@ Uneko bertsioko ilara fitxategiak soilik onartzen dira.</value>
     <value>Deskargatu Github bidez</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Deskargatu garapen eraikuntzak (HTTPS)</value>
+    <value>Download Development Builds (Online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Gaitu QuickSync Deep Link Hyper Encode</value>
@@ -2660,6 +2708,9 @@ Hautatu duzun fitxategi edukiontziaren mugengatik izan daiteke. Mesedez, begirat
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>Erabili Nvidia NVDec bideoa kodetzeko NVEnc kodetzailea erabiltzean eta hardwarea erabiltzeko erabilgarri dagoenean.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Prefer use of AMF AMFDec for decoding video when using the AMFEnc encoder and the hardware is available for use.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Hardware laguntza</value>
@@ -2751,6 +2802,12 @@ Aldibereko kode anitz onartzeko, aktibatu "Prozesuaren isolamendua" Tresnak menu
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Mugitu beheraino</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Mugitu goraino</value>
   </data>
@@ -2803,67 +2860,67 @@ Aldibereko kode anitz onartzeko, aktibatu "Prozesuaren isolamendua" Tresnak menu
     <value>Galerarik gabeko kodetzean soilik.</value>
   </data>
   <data name="MainView_HideClassicMenu" xml:space="preserve">
-    <value>Hide Classic Menu</value>
+    <value>Ezkutatu menu klasikoa</value>
   </data>
   <data name="MainView_ShowClassicMenu" xml:space="preserve">
-    <value>Show Classic Menu</value>
+    <value>Erakutsi menu klasikoa</value>
   </data>
   <data name="OptionsViewVideo_UnsupportedIntelDriver" xml:space="preserve">
-    <value>(Warning: Unsupported Driver Detected! - Update Recommended)</value>
+    <value>(Kontuz: Driver bateraezina detektatu da! - Eguneratzea gomendatzen da)</value>
   </data>
   <data name="QueueSelectionView_RangeLimits" xml:space="preserve">
-    <value>Range Limits:</value>
+    <value>Eremu Mugak:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Limit the length of the titles added to the queue.</value>
+    <value>Apply the following Limits when adding titles to the queue.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
-    <value>Enable Range Limits</value>
+    <value>Gaitu tarte-mugak</value>
   </data>
   <data name="AddToQueue_RangeLimitError" xml:space="preserve">
-    <value>Some titles could not be added to the queue due to being outside of the selected range limits.</value>
+    <value>Izenburu batzuk ezin izan dira ilaran gehitu hautatutako tarte-mugetatik kanpo daudelako.</value>
   </data>
   <data name="QueueView_StartAtTime" xml:space="preserve">
-    <value>Start Later</value>
+    <value>Hasi geroago</value>
   </data>
   <data name="QueueView_QueueStartTime" xml:space="preserve">
-    <value>Queue will automatically start at:</value>
+    <value>Ilara automatikoki hasiko da:</value>
   </data>
   <data name="QueueView_EncodeShutdown" xml:space="preserve">
-    <value>Shutting Down Encode ...</value>
+    <value>Kodetzea itzaltzen ...</value>
   </data>
   <data name="PictureSettingsView_AllowUpscaling" xml:space="preserve">
-    <value>Allow Upscaling</value>
+    <value>Eskalatzea baimendu</value>
   </data>
   <data name="PictureSettingsView_OptimalSize" xml:space="preserve">
-    <value>Optimal Size</value>
+    <value>Tamaina optimoa</value>
   </data>
   <data name="OptionsView_Available" xml:space="preserve">
-    <value>Available on this system.</value>
+    <value>Sistema honetan eskuragarri.</value>
   </data>
   <data name="OptionsView_NotAvailable" xml:space="preserve">
-    <value>Not available on this system.</value>
+    <value>Ez dago eskuragarri sistema honetan.</value>
   </data>
   <data name="MainView_ScanningStatus" xml:space="preserve">
-    <value>Please wait ...</value>
+    <value>Itxaron mesedez...</value>
   </data>
   <data name="MainView_Cancel" xml:space="preserve">
     <value>Utzi</value>
   </data>
   <data name="MainView_OpenLog" xml:space="preserve">
-    <value>Open Log Window</value>
+    <value>Ireki erregistro-leihoa</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Pertsonalizatua</value>
@@ -2902,7 +2959,7 @@ Aldibereko kode anitz onartzeko, aktibatu "Prozesuaren isolamendua" Tresnak menu
     <value>Itzali</value>
   </data>
   <data name="Options_MaxTitleScanDuration" xml:space="preserve">
-    <value>Maximum DVD and Blu-ray title duration in seconds. Longer titles will be skipped:</value>
+    <value>DVD eta Blu-ray tituluen gehienezko iraupena segundotan. Titulu luzeagoak kanpoan utziko dira:</value>
   </data>
   <data name="DefaultRangeMode_Chapters" xml:space="preserve">
     <value>Kapituluak</value>
@@ -2914,125 +2971,308 @@ Aldibereko kode anitz onartzeko, aktibatu "Prozesuaren isolamendua" Tresnak menu
     <value>Fotogramak</value>
   </data>
   <data name="Options_RangeModeSelection" xml:space="preserve">
-    <value>Default Range Mode for Titles:</value>
+    <value>Tituluetarako lehenetsitako barruti modua:</value>
   </data>
   <data name="WhenDone_CustomAction" xml:space="preserve">
-    <value>Custom Action</value>
+    <value>Ekintza pertsonalizatu</value>
   </data>
   <data name="OptionsView_CustomActionConfig" xml:space="preserve">
-    <value>'Custom Action' Configuration:</value>
+    <value>Ekintza pertsonalizatzearen ezarpenak:</value>
   </data>
   <data name="MainView_OpenAutonamePreferences" xml:space="preserve">
-    <value>Open Autoname Preferences</value>
+    <value>Ireki izendatze automatikoaren hobespenak</value>
   </data>
   <data name="Options_RunAction" xml:space="preserve">
-    <value>Run Script / Executable: </value>
+    <value>Exekutatu script-a / exekutagarria:</value>
   </data>
   <data name="OptionsViewModel_PortableMode" xml:space="preserve">
-    <value>HandBrake is currently configured in portable mode. To update a portable install, please download the latest update from the website.</value>
+    <value>HandBrake une honetan modu eramangarrian konfiguratuta dago. Instalazio eramangarri bat eguneratzeko, deskargatu azken eguneraketa webgunetik.</value>
   </data>
   <data name="MetaData_Add" xml:space="preserve">
-    <value>Add Row</value>
+    <value>Gehitu errenkada</value>
+  </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metadata field</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Clear Added Fields</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reset Metadata</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reset metadata to the selected title? All metadata changes will be lost.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Export Metadata...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>The file "{0}" already exists. Do you want to overwrite it?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>The following tags were not imported because they are unsupported for this output format:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Unable to import metadata: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Unable to export metadata: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Invalid text metadata on line {0}. Expected key=value.</value>
   </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
-    <value>Debug Menu</value>
+    <value>Debug menua</value>
   </data>
   <data name="MainView_DebugExportData" xml:space="preserve">
-    <value>Export debug file (JSON)</value>
+    <value>Esportatu debug fitxategia (JSON)</value>
   </data>
   <data name="MainView_DebugImportData" xml:space="preserve">
-    <value>Import debug file (JSON)</value>
+    <value>Inportatu debug fitxategia (JSON)</value>
   </data>
   <data name="MainView_DebugQualitySweep" xml:space="preserve">
-    <value>Add to Queue - Quality Sweep</value>
+    <value>Gehitu ilaran - Kalitate garbiketa</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Choose log file :</value>
+    <value>Log file:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
-    <value>Auto Scroll</value>
+    <value>Scroll automatikoa</value>
   </data>
   <data name="LogLevel_Minimised" xml:space="preserve">
-    <value>Minimised</value>
+    <value>Minimizatua</value>
   </data>
   <data name="LogLevel_Standard" xml:space="preserve">
-    <value>Standard</value>
+    <value>Estandarra</value>
   </data>
   <data name="LogLevel_Extended" xml:space="preserve">
-    <value>Extended</value>
+    <value>Luzatua</value>
   </data>
   <data name="QueueView_CancelDelayStart" xml:space="preserve">
-    <value>Cancel Delay</value>
+    <value>Ezeztatu atzerapena</value>
   </data>
   <data name="QueueView_StartQueueNow" xml:space="preserve">
-    <value>Start Queue (Immediately)</value>
+    <value>Ilara hasi (berehala)</value>
   </data>
   <data name="AudioTrackNaming_None" xml:space="preserve">
     <value>Bat ere ez</value>
   </data>
   <data name="AudioTrackNaming_Unnamed" xml:space="preserve">
-    <value>Unnamed Only</value>
+    <value>Izengabeak bakarrik</value>
   </data>
   <data name="AudioTrackNaming_All" xml:space="preserve">
-    <value>All Tracks</value>
+    <value>Pista guztiak</value>
   </data>
   <data name="AudioDefaultsView_NamingBehaviour" xml:space="preserve">
-    <value>Track Naming Behaviour:</value>
+    <value>Pista hautatzeko portaera:</value>
   </data>
   <data name="AudioDefaultsView_AutoNaming" xml:space="preserve">
-    <value>Autonaming:</value>
+    <value>Izendatze automatikoa:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>Passthru Track Names from source</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>Passthru pisten izenak</value>
   </data>
   <data name="VideoColourRange_SameAsSource" xml:space="preserve">
     <value>Fitxategiaren berdina</value>
   </data>
   <data name="VideoColourRange_Full" xml:space="preserve">
-    <value>Full</value>
+    <value>Betea</value>
   </data>
   <data name="VideoColourRange_Limited" xml:space="preserve">
-    <value>Limited</value>
+    <value>Mugatua</value>
   </data>
   <data name="DarkTheme_Modern" xml:space="preserve">
-    <value>Modern</value>
+    <value>Modernoa</value>
   </data>
   <data name="Options_BeforeUpdating" xml:space="preserve">
-    <value>Before Updating</value>
+    <value>Eguneratu aurretik</value>
   </data>
   <data name="Options_UpdateNotComplete" xml:space="preserve">
-    <value>The update install was cancelled. </value>
+    <value>Eguneratze instalazioa bertan behera utzi da.</value>
   </data>
   <data name="AboutView_ReleaseNotes" xml:space="preserve">
-    <value>Release Notes</value>
+    <value>Argitalpen Oharrak</value>
   </data>
   <data name="Options_ReleaseNotesDesc" xml:space="preserve">
-    <value>You can find out about the latest changes to HandBrake at:</value>
+    <value>HandBrake-en azken aldaketen berri hemen aurki dezakezu:</value>
   </data>
   <data name="PresetUiType_Menu" xml:space="preserve">
-    <value>Menu</value>
+    <value>Menua</value>
   </data>
   <data name="PresetUiType_Overlay" xml:space="preserve">
-    <value>Overlay</value>
+    <value>Gainjartzea</value>
   </data>
   <data name="OptionsView_PresetUiType" xml:space="preserve">
-    <value>Display toolbar preset popup as:</value>
+    <value>Erakutsi tresna-barraren aurrezarpen leihoa honela:</value>
   </data>
   <data name="QueueViewModel_CancelErrorWillBeCleared" xml:space="preserve">
-    <value>The queue currently has jobs which are in a Cancelled or Errored State. These will be cleared when the queue starts.  
+    <value>Ilarak ezeztatuta edo errore egoeran dauden lanak ditu. Hauek garbitu egingo dira ilara hasten denean.
 
-Do you wish to proceed?</value>
+Jarraitu nahi duzu?</value>
   </data>
   <data name="QueueView_ExportSelected" xml:space="preserve">
-    <value>Export Queue (Selected)</value>
+    <value>Esportatu ilara (hautaketa)</value>
   </data>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Fitxategiaren berdina</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Pertsonalizatua</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Presets for this filter.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Tunes for this filter.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Custom options for this filter.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Deinterlace</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Denoise</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Sharpen</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Comb Detect</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Desbloketzea</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Chroma Smooth</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Grisen eskala</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Kolore-espazioa</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Tonua:</value>
+    <value>Tune</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Add Filter</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Track Settings</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT Denoiser</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans Denoiser</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limiter</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Dialogue Enhance</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Headphone Crossfeed</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereo Widen</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Loudness Normalization</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Amaituak garbitu</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Log Files: </value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Log Directory Size: </value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Track Selection</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which audio tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which subtitle tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Track Naming</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Passthru Behaviour</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatically generate a name for the output track based on the output settings.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>If source track does not match the above codecs:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Otherwise, if the source track does not match the above codec(s) :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Import Metadata...</value>
   </data>
 </root>

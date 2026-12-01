@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Salva Immagine Come...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Impossibile salvare la copertina: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>La copertina originale non è più disponibile per il salvataggio.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Scala: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>L'elenco completo dei parametri del codificatore:
 {0}</value>
@@ -746,9 +758,6 @@ Suggerimento: le opzioni della sovrascrittura possono essere modificate nelle Pr
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Dimensioni:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Selezione Traccia Sorgente</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Permetti passthrough di:</value>
   </data>
@@ -899,6 +908,9 @@ Suggerimento: le opzioni della sovrascrittura possono essere modificate nelle Pr
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Regolazione Nitidezza</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Regolazione</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Aggiungi</value>
   </data>
@@ -912,7 +924,7 @@ Suggerimento: le opzioni della sovrascrittura possono essere modificate nelle Pr
     <value>Chiudi</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Copia negli appunti</value>
+    <value>Copia</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Sposta a sinistra</value>
@@ -924,7 +936,7 @@ Suggerimento: le opzioni della sovrascrittura possono essere modificate nelle Pr
     <value>Salva</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Copia negli appunti</value>
+    <value>Copia</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Resoconto di codifica</value>
@@ -957,7 +969,7 @@ Suggerimento: le opzioni della sovrascrittura possono essere modificate nelle Pr
     <value>Allinea Avvio A/V</value>
   </data>
   <data name="MainView_Angle" xml:space="preserve">
-    <value>Angolo:</value>
+    <value>Angolazione:</value>
   </data>
   <data name="MainView_AudioTab" xml:space="preserve">
     <value>Audio</value>
@@ -1356,6 +1368,15 @@ Sono supportati VLC e MPC-HC. Altri riproduttori multimediali potrebbero funzion
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Scegli titoli:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Durata Max:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Durata Min:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(In mostra {0} di {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Aggiungi alla coda</value>
   </data>
@@ -1385,6 +1406,18 @@ Sono supportati VLC e MPC-HC. Altri riproduttori multimediali potrebbero funzion
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Destinazione:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Stato:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>di</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Processo</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Contenuto</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Non fare niente</value>
@@ -1495,7 +1528,7 @@ Sono supportati VLC e MPC-HC. Altri riproduttori multimediali potrebbero funzion
     <value>Lingue disponibili:</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>Scegli lingue:</value>
+    <value>Seleziona Lingue:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>Lingue selezionate:</value>
@@ -1699,7 +1732,7 @@ Sono supportati VLC e MPC-HC. Altri riproduttori multimediali potrebbero funzion
     <value>Oppure trascina un file, insieme di file o una cartella qui ...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Aiuto</value>
+    <value>Documentazione</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Preferenze</value>
@@ -1741,7 +1774,7 @@ Sono supportati VLC e MPC-HC. Altri riproduttori multimediali potrebbero funzion
     <value>_File</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_Documentazione HandBrake (HTTPS)</value>
+    <value>_Documentazione di Handbrake (Online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>_Aiuto</value>
@@ -2292,7 +2325,7 @@ Scegliere una preimpostazione differente.</value>
     <value>Ferma</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>Il nome della categoria è gia esistente. Inserirne uno diverso.</value>
@@ -2333,6 +2366,12 @@ Scegliere una preimpostazione differente.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Mostra controlli di modifica del ritaglio.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Mostra Limiti di Crop</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Errore: Impossibile Generare Immagine</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Usa Scuro</value>
   </data>
@@ -2344,6 +2383,15 @@ Scegliere una preimpostazione differente.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Tema:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icone:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Lo Stesso del Tema</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Colore</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(Richiede Riavvio)</value>
@@ -2596,7 +2644,7 @@ Sono supportati solo file della coda della versione corrente.</value>
     <value>Scarica da Github</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Scarica Versioni Ancora in Sviluppo (HTTPS)</value>
+    <value>Scarica Versioni Ancora in Sviluppo (Online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Abilita Codifica QuickSync Deep Link</value>
@@ -2663,6 +2711,9 @@ La causa potrebbe essere dovuta al tipo di file contenitore selezionato. Consigl
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>Preferisci l'uso di Nvidia NVDec per la decodifica quando si usa la codifica NVEnc e l'hardware è disponibile all'uso.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Preferisci l'uso di AMF AMFDec per la decodifica quando si usa la codifica AMFEnc e l'hardware è disponibile all'uso.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Supporto Hardware</value>
@@ -2754,6 +2805,12 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Sposta in Fondo</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Cerca ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Pulisci ricerca</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Sposta in Cima</value>
   </data>
@@ -2818,7 +2875,7 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
     <value>Limiti di intervallo:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Limita la lunghezza dei titoli aggiunti alla coda.</value>
+    <value>Applica i seguenti LImiti quando si aggiungono titoli alla coda.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Abilita limiti dell'intervallo</value>
@@ -2857,16 +2914,16 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
     <value>Apri finestra Attività</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Personalizzata</value>
@@ -2937,6 +2994,36 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
   <data name="MetaData_Add" xml:space="preserve">
     <value>Aggiungi Riga</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Campo dei metadati</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Pulisci Campi Aggiunti</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reimposta Metadati</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reimpostare i metadati del titolo selezionato? Tutti i cambiamenti ai metadati saranno eliminati.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Esporta Metadati...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>Il file {0} è già presente. Sovrascriverlo?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>Le seguenti etichette non sono state importate in quanto non supportate da questo formato di uscita:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Impossibile importare metadati: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Impossibile esportare metadati: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Metadati testuali non validi alla riga {0}.  Richiesto chiave=valore</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>Menu di Debug</value>
   </data>
@@ -2950,7 +3037,7 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
     <value>Aggiungi alla Coda - Qualità</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Scegli file di log:</value>
+    <value>File di Log:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>Scorrimento Automatico</value>
@@ -2986,7 +3073,7 @@ Per permettere più codifiche simultanee, attivare "Isolamento del Processo" nel
     <value>Denominazione automatica:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Mantieni i nomi delle tracce</value>
+    <value>Mantieni i nomi delle tracce dalla sorgente</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
     <value>Mantieni i nomi delle tracce</value>
@@ -3035,7 +3122,160 @@ Vuoi procedere?</value>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Uguale alla sorgente</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filtro</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Preimpostazione</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Personalizzata</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Preimpostazioni per questo filtro.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Regolazioni per questo filtro.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Opzioni personalizzate per questo filtro.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Deinterlaccia</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Rimuovi rumore</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Sharpen</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Rileva Combing</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Deblock</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Chroma Smooth</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Scala di grigi</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Spazio Colore</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Regolazione:</value>
+    <value>Regolazione</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Aggiungi Filtro</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Rimuovi Banding</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Compressore</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Impostazioni Traccia</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Rimuovi Click</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Rimuovi clipping</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>Rimozione Rumore FFT</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>Rimozione Rumore NLMeans</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Compressore</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limitatore</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Miglioramento Dialoghi</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Crossfeed Cuffie</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Estensione Stereofonia</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Normalizzazione Loudness</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Pulisci completati</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>File di Log:</value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Dimensioni Cartella di Log:</value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Selezione Traccia</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Al caricamento di una sorgente queste impostazioni determinano quali tracce audio sono aggiunte automaticamente e come esse sono configurate in uscita.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Al caricamento di una sorgente queste impostazioni determinano quali tracce dei sottotitoli sono aggiunte automaticamente e come esse sono configurate in uscita.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Nomenclatura Traccia</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Comportamento del Passthrough</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Genera automaticamente un nome per la traccia in uscita basandosi sulle impostazioni di uscita.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Se la traccia sorgente non rispetta i codificatori di cui sopra:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Altrimenti, se la traccia sorgente non rispetta il/i codificatore/i di cui sopra:</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Cerca ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Importa Metadati...</value>
   </data>
 </root>

@@ -576,4 +576,14 @@ Rata de biți va varia de la o sursă la alta.</value>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Intervalul de culori. Determină valorile alb-negru de referință. Setează-l la limitat pentru a maximiza compatibilitatea.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Meniu – Afișează un meniu simplificat de presetări.
+Suprapunere – Un panou care permite un control mai detaliat asupra presetărilor.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Generează automat un nume pentru pista de ieșire, pe baza setărilor de ieșire. Această opțiune se poate aplica pistelor care rămân fără nume după transferul direct (passthru) sau tuturor pistelor.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Dacă pista sursă nu corespunde codecurilor selectate mai sus, poți alege comportamentul de rezervă.</value>
+  </data>
 </root>

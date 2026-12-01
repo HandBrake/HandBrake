@@ -144,7 +144,7 @@ I parametri troppu forte di riduzzione di trostu ponu dannighjà a qualità di a
     <value>« Scala di grisgiu » caccia u cumpunente culore di a video. Di solitu, hè chjamata video di neru è biancu.</value>
   </data>
   <data name="MainView_Destination" xml:space="preserve">
-    <value>Chjassu di destinazione, inchjudendu u cartulare è u schedariu Ghjè induve a video serà creata è cumu serà chjamata.</value>
+    <value>Chjassu di destinazione, includendu u cartulare è u schedariu. Ghjè induve a video serà creata è cumu serà chjamata.</value>
   </data>
   <data name="MainView_IpodAtom" xml:space="preserve">
     <value>Aghjunghje un marcatore apposta per permette a lettura nant’à l’iPod di 5a generazione circa 2006. D’altri parametri ponu affettà a cumpatibilità.</value>
@@ -367,7 +367,7 @@ Predefinizioni HQDN3D : y-spatial=3:cb-spatial=2:cr-spatial=2:y-temporal=2:cb-t
   <data name="FilterView_Deinterlace" xml:space="preserve">
     <value>U filtru di disintricciamentu caccia l’effetti parassiti da a fiura.
 
-- « Bwdif » è « Yadif » sò sò dui filtri di disintricciamentu populari è rapidi.
+- « Bwdif » è « Yadif » sò sò dui filtri di disintricciamentu pupulari è rapidi.
 
 - « Dipettinera » bilanceghja trà parechje cudificazioni d’interpulazione per favurisce a vitezza è a qualità.</value>
   </data>
@@ -571,5 +571,15 @@ U flussu binariu cambierà d’una fonte à l’altra.</value>
   </data>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Gamma di culore. Determineghja i valori di u neru è di u biancu di referenza. Definitu cum’è limitatu per aumentà a cumpatibilità.</value>
+  </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Listinu - Affissà un listinu simplificatu di e prerigature.
+Accavalcatura - Un pannellu chì pripone assai cuntrolli per e prerigature.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Ingenerà autumaticamente un nome per a traccia d’esciuta basatu nant’à i parametri d’esciuta. Què pò ghjuvà per e traccie chì stanu senza nome dopu a ricopia autumatica o per tutte e traccie.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>S’è a traccia di fonte ùn currisponde micca à i cudechi selezziunati insù pudete selezziunà un cumpurtamentu di suluzione alternativa.</value>
   </data>
 </root>

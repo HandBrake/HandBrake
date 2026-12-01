@@ -310,7 +310,7 @@ Il VFR non è compatibile con tutti i riproduttori video.</value>
     <value>Premi sfoglia per selezionare un nuovo percorso di destinazione ed il nome del file della codifica.</value>
   </data>
   <data name="MainView_Angle" xml:space="preserve">
-    <value>Angolazione video da codificare. Disponibile solo con DVD e Blu-ray con multiple angolazioni.</value>
+    <value>Angolazione video da codificare. Disponibile solo con DVD e Blu-ray con angolazioni multiple.</value>
   </data>
   <data name="MainView_AddPreset" xml:space="preserve">
     <value>Aggiungi una nuova preimpostazione.</value>
@@ -569,5 +569,15 @@ La frequenza di dati cambierà da sorgente a sorgente.</value>
   </data>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Intervallo colori. Determina i valori del bianco e nero di riferimento. Impostare su "limitato" per massimizzare la compatibilità.</value>
+  </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menu - Mostra une versione semplificata del menu delle preimpostazioni. 
+Overlay - Un pannello che consente maggior controllo sulle preimpostazioni.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Genera in automatico un nome per la traccia in uscita basandosi sulle impostazioni di uscita. Ciò può essere fatto per le tracce non rinominate, oppure per tutte le tracce.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Se la traccia sorgente non rispetta i codificatori selezionati di cui sopra, è possibile selezionare un comportamento di ripiego.</value>
   </data>
 </root>

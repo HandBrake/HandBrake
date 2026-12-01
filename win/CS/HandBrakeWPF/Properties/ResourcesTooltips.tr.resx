@@ -572,4 +572,14 @@ Bit hızı kaynaktan kaynağa değişir.</value>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Renk Aralığı. Referans siyah ve beyazın değerlerini belirler. Uyumluluğu en üst düzeye çıkarmak için sınırlı olarak ayarlayın.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menü - Ön ayarların basitleştirilmiş bir menüsünü görüntüler. 
+Katman - Ön ayarlar üzerinde daha fazla kontrol sağlayan bir panel.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Çıkış ayarlarını temel alarak, çıkış parçası için otomatik bir ad oluşturun. Bu özellik, doğrudan aktarım sonrasında adlandırılmamış halde kalan parçalar için veya tüm parçalar için kullanılabilir.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Kaynak parça, yukarıda seçilen kodeklerle eşleşmiyorsa, alternatif davranış biçimini belirleyebilirsiniz.</value>
+  </data>
 </root>

@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Save Image As...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Unable to save the cover art: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>The original cover art is no longer available to save.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Scale: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>인코더 파라미터의 전체 목록: 
 {0}</value>
@@ -147,18 +159,15 @@ x264와 x265의 규모는 대수이며 더 낮은 값은 더 높은 품질에 �
 Source Maximum: 가능한 경우 항상 원본 해상도로 인코딩하십시오.</value>
   </data>
   <data name="About_GPL" xml:space="preserve">
-    <value>이 프로그램은 자유 소프트웨어입니다; FSF에 의해 출시된
-GNU GPL, GPLv2, 그 이후의 버전(사용자 옵션에 따라)에
-따라서 재배포와 변경이 가능합니다.
+    <value>이 프로그램은 무료 소프트웨어입니다. GNU 일반 공중 라이선스의 조건에 따라 재배포 및/또는 수정할 수 있습니다.
+이 라이선스는 Free 소프트웨어 재단에서 발행했으며, 버전 2 또는 (선택 사항에 따라) 그 이후 버전을 사용할 수 있습니다.
 
-이 프로그램은 사용자의 유용성을 위해 배포되었지만,
-어떠한 보증 또는 묵시적인 보증 없이 특정한 목적에 대한
-프로그램 사용 적합성에 대해서 재배포할 수 없습니다.
-GNU GPL을 자세히 살펴보십시오.
+이 프로그램은 유용하게 사용될 수 있기를 바라며 배포되지만, 어떠한 보증도 제공하지 않습니다.
+상품성 또는 특정 목적에의 적합성에 대한 묵시적 보증조차도 제공하지 않습니다.
+자세한 내용은 GNU 일반 공중 라이선스를 참조하세요.
 
-이 프로그램과 함께 GNU GPL의 복사본을 받게 될 것입니다;
-그러지 않았다면, Free Software Foundation,
-Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA라고 적으십시오.</value>
+이 프로그램과 함께 GNU 일반 공중 라이선스 사본을 받았어야 합니다.
+만약 받지 못했다면, Free 소프트웨어 재단, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA로 문의하세요.</value>
   </data>
   <data name="QueueSelection_AutoNameWarning" xml:space="preserve">
     <value>경고: 자동 파일 이름 설정이 켜져있지 않습니다. 옵션에서 해당 설정을 가능하게 해주십시오.</value>
@@ -182,7 +191,7 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA라고 적으�
     <value>플라시보 화질 |</value>
   </data>
   <data name="Error" xml:space="preserve">
-    <value>에러</value>
+    <value>오류</value>
   </data>
   <data name="Main_TurnOnAutoFileNaming" xml:space="preserve">
     <value>대기열에 추가하기 전에 자동 파일 이름 지정을 켜고 환경설정에서 기본 경로를 설정해야 합니다.</value>
@@ -209,10 +218,10 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA라고 적으�
     <value>보류된 작업 {0}</value>
   </data>
   <data name="Main_NewDefaultPreset" xml:space="preserve">
-    <value>새로운 기본 프리셋 세트: {0}</value>
+    <value>새 기본 프리셋 세트: {0}</value>
   </data>
   <data name="Main_NewUpdate" xml:space="preserve">
-    <value>새로운 업데이트가 가능합니다. Tools Menu &gt; Options to Install로 이동하십시오</value>
+    <value>새로운 업데이트가 가능합니다. 도구 메뉴 &gt; 옵션으로 이동하세요</value>
   </data>
   <data name="Main_NoPresetSelected" xml:space="preserve">
     <value>프리셋이 설정되지 않았습니다.</value>
@@ -286,7 +295,7 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA라고 적으�
     <value>알림</value>
   </data>
   <data name="Overwrite" xml:space="preserve">
-    <value>덮어쓰기?</value>
+    <value>덮어쓰시겠습니까?</value>
   </data>
   <data name="Question" xml:space="preserve">
     <value>질문</value>
@@ -442,7 +451,7 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA라고 적으�
     <value>알 수 없는 오류가 발생했습니다.</value>
   </data>
   <data name="OptionsViewModel_NewUpdate" xml:space="preserve">
-    <value>HandBrake {0} is now Available! Please check the website for release notes.</value>
+    <value>HandBrake {0}이 출시되었습니다! 릴리스 노트는 웹사이트에서 확인하세요.</value>
   </data>
   <data name="OptionsViewModel_NoNewUpdates" xml:space="preserve">
     <value>현재 새로운 업데이트가 없습니다.</value>
@@ -745,9 +754,6 @@ HandBrake를 종료하시겠습니까?</value>
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>해상도:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>원본 파일 트랙 선택</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>다음 경로 경유 허용:</value>
   </data>
@@ -898,6 +904,9 @@ HandBrake를 종료하시겠습니까?</value>
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>선명도 조정</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Tune</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>추가</value>
   </data>
@@ -911,7 +920,7 @@ HandBrake를 종료하시겠습니까?</value>
     <value>종료</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>클립보드에 복사</value>
+    <value>Copy</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>왼쪽으로 이동</value>
@@ -923,7 +932,7 @@ HandBrake를 종료하시겠습니까?</value>
     <value>저장</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>클립보드에 복사</value>
+    <value>Copy</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>인코딩 로그</value>
@@ -1031,7 +1040,7 @@ HandBrake를 종료하시겠습니까?</value>
     <value>미리보기</value>
   </data>
   <data name="MainView_ProgressStatusWithTask" xml:space="preserve">
-    <value>{0}, {1:00.00}%, Time Remaining: {2}</value>
+    <value>{0}, {1:00.00}%, 남은 시간: {2}</value>
   </data>
   <data name="MainView_Range" xml:space="preserve">
     <value>범위:</value>
@@ -1136,7 +1145,7 @@ HandBrake를 종료하시겠습니까?</value>
     <value>7일보다 오래된 로그 파일 지우기</value>
   </data>
   <data name="Options_About" xml:space="preserve">
-    <value>HandBrake에 대해서</value>
+    <value>HandBrake 정보 및 번역: 비너스걸</value>
   </data>
   <data name="Options_Advanced" xml:space="preserve">
     <value>고급</value>
@@ -1355,6 +1364,15 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>제목 선택:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Max Duration:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Min Duration:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Displaying {0} of {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>대기열에 추가</value>
   </data>
@@ -1384,6 +1402,18 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>대상:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Content</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>아무것도 안 함</value>
@@ -1494,7 +1524,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>이용가능한 언어</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>언어 선택</value>
+    <value>Select Languages:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>선택한 언어</value>
@@ -1638,7 +1668,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>비디오 인코더:</value>
   </data>
   <data name="VideoView_ColourRange" xml:space="preserve">
-    <value>Color Range:</value>
+    <value>색상 범위:</value>
   </data>
   <data name="VideoView_ConstantFramerate" xml:space="preserve">
     <value>일정한 프레임률</value>
@@ -1692,13 +1722,13 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>시스템 언어 사용</value>
   </data>
   <data name="SourceSelection_AboutHandBrake" xml:space="preserve">
-    <value>HandBrake에 대해서</value>
+    <value>HandBrake 정보 및 번역: 비너스걸</value>
   </data>
   <data name="SourceSelection_DropFileHere" xml:space="preserve">
     <value>또는 여기에 파일, 파일 세트 또는 폴더를 놓으세요...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>도움말</value>
+    <value>User Guide</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>환경설정</value>
@@ -1740,7 +1770,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>파일(_F)</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_HandBrake 문서 (HTTPS)</value>
+    <value>_HandBrake User Guide (Online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>도움말(_H)</value>
@@ -2130,7 +2160,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>새 버전을 사용할 수 있습니다!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright (C) 2003-2026 The HandBrake Team</value>
+    <value>저작권 (C) 2003-2026 HandBrake 팀</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>저전력 단계:</value>
@@ -2198,16 +2228,16 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>사용자 지정 (제한되지 않음)</value>
   </data>
   <data name="PaddingMode_Fill" xml:space="preserve">
-    <value>Width &amp; Height</value>
+    <value>너비 및 높이</value>
   </data>
   <data name="PaddingMode_Height" xml:space="preserve">
-    <value>Height (Letterbox)</value>
+    <value>높이 (편지함)</value>
   </data>
   <data name="PaddingMode_None" xml:space="preserve">
     <value>없음</value>
   </data>
   <data name="PaddingMode_Width" xml:space="preserve">
-    <value>Width (Pillarbox)</value>
+    <value>너비 (우편함)</value>
   </data>
   <data name="PictureSettingsView_Padding" xml:space="preserve">
     <value>채우기:</value>
@@ -2291,7 +2321,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>멈춤</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>입력한 범주 이름이 이미 있습니다. 다른 이름을 선택하십시오.</value>
@@ -2332,6 +2362,12 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>자르기 조정 컨트롤을 표시합니다.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Show Crop Boundaries</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Error: Unable to Generate Image</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>어둡게 사용</value>
   </data>
@@ -2343,6 +2379,15 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>테마:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icons:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Match Theme</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Colour</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(다시 시작 필요)</value>
@@ -2449,8 +2494,8 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>업데이트를 확인하시겠습니까?</value>
   </data>
   <data name="OptionsViewModel_UpdateNotice" xml:space="preserve">
-    <value>- Make sure there are no pending encodes in the queue. 
-- Backup or make a note of any custom presets you have created as they may not be fully compatible with newer versions.</value>
+    <value>- 대기열에 보류 중인 코드가 없는지 확인합니다.
+- 새 버전과 완전히 호환되지 않을 수 있으므로 사용자 지정 프리셋을 백업하거나 메모해 두세요.</value>
   </data>
   <data name="Preset_Default" xml:space="preserve">
     <value>(기본값)</value>
@@ -2595,7 +2640,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>Github를 통해 다운로드</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>개발 빌드 다운로드(HTTPS)</value>
+    <value>Download Development Builds (Online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>QuickSync Deep Link Hyper Encode 활성화</value>
@@ -2620,7 +2665,7 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
     <value>안전 모드 재설정</value>
   </data>
   <data name="OptionsView_ResetSafeModeMessage" xml:space="preserve">
-    <value>HandBrake를 다시 시작하십시오.</value>
+    <value>HandBrake를 다시 시작하세요.</value>
   </data>
   <data name="Debug_QueueDataExport" xml:space="preserve">
     <value>대기열 통계 데이터 내보내기 (csv)</value>
@@ -2662,6 +2707,9 @@ VLC 및 MPC-HC가 지원됩니다. 다른 재생기들도 작업을 할 수 있�
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>NVEnc 인코더를 사용하고 하드웨어를 사용할 수 있는 경우 비디오 디코딩을 위해 Nvidia NVDec 사용을 선호합니다.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Prefer use of AMF AMFDec for decoding video when using the AMFEnc encoder and the hardware is available for use.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>하드웨어 지원</value>
@@ -2753,6 +2801,12 @@ AV1 또는 HEVC와 같은 특정 코덱을 재생하려면 Microsoft Store의 Mi
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>하단으로 이동</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>맨 위로 이동</value>
   </data>
@@ -2817,7 +2871,7 @@ AV1 또는 HEVC와 같은 특정 코덱을 재생하려면 Microsoft Store의 Mi
     <value>범위 제한:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>대기열에 추가되는 타이틀의 길이를 제한합니다.</value>
+    <value>Apply the following Limits when adding titles to the queue.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>범위 제한 활성화</value>
@@ -2829,7 +2883,7 @@ AV1 또는 HEVC와 같은 특정 코덱을 재생하려면 Microsoft Store의 Mi
     <value>나중에 시작</value>
   </data>
   <data name="QueueView_QueueStartTime" xml:space="preserve">
-    <value>Queue will automatically start at:</value>
+    <value>대기열은 자동으로 시작됩니다:</value>
   </data>
   <data name="QueueView_EncodeShutdown" xml:space="preserve">
     <value>인코딩 종료 ...</value>
@@ -2856,16 +2910,16 @@ AV1 또는 HEVC와 같은 특정 코덱을 재생하려면 Microsoft Store의 Mi
     <value>로그 창 열기</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>사용자 설정</value>
@@ -2931,110 +2985,293 @@ AV1 또는 HEVC와 같은 특정 코덱을 재생하려면 Microsoft Store의 Mi
     <value>스크립트 실행 / 실행 파일:</value>
   </data>
   <data name="OptionsViewModel_PortableMode" xml:space="preserve">
-    <value>HandBrake is currently configured in portable mode. To update a portable install, please download the latest update from the website.</value>
+    <value>HandBrake는 현재 포터블 모드로 구성되어 있습니다. 포터블 설치를 업데이트하려면 웹사이트에서 최신 업데이트를 다운로드하세요.</value>
   </data>
   <data name="MetaData_Add" xml:space="preserve">
-    <value>Add Row</value>
+    <value>행 추가</value>
+  </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metadata field</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Clear Added Fields</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reset Metadata</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reset metadata to the selected title? All metadata changes will be lost.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Export Metadata...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>The file "{0}" already exists. Do you want to overwrite it?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>The following tags were not imported because they are unsupported for this output format:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Unable to import metadata: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Unable to export metadata: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Invalid text metadata on line {0}. Expected key=value.</value>
   </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
-    <value>Debug Menu</value>
+    <value>디버그 메뉴</value>
   </data>
   <data name="MainView_DebugExportData" xml:space="preserve">
-    <value>Export debug file (JSON)</value>
+    <value>디버그 파일 내보내기 (JSON)</value>
   </data>
   <data name="MainView_DebugImportData" xml:space="preserve">
-    <value>Import debug file (JSON)</value>
+    <value>디버그 파일 가져오기 (JSON)</value>
   </data>
   <data name="MainView_DebugQualitySweep" xml:space="preserve">
-    <value>Add to Queue - Quality Sweep</value>
+    <value>대기열에 추가 - 품질 점검</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Choose log file :</value>
+    <value>Log file:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
-    <value>Auto Scroll</value>
+    <value>자동 스크롤</value>
   </data>
   <data name="LogLevel_Minimised" xml:space="preserve">
-    <value>Minimised</value>
+    <value>최소화</value>
   </data>
   <data name="LogLevel_Standard" xml:space="preserve">
-    <value>Standard</value>
+    <value>표준</value>
   </data>
   <data name="LogLevel_Extended" xml:space="preserve">
-    <value>Extended</value>
+    <value>확장</value>
   </data>
   <data name="QueueView_CancelDelayStart" xml:space="preserve">
-    <value>Cancel Delay</value>
+    <value>지연 취소</value>
   </data>
   <data name="QueueView_StartQueueNow" xml:space="preserve">
-    <value>Start Queue (Immediately)</value>
+    <value>대기열 시작 (즉시)</value>
   </data>
   <data name="AudioTrackNaming_None" xml:space="preserve">
     <value>없음</value>
   </data>
   <data name="AudioTrackNaming_Unnamed" xml:space="preserve">
-    <value>Unnamed Only</value>
+    <value>이름 없음만</value>
   </data>
   <data name="AudioTrackNaming_All" xml:space="preserve">
-    <value>All Tracks</value>
+    <value>모든 트랙</value>
   </data>
   <data name="AudioDefaultsView_NamingBehaviour" xml:space="preserve">
-    <value>Track Naming Behaviour:</value>
+    <value>트랙 명명 동작:</value>
   </data>
   <data name="AudioDefaultsView_AutoNaming" xml:space="preserve">
-    <value>Autonaming:</value>
+    <value>자동 명명:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>Passthru Track Names from source</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>경유 트랙 이름</value>
   </data>
   <data name="VideoColourRange_SameAsSource" xml:space="preserve">
     <value>원본과 동일</value>
   </data>
   <data name="VideoColourRange_Full" xml:space="preserve">
-    <value>Full</value>
+    <value>전체</value>
   </data>
   <data name="VideoColourRange_Limited" xml:space="preserve">
-    <value>Limited</value>
+    <value>제한</value>
   </data>
   <data name="DarkTheme_Modern" xml:space="preserve">
-    <value>Modern</value>
+    <value>모던</value>
   </data>
   <data name="Options_BeforeUpdating" xml:space="preserve">
-    <value>Before Updating</value>
+    <value>업데이트 전</value>
   </data>
   <data name="Options_UpdateNotComplete" xml:space="preserve">
-    <value>The update install was cancelled. </value>
+    <value>업데이트 설치가 취소되었습니다.</value>
   </data>
   <data name="AboutView_ReleaseNotes" xml:space="preserve">
-    <value>Release Notes</value>
+    <value>릴리스 노트</value>
   </data>
   <data name="Options_ReleaseNotesDesc" xml:space="preserve">
-    <value>You can find out about the latest changes to HandBrake at:</value>
+    <value>HandBrake의 최신 변경 사항은 다음에서 확인할 수 있습니다:</value>
   </data>
   <data name="PresetUiType_Menu" xml:space="preserve">
-    <value>Menu</value>
+    <value>메뉴</value>
   </data>
   <data name="PresetUiType_Overlay" xml:space="preserve">
-    <value>Overlay</value>
+    <value>오버레이</value>
   </data>
   <data name="OptionsView_PresetUiType" xml:space="preserve">
-    <value>Display toolbar preset popup as:</value>
+    <value>도구 모음 사전 설정 팝업 표시:</value>
   </data>
   <data name="QueueViewModel_CancelErrorWillBeCleared" xml:space="preserve">
-    <value>The queue currently has jobs which are in a Cancelled or Errored State. These will be cleared when the queue starts.  
+    <value>대기열에는 현재 취소 또는 오류 상태의 작업이 있습니다. 대기열이 시작되면 이 작업들이 지워집니다.
 
-Do you wish to proceed?</value>
+계속하시겠습니까?</value>
   </data>
   <data name="QueueView_ExportSelected" xml:space="preserve">
-    <value>Export Queue (Selected)</value>
+    <value>내보내기 대기열 (선택됨)</value>
   </data>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>원본과 동일</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>사용자 설정</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Presets for this filter.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Tunes for this filter.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Custom options for this filter.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Deinterlace</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Denoise</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>선명도</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>텔레시네 제거</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Comb Detect</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Deblock</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Chroma Smooth</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>그레이스케일</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Colourspace</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>조정:</value>
+    <value>Tune</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Add Filter</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Track Settings</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT Denoiser</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans Denoiser</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limiter</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Dialogue Enhance</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Headphone Crossfeed</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereo Widen</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Loudness Normalization</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>지우기 완료됨</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Log Files: </value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Log Directory Size: </value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Track Selection</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which audio tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which subtitle tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Track Naming</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Passthru Behaviour</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatically generate a name for the output track based on the output settings.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>If source track does not match the above codecs:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Otherwise, if the source track does not match the above codec(s) :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Import Metadata...</value>
   </data>
 </root>

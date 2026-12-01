@@ -163,13 +163,13 @@ O HQDN3D é um filtro passagem-baixa adaptável, mais rápido que o NLMeans, por
 As fontes de Blu-ray e DVD geralmente têm vários títulos, o maior dos quais é geralmente o principal recurso</value>
   </data>
   <data name="PictureSettingsView_Anamorphic" xml:space="preserve">
-    <value>Anamorphic allows arbitrary storage dimensions while preserving the original aspect during playback.
+    <value>A opção “Anamórfico” permite dimensões de armazenamento arbitrárias, preservando a proporção original durante a reprodução.
 
-None disables anamorphic. Video storage dimensions and display dimensions will be identical. Only useful for compatibility with certain legacy devices.
+A opção “Nenhuma” desativa o modo anamórfico. As dimensões de armazenamento do vídeo e as dimensões de exibição serão idênticas. Útil apenas para compatibilidade com determinados dispositivos mais antigos.
 
-Automatic maximizes storage resolution while preserving the original display aspect ratio. Recommended.
+A opção “Automático” maximiza a resolução de armazenamento, preservando a proporção original de exibição. Recomendado.
 
-Custom allows manually setting all parameters. Useful for correcting an incorrect source display aspect and for professionals needing advanced control in post-production.</value>
+A opção “Personalizado” permite definir manualmente todos os parâmetros. Útil para corrigir uma proporção de exibição incorreta da fonte e para profissionais que precisam de controle avançado na pós-produção.</value>
   </data>
   <data name="PictureSettingsView_AutoCrop" xml:space="preserve">
     <value>Corte automaticamente bordas pretas em torno das bordas do vídeo.</value>
@@ -260,15 +260,15 @@ Substitui todas as outras configurações.</value>
     <value>Permite saída de taxa de quadros com uma taxa de pico determinada pela configuração da taxa de quadros.</value>
   </data>
   <data name="Video_Presets" xml:space="preserve">
-    <value>Adjusts encoder settings to trade off compression efficiency against encoding speed.
+    <value>Ajusta as configurações do codificador para equilibrar a eficiência da compressão com a velocidade de codificação.
 
-This establishes your default encoder settings.
-Tunes, profiles, levels and advanced option string will be applied to this.
-You should generally set this option to the slowest you can bear since slower
-settings will result in better quality or smaller files.
+Isso define suas configurações padrão do codificador.
+Ajustes, perfis, níveis e a sequência de opções avançadas serão aplicados a essas configurações.
+Em geral, você deve definir essa opção para o valor mais lento que puder tolerar, já que configurações mais lentas
+resultam em melhor qualidade ou arquivos menores.
 
-Adjust the slider to the right to increase compression efficiency at the expense of encoding speed,
-or to the left to increase encoding speed at the expense of compression efficiency.</value>
+Ajuste o controle deslizante para a direita para aumentar a eficiência da compressão em detrimento da velocidade de codificação,
+ou para a esquerda para aumentar a velocidade de codificação em detrimento da eficiência da compressão.</value>
   </data>
   <data name="Video_Profile" xml:space="preserve">
     <value>Define e garante a conformidade com o perfil especificado.
@@ -542,10 +542,10 @@ Todos os caracteres ilegais serão removidos automaticamente do caminho.</value>
 Observe que pode haver imperfeições no layout da interface do usuário ao usar esses modos. Dependendo do idioma, pode valer a pena experimentar os dois modos para encontrar o melhor ajuste.</value>
   </data>
   <data name="AudioView_Quality" xml:space="preserve">
-    <value>Target a specific quality level for audio.
-Higher values mean higher quality.
+    <value>Defina um nível específico de qualidade para o áudio.
+Valores mais altos significam maior qualidade.
 
-Bitrate will vary source to source.</value>
+A taxa de bits varia de acordo com a fonte.</value>
   </data>
   <data name="OptionsView_DestinationReplacementOptions" xml:space="preserve">
     <value>Os itens a seguir podem ser usados individualmente ou em conjunto para criar um caminho de destino
@@ -561,15 +561,25 @@ Bitrate will vary source to source.</value>
     <value>Traço (-), ponto (.) e vírgula (,)</value>
   </data>
   <data name="PictureSettingsView_OptimalSize" xml:space="preserve">
-    <value>Use highest resolution permitted by above settings</value>
+    <value>Use a resolução mais alta permitida pelas configurações acima</value>
   </data>
   <data name="PictureSettingsView_AllowUpscaling" xml:space="preserve">
-    <value>If not enabled, scaled dimensions will be limited to source dimensions.</value>
+    <value>Se essa opção não estiver ativada, as proporções serão limitadas às dimensões de origem.</value>
   </data>
   <data name="PictureSettingsView_AutomaticKeepAR" xml:space="preserve">
-    <value>Changing the displays size will stretch the video</value>
+    <value>Alterar o tamanho da tela fará com que o vídeo fique esticado</value>
   </data>
   <data name="Video_ColourRange" xml:space="preserve">
-    <value>Color Range. Determines the values of the reference black and white. Set to limited to maximize compatibility.</value>
+    <value>Gama de cores. Determina os valores de referência do preto e do branco. Defina como “limitada” para maximizar a compatibilidade.</value>
+  </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menu - Display a simplified menu of presets.
+Overlay - A panel with allowing for more control over presets.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatically generate a name for the output track based on the output settings. This can be for tracks that remain unnamed after passthru, or for all tracks.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>If the source track does not match the above selected codecs you can select the fallback behaviour.</value>
   </data>
 </root>

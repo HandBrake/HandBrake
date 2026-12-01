@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Görüntü Olarak Kaydet</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Kapak resmi kaydedilemedi: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>Orijinal kapak resmi artık kaydedilemiyor.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Ölçek: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>Kodlayıcı parametrelerinin tam listesi: 
 {0}</value>
@@ -147,19 +159,11 @@ Yok: Resim ayarları ön ayarda saklanmaz. Bir kaynak yüklenirken kaynak çöz�
 Maksimum Kaynak: Mümkün olduğunda her zaman kaynak çözünürlüğünde kodlar.</value>
   </data>
   <data name="About_GPL" xml:space="preserve">
-    <value>Bu program özgür bir yazılımdır; lisansın 2 sürümünü ve/veya
-(sizin seçeceğiniz) herhangi bir sonraki sürümünü Özgür Yazılım Vakfı
-tarafından yayınlanan GNU Genel Kamu Lisansı koşulları altında
-yeniden dağıtabilir ve/veya değiştirebilirsiniz.
+    <value>Bu program özgür bir yazılımdır; Özgür Yazılım Vakfı (Free Software Foundation) tarafından yayınlanan GNU Genel Kamu Lisansı'nın 2. sürümü veya tercihinize bağlı olarak daha sonraki herhangi bir sürümü hükümlerine göre yeniden dağıtabilir ve/veya değiştirebilirsiniz.
 
-Bu program faydalı olması umuduyla dağıtılmıştır.
-Ancak HERHANGİ BİR TİCARÎ veya
-BELİRLİ BİR AMACA UYGUNLUK GARANTİSİ yoktur.
-Daha fazla bilgi için GNU Genel Kamu Lisansına bakın.
+Bu program yararlı olması umuduyla dağıtılmaktadır, ancak HİÇBİR GARANTİSİ YOKTUR; hatta TİCARİLEŞTİRİLEBİLİRLİK veya BELİRLİ BİR AMACA UYGUNLUK için verilen zımni garanti bile kapsama dahil değildir. Daha fazla ayrıntı için GNU Genel Kamu Lisansı'na bakın.
 
-Bu programla birlikte GNU Genel Kamu Lisansının bir
-kopyasını almış olmalısınız; kopyanız yoksa, Özgür Yazılım'a yazabilirsiniz.
-Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA. 
+Bu programla birlikte GNU Genel Kamu Lisansı'nın bir kopyasını almış olmanız gerekir; eğer almadıysanız, Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA adresine yazın.
 
 Çeviri: Bulentbt5
 bulentbt5@gmail.com</value>
@@ -448,7 +452,7 @@ Etkinlik günlüğünde daha fazla bilgi bulabilirsiniz.</value>
     <value>HandBrake{0}hazır! Sürüm notları için lütfen web sitesini kontrol edin.</value>
   </data>
   <data name="OptionsViewModel_NoNewUpdates" xml:space="preserve">
-    <value>Şimdilik yeni bir güncelleme yok.</value>
+    <value>Henüz yeni bir güncelleme yok.</value>
   </data>
   <data name="OptionsViewModel_UpdateDownloaded" xml:space="preserve">
     <value>Güncelleme İndirildi</value>
@@ -746,9 +750,6 @@ Devam etmek istiyor musunuz? </value>
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Boyutlar:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Kaynak Parça Seçimi</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Şunun geçişine izin ver:</value>
   </data>
@@ -899,6 +900,9 @@ Devam etmek istiyor musunuz? </value>
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Keskinleştirme Ayarı</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Ayarlama:</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Ekle</value>
   </data>
@@ -912,7 +916,7 @@ Devam etmek istiyor musunuz? </value>
     <value>Kapat</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Panoya Kopyala</value>
+    <value>Kopyala</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Sola Taşı</value>
@@ -924,7 +928,7 @@ Devam etmek istiyor musunuz? </value>
     <value>Kaydet</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Panoya kopyala</value>
+    <value>Kopyala</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Günlüğü Kodla</value>
@@ -1131,7 +1135,7 @@ Devam etmek istiyor musunuz? </value>
     <value>Özet sekmesinde önizlemeleri göster.</value>
   </data>
   <data name="OptionsView_ShowStatusInTitleBar" xml:space="preserve">
-    <value>Kodlama durumunu uygulama başlık çubuğunda göster.</value>
+    <value>Kodlama durumunu uygulama başlık çubuğunda göster</value>
   </data>
   <data name="Options_7DayLogClear" xml:space="preserve">
     <value>7 günden daha eski olan Günlük dosyalarını temizle</value>
@@ -1155,7 +1159,7 @@ Devam etmek istiyor musunuz? </value>
     <value>Çıktı dosyalarını otomatik olarak adlandır</value>
   </data>
   <data name="Options_CheckForUpdates" xml:space="preserve">
-    <value>Güncellemeyi Denetle</value>
+    <value>Kontrol Et</value>
   </data>
   <data name="Options_ClearCompleted" xml:space="preserve">
     <value>Kodlama tamamlandıktan sonra tamamlanan kuyruk öğelerini her zaman temizle</value>
@@ -1233,7 +1237,7 @@ Devam etmek istiyor musunuz? </value>
     <value>Medya Oynatıcı Konumu</value>
   </data>
   <data name="Options_PreventSleep" xml:space="preserve">
-    <value>Kodlama sırasında sistemin uyku moduna geçmesini önle</value>
+    <value>Kodlama sırasında sistemin uyku moduna geçmesini engelle</value>
   </data>
   <data name="Options_PreviewScanCount" xml:space="preserve">
     <value>İnceleme için ön izleme resim sayısı:</value>
@@ -1356,6 +1360,15 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Başlıkları seç:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Maksimum Süre:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Minimum Süre:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Toplam {1} öğeden {0} tanesi gösteriliyor)</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Sıraya Ekle</value>
   </data>
@@ -1385,6 +1398,18 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Hedef:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Durum:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Görev</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>İçerik</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Hiçbir Şey Yapma</value>
@@ -1495,7 +1520,7 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
     <value>Mevcut Diller:</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>Dilleri Seç:</value>
+    <value>Dilleri Seçin:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>Seçilen Diller:</value>
@@ -1699,7 +1724,7 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
     <value>Ya da buraya bir dosya, dosya kümesi veya klasör sürükleyip bırakın ...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Yardım</value>
+    <value>Kullanıcı Kılavuzu</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Tercihler</value>
@@ -1729,7 +1754,7 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
     <value>_Etkinlik Günlüğü</value>
   </data>
   <data name="MainView_CheckForUpdates" xml:space="preserve">
-    <value>_Güncellemeleri Kontrol Et</value>
+    <value>_Güncellemeler İçin Denetle</value>
   </data>
   <data name="MainView_Exit" xml:space="preserve">
     <value>_Çıkış</value>
@@ -1741,7 +1766,7 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
     <value>_Dosya</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_HandBrake Belgeleme (HTTPS)</value>
+    <value>_HandBrake Kullanıcı Kılavuzu (Çevrimiçi)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>_Yardım</value>
@@ -1774,7 +1799,7 @@ VLC ve MPC-HC desteklenmektedir. Diğer oynatıcılar da çalışabilir ancak do
     <value>_Araçlar</value>
   </data>
   <data name="OptionsView_CheckingForUpdates" xml:space="preserve">
-    <value>Güncellemeleri Kontrol Et ...</value>
+    <value>Güncellemeler kontrol ediliyor...</value>
   </data>
   <data name="OptionsView_ClearLogDirConfirm" xml:space="preserve">
     <value>Günlük dosyası dizinini temizlemek istediğinizden emin misiniz?</value>
@@ -1865,13 +1890,13 @@ Kalan Süre: {5},  Geçen Süre: {6} {7}</value>
 Aşağıdaki sözcükleri sürükleyip bırakabilir veya elle girebilirsiniz.</value>
   </data>
   <data name="FileOverwriteBehaviours_Ask" xml:space="preserve">
-    <value>Dosyanın üzerine yazılmadan önce sor</value>
+    <value>Üzerine yazmadan önce sor</value>
   </data>
   <data name="FileOverwriteBehaviours_Autoname" xml:space="preserve">
     <value>Dosyayı otomatik olarak yeniden adlandırmayı dene</value>
   </data>
   <data name="FileOverwriteBehaviours_Overwrite" xml:space="preserve">
-    <value>Dosyanın üzerine yaz</value>
+    <value>Üzerine yaz</value>
   </data>
   <data name="Options_UIBehaviour" xml:space="preserve">
     <value>Kullanıcı Arabirimi Davranışı</value>
@@ -1886,7 +1911,7 @@ Aşağıdaki sözcükleri sürükleyip bırakabilir veya elle girebilirsiniz.</v
     <value>Sesli Bildirimler</value>
   </data>
   <data name="Options_QueueCompleted" xml:space="preserve">
-    <value>Sıra Tamamlandı</value>
+    <value>İşlem Sırası Tamamlandı</value>
   </data>
   <data name="Options_WhenDoneColon" xml:space="preserve">
     <value>Bittiğinde:</value>
@@ -2086,10 +2111,10 @@ Desteklendiğinde, herhangi bir kullanıcı ön ayarı içe aktarılmış olacak
     <value>Otomatik</value>
   </data>
   <data name="Mp4Behaviour_UseM4v" xml:space="preserve">
-    <value>Her zaman M4V kullan</value>
+    <value>Daima M4V kullan</value>
   </data>
   <data name="Mp4Behaviour_UseMp4" xml:space="preserve">
-    <value>Her zaman MP4 kullan</value>
+    <value>Daima MP4 kullan</value>
   </data>
   <data name="PresetPictureSettingsMode_Custom" xml:space="preserve">
     <value>Özel</value>
@@ -2098,7 +2123,7 @@ Desteklendiğinde, herhangi bir kullanıcı ön ayarı içe aktarılmış olacak
     <value>Yok</value>
   </data>
   <data name="PresetPictureSettingsMode_SourceMaximum" xml:space="preserve">
-    <value>Her zaman Kaynak Çözünürlüğünü kullan</value>
+    <value>Daima Kaynak Çözünürlüğünü kullan</value>
   </data>
   <data name="ProcessPriority_AboveNormal" xml:space="preserve">
     <value>Normalin Üstünde</value>
@@ -2122,7 +2147,7 @@ Desteklendiğinde, herhangi bir kullanıcı ön ayarı içe aktarılmış olacak
     <value>Haftalık</value>
   </data>
   <data name="OptionsView_AlwaysUseDefaultPath" xml:space="preserve">
-    <value>Oluşturulan her yeni ad için daima varsayılan yolu kullan</value>
+    <value>Oluşturulan her yeni isim için her zaman varsayılan yolu kullan</value>
   </data>
   <data name="OptionsView_RemotePortLimit" xml:space="preserve">
     <value>Bağlantı noktası aralığı 5000 ile 32767 arasında olmalıdır</value>
@@ -2292,7 +2317,7 @@ Lütfen farklı bir ön ayar seçin.</value>
     <value>Durdur</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>Girdiğiniz kategori adı zaten mevcut. Lütfen farklı bir isim seçin.</value>
@@ -2333,6 +2358,12 @@ Lütfen farklı bir ön ayar seçin.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Kırpma ayarlama kontrollerini göster.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Kırpma Sınırlarını Göster</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Hata: Görüntü Oluşturulamadı</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Koyu Temayı Kullan</value>
   </data>
@@ -2344,6 +2375,15 @@ Lütfen farklı bir ön ayar seçin.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Tema:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Simgeler:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Tema Eşleştirme</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Renk</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(Yeniden Başlatma Gerektirir)</value>
@@ -2508,13 +2548,13 @@ Tercihler -&gt; Genel -&gt; Güncellemeleri Kontrol Et bölümündeki seçenekle
     <value>Tüm yerleşik ön ayarları sıfırlamak istediğinizden emin misiniz?</value>
   </data>
   <data name="OptionsView_ResetBuildInPresets" xml:space="preserve">
-    <value>Tüm yerleşik ön ayarları HandBrake varsayılanlarına sıfırlayın:</value>
+    <value>Tüm yerleşik ön ayarları HandBrake varsayılanlarına sıfırla:</value>
   </data>
   <data name="OptionsView_ResetBuildInPresetsNotice" xml:space="preserve">
     <value>(Kullanıcı ön ayarları sıfırlanmayacak)</value>
   </data>
   <data name="OptionsView_ResetSettingsToDefaults" xml:space="preserve">
-    <value>Tüm HandBrake ayarlarını varsayılanlara sıfırlayın:</value>
+    <value>Tüm HandBrake ayarlarını varsayılanlara sıfırla:</value>
   </data>
   <data name="Options_BuiltInPresets" xml:space="preserve">
     <value>Yerleşik Ön Ayarlar</value>
@@ -2545,7 +2585,7 @@ Yalnızca mevcut sürümdeki kuyruk dosyaları desteklenir.</value>
     <value>Bu aynı zamanda 'Bittiğinde' sekmesindeki Windows görev çubuğu bildirimlerini göster seçeneklerini de devre dışı bırakacaktır. Bu özelliği yeniden etkinleştirmek istiyorsanız bunları yeniden etkinleştirin.</value>
   </data>
   <data name="OptionsView_NotificationRemovalText" xml:space="preserve">
-    <value>HandBrake'yi Windows bildirimleri kontrol panelinden kaldırın.</value>
+    <value>HandBrake'yi Windows bildirimleri kontrol panelinden kaldır.</value>
   </data>
   <data name="OptionsView_UninstallMessageBoxHeader" xml:space="preserve">
     <value>Kaldırıldı</value>
@@ -2566,7 +2606,7 @@ Yalnızca mevcut sürümdeki kuyruk dosyaları desteklenir.</value>
     <value>{0} Görev tamam. {1} İşlenmeyi bekleyen {2} olan {3} görev üzerinde çalışıyor.</value>
   </data>
   <data name="MainView_AutonameRegenerate" xml:space="preserve">
-    <value>Yeniden Oluştur (Otomatik Adlandırma)</value>
+    <value>Yeniden Oluştur (Otomatik İsimlendir)</value>
   </data>
   <data name="MainView_OpenDirectory" xml:space="preserve">
     <value>Çıktı Konumunu Aç</value>
@@ -2596,7 +2636,7 @@ Yalnızca mevcut sürümdeki kuyruk dosyaları desteklenir.</value>
     <value>Github aracılığıyla indirin</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Geliştirme Yapılarını İndirin (HTTPS)</value>
+    <value>Geliştirme Sürümlerini İndir (Çevrimiçi)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>QuickSync Derin Bağlantı Hiper Kodlamasını Etkinleştir</value>
@@ -2664,13 +2704,16 @@ Bu, seçtiğiniz dosya kapsayıcısının sınırlamaları nedeniyle olabilir. D
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>NVEnc kodlayıcı kullanıldığında ve donanım kullanıma hazır olduğunda video kod çözme için Nvidia NVDec kullanımını tercih et</value>
   </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>AMFEnc kodlayıcısı kullanıldığında ve donanım kullanıma hazır olduğunda, video kod çözme için AMF AMFDec'in kullanımını tercih et.</value>
+  </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Donanım Desteği</value>
   </data>
   <data name="StaticPreviewViewModel_MediaError" xml:space="preserve">
     <value>Sistem bu dosyayı oynatamadı. 
 
-AV1 veya HEVC gibi belirli codec bileşenlerinin oynatılması için Microsoft Store'dan Microsoft AV1 veya HEVC codec eklentileri gerektiğini lütfen unutmayın.
+AV1 veya HEVC gibi belirli kodlayıcı bileşenlerinin oynatılması için Microsoft Store'dan Microsoft AV1 veya HEVC kodlayıcı eklentileri gerektiğini lütfen unutmayın.
 Alternatif olarak, aşağıdaki "Harici Oynatıcı Kullan" onay kutusunu işaretleyin.</value>
   </data>
   <data name="StaticPreviewView_ClosePlayer" xml:space="preserve">
@@ -2754,6 +2797,12 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Aşağıya Taşı</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Ara  ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Aramayı temizle</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Yukarıya Taşı</value>
   </data>
@@ -2767,10 +2816,10 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Uzantı Ekle</value>
   </data>
   <data name="Options_ExcludeExtensions" xml:space="preserve">
-    <value>Dosya Uzantılarını Hariç Tut:</value>
+    <value>Dışlanacak Dosya Uzantıları:</value>
   </data>
   <data name="Options_ExcludeExtensionsInfo" xml:space="preserve">
-    <value>Bir klasör incelenirken aşağıdaki dosya uzantıları göz ardı edilecektir. Liste büyük/küçük harfe duyarlı değildir. "." gerekli değildir.</value>
+    <value>Klasör taraması sırasında aşağıdaki dosya uzantıları hariç tutulacaktır. Liste büyük-küçük harf ayrımı yapmaz. Başlarına "." koymak zorunlu değildir.</value>
   </data>
   <data name="Options_ExtensionExists" xml:space="preserve">
     <value>Bu dosya uzantısı listede zaten var.</value>
@@ -2779,7 +2828,7 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Dosya İşleme (İnceleme)</value>
   </data>
   <data name="Options_RecursiveFolderScan" xml:space="preserve">
-    <value>Klasör İnceleme modunu kullanırken dizinleri yinelemeli olarak incele.</value>
+    <value>Klasör tarama modunda alt dizinleri de dahil ederek tara</value>
   </data>
   <data name="AudioView_AudioQuality" xml:space="preserve">
     <value>Ses Parçası Kalitesi</value>
@@ -2818,7 +2867,7 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Aralık Sınırları:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Kuyruğa eklenen başlıkların uzunluğunu sınırla.</value>
+    <value>Sıraya başlık eklerken aşağıdaki sınırlamaları uygula.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Aralık Sınırlarını Etkinleştir</value>
@@ -2857,16 +2906,16 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Günlük Penceresini Aç</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Özel</value>
@@ -2937,6 +2986,36 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
   <data name="MetaData_Add" xml:space="preserve">
     <value>Satır Ekle</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Meta veri alanı</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Eklenen Alanları Temizle</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Meta Verileri Sıfırla</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Seçilen başlığın meta verilerini sıfırlamak mı istiyorsunuz? Tüm meta veri değişiklikleri kaybolacaktır.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Meta verileri dışa aktar...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>"{0}" dosyası zaten mevcut. Üzerine yazmak ister misiniz?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>Aşağıdaki etiketler bu çıktı biçimi için desteklenmediğinden içe aktarılmadı:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Meta verileri içe aktarılamadı: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Meta verileri dışa aktarılamadı: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>{0}Satırda geçersiz metin meta verisi var. Beklenen anahtar=değer.</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>Hata Ayıklama Menüsü</value>
   </data>
@@ -2950,7 +3029,7 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Sıraya Ekle - Kaliteli Tarama</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Günlük dosyasını seç:</value>
+    <value>Günlük dosyası</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>Otomatik Kaydırma</value>
@@ -2986,10 +3065,10 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Otomatik Adlandırma:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Geçiş Parçası Adları</value>
+    <value>Parça Adlarını kaynaktan doğrudan aktar.</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
-    <value>Geçiş Parçası Adları</value>
+    <value>Parça Adlarını Doğrudan Aktar</value>
   </data>
   <data name="VideoColourRange_SameAsSource" xml:space="preserve">
     <value>Kaynakla Aynı</value>
@@ -3007,7 +3086,7 @@ Birden fazla eşzamanlı kodlamaya izin vermek için, Araçlar Menüsü -&gt; Te
     <value>Güncellemeden Önce</value>
   </data>
   <data name="Options_UpdateNotComplete" xml:space="preserve">
-    <value>Güncelleme kurulumu iptal edildi.</value>
+    <value>Güncellemeyi yükleme iptal edildi.</value>
   </data>
   <data name="AboutView_ReleaseNotes" xml:space="preserve">
     <value>Sürüm Notları</value>
@@ -3035,7 +3114,160 @@ Devam etmek istiyor musunuz?</value>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Kaynakla Aynı</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filtre</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Ön Ayar</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Bu filtre için ön ayarlar.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Bu filtre için ayarlamalar.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Bu filtre için özel ayarlar.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Taraklanma Giderme</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Gürültü Azaltma</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Keskinleştirmek</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Telesine etkisi giderme</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Taraklanma Algılama</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Ayrıştırma</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Karelenme azaltıcı</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Kroma Yumuşatma</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Gri Tonlama</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Renk alanı</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
     <value>Ayarlama:</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Filtre Ekla</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Bantlaşma Giderme</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Ses Geçidi</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Sıkıştırıcı</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Parça Ayarları</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Çıtırtı Temizleme</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Kırpılma Düzeltme</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT Gürültü Giderici</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans Gürültü Giderici</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Sıkıştırıcı</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Sınırlayıcı</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Diyalog Geliştirme</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Çapraz Besleme</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereo Genişletme</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Ses Şiddeti Normalizasyonu</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Tamamlananları Temizle</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Günlük Dosyaları:</value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Günlük Dizini Boyutu:</value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Parça Seçimi</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Bir kaynak yüklendiğinde, bu ayarlar hangi ses parçalarının otomatik olarak ekleneceğini ve bunların çıkış için nasıl yapılandırılacağını belirler.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Bir kaynak yüklendiğinde, bu ayarlar hangi alt yazı parçalarının otomatik olarak ekleneceğini ve bunların çıkış için nasıl yapılandırılacağını belirler.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Parça Adlandırma</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Doğrudan Aktarma Davranışı</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Çıktı ayarlarını temel alarak, çıktı parçası için otomatik olarak bir ad oluşturun.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Kaynak parça yukarıdaki kodlayıcılarla eşleşmiyorsa:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Aksi takdirde, kaynak parça yukarıdaki kodlayıcı(lar) eşleşmiyorsa :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Ara  ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Meta verileri içe aktar...</value>
   </data>
 </root>
