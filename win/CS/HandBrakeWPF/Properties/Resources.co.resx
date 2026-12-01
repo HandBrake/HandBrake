@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Arregistrà a fiura cù u nome…</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Impussibule d’arregistrà a cuprendula : {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>A cuprendula d’origine ùn hè più dispunibule à l’arregistramentu.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (scala : {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>A lista sana di i parametri di cudificatore : 
 {0}</value>
@@ -741,9 +753,6 @@ Indiziu : Ciò ch’ella ci vole à fà in casu di rimpiazzamentu di schedariu p
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Dimensioni :</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Selezzione di a traccia di fonte</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Permette a ricopia di :</value>
   </data>
@@ -894,6 +903,9 @@ Indiziu : Ciò ch’ella ci vole à fà in casu di rimpiazzamentu di schedariu p
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Rigatura d’arrutata</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Rigatura</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Aghjunghje</value>
   </data>
@@ -907,7 +919,7 @@ Indiziu : Ciò ch’ella ci vole à fà in casu di rimpiazzamentu di schedariu p
     <value>Chjode</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Cupià in u preme’papei</value>
+    <value>Cupià</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Move à manca</value>
@@ -919,7 +931,7 @@ Indiziu : Ciò ch’ella ci vole à fà in casu di rimpiazzamentu di schedariu p
     <value>Arregistrà</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Cupià in u preme’papei</value>
+    <value>Cupià</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Ghjurnale di cudificazione</value>
@@ -1351,6 +1363,15 @@ VLC è MPC-HC sò accettati. D’altri lettori ponu dinù funziunà ma ùn sò m
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Sciglite i tituli :</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Durata massima :</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Durata minima :</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Affissera di {0} nant’à {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Aghjunghje à a fila d’attesa</value>
   </data>
@@ -1380,6 +1401,18 @@ VLC è MPC-HC sò accettati. D’altri lettori ponu dinù funziunà ma ùn sò m
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Destinazione :</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Statu :</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>à</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Travagliu</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Cuntenutu</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Ùn fà nunda</value>
@@ -1490,7 +1523,7 @@ VLC è MPC-HC sò accettati. D’altri lettori ponu dinù funziunà ma ùn sò m
     <value>Lingue dispunibule :</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>Sceglie e lingue :</value>
+    <value>Selezziunà e lingue :</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>Lingue selezziunate :</value>
@@ -1694,7 +1727,7 @@ VLC è MPC-HC sò accettati. D’altri lettori ponu dinù funziunà ma ùn sò m
     <value>Osinnò depone quì, un schedariu, un inseme di schedarii o un cartulare…</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Aiutu</value>
+    <value>Guida di l’utilizatore</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Preferenze</value>
@@ -1736,7 +1769,7 @@ VLC è MPC-HC sò accettati. D’altri lettori ponu dinù funziunà ma ùn sò m
     <value>_Schedariu</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_Documentazione HandBrake (HTTPS)</value>
+    <value>Guida di l’utilizatore d’_HandBrake (in linea)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>Ai_utu</value>
@@ -2287,7 +2320,7 @@ Ci vole à sceglie una prerigatura sfarente.</value>
     <value>Piantà</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>U nome di categuria scrittu esiste dighjà. Ci vole à sceglie un nome sfarente.</value>
@@ -2328,6 +2361,12 @@ Ci vole à sceglie una prerigatura sfarente.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Affissà e cumande di rigatura di l’inquadratura.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Affissà e cunfine d’inquadratura</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Sbagliu : impussibule d’ingenerà a fiura</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Impiegà u scuru</value>
   </data>
@@ -2339,6 +2378,15 @@ Ci vole à sceglie una prerigatura sfarente.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Tema :</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icone :</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Currisponde à u tema</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Culore</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(Richiede un rilanciu)</value>
@@ -2473,7 +2521,7 @@ Pudete cambià a vostra scelta à ogni mumentu cambiendu l’ozzioni in Preferen
     <value>Mudificà u travagliu ?</value>
   </data>
   <data name="QueueView_Length" xml:space="preserve">
-    <value>Longhezza d’esciuta :</value>
+    <value>Lunghezza d’esciuta :</value>
   </data>
   <data name="QueueView_MoveToBottom" xml:space="preserve">
     <value>Dispiazzà à a fine</value>
@@ -2494,7 +2542,7 @@ Pudete cambià a vostra scelta à ogni mumentu cambiendu l’ozzioni in Preferen
     <value>Indispunibule</value>
   </data>
   <data name="QueueView_SourceLength" xml:space="preserve">
-    <value>Longhezza di a fonte :</value>
+    <value>Lunghezza di a fonte :</value>
   </data>
   <data name="Options_Reset" xml:space="preserve">
     <value>Reinizià</value>
@@ -2591,7 +2639,7 @@ Solu i schedarii di fila d’attesa da a versione attuale sò accettati.</value>
     <value>Scaricà via Github</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Scaricà e custruzzioni di sviluppu (HTTPS)</value>
+    <value>Scaricà e custruzzioni di sviluppu (in linea)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Attivà QuickSync Deep Link Hyper Encode</value>
@@ -2658,6 +2706,9 @@ Forse, ghjè una limitazione nant’à u cuntenidore di schedariu chì vo avete 
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>Preferisce l’usu di NVDec di Nvidia per discudificà e video quandu s’impiegheghja u cudificatore NVEnc è chì l’usu di u materiale hè pussibule.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Preferisce l’usu d’AMFDec di AMF per discudificà e video quandu s’impiegheghja u cudificatore NVEnc è chì l’usu di u materiale hè pussibule.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Adopru di u materiale</value>
@@ -2749,6 +2800,12 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Dispiazzà à a fine</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Ricerca…</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Squassà a ricerca</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Dispiazzà à u principiu</value>
   </data>
@@ -2813,7 +2870,7 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
     <value>Cunfine d’intervallu :</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Limità a longhezza di i tituli aghjunti à a fila d’attesa.</value>
+    <value>Appiecà quelle limitazioni quandu i tituli sò aghjunti à a fila d’attesa.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Attivà e cunfine d’intervallu</value>
@@ -2852,16 +2909,16 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
     <value>Apre a finestra di l’attività</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Persunalizata</value>
@@ -2932,6 +2989,36 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
   <data name="MetaData_Add" xml:space="preserve">
     <value>Aghjunghje una linea</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Campu di i metadati</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Squassà i campi aghjunti</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reinizià i metadati</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reinizià i metadati à u titulu selezziunatu ? Tutti i cambiamenti di metadati seranu persi.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Espurtà i metadati…</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>U schedariu « {0} » esiste dighjà. Vulete rimpiazzallu ?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>Quell’etichette ùn sò state impurtate perchè ùn sò micca accettate per stu furmatu d’esciuta : {0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Impussibule d’impurtà i metadati : {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Impussibule d’espurtà i metadati : {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Metadati di testu inaccettevule à a linea {0}. Aspittemu : chjave=valore.</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>Listinu di spannatura</value>
   </data>
@@ -2945,7 +3032,7 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
     <value>Aghjunghje à a fila d’attesa - Spazzera di qualità</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Sceglie u schedariu di ghjurnale :</value>
+    <value>Ghjurnale di messaghji :</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>Sfilarata automatica</value>
@@ -2981,7 +3068,7 @@ Per permette parechje cudificazioni simultanee, attivate st’ozzione in u listi
     <value>Dinuminazione autumatica :</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Nome di a traccia di passeghju</value>
+    <value>Nome di a traccia di passeghju da a fonte</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
     <value>Nome di a traccia di passeghju</value>
@@ -3030,7 +3117,160 @@ Vulete cuntinuà ?</value>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Listessa chì a fonte</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filtru</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Prerigatura</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Persunalizata</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Prerigature per stu filtru.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Rigature per stu filtru.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Ozzioni persunalizate per stu filtru.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Disintricciamentu</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Riduzzione di trostu</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Arrutà</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelesinema</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Scuperta di pettinera</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Dipettinera</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Sblucchime</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Allisciata cromatica</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Scala di grisgiu</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Spaziu di culore</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Rigatura :</value>
+    <value>Rigatura</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Aghjunghje un filtru</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Porta di trostu</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Cumpressore</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Parametri di a traccia</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>Riduttore di trostu FFT</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>Riduttore di trostu NLMeans</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Cumpressore</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limitatore</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Amendà u dialogu</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Cruciata di cascu</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Allargà a stereo</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Nurmalisazione di a sunurità</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Viutatura compia</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Ghjurnali di messaghji :</value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Dimensione di u cartulare di i ghjurnali :</value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Selezzione di a traccia</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Quandu una fonte hè caricata, sti parametri determineghjanu chì traccie audio sò aghjunte autumaticamente è cumu ste traccie sò cunfigurate per l’esciuta.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Quandu una fonte hè caricata, sti parametri determineghjanu chì traccie di sottutitulu sò aghjunte autumaticamente è cumu ste traccie sò cunfigurate per l’esciuta.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Dinuminazione di a traccia</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Cumpurtamentu di a ricopia</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Ingenerà autumaticamente un nome per a traccia d’esciuta basatu nant’à i parametri d’esciuta.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>S’è a traccia di fonte ùn currisponde micca à i cudechi insù :</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Osinnò, s’è a traccia di fonte ùn currisponde micca à i cudechi insù :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Ricerca…</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Impurtà i metadati…</value>
   </data>
 </root>

@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Save Image As...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Unable to save the cover art: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>The original cover art is no longer available to save.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Scale: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>編碼器參數的完整清單：
 {0}</value>
@@ -735,9 +747,6 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>尺寸：</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>選擇來源軌道</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>允許傳遞：</value>
   </data>
@@ -888,6 +897,9 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>調整銳利化</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Tune</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>新增</value>
   </data>
@@ -901,7 +913,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>關閉</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>複製到剪貼簿</value>
+    <value>Copy</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>移到左邊</value>
@@ -913,7 +925,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>儲存</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>複製到剪貼簿</value>
+    <value>Copy</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>編碼紀錄檔</value>
@@ -1243,7 +1255,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>以空格替換底線</value>
   </data>
   <data name="Options_ResetDoNothing" xml:space="preserve">
-    <value>當本程式重新啟動時，重設為「無動作」。</value>
+    <value>重新啟動本程式後，重設為「不動作」。</value>
   </data>
   <data name="Options_Scaler" xml:space="preserve">
     <value>選擇定標器：</value>
@@ -1345,6 +1357,15 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>選擇標題：</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Max Duration:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Min Duration:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Displaying {0} of {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>新增至佇列</value>
   </data>
@@ -1374,6 +1395,18 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>目的地：</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Content</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>不動作</value>
@@ -1484,7 +1517,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>可用的語言：</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>選擇語言：</value>
+    <value>Select Languages:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>已選的語言：</value>
@@ -1688,7 +1721,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>或將單一檔案、多個檔案、資料夾拖曳至此處…</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>協助</value>
+    <value>User Guide</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>偏好設定</value>
@@ -1730,7 +1763,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>檔案 (_F)</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>HandBrake 文件 (HTTPS) (_H)</value>
+    <value>_HandBrake User Guide (Online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>說明 (_H)</value>
@@ -1796,10 +1829,10 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>顯示</value>
   </data>
   <data name="MainView_ShowAddAllToQueue" xml:space="preserve">
-    <value>「新增所有項目」至佇列</value>
+    <value>將所有項目新增至佇列</value>
   </data>
   <data name="MainView_ShowAddSelectionToQueue" xml:space="preserve">
-    <value>「新增已選的項目」至佇列</value>
+    <value>將選擇的項目新增至佇列</value>
   </data>
   <data name="QueueView_PlayMediaFile" xml:space="preserve">
     <value>播放檔案</value>
@@ -1808,10 +1841,10 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>應用程式工具列</value>
   </data>
   <data name="Options_ShowToolbarAddAll" xml:space="preserve">
-    <value>在工具列顯示「新增所有項目至佇列」</value>
+    <value>在工具列顯示「將所有項目新增至佇列」</value>
   </data>
   <data name="Options_ShowToolbarAddSelection" xml:space="preserve">
-    <value>在工具列顯示「新增已選的項目」至佇列</value>
+    <value>在工具列顯示「將選擇的項目新增至佇列」</value>
   </data>
   <data name="OptionsView_HardwareDetectFailed" xml:space="preserve">
     <value>已停用硬體編碼支援。若您沒有以 "--no-hardware" 選項開啟 HandBrake，請確保系統中所有的顯示卡都使用最新的驅動程式。
@@ -1851,7 +1884,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   </data>
   <data name="OptionsView_FormatOptions" xml:space="preserve">
     <value>取代選項：
-您可以拖曳或輸入上述文字。</value>
+您可以拖曳或輸入下列文字到上方輸入框。</value>
   </data>
   <data name="FileOverwriteBehaviours_Ask" xml:space="preserve">
     <value>詢問是否覆寫檔案</value>
@@ -2281,7 +2314,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>停止</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>您輸入的分類名稱已存在，請換個名稱。</value>
@@ -2322,6 +2355,12 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>顯示裁切控制元件。</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Show Crop Boundaries</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Error: Unable to Generate Image</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>深色</value>
   </data>
@@ -2333,6 +2372,15 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>佈景主題：</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icons:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Match Theme</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Colour</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>（需要重開程式）</value>
@@ -2546,7 +2594,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>清除並解除安裝</value>
   </data>
   <data name="OptionsView_WindowsNotification" xml:space="preserve">
-    <value>在 Windows 工作列發送通知</value>
+    <value>傳送通知到 Windows 工作列。</value>
   </data>
   <data name="OptionsView_WindowsNotificationsBanner" xml:space="preserve">
     <value>Windows 通知</value>
@@ -2585,7 +2633,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>從 Github 下載</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>下載開發版（HTTPS）</value>
+    <value>Download Development Builds (Online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>啟用 QuickSync Deep Link 超編碼</value>
@@ -2652,6 +2700,9 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>在使用 Nvidia NVEnc 編碼器以及硬體可以使用的前提下，偏好使用 NVDec 來解碼視訊串流。</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Prefer use of AMF AMFDec for decoding video when using the AMFEnc encoder and the hardware is available for use.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>硬體支援</value>
@@ -2742,6 +2793,12 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>移到底部</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>移到頂端</value>
   </data>
@@ -2806,7 +2863,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>範圍限制：</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>限制加入佇列的標題長度。</value>
+    <value>Apply the following Limits when adding titles to the queue.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>啟用範圍限制</value>
@@ -2845,16 +2902,16 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>開啟紀錄視窗</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>自訂</value>
@@ -2925,6 +2982,36 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="MetaData_Add" xml:space="preserve">
     <value>新增列</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metadata field</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Clear Added Fields</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reset Metadata</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reset metadata to the selected title? All metadata changes will be lost.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Export Metadata...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>The file "{0}" already exists. Do you want to overwrite it?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>The following tags were not imported because they are unsupported for this output format:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Unable to import metadata: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Unable to export metadata: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Invalid text metadata on line {0}. Expected key=value.</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>除錯選單</value>
   </data>
@@ -2938,7 +3025,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>加入佇列 - 品質測試</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>選擇紀錄檔：</value>
+    <value>Log file:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>自動捲動</value>
@@ -2974,7 +3061,7 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
     <value>自動命名：</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>傳遞軌道名稱</value>
+    <value>Passthru Track Names from source</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
     <value>傳遞軌道名稱</value>
@@ -3023,7 +3110,160 @@ Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 0211
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>和來源一樣</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>自訂</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Presets for this filter.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Tunes for this filter.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Custom options for this filter.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Deinterlace</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Denoise</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>銳利化</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Comb Detect</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb：</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>去區塊</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Chroma Smooth</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>灰階</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>色彩空間：</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>調整：</value>
+    <value>Tune</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Add Filter</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Track Settings</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT Denoiser</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans Denoiser</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limiter</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Dialogue Enhance</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Headphone Crossfeed</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereo Widen</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Loudness Normalization</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>清除已完成的</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Log Files: </value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Log Directory Size: </value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Track Selection</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which audio tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which subtitle tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Track Naming</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Passthru Behaviour</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatically generate a name for the output track based on the output settings.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>If source track does not match the above codecs:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Otherwise, if the source track does not match the above codec(s) :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Import Metadata...</value>
   </data>
 </root>

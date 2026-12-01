@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Save Image As...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Unable to save the cover art: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>The original cover art is no longer available to save.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Scale: {1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>Lista completa dos parâmetros do codificador:
 {0}</value>
@@ -444,7 +456,7 @@ O registro de atividades pode conter mais informações.</value>
     <value>Ocorreu um Erro Desconhecido.</value>
   </data>
   <data name="OptionsViewModel_NewUpdate" xml:space="preserve">
-    <value>HandBrake {0} is now Available! Please check the website for release notes.</value>
+    <value>O HandBrake {0} já está disponível! Confira as notas de lançamento no site.</value>
   </data>
   <data name="OptionsViewModel_NoNewUpdates" xml:space="preserve">
     <value>Não há novas atualizações disponíveis.</value>
@@ -745,9 +757,6 @@ Dica: o comportamento de substituição dos arquivos pode ser controlado nas pre
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Dimensões: </value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Seleção de Faixa de Origem</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Permitir 'passthru' de: </value>
   </data>
@@ -898,6 +907,9 @@ Dica: o comportamento de substituição dos arquivos pode ser controlado nas pre
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Ajuste de Nitidez</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Ajustar</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Adicionar</value>
   </data>
@@ -911,7 +923,7 @@ Dica: o comportamento de substituição dos arquivos pode ser controlado nas pre
     <value>Fechar</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Copiar para a Área de Transferência</value>
+    <value>Copy</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Mover para Esquerda</value>
@@ -923,7 +935,7 @@ Dica: o comportamento de substituição dos arquivos pode ser controlado nas pre
     <value>Salvar</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Copiar para a área de transferência</value>
+    <value>Copy</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Log de Conversões</value>
@@ -1031,7 +1043,7 @@ Dica: o comportamento de substituição dos arquivos pode ser controlado nas pre
     <value>Pré-visualização</value>
   </data>
   <data name="MainView_ProgressStatusWithTask" xml:space="preserve">
-    <value>{0}, {1:00.00}%, Time Remaining: {2}</value>
+    <value>{0}, {1:00.00}%, Tempo restante: {2}</value>
   </data>
   <data name="MainView_Range" xml:space="preserve">
     <value>Intervalo:</value>
@@ -1355,6 +1367,15 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Escolher títulos:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Max Duration:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Min Duration:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Displaying {0} of {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Adicionar à Fila</value>
   </data>
@@ -1384,6 +1405,18 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Destino:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Content</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Não fazer nada</value>
@@ -1494,7 +1527,7 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
     <value>Idiomas Disponíveis:</value>
   </data>
   <data name="Shared_ChooseLanguages" xml:space="preserve">
-    <value>Escolher Idiomas:</value>
+    <value>Select Languages:</value>
   </data>
   <data name="Shared_ChosenLanguages" xml:space="preserve">
     <value>Idiomas Selecionados:</value>
@@ -1638,7 +1671,7 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
     <value>Codificador de vídeo:</value>
   </data>
   <data name="VideoView_ColourRange" xml:space="preserve">
-    <value>Color Range:</value>
+    <value>Faixa de cores:</value>
   </data>
   <data name="VideoView_ConstantFramerate" xml:space="preserve">
     <value>Taxa de Quadros Constante</value>
@@ -1698,7 +1731,7 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
     <value>Ou solte um arquivo, um conjunto de arquivos ou uma pasta aqui ...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Ajuda</value>
+    <value>User Guide</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Preferências</value>
@@ -1740,7 +1773,7 @@ O VLC e o MPC-HC também são compatíveis. Outros reprodutores de mídia també
     <value>Arquivo</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>Documentação do HandBrake (HTTPS)</value>
+    <value>_HandBrake User Guide (Online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>Ajuda</value>
@@ -2130,7 +2163,7 @@ Onde suportado, quaisquer predefinições de usuário serão importadas.</value>
     <value>Uma nova versão está disponível!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright (C) 2003-2026 The HandBrake Team</value>
+    <value>Direitos autorais (C) 2003-2026 Equipe do HandBrake</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>Baixo nível de bateria:</value>
@@ -2197,16 +2230,16 @@ Por favor, escolha uma predefinição diferente.</value>
     <value>Customizado (Não Limitado)</value>
   </data>
   <data name="PaddingMode_Fill" xml:space="preserve">
-    <value>Width &amp; Height</value>
+    <value>Largura e altura</value>
   </data>
   <data name="PaddingMode_Height" xml:space="preserve">
-    <value>Height (Letterbox)</value>
+    <value>Altura (formato letterbox)</value>
   </data>
   <data name="PaddingMode_None" xml:space="preserve">
     <value>Nenhum</value>
   </data>
   <data name="PaddingMode_Width" xml:space="preserve">
-    <value>Width (Pillarbox)</value>
+    <value>Largura (formato pillarbox)</value>
   </data>
   <data name="PictureSettingsView_Padding" xml:space="preserve">
     <value>Preencha:</value>
@@ -2290,7 +2323,7 @@ Por favor, escolha uma predefinição diferente.</value>
     <value>Parar</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>O nome da categoria que você inseriu já existe. Escolha um nome diferente.</value>
@@ -2331,6 +2364,12 @@ Por favor, escolha uma predefinição diferente.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Mostre os controles de ajuste do corte</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Show Crop Boundaries</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Error: Unable to Generate Image</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Use escuro</value>
   </data>
@@ -2342,6 +2381,15 @@ Por favor, escolha uma predefinição diferente.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Tema:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Icons:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Match Theme</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Colour</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(É preciso reiniciar)</value>
@@ -2448,8 +2496,8 @@ Você pode mudar a sua escolha a qualquer momento, alterando as opções em Pref
     <value>Procurar atualizações?</value>
   </data>
   <data name="OptionsViewModel_UpdateNotice" xml:space="preserve">
-    <value>- Make sure there are no pending encodes in the queue. 
-- Backup or make a note of any custom presets you have created as they may not be fully compatible with newer versions.</value>
+    <value>- Certifique-se de que não haja codificações pendentes na fila.
+- Faça o backup ou anote todas as predefinições personalizadas que você criou, pois elas podem não ser totalmente compatíveis com versões mais recentes.</value>
   </data>
   <data name="Preset_Default" xml:space="preserve">
     <value>(Padrão)</value>
@@ -2594,7 +2642,7 @@ Somente os arquivos da versão atual de fila são compatíveis.</value>
     <value>Baixe pelo Github</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Baixar as versões de desenvolvimento (HTTPS)</value>
+    <value>Download Development Builds (Online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Ativar a hipercodificação do Deep Link do QuickSync</value>
@@ -2661,6 +2709,9 @@ Isso pode ser devido a limitações do contêiner de arquivo selecionado. Consul
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>Prefira o uso do NVDec da Nvidia para fazer a decodificação de vídeo quando estiver usando o codificador NVEnc e o hardware estiver disponível para uso.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Recomenda-se o uso do AMF AMFDec para decodificar um vídeo ao utilizar o codificador AMFEnc e quando o hardware estiver disponível.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Compatibilidade de hardware</value>
@@ -2752,6 +2803,12 @@ Para permitir várias codificações simultâneas, ative o "Isolamento do proces
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Mover para baixo</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Clear search</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Mover para o Topo</value>
   </data>
@@ -2816,7 +2873,7 @@ Para permitir várias codificações simultâneas, ative o "Isolamento do proces
     <value>Limite:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Limitar o tamanho dos títulos adicionados à fila.</value>
+    <value>Apply the following Limits when adding titles to the queue.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Ativar limites</value>
@@ -2828,7 +2885,7 @@ Para permitir várias codificações simultâneas, ative o "Isolamento do proces
     <value>Começar Depois</value>
   </data>
   <data name="QueueView_QueueStartTime" xml:space="preserve">
-    <value>Queue will automatically start at:</value>
+    <value>A fila será iniciada automaticamente às:</value>
   </data>
   <data name="QueueView_EncodeShutdown" xml:space="preserve">
     <value>Encerrando codificação ...</value>
@@ -2855,16 +2912,16 @@ Para permitir várias codificações simultâneas, ative o "Isolamento do proces
     <value>Abrir a janela de registros</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Personalizado</value>
@@ -2915,125 +2972,308 @@ Para permitir várias codificações simultâneas, ative o "Isolamento do proces
     <value>Quadros</value>
   </data>
   <data name="Options_RangeModeSelection" xml:space="preserve">
-    <value>Default Range Mode for Titles:</value>
+    <value>Modo de intervalo padrão para o títulos:</value>
   </data>
   <data name="WhenDone_CustomAction" xml:space="preserve">
-    <value>Custom Action</value>
+    <value>Ação personalizada</value>
   </data>
   <data name="OptionsView_CustomActionConfig" xml:space="preserve">
-    <value>'Custom Action' Configuration:</value>
+    <value>Configuração da 'Ação personalizada':</value>
   </data>
   <data name="MainView_OpenAutonamePreferences" xml:space="preserve">
-    <value>Open Autoname Preferences</value>
+    <value>Abrir as preferências de nomeação automática</value>
   </data>
   <data name="Options_RunAction" xml:space="preserve">
-    <value>Run Script / Executable: </value>
+    <value>Executar script / arquivo executável:</value>
   </data>
   <data name="OptionsViewModel_PortableMode" xml:space="preserve">
-    <value>HandBrake is currently configured in portable mode. To update a portable install, please download the latest update from the website.</value>
+    <value>O HandBrake está configurado atualmente no modo portátil. Para atualizar uma instalação portátil, baixe a atualização mais recente do site.</value>
   </data>
   <data name="MetaData_Add" xml:space="preserve">
-    <value>Add Row</value>
+    <value>Adicionar linha</value>
+  </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metadata field</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Clear Added Fields</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Reset Metadata</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Reset metadata to the selected title? All metadata changes will be lost.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Export Metadata...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>The file "{0}" already exists. Do you want to overwrite it?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>The following tags were not imported because they are unsupported for this output format:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Unable to import metadata: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Unable to export metadata: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Invalid text metadata on line {0}. Expected key=value.</value>
   </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
-    <value>Debug Menu</value>
+    <value>Menu de depuração</value>
   </data>
   <data name="MainView_DebugExportData" xml:space="preserve">
-    <value>Export debug file (JSON)</value>
+    <value>Exportar o arquivo de depuração (JSON)</value>
   </data>
   <data name="MainView_DebugImportData" xml:space="preserve">
-    <value>Import debug file (JSON)</value>
+    <value>Importar o arquivo de depuração (JSON)</value>
   </data>
   <data name="MainView_DebugQualitySweep" xml:space="preserve">
-    <value>Add to Queue - Quality Sweep</value>
+    <value>Adicionar à fila - Verificação de qualidade</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Choose log file :</value>
+    <value>Log file:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
-    <value>Auto Scroll</value>
+    <value>Rolagem automática</value>
   </data>
   <data name="LogLevel_Minimised" xml:space="preserve">
-    <value>Minimised</value>
+    <value>Minimizado</value>
   </data>
   <data name="LogLevel_Standard" xml:space="preserve">
-    <value>Standard</value>
+    <value>Padrão</value>
   </data>
   <data name="LogLevel_Extended" xml:space="preserve">
-    <value>Extended</value>
+    <value>Ampliado</value>
   </data>
   <data name="QueueView_CancelDelayStart" xml:space="preserve">
-    <value>Cancel Delay</value>
+    <value>Cancelar atraso</value>
   </data>
   <data name="QueueView_StartQueueNow" xml:space="preserve">
-    <value>Start Queue (Immediately)</value>
+    <value>Iniciar a fila (imediatamente)</value>
   </data>
   <data name="AudioTrackNaming_None" xml:space="preserve">
     <value>Nenhum</value>
   </data>
   <data name="AudioTrackNaming_Unnamed" xml:space="preserve">
-    <value>Unnamed Only</value>
+    <value>Somente sem nome</value>
   </data>
   <data name="AudioTrackNaming_All" xml:space="preserve">
-    <value>All Tracks</value>
+    <value>Todas as trilhas</value>
   </data>
   <data name="AudioDefaultsView_NamingBehaviour" xml:space="preserve">
-    <value>Track Naming Behaviour:</value>
+    <value>Comportamento de nomenclatura da trilha:</value>
   </data>
   <data name="AudioDefaultsView_AutoNaming" xml:space="preserve">
-    <value>Autonaming:</value>
+    <value>Nomenclatura automática</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>Passthru Track Names from source</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
-    <value>Passthru Track Names</value>
+    <value>Ignorar os nomes das trilhas</value>
   </data>
   <data name="VideoColourRange_SameAsSource" xml:space="preserve">
     <value>Igual a fonte</value>
   </data>
   <data name="VideoColourRange_Full" xml:space="preserve">
-    <value>Full</value>
+    <value>Completo</value>
   </data>
   <data name="VideoColourRange_Limited" xml:space="preserve">
-    <value>Limited</value>
+    <value>Limitado</value>
   </data>
   <data name="DarkTheme_Modern" xml:space="preserve">
-    <value>Modern</value>
+    <value>Moderno</value>
   </data>
   <data name="Options_BeforeUpdating" xml:space="preserve">
-    <value>Before Updating</value>
+    <value>Antes da atualização</value>
   </data>
   <data name="Options_UpdateNotComplete" xml:space="preserve">
-    <value>The update install was cancelled. </value>
+    <value>A instalação da atualização foi cancelada.</value>
   </data>
   <data name="AboutView_ReleaseNotes" xml:space="preserve">
-    <value>Release Notes</value>
+    <value>Notas de lançamento</value>
   </data>
   <data name="Options_ReleaseNotesDesc" xml:space="preserve">
-    <value>You can find out about the latest changes to HandBrake at:</value>
+    <value>Você pode se informar sobre as últimas alterações do HandBrake em:</value>
   </data>
   <data name="PresetUiType_Menu" xml:space="preserve">
     <value>Menu</value>
   </data>
   <data name="PresetUiType_Overlay" xml:space="preserve">
-    <value>Overlay</value>
+    <value>Sobreposição</value>
   </data>
   <data name="OptionsView_PresetUiType" xml:space="preserve">
-    <value>Display toolbar preset popup as:</value>
+    <value>Exibir a janela pop-up de predefinições da barra de ferramentas como:</value>
   </data>
   <data name="QueueViewModel_CancelErrorWillBeCleared" xml:space="preserve">
-    <value>The queue currently has jobs which are in a Cancelled or Errored State. These will be cleared when the queue starts.  
+    <value>A fila contém, no momento, tarefas que estão no estado “Cancelado” ou “Com erro”. Elas serão removidas quando a fila for iniciada.
 
-Do you wish to proceed?</value>
+Deseja continuar?</value>
   </data>
   <data name="QueueView_ExportSelected" xml:space="preserve">
-    <value>Export Queue (Selected)</value>
+    <value>Exportar fila (selecionado)</value>
   </data>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Igual a fonte</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filtro</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Predefinição</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Personalizado</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Predefinições para este filtro.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Ajustes para este filtro.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Opções personalizadas para este filtro.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Desentrelaçamento</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Eliminação de ruído</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Nitidez</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Detectar comb</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Deblock</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Suavisador de chroma</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Escala de Cinza</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Espaço de cores</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Ajuste:</value>
+    <value>Ajustar</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Adicionar filtro</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Configurações da trilha</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT Denoiser</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans Denoiser</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Compressor</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Limiter</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Dialogue Enhance</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Headphone Crossfeed</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereo Widen</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Loudness Normalization</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Limpeza Concluída</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Log Files: </value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Log Directory Size: </value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Track Selection</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which audio tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>When a source is loaded, these settings determine which subtitle tracks are added automatically and how they are configured for output.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Track Naming</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Passthru Behaviour</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatically generate a name for the output track based on the output settings.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>If source track does not match the above codecs:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Otherwise, if the source track does not match the above codec(s) :</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Search ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Import Metadata...</value>
   </data>
 </root>

@@ -118,62 +118,58 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="FilterView_Deblock" xml:space="preserve">
-    <value>Deblock minskar blockiga artifakter som orsakas av videokomprimering av låg kvalitet.</value>
+    <value>Blockborttagning minskar blockiga artefakter som orsakas av videokomprimering med låg kvalitet.</value>
   </data>
   <data name="FilterView_DecombDeinterlace" xml:space="preserve">
-    <value>Välj alternativ för filtren decomb eller deinterlace.
+    <value>Välj alternativen Decomb eller Deinterlace.
 
-Filtret decomb avflätar selektivt bildrutor som verkar vara interlaced.
-Detta kommer att bibehålla kvaliteten i bildrutor som inte är interlaced.
+Decomb-filtret avflätar selektivt bildrutor som verkar vara sammanflätade. Detta bevarar kvaliteten i bildrutor som inte är sammanflätade.
 
-Filtret classic deinterlace verkställs på alla bildrutor.
-Bildrutor som inte är interlaced kommer att få viss kvalitetsförsämring.</value>
+Det klassiska avflätningsfiltret tillämpas på alla bildrutor. Bildrutor som inte är sammanflätade får en viss kvalitetsförsämring.</value>
   </data>
   <data name="FilterView_Denoise" xml:space="preserve">
-    <value>Denoise minskar eller tar bort synligheten för grus och korn. Detta kan förbättra komprimeringseffektiviteten och skapa videor med högre kvalitet med mindre filstorlekar. För kraftiga inställningar för Denoise kan skada bildkvaliteten genom att förkasta detaljer.
+    <value>Brusreducering minskar eller tar bort synligt brus och korn. Detta kan förbättra komprimeringseffektiviteten och ge video av högre kvalitet med mindre filstorlekar. Alltför starka brusreduceringsinställningar kan skada bildkvaliteten genom att detaljer försvinner.
 
-NLMeans är ett Denoise-filter för högre kvalitet till bekostnad av hastighet. Använd där kvalitet är mer viktig än hastighet.
+NLMeans är ett brusreduceringsfilter av hög kvalitet, på bekostnad av hastighet. Använd det när kvalitet är viktigare än hastighet.
 
-HQDN3D är ett adaptivt lågpassfilter, snabbare än NLMeans men mindre effektiv att behålla findetaljer.</value>
+HQDN3D är ett adaptivt lågpassfilter, snabbare än NLMeans men mindre effektivt för att bevara fina detaljer.</value>
   </data>
   <data name="FilterView_Detelecine" xml:space="preserve">
-    <value>Detelecine tar bort kamliknande artefakter som ett resultat av telecine, en process för att konvertera bildrutor från film till television.</value>
+    <value>Detelecine tar bort kamliknande artefakter som uppstår vid telecine, en process som konverterar bildfrekvens från film till TV.</value>
   </data>
   <data name="FilterView_Grayscale" xml:space="preserve">
-    <value>Gråskala tar bort färgkomponenten för videon. Ofta refererad till som svartvit video.</value>
+    <value>Gråskala tar bort videons färgkomponent. Detta kallas ofta svartvit video.</value>
   </data>
   <data name="MainView_Destination" xml:space="preserve">
-    <value>Målsökväg, inklusive katalog och filnamn. Detta är där din nya video kommer att skapas och vad den ska ha för namn.</value>
+    <value>Målsökväg, inklusive katalog och filnamn. Här skapas din nya video och får sitt namn.</value>
   </data>
   <data name="MainView_IpodAtom" xml:space="preserve">
     <value>Lägg till en speciell MP4-markör för att tillåta uppspelning på uråldriga iPod-enheter av femte generationen från cirka 2006. Andra inställningar kan påverka kompatibiliteten.</value>
   </data>
   <data name="MainView_Mux" xml:space="preserve">
-    <value>Containerformat. Video, ljud och andra spår kombineras till en enda fil av denna typ. Påverkar kompatibiliteten.</value>
+    <value>Behållarformat. Video, ljud och andra spår kombineras till en enda fil av denna typ. Påverkar kompatibiliteten.</value>
   </data>
   <data name="MainView_Optimise" xml:space="preserve">
-    <value>Optimera MP4 för progressive hämtning. After kodningen är färdig kommer datat att organiseras om och skrivas om för att tillåta omedelbar uppspelning över ett nätverk, utan att behöva hämta ner hela filen.</value>
+    <value>Optimera MP4 för progressiv hämtning. När kodningen är klar organiseras data om och skrivs om så att filen kan spelas upp direkt över ett nätverk utan att hela filen behöver hämtas.</value>
   </data>
   <data name="MainView_Range" xml:space="preserve">
-    <value>Omfångsval av källa. Alla kapitel väljs och hela källan kodas som standard.</value>
+    <value>Val av källomfång. Som standard väljs alla kapitel och hela källan kodas.</value>
   </data>
   <data name="MainView_Title" xml:space="preserve">
     <value>Titel eller videoklipp att koda.
-Blu-ray och dvd-källor har ofta flera titlar, den längsta av dessa är oftast själva filmen</value>
+Blu-ray och DVD-källor har ofta flera titlar, den längsta av dessa är oftast själva filmen</value>
   </data>
   <data name="PictureSettingsView_Anamorphic" xml:space="preserve">
-    <value>Anamorfisk tillåter godtyckliga lagringsdimensioner samtidigt som ursprungliga bildförhållanden bibehålls under uppspelning.
+    <value>Anamorfisk tillåter godtyckliga lagringsdimensioner samtidigt som det ursprungliga bildförhållandet bevaras vid uppspelning.
 
-None inaktiverar anamorfisk. Lagringsdimensionerna för video och skärmdimensioner kommer att vara identiska. Endast användbar för kompatibilitet med vissa gamla enheter.
+None inaktiverar anamorfisk. Videons lagrings- och visningsdimensioner blir identiska. Endast användbart för kompatibilitet med vissa äldre enheter.
 
-Automatic maximerar lagringsupplösningen samtidigt som ursprunglig skärmbildförhållande bibehålls. Rekommenderas.
+Automatic maximerar lagringsupplösningen samtidigt som det ursprungliga visningsbildförhållandet bevaras. Rekommenderas.
 
-Loose är liknande som Auto, men försöker att bibehålla bildförhållandet för lagring. Detta kan resultera i en viss ökad lagringsupplösning jämfört med Auto.
-
-Custom tillåter manuell inställningar av alla parametrar. Användbart för att korrigera en felaktig skärmupplösning för en källa och för proffs som behöver avancerade kontroller för efterbehandling.</value>
+Custom låter dig ange alla parametrar manuellt. Användbart för att korrigera ett felaktigt visningsbildförhållande i källan och för yrkesanvändare som behöver avancerad kontroll vid efterbearbetning.</value>
   </data>
   <data name="PictureSettingsView_AutoCrop" xml:space="preserve">
-    <value>Beskär automatiskt svarta sorgkanter runt kanten för videon.</value>
+    <value>Beskär automatiskt svarta kanter runt videobilden.</value>
   </data>
   <data name="PictureSettingsView_CropBottom" xml:space="preserve">
     <value>Beskär videon från botten.</value>
@@ -188,26 +184,26 @@ Custom tillåter manuell inställningar av alla parametrar. Användbart för att
     <value>Beskär videon från toppen.</value>
   </data>
   <data name="PictureSettingsView_Height" xml:space="preserve">
-    <value>Detta är höjden som videon kommer att lagras med.
-De faktiska storleksdimensionerna kommer att skilja sig om bildpunkternas förhållande inte är 1:1.</value>
+    <value>Här anges höjden som videon lagras med.
+Visningsdimensionerna skiljer sig om bildpunktsförhållandet inte är 1:1.</value>
   </data>
   <data name="PictureSettingsView_ManualCrop" xml:space="preserve">
     <value>Beskär videon manuellt.</value>
   </data>
   <data name="PictureSettingsView_Modulus" xml:space="preserve">
-    <value>Justera lagringsdimensioner efter multiplar av detta värde.
+    <value>Anpassa lagringsdimensionerna till multiplar av detta värde.
 
-Denna inställning är endast nödvändig för kompatibilitet med vissa enheter.
-Du bör använda 2 såvida inte du upplever kompatibilitetsproblem.</value>
+Den här inställningen behövs endast för kompatibilitet med vissa enheter.
+Använd 2 om du inte får kompatibilitetsproblem.</value>
   </data>
   <data name="PictureSettingsView_PAR" xml:space="preserve">
-    <value>Bildpunktsförhållande definierar formen för bildpunkterna.
-Ett förhållande på 1:1 definierar en fyrkantig bildpunkt. Andra värden definierar rektangulära former.
-Uppspelare kommer att skala bilden för att kunna uppnå angivet förhållande.</value>
+    <value>Bildpunktsförhållandet anger formen på bildpunkterna.
+Ett förhållande på 1:1 ger kvadratiska bildpunkter. Andra värden ger rektangulära bildpunkter.
+Uppspelare skalar bilden för att uppnå det angivna bildförhållandet.</value>
   </data>
   <data name="PictureSettingsView_Width" xml:space="preserve">
-    <value>Detta är bredden som videon kommer att lagras med.
-De faktiska storleksdimensionerna kommer att skilja sig om bildpunkternas förhållande inte är 1:1.</value>
+    <value>Här anges bredden som videon lagras med.
+Visningsdimensionerna skiljer sig om bildpunktsförhållandet inte är 1:1.</value>
   </data>
   <data name="QueueView_DeleteJob" xml:space="preserve">
     <value>Ta bort jobbet från kön.</value>
@@ -219,11 +215,11 @@ De faktiska storleksdimensionerna kommer att skilja sig om bildpunkternas förh�
     <value>Skicka jobbet tillbaka till huvudfönstret för redigering.</value>
   </data>
   <data name="Video_AvgBitrate" xml:space="preserve">
-    <value>Ställer in genomsnittlig bitfrekvens.
+    <value>Ställer in genomsnittlig bithastighet.
 
-Den momentana bitfrekvensen kan vara högre eller lägre vid någon tidpunkt.
-Men den genomsnittliga över lång tid kommer vara värdet som anges här.  Om
-du behöver begränsa momentan bitfrekvens, se inställningarna för x264's 
+Den momentana bithastigheten kan vara mycket högre eller lägre vid en viss tidpunkt.
+Men genomsnittet över en längre tid blir det värde som anges här. Om du behöver
+begränsa den momentana bithastigheten kan du se x264:s inställningar för
 vbv-bufsize och vbv-maxrate.</value>
   </data>
   <data name="Video_ConstantFramerate" xml:space="preserve">
@@ -233,16 +229,14 @@ vbv-bufsize och vbv-maxrate.</value>
     <value>Tillgängliga videokodare.</value>
   </data>
   <data name="Video_EncoderTune" xml:space="preserve">
-    <value>Justera inställningar för att optimera för vanliga scenarior.
+    <value>Justera inställningar för att optimera vanliga scenarier.
 
-Detta kan förbättra effektiviteten för specifika källor med olika
-defekter för utdatafilen.  Ändringar kommer att verkställas efter 
-förvalet men innan alla andra parametrar.</value>
+Detta kan förbättra effektiviteten för vissa egenskaper hos källan eller utdatafilen. Ändringarna tillämpas efter förinställningen men före alla andra parametrar.</value>
   </data>
   <data name="Video_ExtraOpts" xml:space="preserve">
-    <value>Ytterligare kodningsinställningar.
+    <value>Ytterligare kodarinställningar.
 
-Kolonseparerad lista med koderalternativ.</value>
+Kolonavgränsad lista med kodaralternativ.</value>
   </data>
   <data name="Video_FastDecode" xml:space="preserve">
     <value>Minska avkodarens CPU-användning.
@@ -255,27 +249,26 @@ Ställ in denna om din enhet kämpar med att spela upp utdata (förlorade bildru
 'Samma som källa' rekommenderas. Om din källvideo har en variabel bildfrekvens så kommer 'Samma som källa' att behålla den.</value>
   </data>
   <data name="Video_Level" xml:space="preserve">
-    <value>Ställer in och försäkrar giltighet med angiven nivå.
+    <value>Ställer in och säkerställer att den angivna nivån följs.
 
 Åsidosätter alla andra inställningar.</value>
   </data>
   <data name="Video_PeakFramerate" xml:space="preserve">
-    <value>Aktiverar utdata med variabel bildfrekvens med högsta frekvensen bestämd av inställningen bildfrekvens.</value>
+    <value>Aktiverar utdata med variabel bildfrekvens. Den högsta bildfrekvensen bestäms av inställningen för bildfrekvens.</value>
   </data>
   <data name="Video_Presets" xml:space="preserve">
-    <value>Justera koderinställningar för att öka komprimeringseffektiviteten mot kodningshastighet.
+    <value>Justerar kodarinställningar för att balansera komprimeringseffektivitet och kodningshastighet.
 
-Detta fastställer dina standardinställningar för kodaren.
-Sträng för Justeringar, profiler, nivåer och avancerade alternativ kommer att tillåmpas för detta.
-Du bör oftast ställa in detta alternativ till det långsammaste som du orkar eftersom
-långsamma inställningar resulterar i bättre kvalitet eller mindre filer.
+Detta anger dina standardinställningar för kodaren.
+Justeringar, profiler, nivåer och strängen med avancerade alternativ tillämpas på detta.
+Du bör i allmänhet välja den långsammaste inställning du kan acceptera, eftersom långsammare inställningar ger bättre kvalitet eller mindre filer.
 
-Justera draglisten till höger för att öka komprimeringseffektiviteten på bekostnad av
-kodningshastighet, eller till höger för att öka kodningshastigheten på bekostnad
-av komprimeringseffektiviten.</value>
+Justera reglaget åt höger för att öka komprimeringseffektiviteten på bekostnad av kodningshastigheten, eller åt vänster för att öka kodningshastigheten på bekostnad av komprimeringseffektiviteten.</value>
   </data>
   <data name="Video_Profile" xml:space="preserve">
-    <value>Ställer in och försäkrar giltighet med angivna profilen.</value>
+    <value>Ställer in och säkerställer att den angivna profilen följs.
+
+Åsidosätter alla andra inställningar.</value>
   </data>
   <data name="Video_Quality" xml:space="preserve">
     <value>Ställer in önskad kvalitetsfaktor.
@@ -293,15 +286,14 @@ Skalan för FFMpeg och Theora är mer linjär.
 Dessa kodare har inte ett förlustfritt läge.</value>
   </data>
   <data name="Video_TurboAnalysisPass" xml:space="preserve">
-    <value>Använd inställningar som snabbar på saker under analyspasset för en flerpasskodning.</value>
+    <value>Använd inställningar som snabbar på saker under analyspasset för kodning med flera pass.</value>
   </data>
   <data name="Video_MultiPass" xml:space="preserve">
-    <value>Genomföra en flerpasskodning.
+    <value>Genomför kodning med flera pass.
 
-Alternativet 'Bitfrekvens' är en nödvändig förutsättning. Under analys-
-passen kommer statistik om videon att samlas in. Därefter i det slutgiltiga 
-passet kommer denna statistik att användas för att göra allokeringsbeslut 
-för bitfrekvensen.</value>
+Alternativet ”Bithastighet” krävs. Under analyspassen samlas statistik om
+videon in. I det slutliga passet används statistiken sedan för att
+fördela bithastigheten.</value>
   </data>
   <data name="Video_VariableFramerate" xml:space="preserve">
     <value>Aktiverar utdata med variabel bildfrekvens.
@@ -309,32 +301,32 @@ för bitfrekvensen.</value>
 VFR är inte kompatibel med vissa uppspelare.</value>
   </data>
   <data name="MainView_WhenDone" xml:space="preserve">
-    <value>När HandBrake har färdigställt den aktuella kön eller kodning så kommer denna åtgärd att genomföras.</value>
+    <value>När HandBrake har slutfört den aktuella kön eller kodningen utför programmet denna åtgärd.</value>
   </data>
   <data name="MainView_Browse" xml:space="preserve">
     <value>Bläddra för att välja en ny målsökväg och filnamn för din kodning.</value>
   </data>
   <data name="MainView_Angle" xml:space="preserve">
-    <value>Videovinkel att koda. Endast tillämpningsbar på flervinkliga dvd och Blu-ray.</value>
+    <value>Videovinkel att koda. Gäller endast DVD och Blu-ray med flera vinklar.</value>
   </data>
   <data name="MainView_AddPreset" xml:space="preserve">
-    <value>Lägg till nytt förval.</value>
+    <value>Lägg till en ny förinställning.</value>
   </data>
   <data name="MainView_PresetAdditionalOptions" xml:space="preserve">
-    <value>Ytterligare förvalsalternativ.</value>
+    <value>Ytterligare förinställningsalternativ.</value>
   </data>
   <data name="MainView_Presets" xml:space="preserve">
-    <value>Förval är grupper av kodarinställningar anpassade för specifika scenarior. Välj den som närmast matchar dina önskemål.
-
-Åsidosätter alla kodarinställningar. Inställningar kan justeras ytterligare efter att ett förval valts.</value>
+    <value>Förinställningar är grupper av kodningsinställningar anpassade för specifika scenarier. Välj den som bäst motsvarar ditt syfte.
+ 
+ Åsidosätter alla kodningsinställningar. Inställningarna kan justeras ytterligare efter att en förinställning har valts.</value>
   </data>
   <data name="MainView_RemovePreset" xml:space="preserve">
-    <value>Ta bort valt förval.</value>
+    <value>Ta bort den valda förinställningen.</value>
   </data>
   <data name="SourceSelection_TitleSpecific" xml:space="preserve">
-    <value>Vissa källor kan innehålla fler än ett videoklipp, eller en samling titlar. Blu-ray och dvd-källor har ofta flera titlar.
+    <value>Vissa källor kan innehålla fler än ett videoklipp eller en samling titlar. Blu-ray- och DVD-källor har ofta flera titlar.
 
-Om du vet den specifika titeln som du önskar att koda så kan du ange den här och HandBrake kommer att läsa in endast den istället för varenda titel i källfilen. Lämna detta fält tomt om du inte vet.</value>
+Om du känner till den specifika titel du vill koda kan du ange den här, och HandBrake läser då endast in den i stället för varje titel i källfilen. Lämna annars fältet tomt.</value>
   </data>
   <data name="FilterView_CustomDenoiseParams" xml:space="preserve">
     <value>Anpassade parametrar för Denoise.
@@ -348,34 +340,34 @@ Syntax för HQDN3D: y-spatial=y:cb-spatial=c:cr-spatial=c:y-temporal=y:cb-tempor
 Standard för HQDN3D: y-spatial=3:cb-spatial=2:cr-spatial=2:y-temporal=2:cb-temporal=3:cr-temporal=3</value>
   </data>
   <data name="FilterView_DenoisePreset" xml:space="preserve">
-    <value>Förval för filtret denoise. Anger styrkan för filtret.</value>
+    <value>Förinställning för brusreducering. Anger filtrets styrka.</value>
   </data>
   <data name="FilterView_DenoiseTune" xml:space="preserve">
-    <value>Justera Denoise. Justerar ytterligare förvalet Denoise för att optimera inställningar för specifika scenarior.
+    <value>Finjustering av Denoise. Justerar ytterligare Denoise-förinställningen för att optimera inställningar för specifika scenarier.
 
-None använder standardinställningar för förvalet.
+None använder förinställningens standardinställningar.
 
-Film förfinar inställningar att använda för mestadels vanligt filminnehåll.
+Film förfinar inställningarna för innehåll med verkliga motiv.
 
-Grain behandlar endast färgkanalerna. Användbart för att behålla filmliknande artefakter av luminanskorn men också minska eller ta bort färggrus.
+Grain bearbetar endast färgkanalerna. Användbart för att bevara luminansbrusets filmlika utseende samtidigt som färgbrus reduceras eller tas bort.
 
-High Motion mindksar färgsmetning i scener med stora rörelser genom att undvika tidsmässig behandling av färgkanaler. Användbart för sport- och actionvideor.
+High Motion minskar färgsmetning i scener med snabba rörelser genom att undvika tidsmässig bearbetning av färgkanalerna. Användbart för sport- och actionvideor.
 
-Animation är användbar för animerade filmer såsom anime och tecknad film.
+Animation är användbar för traditionell animation, exempelvis anime och tecknad film.
 
-Tape är användbar för analoga bandkällor med låg detaljnivå såsom VHS, där Film inte producerar ett önskvärt resultat.
+Tape är användbar för analoga bandkällor med låg detaljnivå, exempelvis VHS, när Film inte ger önskat resultat.
 
-Sprite är användbar för tvådimensionella spel (1-/4-/8-/16 bitar). Sprite är inte designad för videor med high definition (HD).</value>
+Sprite är användbar för tvådimensionella spel med 1, 4, 8 eller 16 bitar. Sprite är inte utformad för HD-video.</value>
   </data>
   <data name="FilterView_Deinterlace" xml:space="preserve">
-    <value>Deinterlace tar bort kamliknande artefakter från bilden.
+    <value>Avflätning tar bort kamliknande artefakter från bilden.
 
-Bwdif och Yadif är två populära och snabba deinterlacers.
+Bwdif och Yadif är två populära och snabba avflätare.
 
 Decomb växlar mellan flera interpoleringsalgoritmer för hastighet och kvalitet.</value>
   </data>
   <data name="FilterView_DeinterlaceCustom" xml:space="preserve">
-    <value>Anpassade parametrar för Custom Deinterlace.
+    <value>Anpassade parametrar för avflätning.
  
  Syntax för Bwdif och Yadif: mode=m:parity=p
  
@@ -386,21 +378,21 @@ Decomb växlar mellan flera interpoleringsalgoritmer för hastighet och kvalitet
  Standard för Decomb: mode=7</value>
   </data>
   <data name="FilterView_DeinterlacePreset" xml:space="preserve">
-    <value>Filterförvalet Deinterlace.
+    <value>Förinställning för avflätningsfiltret.
 
-Default är välbalanserad för hastighet och kvalitet.
+Default är väl avvägd för hastighet och kvalitet.
 
-Skip Spatial Check låter Yadif hoppa över korrigeringar av vissa undvikbara artefakter för en liten hastighetsökning.
+Skip Spatial Check gör att Yadif kan hoppa över korrigering av vissa undvikbara artefakter för en liten hastighetsökning.
 
-EEDI2 använder en långsammare interpoleringsalgoritm med högre kvalitet för Decomb. Användbar för de flera svåra källor.
+EEDI2 använder en långsammare interpoleringsalgoritm med högre kvalitet för Decomb. Användbart för de svåraste källorna.
 
-Bob försöker att bättre behålla rörelser för en viss minskning av upplevd upplösning.</value>
+Bob försöker bättre bevara rörelser, men med en liten försämring av den upplevda upplösningen.</value>
   </data>
   <data name="FilterView_Flip" xml:space="preserve">
     <value>Vänder (speglar) bilden på den horisontella axeln.</value>
   </data>
   <data name="FilterView_InterlaceDetection" xml:space="preserve">
-    <value>Interlace Detection, när aktiverat, låter filtret Deinterlace att endast behandla interlaced videobildrutor.</value>
+    <value>När sammanflätningsidentifiering är aktiverad behandlar avflätningsfiltret endast sammanflätade bildrutor.</value>
   </data>
   <data name="FilterView_InterlaceDetectionCustom" xml:space="preserve">
     <value>Anpassade parametrar för Custom Interlace Detection.
@@ -410,16 +402,16 @@ Bob försöker att bättre behålla rörelser för en viss minskning av upplevd 
  Standard: mode=3:spatial-metric=2:motion-thresh=1:spatial-thresh=1:filter-mode=2:block-thresh=40:block-width=16:block-height=16</value>
   </data>
   <data name="FilterView_Rotate" xml:space="preserve">
-    <value>Rotera bilden inkrementellt 90 grader medurs.</value>
+    <value>Rotera bilden 90 grader medurs i taget.</value>
   </data>
   <data name="MainView_Duration" xml:space="preserve">
     <value>Längden för valt källomfång i Timmar:Minuter:Sekunder</value>
   </data>
   <data name="PictureSettingsView_KeepAR" xml:space="preserve">
-    <value>Behåll bildförhållande upprätthåller det ursprungliga skärmförhållandet för källan. Inaktivering av detta kan resultera i utdragen eller ihoptryckt bild.</value>
+    <value>Behåll bildförhållande bevarar källans ursprungliga visningsbildförhållande. Om det inaktiveras kan bilden dras ut eller tryckas ihop.</value>
   </data>
   <data name="FilterView_CustomSharpenParams" xml:space="preserve">
-    <value>Anpassade parametrar för Custom Sharpen.
+    <value>Anpassade parametrar för skärpning.
 
 Syntax för Unsharp: y-strength=y:y-size=y:cb-strength=c:cb-size=c:cr-strength=c:cr-size=c
 
@@ -430,35 +422,35 @@ Syntax för Lapsharp: y-strength=y:y-kernel=y:cb-strength=c:cb-kernel=c:cr-stren
 Standard för Lapsharp: y-strength=0.2:y-kernel=isolap:cb-strength=0.2:cb-kernel=isolap</value>
   </data>
   <data name="FilterView_Sharpen" xml:space="preserve">
-    <value>Sharpening förbättrar synliga detaljer och speciellt kanter. För kraftiga inställningar för Sharpen kan skada bildkvaliteten genom att skapa ringliknande artefakter och förstärkningsgrus, som kan minska komprimeringseffektiviteten.
+    <value>Skärpning framhäver detaljer, särskilt kanter. Alltför starka Sharpen-inställningar kan skada bildkvaliteten genom att skapa ringartefakter och förstärka brus, vilket kan minska komprimeringseffektiviteten.
 
-Unsharp är ett allmänt maskeringsfilter för oskärpa. Det förstärker genom utsuddning och beräknar sedan skillnaden mellan den suddiga bilden och originalet.
+Unsharp är ett allmänt filter för oskarp maskning. Det skärper genom att först göra bilden oskarp och sedan beräkna skillnaden mellan den oskarpa bilden och originalet.
 
-Lapsharp är skärpan genom convolution kernels ungefärliga Laplacian-kantfilter, vilket ibland producerar en högre kvalitet än maskning för oskärpa.</value>
+Lapsharp skärper med konvolutionskärnor som approximerar Laplace-kantfilter och kan ibland ge bättre resultat än oskarp maskning.</value>
   </data>
   <data name="FilterView_SharpenPreset" xml:space="preserve">
-    <value>Förval för filtret sharpen. Anger styrkan för filtret.</value>
+    <value>Förinställning för skärpningsfiltret. Anger filtrets styrka.</value>
   </data>
   <data name="FilterView_SharpenTune" xml:space="preserve">
-    <value>Justera Sharpen. Justerar ytterligare förvalet Sharpen för att optimera inställningar för specifika scenarior.
+    <value>Finjustering av Sharpen. Justerar ytterligare Sharpen-förinställningen för att optimera inställningar för specifika scenarier.
 
-None använder standardinställningar för förvalet.
+None använder förinställningens standardinställningar.
 
-Unsharp kan justeras för Ultrafine, Fine, Medium, Coarse eller Very Coarse sharpening. Välj en baserat på bildupplösningen för utdata och detaljrikedom att förbättra.
+Unsharp kan finjusteras för Ultrafine-, Fine-, Medium-, Coarse- eller Very Coarse-skärpning. Välj efter utdatabildens upplösning och den detaljgrad som ska förbättras.
 
-Lapsharp's Film justerar inställningar att använda med de flesta med rörligt material. Film använder en isotropisk Laplacian kernel för att skärpa alla kanter på liknande sätt och luminance (ljusstyrka) information är skärpt mer än chrominance (färg) information.
+Lapsharps Film-finjustering förfinar inställningarna för innehåll med verkliga motiv. Film använder en isotropisk Laplace-kärna för att skärpa alla kanter på liknande sätt; luminansinformation (ljusstyrka) skärps mer än krominansinformation (färg).
 
-Lapsharp's Grain justeras liknande som Film, men använder en isotropisk Laplacian of Gaussian kernel för att minska effekten på grus och korn. Använd för att bibehålla grus och som ett allmänt alternativ till Film.
+Lapsharps Grain-finjustering liknar Film, men använder en isotropisk Laplace-of-Gaussian-kärna för att minska påverkan på brus och korn. Användbar för att bevara korn och som ett allmänt alternativ till Film-finjusteringen.
 
-Lapsharp's Animation justeras för att användas för animation såsom anime och tecknad film. Animation är identisk till Film men totala styrkan är minskad för att undvika att artefakter skapas.
+Lapsharps Animation-finjustering är användbar för traditionell animation, exempelvis anime och tecknad film. Animation är identisk med Film, men den övergripande styrkan minskas för att undvika artefakter.
 
-Lapsharp's Sprite justeras för att användas för tvådimensionella spel (1-/4-/8-/16-bitar). Sprite använder en 4-neighbor Laplacian kernel som förbättrar vertikala och horisontella kanter mer än diagonala kanter.</value>
+Lapsharps Sprite-finjustering är användbar för tvådimensionella spel med 1, 4, 8 eller 16 bitar. Sprite använder en Laplace-kärna med fyra grannar som förstärker vertikala och horisontella kanter mer än diagonala kanter.</value>
   </data>
   <data name="MainView_AlignAVStart" xml:space="preserve">
     <value>Justerar de initiala tidsstämplarna för alla ljud- och videoströmmar genom att sätta in svarta bildrutor eller att tappa bildrutor. Kan förbättra synk för ljud/video för trasiga uppspelare som inte förstår MP4-redigeringslistor.</value>
   </data>
   <data name="MainView_PresetOptionsContextMenu" xml:space="preserve">
-    <value>Alternativ för att kontrollera förval.</value>
+    <value>Alternativ för att styra förinställningar.</value>
   </data>
   <data name="MainView_EndPoint" xml:space="preserve">
     <value>Slutpunkten för detta omfång.</value>
@@ -467,38 +459,38 @@ Lapsharp's Sprite justeras för att användas för tvådimensionella spel (1-/4-
     <value>Startpunkten för detta omfång.</value>
   </data>
   <data name="OptionsView_AlwaysUseDefaultPath" xml:space="preserve">
-    <value>När aktiverad kommer systemet för automatisk namngivning att alltid använda standardsökvägen. 
-När inaktiverad kommer den använda sökvägen i målrutan i huvudfönstret om den är angiven där, annars kommer den använda standardsökvägen.</value>
+    <value>När den är aktiverad använder systemet för automatisk namngivning alltid standardsökvägen.
+När den är inaktiverad används sökvägen i målrutan i huvudfönstret, om en sådan har angetts; annars används standardsökvägen.</value>
   </data>
   <data name="FiltersView_ColourSpace" xml:space="preserve">
-    <value>Colourspace-filter.</value>
+    <value>Färgrymdsfilter.</value>
   </data>
   <data name="FiltersView_ChromaSmooth" xml:space="preserve">
-    <value>Chroma Smooth-filter</value>
+    <value>Kromautjämningsfilter</value>
   </data>
   <data name="PictureSettingsView_PaddingCustomColourTooltip" xml:space="preserve">
     <value>Detta fält accepterar RGB-värden såsom: "0xFF0000" eller engelska färgnamn såsom "red". Se filterdokumentationen för utfyllnad för en fullständig lista över namngivna färger.</value>
   </data>
   <data name="SubtitlesView_BurnIn" xml:space="preserve">
-    <value>Brönn in undertexter till videoströmmen.
+    <value>Bränn in undertexter i videoströmmen.
 
-Observera att detta kommer automatiskt väljas om källans undertextspårformat inte stöds i utdatans filtyp.
+Observera att detta väljs automatiskt om källans undertextspårformat inte stöds av utdatafiltypen.
 
-Till exempel så stöds inte PGS-undertexter i MP4</value>
+PGS-undertexter stöds till exempel inte i MP4.</value>
   </data>
   <data name="OptionsView_PresetDisplayModes" xml:space="preserve">
-    <value>Platta - Förval visas som en platt lista.
-Delvis platta - De sista åtta användarförvalen visas som en platt lista följt av alla förval som listas i kategorier.
-Kategorier - Alla förval visas i en undermeny per kategori.</value>
+    <value>Platt – förinställningarna visas som en platt lista.
+Delvis platt – de senaste åtta användarförinställningarna visas som en platt lista, följd av alla förinställningar i en kategorilista.
+Kategorier – alla förinställningar visas i en undermeny per kategori.</value>
   </data>
   <data name="AudioView_AudioDefaults" xml:space="preserve">
-    <value>Konfigurera beteendet som bestämmer hur denna flik automatiskt lägger till ljudspår när en ny källa eller titel väljs</value>
+    <value>Konfigurera beteendet som bestämmer hur denna flik automatiskt lägger till ljudspår när en ny källa eller titel väljs.</value>
   </data>
   <data name="BehavioursReload" xml:space="preserve">
     <value>Uppdatera listan nedan baserat på konfigurerade beteenden.</value>
   </data>
   <data name="SubtitleView_SubtitleDefaults" xml:space="preserve">
-    <value>Konfigurera beteendet som bestämmer hur denna flik automatiskt lägger till undertextspår när en ny källa eller titel väljs</value>
+    <value>Konfigurera beteendet som bestämmer hur denna flik automatiskt lägger till undertextspår när en ny källa eller titel väljs.</value>
   </data>
   <data name="OptionsView_SendFileToArguments" xml:space="preserve">
     <value>Följande miljövariabler är alltid inställda:
@@ -506,18 +498,18 @@ HB_SOURCE
 HB_DESTINATION
 HB_EXIT_CODE
 
-Möjliga avslutskoder är som följer:
-0 : Successful
-2 : Input Arguments Error
-3 : Failed to Initialise 
-4 : Unknown Error
-5 : Error reading source file.
+Möjliga avslutskoder är följande:
+0 : Lyckades
+2 : Fel i indataargument
+3 : Kunde inte initieras
+4 : Okänt fel
+5 : Fel vid läsning av källfilen.
 
-Observera att felkoder är efter bästa insats och kanske inte alltid är helt korrekta.
-Det rekommenderas att utdatafilen valideras innan du genomför åtgärder på den.</value>
+Observera att felkoderna ges efter bästa förmåga och kanske inte alltid är helt korrekta.
+Vi rekommenderar att utdatafilen valideras innan du utför åtgärder på den.</value>
   </data>
   <data name="Options_AdditionalFormatOptions" xml:space="preserve">
-    <value>Formatet för utdatafilen. I tillägg till alla filsystemstecken som stöds kan du använda någon av dessa platshållare som kommer att ersättas när du ändrar titeln, läser in en källa eller uppdatera vissa inställningar.
+    <value>Formatet för utdatafilen. Utöver alla filsystemstecken som stöds kan du använda någon av de platshållare som ersätts när du ändrar titeln, läser in en källa eller uppdaterar vissa inställningar.
 
 {source} - Namnet för källfilen.
 {title} - Heltalsvärde. Detta motsvarar en skivas titelnummer.
@@ -528,27 +520,27 @@ Det rekommenderas att utdatafilen valideras innan du genomför åtgärder på de
 {modification-time} - Tidpunkten som källfilen senast ändrades på (om tillgängligt).
 {date} - Idag. Anger datumet när den lades till i kön.
 {time} - Idag. Anger tiden när den lades till i kön.
-{quality_bitrate} - RF/CQ-numret, eller bitfrekvens
-{quality_type} - Skriver ut "kbps" eller "Q" beroende på kvalitetsläget valt i videofliken.
-{preset} - Namnet för förvalet som valts.
+{quality_bitrate} - RF/CQ-numret, eller bithastighet
+{quality_type} - Skriver ut "kbps" eller "Q" beroende på det valda kvalitetsläget på videofliken.
+{preset} - Namnet för förinställningen som valts.
 {encode_bit_depth} - Heltalsvärde. t.ex. 8, 10 eller 12
 {width} - Lagringsbredd för utdata
 {height} - Lagringshöjd för utdata
 {codec} - Visa videoformatet.
-{encoder} - Visa kortformaterad nyckel för använd kodare.
+{encoder} - Visa kortformatsnyckeln för den använda kodaren.
 
 Alla ogiltiga sökvägstecken kommer att tas bort automatiskt.</value>
   </data>
   <data name="OptionsView_RightToleftMode" xml:space="preserve">
-    <value>Du kan aktivera ett eller två lägen för språk som skrivs höger till vänster. "Endast text" kommer att rendera texten från höger till vänster. "Hela användargränssnittet" kommer att rendera alla kontroller från höger till vänster.
+    <value>Du kan aktivera ett av två lägen för språk som skrivs från höger till vänster. ”Endast text” visar endast texten från höger till vänster. ”Hela användargränssnittet” visar alla kontroller från höger till vänster.
 
-Observera att det kan finnas synliga felaktigheter i gränssnittet när dessa lägen används. Beroende på språket så kan det vara värt att prova båda lägena för att hitta den som passar bäst.</value>
+Observera att gränssnittslayouten kan ha brister när dessa lägen används. Beroende på språket kan det vara värt att prova båda lägena för att hitta det som passar bäst.</value>
   </data>
   <data name="AudioView_Quality" xml:space="preserve">
     <value>Ställ in en specifik kvalitetsnivå för ljudet.
 Högre värden innebär högre kvalitet.
 
-Bitfrekvensen varierar beroende på källan.</value>
+Bithastigheten varierar beroende på källan.</value>
   </data>
   <data name="OptionsView_DestinationReplacementOptions" xml:space="preserve">
     <value>Följande kan användas som en eller flera parametrar för att bygga upp en målsökväg
@@ -558,21 +550,31 @@ Bitfrekvensen varierar beroende på källan.</value>
 {source} - Namnet på källfilen.</value>
   </data>
   <data name="OptionsView_LaunchsHelp" xml:space="preserve">
-    <value>Startar upp webbsidan för dokumentation på https://handbrake.fr/docs</value>
+    <value>Öppnar dokumentationswebbplatsen på https://handbrake.fr/docs</value>
   </data>
   <data name="Options_RemovePunctuation" xml:space="preserve">
-    <value>Streck (-), Punkt (.) och Komma (,)</value>
+    <value>Bindestreck (-), punkt (.) och komma (,)</value>
   </data>
   <data name="PictureSettingsView_OptimalSize" xml:space="preserve">
     <value>Använd högsta upplösningen som tillåts av ovanstående inställningar</value>
   </data>
   <data name="PictureSettingsView_AllowUpscaling" xml:space="preserve">
-    <value>Om inte aktiverad, kommer skalade dimensioner att begränsas till källdimensionerna.</value>
+    <value>Om funktionen inte är aktiverad begränsas de skalade dimensionerna till källans dimensioner.</value>
   </data>
   <data name="PictureSettingsView_AutomaticKeepAR" xml:space="preserve">
-    <value>Ändring av skärmstorleken kommer att sträcka ut videon</value>
+    <value>Om visningsstorleken ändras sträcks videon ut.</value>
   </data>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Färgområde. Bestämmer värdena för referenssvart och referensvitt. Ställ in på begränsat för att maximera kompatibiliteten.</value>
+  </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Meny – visar en förenklad lista över förinställningar.
+Överlagring – en panel som ger mer kontroll över förinställningar.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Skapa automatiskt ett namn för utdataspåret utifrån utdatainställningarna. Detta kan gälla spår som förblir namnlösa efter genomströmning eller alla spår.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Om källspåret inte matchar de ovan valda kodekarna kan du välja reservbeteende.</value>
   </data>
 </root>

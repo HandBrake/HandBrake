@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>另存图像为...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>无法保存封面图：{0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>原始封面图不再可用，无法保存。</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (缩放：{1}%)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>完整的编码器参数列表：
 {0}</value>
@@ -130,34 +142,30 @@
     <value>警告：RF 0 是无损编码！</value>
   </data>
   <data name="Video_LosslessWarningTooltip" xml:space="preserve">
-    <value>数值为 0 意味着无损压缩，生成的文件大小会比原始源文件大，
-除非源文件本身也是无损的。
+    <value>值为 0 表示无损编码，生成的文件大小会大于原始源文件，除非源文件本身也是无损的。
 
-x264 的画质级别比例是基于对数的，数值越小质量越高。
+x264 和 x265 使用对数刻度，较低的值对应更高的质量。
 
-因此，数值的微小降低会导致生成文件大小的逐步增大。</value>
+因此，小幅降低该值会导致生成文件大小逐渐大幅增加。</value>
   </data>
   <data name="AddPreset_PictureSizeMode" xml:space="preserve">
-    <value>您可以选择将此预设与图片设置一起保存。有 3 种模式可选：
+    <value>您可以选择将图像设置与此预设一起保存。共有 3 种模式：
 
-无：图像设置不会存储在预设中。加载源文件时，它们将保持不变，但会受源分辨率的限制。这同样会影响变形、模数、裁剪等设置。
+无： 不会将图像设置保存到预设中。加载源文件时，图像设置将在源分辨率范围内保持原样。这也会影响变形、模数、裁剪等设置。
 
-自定义：您可以选择设置最大宽度和高度。设置后，编码时将不会超过设置的值。保持宽高比将自动开启。
+自定义： 您可以选择设置最大宽度和高度。使用此选项时，编码后的尺寸将小于或等于这些值。「保持宽高比」将自动启用。
 
-源文件最大值：尽可能在源分辨率下进行编码。</value>
+源最大值： 尽可能始终以源文件的分辨率进行编码。</value>
   </data>
   <data name="About_GPL" xml:space="preserve">
-    <value>本程序为自由软件；您可以在自由软件基金会 (FSF) 发布的
-GNU 通用公共许可证的条款下重新分发和/或修改它；
-允许使用该许可证的第 2 版或您选择的任意更新的版本。
+    <value>本程序是自由软件；您可以根据自由软件基金会发布的《GNU 通用公共许可证》的条款重新发布和/或修改本程序；许可证版本可以是第 2 版，或者（由您选择）任何更高版本。
 
-本程序本着能够为人所用的目的进行分发，但没有任何保证；
-甚至没有隐含的针对适销性或特定用途的保证。
-更多详情，请参见 GNU 通用公共许可证。
+发布本程序的目的是希望它能够有所帮助，但不提供任何担保；甚至不对其适销性或特定用途适用性提供默示担保。有关详细信息，请参阅《GNU 通用公共许可证》。
 
-您应该已经随本程序收到了一份 GNU 通用公共许可证的副本；
-如果没有，请致信给自由软件基金会 (FSF)，地址是：Free Software 
-Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</value>
+您应该已随本程序收到一份《GNU 通用公共许可证》；如果没有，请写信至自由软件基金会：
+Free Software Foundation, Inc.
+51 Franklin Street, Fifth Floor,
+Boston, MA 02110-1301, USA。</value>
   </data>
   <data name="QueueSelection_AutoNameWarning" xml:space="preserve">
     <value>警告：自动文件命名选项没有启用。请在设置中启用此功能。</value>
@@ -172,13 +180,13 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>重置完成</value>
   </data>
   <data name="Video_HigherQuality" xml:space="preserve">
-    <value>较高画质 |</value>
+    <value>更高画质 |</value>
   </data>
   <data name="Video_LowQuality" xml:space="preserve">
-    <value>| 较低画质</value>
+    <value>| 更低画质</value>
   </data>
   <data name="Video_PlaceboQuality" xml:space="preserve">
-    <value>安慰剂级别画质 |</value>
+    <value>极限质量 |</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>错误</value>
@@ -199,9 +207,9 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>HandBrake 已在进行编码。</value>
   </data>
   <data name="Main_DuplicateDestinationOnQueue" xml:space="preserve">
-    <value>队列中有目标路径相同的任务。请为此任务选择一个不同的路径。
- 
-你还可以在“工具菜单 -&gt; 首选项 -&gt; 输出文件”中配置自动文件命名功能。
+    <value>队列中已有任务使用相同的目标路径。请选择其他路径用于此任务。
+
+您可以在「工具菜单 -&gt; 首选项 -&gt; 输出文件」中配置自动文件命名选项。
 </value>
   </data>
   <data name="Main_JobsPending_addon" xml:space="preserve">
@@ -241,9 +249,9 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>此预设已使用您当前的设置进行了更新。</value>
   </data>
   <data name="Main_PresetUpdateNotification" xml:space="preserve">
-    <value>HandBrake 检测到您的内置预设已过时，程序将对这些预设进行更新。
-您的自定义预设未被更新，因此您可能需要通过删除并重新添加来重新创建这些预设。
-旧版的 user_presets.xml 文件已被备份。</value>
+    <value>HandBrake 已检测到您的内置预设已过期，这些预设现在将进行更新。
+您的自定义预设未进行更新，因此您可能需要通过删除并重新添加它们来重新创建这些预设。
+之前的 user_presets.xml 文件已备份。</value>
   </data>
   <data name="Main_QueueFinished" xml:space="preserve">
     <value>队列已完成</value>
@@ -483,8 +491,8 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>列队已暂停</value>
   </data>
   <data name="QueueViewModel_DelSelectedJobConfirmation" xml:space="preserve">
-    <value>你确定要删除所选的任务吗？ 
-此操作不会删除任何已编码的文件。</value>
+    <value>确定要删除所选任务吗？
+此操作不会删除已编码的文件。</value>
   </data>
   <data name="QueueViewModel_JobCurrentlyRunningWarning" xml:space="preserve">
     <value>此编码任务正在进行中。删除它将导致编码停止。您确定要继续操作吗？</value>
@@ -663,7 +671,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
 正在编码 1 个任务</value>
   </data>
   <data name="PauseOnLowDiskspace" xml:space="preserve">
-    <value>队列已暂停。警告：您正在编码的目标驱动器磁盘空间不足。请释放一些空间，然后按“开始”继续。您也可以在“首选项”中调整最小空间级别。</value>
+    <value>队列已暂停。警告：您用于编码的驱动器磁盘空间不足。请释放一些空间，然后点击“开始”继续。您也可以在“首选项”中调整最低空间阈值。</value>
   </data>
   <data name="Main_QueuePaused" xml:space="preserve">
     <value>队列已暂停</value>
@@ -672,11 +680,11 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>队列已暂停</value>
   </data>
   <data name="Main_LowDiskspace" xml:space="preserve">
-    <value>您的目标目录所在的磁盘空间不足。
+    <value>您的目标目录磁盘空间不足。
 
-您可以在首选项中配置显示警报的剩余空间级别。
+您可以在“首选项”中配置触发此警告的阈值。
 
-您想要要继续吗？</value>
+是否要继续？</value>
   </data>
   <data name="Queue_UnableToResetJob" xml:space="preserve">
     <value>无法重置任务状态，因为它既不处于错误状态也不处于已完成状态。</value>
@@ -706,10 +714,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>您想要继续尝试添加剩余内容吗？</value>
   </data>
   <data name="Main_QueueOverwritePrompt" xml:space="preserve">
-    <value>文件“{0}”已存在。
-你想要覆盖它吗？
+    <value>文件“{0}”已存在！
+是否要覆盖它？
 
-提示：文件覆盖行为可在首选项中进行更改。</value>
+提示：可在首选项中控制文件覆盖行为。</value>
   </data>
   <data name="Clipboard_Unavailable" xml:space="preserve">
     <value>系统剪贴板目前不可用。</value>
@@ -740,9 +748,6 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   </data>
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>尺寸：</value>
-  </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>源轨道选择</value>
   </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>允许直通：</value>
@@ -841,7 +846,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>自定义：</value>
   </data>
   <data name="FiltersView_Deblock" xml:space="preserve">
-    <value>去块过滤：</value>
+    <value>去块效应：</value>
   </data>
   <data name="FiltersView_Decomb" xml:space="preserve">
     <value>去梳状纹理</value>
@@ -865,10 +870,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>降噪微调</value>
   </data>
   <data name="FiltersView_Detelecine" xml:space="preserve">
-    <value>去梳状纹理过滤：</value>
+    <value>逆电影转换：</value>
   </data>
   <data name="FiltersView_Filters" xml:space="preserve">
-    <value>过滤</value>
+    <value>滤镜</value>
   </data>
   <data name="FiltersView_FlipVideo" xml:space="preserve">
     <value>水平</value>
@@ -894,6 +899,9 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>锐化微调</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>微调</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>添加</value>
   </data>
@@ -907,7 +915,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>关闭</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>复制到剪贴板</value>
+    <value>复制</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>左移</value>
@@ -919,7 +927,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>保存</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>复制到剪贴板</value>
+    <value>复制</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>编码日志</value>
@@ -979,7 +987,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>保存为：</value>
   </data>
   <data name="MainView_FiltersTab" xml:space="preserve">
-    <value>过滤</value>
+    <value>滤镜</value>
   </data>
   <data name="MainView_Format" xml:space="preserve">
     <value>格式：</value>
@@ -1207,7 +1215,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>最小化到系统托盘 (需要重启)</value>
   </data>
   <data name="Options_MinTitleScanLength" xml:space="preserve">
-    <value>DVD 和蓝光标题的最小时长 (单位为秒)。时长小于此值的标题将被跳过：</value>
+    <value>DVD 和蓝光标题最短时长（秒）：短于此时长的标题将被跳过。</value>
   </data>
   <data name="Options_KeepDuplicateTitles" xml:space="preserve">
     <value>保留蓝光源媒体上的重复标题 (需要重新启动)</value>
@@ -1289,7 +1297,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>x264/5 设置</value>
   </data>
   <data name="Options_x264Granularity" xml:space="preserve">
-    <value>固定画质控制细粒度：</value>
+    <value>恒定质量小数精度：</value>
   </data>
   <data name="PictureSettingsView_Anamorphic" xml:space="preserve">
     <value>变形：</value>
@@ -1351,6 +1359,15 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>选择标题：</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>最大时长：</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>最小时长：</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(正在显示 {0} / {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>添加到队列</value>
   </data>
@@ -1380,6 +1397,18 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>目标路径：</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>状态：</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>到</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>内容</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>不进行任何操作</value>
@@ -1586,10 +1615,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>章节标记</value>
   </data>
   <data name="SummaryView_Deblock" xml:space="preserve">
-    <value>去块过滤</value>
+    <value>去块效应</value>
   </data>
   <data name="SummaryView_Detelecine" xml:space="preserve">
-    <value>去梳状纹理过滤</value>
+    <value>逆电影转换</value>
   </data>
   <data name="SummaryView_display" xml:space="preserve">
     <value>显示</value>
@@ -1604,7 +1633,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>没有章节标记</value>
   </data>
   <data name="SummaryView_NoFilters" xml:space="preserve">
-    <value>没有过滤</value>
+    <value>无滤镜</value>
   </data>
   <data name="SummaryView_NoSource" xml:space="preserve">
     <value>没有源文件</value>
@@ -1634,13 +1663,13 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>视频编码器：</value>
   </data>
   <data name="VideoView_ColourRange" xml:space="preserve">
-    <value>颜色范围：</value>
+    <value>色彩范围：</value>
   </data>
   <data name="VideoView_ConstantFramerate" xml:space="preserve">
     <value>固定帧率</value>
   </data>
   <data name="VideoView_ConstantQuality" xml:space="preserve">
-    <value>固定品质：</value>
+    <value>恒定质量：</value>
   </data>
   <data name="VideoView_EncoderLevel" xml:space="preserve">
     <value>编码器级别：</value>
@@ -1670,7 +1699,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>峰值帧率</value>
   </data>
   <data name="VideoView_Quality" xml:space="preserve">
-    <value>品质：</value>
+    <value>质量：</value>
   </data>
   <data name="VideoView_TurboAnalysisPass" xml:space="preserve">
     <value>分析阶段加速</value>
@@ -1694,7 +1723,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>或将文件或文件夹拖放到此处...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>帮助</value>
+    <value>使用指引</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>首选项</value>
@@ -1736,7 +1765,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>文件(_F)</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>_HandBrake 文档 (HTTPS)</value>
+    <value>HandBrake 使用指引 (在线) (_H)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>帮助(_H)</value>
@@ -1857,7 +1886,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   </data>
   <data name="OptionsView_FormatOptions" xml:space="preserve">
     <value>替换选项：
-你可以拖动或输入上面的文字。</value>
+您可以拖放或输入上方的文本。</value>
   </data>
   <data name="FileOverwriteBehaviours_Ask" xml:space="preserve">
     <value>询问是否覆盖文件</value>
@@ -1902,10 +1931,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>FiltersView_DeblockPreset</value>
   </data>
   <data name="FiltersViewAuto_DeblockTune" xml:space="preserve">
-    <value>去块过滤微调</value>
+    <value>去块效应微调</value>
   </data>
   <data name="OptionsView_EncodeNotes" xml:space="preserve">
-    <value>注意：并非所有硬件编码器都有额外的设置选项。此系统上所有可用且受支持的硬件编码器都将在视频标签页的视频编码器下拉菜单中可供选择。</value>
+    <value>注意：并非所有硬件编码器都提供额外设置。此系统上所有可用且受支持的硬件编码器都可以在“视频”选项卡的“视频编码器”下拉菜单中选择。</value>
   </data>
   <data name="Queue_RecoverQueueQuestionPlural" xml:space="preserve">
     <value>HandBrake 检测到多个未完成的队列文件。这些文件来自多个正在运行的 HandBrake 实例。您想要恢复所有未完成的任务吗？</value>
@@ -1937,7 +1966,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>导出队列 (仅限命令行界面)</value>
   </data>
   <data name="Options_DarkTheme" xml:space="preserve">
-    <value>使用深色主题。(需要重启应用，仅限 Windows 10 系统)</value>
+    <value>使用深色主题。（需要重启，仅适用于 Windows 10）</value>
   </data>
   <data name="QueueView_NotAvailable" xml:space="preserve">
     <value>不可用</value>
@@ -1997,7 +2026,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>宽高比：</value>
   </data>
   <data name="MainView_Filters" xml:space="preserve">
-    <value>过滤：</value>
+    <value>滤镜：</value>
   </data>
   <data name="MainView_Size" xml:space="preserve">
     <value>大小：</value>
@@ -2221,7 +2250,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>方向和裁剪：</value>
   </data>
   <data name="QueueView_FilterSettings" xml:space="preserve">
-    <value>过滤：</value>
+    <value>滤镜：</value>
   </data>
   <data name="SummaryView_Default" xml:space="preserve">
     <value>默认</value>
@@ -2287,7 +2316,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>停止</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>您输入的类别名称已存在，请选择一个不同的名称。</value>
@@ -2305,10 +2334,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>导出所有用户预设</value>
   </data>
   <data name="Options_LowDiskspaceLevelText" xml:space="preserve">
-    <value>显示磁盘空间不足警报的剩余空间级别：</value>
+    <value>低磁盘空间警告的阈值：</value>
   </data>
   <data name="OptionsView_SimultaneousHardwareLimitNotice" xml:space="preserve">
-    <value>注意：这是并发任务的上限。由于硬件限制，在编码过程中，实际的并发任务数量可能会减少。此设置仅在下一批队列或应用程序重启后生效。</value>
+    <value>注意：这是并发任务数量的上限。硬件限制可能会降低编码过程中实际可运行的任务数量。此设置将在下一批队列任务开始或应用重启后生效。</value>
   </data>
   <data name="Preset_NotAvailable" xml:space="preserve">
     <value>(不可用)</value>
@@ -2328,6 +2357,12 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>显示裁剪调整控制。</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>显示裁剪边界</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>错误：无法生成图像</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>使用深色主题</value>
   </data>
@@ -2340,11 +2375,20 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>主题：</value>
   </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>图标：</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>匹配主题</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>颜色</value>
+  </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(需要重新启动)</value>
   </data>
   <data name="FiltersView_ChromaSmooth" xml:space="preserve">
-    <value>色品平滑：</value>
+    <value>色度平滑：</value>
   </data>
   <data name="FiltersView_ColourSpace" xml:space="preserve">
     <value>色彩空间：</value>
@@ -2585,13 +2629,13 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>整个用户界面</value>
   </data>
   <data name="SourceSelection_NightlyUpdate" xml:space="preserve">
-    <value>你目前运行的开发版本已经过时了。你可能需要更新!</value>
+    <value>您当前运行的开发版本已过旧，建议更新！</value>
   </data>
   <data name="SourceSelection_NightlyUpdateUrl" xml:space="preserve">
     <value>通过 Github 下载</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>下载开发构建版本 (HTTPS)</value>
+    <value>下载开发构建版本 (在线)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>启用 QuickSync Deep Link 超级编码</value>
@@ -2603,11 +2647,11 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>打开 HandBrake</value>
   </data>
   <data name="Startup_UnableToStartInfo" xml:space="preserve">
-    <value>硬件编码支持已被禁用，因为这是导致启动问题的常见原因。
+    <value>硬件编码支持已被禁用，因为它是导致启动问题的常见原因。
 - 请尝试重新启动 HandBrake。
-- 如果问题仍然存在，可能是过时的显卡驱动程序 (集成显卡或独立显卡) 导致了该问题。
+- 如果问题仍然存在，可能是过时的显卡驱动程序（集成显卡或独立显卡）导致的问题。
 
-硬件编码支持可以在首选项中重新启用。</value>
+您可以在首选项中重新启用硬件编码支持。</value>
   </data>
   <data name="Startup_UnableToStart" xml:space="preserve">
     <value>HandBrake 无法启动。</value>
@@ -2628,7 +2672,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>您必须先扫描一个源文件，并设置一个初始的目标目录。</value>
   </data>
   <data name="OptionsView_FileCollisionNotice" xml:space="preserve">
-    <value>只有当文件已存在于磁盘上时。</value>
+    <value>仅在文件已存在时。</value>
   </data>
   <data name="Info" xml:space="preserve">
     <value>信息</value>
@@ -2658,6 +2702,9 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>在使用 NVEnc 编码器且硬件可用的情况下，优先使用 Nvidia NVDec 来解码视频。</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>当使用 AMFEnc 编码器且硬件可用时，优先使用 AMFDec 进行视频解码。</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>硬件支持</value>
@@ -2726,7 +2773,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
 若要允许同时进行多个编码，请在“工具 菜单 -&gt; 首选项 -&gt; 高级 -&gt; 进程隔离”中打开“进程隔离”，然后勾选“在单独的工作进程中运行每个队列中的任务”。</value>
   </data>
   <data name="AudioView_Quality" xml:space="preserve">
-    <value>品质</value>
+    <value>质量</value>
   </data>
   <data name="AudioView_Source" xml:space="preserve">
     <value>源文件</value>
@@ -2749,6 +2796,12 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>移至底部</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>搜索...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>清除搜索</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>移至顶部</value>
   </data>
@@ -2756,7 +2809,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>上移</value>
   </data>
   <data name="QueueViewModel_StopButContinueJob" xml:space="preserve">
-    <value>当前有任务正在运行。你想要完成当前任务后再停止队列吗？</value>
+    <value>当前有任务正在运行。是否要完成当前任务后再停止队列？</value>
   </data>
   <data name="Options_AddExt" xml:space="preserve">
     <value>添加扩展名</value>
@@ -2813,7 +2866,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>范围限制：</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>限制添加到队列的标题长度。</value>
+    <value>添加标题到队列时应用以下限制。</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>启用范围限制</value>
@@ -2852,16 +2905,16 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>打开日志窗口</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>自定义</value>
@@ -2900,7 +2953,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>关闭</value>
   </data>
   <data name="Options_MaxTitleScanDuration" xml:space="preserve">
-    <value>DVD 和蓝光标题的最大时长 (单位为秒)。时长大于此值的字幕将被跳过：</value>
+    <value>DVD 和蓝光标题最长时长（秒）：长于此时长的标题将被跳过。</value>
   </data>
   <data name="DefaultRangeMode_Chapters" xml:space="preserve">
     <value>章节</value>
@@ -2932,6 +2985,36 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="MetaData_Add" xml:space="preserve">
     <value>添加行</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>元数据字段</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>清除添加的字段</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>重置元数据</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>重置元数据为所选标题？所有元数据更改都将丢失。</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>导出元数据...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>文件“{0}”已存在。您想要覆盖它吗？</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>下列标签未导入，因为此输出格式不支持这些标签：{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>无法导入元数据：{0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>无法导出元数据：{0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>第 {0} 行的文本元数据无效。应为 key=value。</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>调试菜单</value>
   </data>
@@ -2942,10 +3025,10 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <value>导入调试文件 (JSON)</value>
   </data>
   <data name="MainView_DebugQualitySweep" xml:space="preserve">
-    <value>添加到队列 - 品质扫描</value>
+    <value>添加到队列 - 质量扫描</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>选择日志文件：</value>
+    <value>日志文件：</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>自动滚动</value>
@@ -3030,7 +3113,160 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>与源视频相同</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>滤镜</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>此滤镜的预设。</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>此滤镜的微调。</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>此滤镜的自定义选项。</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>去隔行扫描</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>降噪</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>锐化</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>逆电影转换</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>梳状纹理检测</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>去梳状纹理</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>去块效应</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>色度平滑</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>拉普拉斯锐化</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>USM 锐化</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>灰阶</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>色彩空间</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>微调：</value>
+    <value>微调</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>添加滤镜</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>去色带</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>噪声门</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>压缩器</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>轨道设置</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>去咔嗒声</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>去削波</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT 降噪器</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>非局部均值降噪器</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>压缩器</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>限制器</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>对白增强</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>耳机交叉馈电</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>立体声扩展</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>响度归一化</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>清除已完成任务</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>日志文件：</value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>日志目录大小：</value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>轨道选择</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>加载源时，这些设置会决定自动添加哪些音轨，以及如何配置这些音轨的输出。</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>加载源时，这些设置决定自动添加哪些字幕轨道，以及如何配置其输出。</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>轨道命名</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>直通行为</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>根据输出设置自动为输出轨道生成名称。</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>如果源轨道不匹配上述编码：</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>否则，如果源轨道不匹配上述编码：</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>搜索...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>导入元数据...</value>
   </data>
 </root>

@@ -575,4 +575,14 @@ Bittinopeus vaihtelee lähteittäin.</value>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Väriala. Määrittää mustan ja valkoisen viitearvot. Yhteensopivuuden maksimoimiseksi aseta arvo ”rajoitettu”.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Valikko – Näytä esiasetuksista yksinkertainen valikko.
+Peittokuva – Paneeli, jossa on esiasetusten lisäsäätimiä.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Luo tulosraidan nimi automaattisesti tulosasetusten pohjalta. Tämä voi koskea läpiviennin jälkeen nimettömiksi jääneitä tai kaikkia raitoja.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Ellei lähderaita vastaa yllä valittuja koodekkeja, tässä voi valita varalla käytetyn toiminnan.</value>
+  </data>
 </root>

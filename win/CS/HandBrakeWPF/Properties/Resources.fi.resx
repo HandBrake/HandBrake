@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Tallenna kuva nimellä…</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Ei voitu tallentaa kansikuvaa: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>Alkuperäinen kansikuva ei ole enää tallennettavissa.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0}(mittakaava: {1} %)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>Koko koodausparametriluettelo:
 {0}</value>
@@ -749,9 +761,6 @@ Vihje: Tiedoston korvaamista voi hallita asetuksista.</value>
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Mitat:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Lähderaidan valinta</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Salli läpivienti:</value>
   </data>
@@ -902,6 +911,9 @@ Vihje: Tiedoston korvaamista voi hallita asetuksista.</value>
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
     <value>Terävöityksen säätö</value>
   </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Säätö</value>
+  </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Lisää</value>
   </data>
@@ -915,7 +927,7 @@ Vihje: Tiedoston korvaamista voi hallita asetuksista.</value>
     <value>Sulje</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Kopioi leikepöydälle</value>
+    <value>Kopioi</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Siirrä vasemmalle</value>
@@ -927,7 +939,7 @@ Vihje: Tiedoston korvaamista voi hallita asetuksista.</value>
     <value>Tallenna</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Kopioi leikepöydälle</value>
+    <value>Kopioi</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Koodausloki</value>
@@ -1359,6 +1371,15 @@ VLC ja MPC-HC ovat tuettuja, muut toistimet voivat toimia, mutta sitä ei ole va
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Valitse nimikkeet:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Enimmäiskesto:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Vähimmäiskesto:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Näytetään {0}/{1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Lisää jonoon</value>
   </data>
@@ -1388,6 +1409,18 @@ VLC ja MPC-HC ovat tuettuja, muut toistimet voivat toimia, mutta sitä ei ole va
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Kohde:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Tila:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>–</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Työ</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Sisältö</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Älä tee mitään</value>
@@ -1702,7 +1735,7 @@ VLC ja MPC-HC ovat tuettuja, muut toistimet voivat toimia, mutta sitä ei ole va
     <value>Tai pudota tähän tiedosto tai tiedostoja…</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Ohje</value>
+    <value>Käyttöopas</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Asetukset</value>
@@ -1744,7 +1777,7 @@ VLC ja MPC-HC ovat tuettuja, muut toistimet voivat toimia, mutta sitä ei ole va
     <value>_Tiedosto</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>Hand_Braken ohjeet (HTTPS)</value>
+    <value>Hand_Braken käyttöopas (verkossa)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>_Ohje</value>
@@ -2295,7 +2328,7 @@ Valitse toinen esiasetus.</value>
     <value>Pysäytä</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>Annettu luokan nimi on jo olemassa. Valitse toinen nimi.</value>
@@ -2336,6 +2369,12 @@ Valitse toinen esiasetus.</value>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Näytä rajaussäätimet.</value>
   </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Näytä rajausrajat</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Virhe: ei voitu luoda kuvaa</value>
+  </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Tumma</value>
   </data>
@@ -2347,6 +2386,15 @@ Valitse toinen esiasetus.</value>
   </data>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Teema:</value>
+  </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Kuvakkeet:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Sovita teemaan</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Väri</value>
   </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(Vaatii uudelleenkäynnistyksen)</value>
@@ -2599,7 +2647,7 @@ Vain nykyisen version jonotiedostoja tuetaan.</value>
     <value>Lataa GitHubista</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Lataa kehityskoosteita (HTTPS)</value>
+    <value>Lataa kehityskoosteita (verkosta)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Käytä QuickSyncin Deep Link Hyper -koodausta</value>
@@ -2666,6 +2714,9 @@ Tämä voi johtua valitun tiedostosäilön rajoituksista. Katso lisätietoa ohje
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
     <value>Suosi NVidian NVDeciä videon koodauksenpurkuun, kun käytetään NVEnc-koodausta ja laitteisto on käytettävissä. </value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Suosi videon koodauksen purkamiseen AMF AMFDeciä, kun käytetään AMFEnc-koodausta ja laitteisto on käytettävissä.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Laitetuki</value>
@@ -2757,6 +2808,12 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
     <value>Siirrä alimmas</value>
   </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Etsi…</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Tyhjennä haku</value>
+  </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
     <value>Siirrä ylimmäs</value>
   </data>
@@ -2821,7 +2878,7 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
     <value>Kestorajoitukset:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Rajoita jonoon lisättävien otsakkeiden kestoa.</value>
+    <value>Lisättäessä nimikkeitä jonoon käytä seuraavia rajoituksia.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Käytä kestorajoituksia</value>
@@ -2860,16 +2917,16 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
     <value>Avaa loki-ikkuna</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Mukautettu</value>
@@ -2940,6 +2997,36 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
   <data name="MetaData_Add" xml:space="preserve">
     <value>Lisää rivi</value>
   </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metatietokenttä</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Tyhjennä lisätyt kentät</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Palauta metatiedot</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Palautetaanko valitun nimikkeen metatiedot? Kaikki muutokset menetetään.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Vie metatiedot…</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>Tiedosto ”{0}” on jo olemassa. Haluatko korvata sen?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>Seuraavia luokituksia ei tuotu, koska tämä tulosmuoto ei tue niitä: {0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Metatietoja ei voitu tuoda: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Metatietoja ei voitu viedä: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Virheellistä tekstimetatietoa rivillä {0}. Odotettiin avain=arvo.</value>
+  </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>Vianjäljitysvalikko</value>
   </data>
@@ -2953,7 +3040,7 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
     <value>Lisää jonoon – laatupyyhkäisy</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Valitse lokitiedosto:</value>
+    <value>Lokitiedosto:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>Automaattivieritys</value>
@@ -2989,7 +3076,7 @@ Usean rinnakkaisen koodauksen voi ottaa käyttöön asetuksella ”Prosessien er
     <value>Automaattinimeäminen:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Läpipäästä raitojen nimet</value>
+    <value>Vie raitojen nimet läpi lähteestä</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
     <value>Läpipäästä raitojen nimet</value>
@@ -3038,7 +3125,160 @@ Haluatko jatkaa?</value>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Sama kuin lähteessä</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Suodatin</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Esiasetus</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Mukautettu</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Tämän suodattimen esiasetukset.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Tämän suodattimen säädöt.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Tämän suodattimen mukautetut valinnat.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Lomituksenpoisto</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Kohinanpoisto</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Terävöitys</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Kampamaisuuden tunnistus</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Kammanpoisto</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Lohkoutumisenpoisto</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Chroma-tasoitus</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Unsharp</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Harmaasävy</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Väriavaruus</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Säätö:</value>
+    <value>Säätö</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Lisää suodatin</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Deband</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Noise Gate</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Pakkain</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Raita-asetukset</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Declick</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Declip</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT-kohinanpoisto</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans-kohinanpoisto</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Pakkain</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Rajoitin</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Vuoropuhelun tehostus</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Kuulokeristisyöte</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereolevitys</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Äänenvoimakkuuden normalisointi</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Tyhjennä valmistuneet</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Lokitiedostot:</value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Lokikansion koko:</value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Raitojen valinta</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Kun lähde on ladattu, nämä asetukset määrittävät, mitkä ääniraidat valitaan automaattisesti ja kuinka ne määritetään tulostetta varten.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>Kun lähde on ladattu, nämä asetukset määrittävät, mikä tekstitysraidat lisätään automaattisesti ja kuinka ne määritetään tulostetta varten.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Raitojen nimeäminen</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Läpivientitoiminta</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Luo tulosraidalle automaattisesti nimi tulosteasetusten pohjalta.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Ellei lähderaita vastaa yllä olevia koodekkeja:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Ellei lähderaita vastaa yllä olevia koodekkeja:</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Etsi…</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Tuo metatietoa…</value>
   </data>
 </root>

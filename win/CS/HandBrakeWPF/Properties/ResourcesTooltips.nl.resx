@@ -574,4 +574,14 @@ De bitsnelheid zal per bronbestand verschillen.</value>
   <data name="Video_ColourRange" xml:space="preserve">
     <value>Kleurenbereik. Bepaalt de referentiewaarden voor zwart en wit. Gebruik instelling 'beperkt' voor maximale compatibiliteit.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menu - Een vereenvoudigd menu met voorinstellingen.
+Overlay - Een paneel met meer controle over voorinstellingen.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Automatisch een naam genereren voor het uitvoerspoor op basis van de uitvoerinstellingen. Dit kan zijn voor sporen die na doorvoer naamloos blijven, of voor alle sporen.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Als het bronspoor niet overeenkomt met de hierboven geselecteerde codecs, kunt u het terugvalgedrag selecteren.</value>
+  </data>
 </root>

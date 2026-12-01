@@ -59,46 +59,46 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
     <xsd:element name="root" msdata:IsDataSet="true">
       <xsd:complexType>
         <xsd:choice maxOccurs="unbounded">
           <xsd:element name="metadata">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
               </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="assembly">
             <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="data">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
             </xsd:complexType>
           </xsd:element>
           <xsd:element name="resheader">
             <xsd:complexType>
               <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
               </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
             </xsd:complexType>
           </xsd:element>
         </xsd:choice>
@@ -117,6 +117,18 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="CoverArtPreviewView_SaveAs" xml:space="preserve">
+    <value>Spara bild som...</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveError" xml:space="preserve">
+    <value>Det gick inte att spara omslagsbilden: {0}</value>
+  </data>
+  <data name="CoverArtPreviewView_SaveUnavailable" xml:space="preserve">
+    <value>Den ursprungliga omslagsbilden kan inte längre sparas.</value>
+  </data>
+  <data name="CoverArtPreviewView_ScaledTitle" xml:space="preserve">
+    <value>{0} (Skala: {1} %)</value>
+  </data>
   <data name="Video_EncoderExtraArgs" xml:space="preserve">
     <value>Fullständig lista över kodningsparametrar: 
 {0}</value>
@@ -130,45 +142,45 @@ Ställ in denna om din enhet kämpar med att spela upp utdata. (t.ex. tappar bil
     <value>Varning: RF 0 är förlustfri!</value>
   </data>
   <data name="Video_LosslessWarningTooltip" xml:space="preserve">
-    <value>Ett värde på 0 betyder förlustfri och kommer att resultera i en filstorlek som är större än den ursprungliga källan, oavsett om källan också var förlustfri.
+    <value>Ett värde på 0 betyder förlustfri kodning och ger en filstorlek som är större än den ursprungliga källan,
+om inte källan också var förlustfri.
 
-Skalan för x264 och x265 är logaritmisk och lägre värden motsvarar en högre kvalitet.
+Skalan för x264 och x265 är logaritmisk och lägre värden motsvarar högre kvalitet.
 
-Därför resulterar små ökningar i värdet en progressivt större ökning i den resulterande filstorleken.</value>
+Små ökningar i värdet ger därför gradvis större ökningar av den resulterande filstorleken.</value>
   </data>
   <data name="AddPreset_PictureSizeMode" xml:space="preserve">
-    <value>Du kan valfritt lagra bildinställningarna med detta förval. Det finns tre lägen:
+    <value>Du kan välja att lagra bildinställningarna med den här förinställningen. Det finns tre lägen:
 
-Ingen: Bildinställningar lagras inte i förvalet. När en källa läses in så kommer de vara som de är inom gränsen för källans upplösning. Detta påverkar även Anamorfisk, modulus, beskäring etc.
+Ingen: Bildinställningar lagras inte i förinställningen. När en källa läses in behålls de som de är inom källupplösningens gränser. Detta påverkar även anamorfisk kodning, modulus, beskärning osv.
 
-Anpassad: Du kan valfritt ange en Maximal bredd och Höjd. När detta görs kommer en kodning att vara mindre eller samma som dessa värden. Behåll bildförhållande kommer automatiskt aktiveras.
+Anpassad: Du kan ange maximal bredd och höjd. Då blir en kodning mindre än eller lika med dessa värden. Behåll bildförhållande aktiveras automatiskt.
 
-Maximal källa: Koda alltid med källans upplösning där möjligt.</value>
+Källans maximala: Koda alltid med källans upplösning där det är möjligt.</value>
   </data>
   <data name="About_GPL" xml:space="preserve">
-    <value>Detta program är fri programvara; du kan dela ut det och/eller 
-ändra den under villkoren i GNU General Public License enligt 
-Free Software Foundation; antingen version 2 Licensen, eller 
-(efter eget val) någon senare version. 
+    <value>Detta program är fri programvara: du kan distribuera det vidare och/eller
+ändra det enligt villkoren i GNU General Public License, såsom den publicerats
+av Free Software Foundation, antingen version 2 av licensen eller, om du så vill,
+någon senare version.
 
-Detta program distribueras i hopp om att det kommer att vara 
-användbart, men utan någon garanti, utan ens den underförstådda 
-garantin för HANDLIGHET eller lämplighet för ett särskilt ändamål. 
-Se även GNU General Public License för mer information. 
+Detta program distribueras i hopp om att det ska vara användbart,
+men UTAN NÅGON GARANTI; utan ens den underförstådda garantin om
+SÄLJBARHET eller LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL. Se
+GNU General Public License för mer information.
 
-Du borde ha fått en kopia av GNU General Public License 
-tillsammans med detta program; om inte, skriv till 
-Free Software Foundation, Inc., 51 Franklin Street, fFifth Floor, 
-Boston, MA 02110-1301, USA.</value>
+Du bör ha fått en kopia av GNU General Public License
+tillsammans med detta program. Om inte, skriv till Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</value>
   </data>
   <data name="QueueSelection_AutoNameWarning" xml:space="preserve">
-    <value>VARNING: Du har inte automatiska filnamnsändringar aktiverat. Aktivera detta i inställningarna.</value>
+    <value>VARNING: Automatisk filnamngivning är inte aktiverad. Aktivera den i inställningarna.</value>
   </data>
   <data name="QueueSelection_AutoTrackSelectionWarning" xml:space="preserve">
     <value>VARNING: Du har inte konfigurerat automatiska spårval för ljud och undertexter. Du kan ställa in standardbeteendet för spårval i inställningarna.</value>
   </data>
   <data name="Presets_ResetComplete" xml:space="preserve">
-    <value>De inbyggda förvalen har nollställts.</value>
+    <value>De inbyggda förinställningarna har nollställts.</value>
   </data>
   <data name="Presets_ResetHeader" xml:space="preserve">
     <value>Nollställning färdig</value>
@@ -186,7 +198,7 @@ Boston, MA 02110-1301, USA.</value>
     <value>Fel</value>
   </data>
   <data name="Main_TurnOnAutoFileNaming" xml:space="preserve">
-    <value>Du måste aktivera automatiska filnamnsändringar OCH ange en standardsökväg i inställningarna innan du kan lägga till i kön.</value>
+    <value>Du måste aktivera automatisk filnamngivning OCH ange en standardsökväg i inställningarna innan du kan lägga till i kön.</value>
   </data>
   <data name="Warning" xml:space="preserve">
     <value>Varning</value>
@@ -210,16 +222,16 @@ Du kanske vill konfigurera alternativet för automatiska filnamn i "Verktygsmeny
     <value>Jobb som väntar {0}</value>
   </data>
   <data name="Main_NewDefaultPreset" xml:space="preserve">
-    <value>Ny standardgrupp för förval: {0}</value>
+    <value>Ny standarduppsättning för förinställningar: {0}</value>
   </data>
   <data name="Main_NewUpdate" xml:space="preserve">
     <value>En ny uppdatering finns tillgänglig. Gå till Verktygsmenyn &gt; Inställningar för att installera</value>
   </data>
   <data name="Main_NoPresetSelected" xml:space="preserve">
-    <value>Inget förval valt.</value>
+    <value>Ingen förinställning vald.</value>
   </data>
   <data name="Main_NoUpdateOfBuiltInPresets" xml:space="preserve">
-    <value>Du kan inte ändra inbyggda förval. Välj ett av dina egna förval.</value>
+    <value>Du kan inte ändra inbyggda förinställningar. Välj en av dina egna förinställningar.</value>
   </data>
   <data name="Main_PleaseSelectFolder" xml:space="preserve">
     <value>Välj en mapp.</value>
@@ -228,23 +240,23 @@ Du kanske vill konfigurera alternativet för automatiska filnamn i "Verktygsmeny
     <value>Förbereder att börja koda ...</value>
   </data>
   <data name="Main_PresetErrorBuiltInName" xml:space="preserve">
-    <value>Du kan inte importera ett förval med samma namn som ett inbyggt förval.</value>
+    <value>Du kan inte importera en förinställning med samma namn som en inbyggd förinställning.</value>
   </data>
   <data name="Main_PresetOverwriteWarning" xml:space="preserve">
-    <value>Förvalet "{0}" finns redan. Vill du skriva över det?</value>
+    <value>Förinställningen "{0}" finns redan. Vill du skriva över den?</value>
   </data>
   <data name="Main_Presets" xml:space="preserve">
-    <value>Förval</value>
+    <value>Förinställningar</value>
   </data>
   <data name="Main_PresetUpdateConfirmation" xml:space="preserve">
-    <value>Är du säker på att du vill uppdatera valt förval?</value>
+    <value>Är du säker på att du vill uppdatera den valda förinställningen?</value>
   </data>
   <data name="Main_PresetUpdated" xml:space="preserve">
-    <value>Förvalet har nu uppdaterats med dina aktuella inställningar.</value>
+    <value>Förinställningen har nu uppdaterats med dina aktuella inställningar.</value>
   </data>
   <data name="Main_PresetUpdateNotification" xml:space="preserve">
-    <value>HandBrake har märkt att dina inbyggda förval är utdaterade... Dessa förval kommer nu att uppdateras.
-Dina anpassade förval har inte uppdaterats så du kanske måste återskapa dessa genom att ta bort och lägg till dem igen.
+    <value>HandBrake har upptäckt att dina inbyggda förinställningar är inaktuella. De uppdateras nu.
+Dina anpassade förinställningar har inte uppdaterats, så du kan behöva återskapa dem genom att ta bort och lägga till dem igen.
 Den tidigare filen user_presets.xml har säkerhetskopierats.</value>
   </data>
   <data name="Main_QueueFinished" xml:space="preserve">
@@ -260,7 +272,7 @@ Den tidigare filen user_presets.xml har säkerhetskopierats.</value>
     <value>Sökningen misslyckades:</value>
   </data>
   <data name="Main_ScanFailed_CheckLog" xml:space="preserve">
-    <value>Inläsning misslyckades... titta i aktivitetsloggen för mer information.</value>
+    <value>Inläsningen misslyckades. Se aktivitetsloggen för mer information.</value>
   </data>
   <data name="Main_ScanningPleaseWait" xml:space="preserve">
     <value>Söker igenom källan, vänta...</value>
@@ -272,10 +284,10 @@ Den tidigare filen user_presets.xml har säkerhetskopierats.</value>
     <value>Du måste först läsa in en källa och ställa in ditt jobb innan en kodning kan startas. Klicka på "Källa"-knappen i verktygsraden för att fortsätta.</value>
   </data>
   <data name="Main_SelectPreset" xml:space="preserve">
-    <value>Försäkra dig om att du har valt ett av dina egna förval. Observera att du inte kan exportera inbyggda förval.</value>
+    <value>Kontrollera att du har valt en av dina egna förinställningar. Observera att du inte kan exportera inbyggda förinställningar.</value>
   </data>
   <data name="Main_SelectPresetForUpdate" xml:space="preserve">
-    <value>Välj ett förval att uppdatera.</value>
+    <value>Välj en förinställning att uppdatera.</value>
   </data>
   <data name="Main_SelectSource" xml:space="preserve">
     <value>Välj 'Källa' för att fortsätta</value>
@@ -299,28 +311,28 @@ Den tidigare filen user_presets.xml har säkerhetskopierats.</value>
     <value>Uppdaterad</value>
   </data>
   <data name="Preset_OldVersion_Header" xml:space="preserve">
-    <value>Förvalsversion</value>
+    <value>Förinställningsversion</value>
   </data>
   <data name="Preset_OldVersion_Message" xml:space="preserve">
-    <value>Förvalet som du försöker att importera är från en annan version av HandBrake.
-Det kanske inte är möjligt att importera alla värden från detta förval.
+    <value>Förinställningen som du försöker importera kommer från en annan version av HandBrake.
+Det kanske inte går att importera alla värden från den här förinställningen.
 
 Vill du fortsätta?</value>
   </data>
   <data name="Preset_UnableToImport_Header" xml:space="preserve">
-    <value>Kunde inte importera förval!</value>
+    <value>Kunde inte importera förinställning!</value>
   </data>
   <data name="Preset_UnableToImport_Message" xml:space="preserve">
-    <value>Kunde inte importera förvalen då de verkar vara skadade eller från en äldre version av HandBrake.</value>
+    <value>Kunde inte importera förinställningen eftersom den verkar vara skadad eller kommer från en äldre version av HandBrake.</value>
   </data>
   <data name="Main_SetDestination" xml:space="preserve">
-    <value>Du måste första ställa in målsökvägen för utdatafilen innan du lägger till i kön.</value>
+    <value>Du måste först ange målsökvägen för utdatafilen innan du lägger till i kön.</value>
   </data>
   <data name="Main_InvalidDestination" xml:space="preserve">
     <value>Den angivna målsökvägen innehåller felaktiga tecken och kommer inte att uppdateras.</value>
   </data>
   <data name="Preview" xml:space="preserve">
-    <value>Förhandsgranska {0}</value>
+    <value>Förhandsvisning {0}</value>
   </data>
   <data name="Preview_Scaled" xml:space="preserve">
     <value>Förhandsvisning (skalad)</value>
@@ -338,20 +350,20 @@ Vill du fortsätta?</value>
     <value>Du kan fortfarande komma åt hjälpsidorna genom att besöka webbsidan direkt på: https://handbrake.fr</value>
   </data>
   <data name="Main_PresetImportFailed" xml:space="preserve">
-    <value>Kunde inte importera vald förval.</value>
+    <value>Kunde inte importera vald förinställning.</value>
   </data>
   <data name="Main_PresetImportFailedSolution" xml:space="preserve">
-    <value>Detta förval kan vara skadat eller från en äldre version av HandBrake som inte stöds.
-Förval från äldre versioner måste återskapas i den aktuella versionen.</value>
+    <value>Den här förinställningen kan vara skadad eller komma från en äldre version av HandBrake som inte stöds.
+Förinställningar från äldre versioner måste återskapas i den aktuella versionen.</value>
   </data>
   <data name="Video_EncoderExtraArgsTooltip" xml:space="preserve">
     <value>Ytterligare avancerade argument som kan skickas till videokodaren.</value>
   </data>
   <data name="Subtitles_BurnInBehaviourModes" xml:space="preserve">
-    <value>Ingen - Endast spår där containern inte har stöd för formatet kommer att brännas in.
-Utländskt ljudspår - Det utländska ljudspåret kommer att brännas in om möjligt.
-Första spår - Det första spåret kommer att brännas in.
-Utländskt ljud föredras, annars första - Om det utländska ljudspåret finns så kommer det brännas in, annars kommer första spåret att väljas.</value>
+    <value>Ingen – Endast spår där behållaren inte stöder formatet bränns in.
+Främmande ljudspår – Det främmande ljudspåret bränns in om det är tillgängligt.
+Första spåret – Det första spåret bränns in.
+Främmande ljud föredras, annars första – Om det främmande ljudspåret finns bränns det in, annars väljs det första spåret.</value>
   </data>
   <data name="Subtitles_WebmSubtitleIncompatibilityHeader" xml:space="preserve">
     <value>Kompatibilitet för WebM-undertexter</value>
@@ -367,12 +379,12 @@ Om du vill fortsätta så kommer dina icke-inbrända undertexter att försvinna.
     <value>Ingen giltig källa eller titlar hittades.</value>
   </data>
   <data name="Main_ScanNoTitlesFoundMessage" xml:space="preserve">
-    <value>HandBrake kommer inte kunna koda den valda källan eftersom den inte hittade en giltig källa med titlar att koda. Detta kan bero på en av följande orsaker:
+    <value>HandBrake kan inte koda den valda källan eftersom ingen giltig källa med titlar att koda hittades. Detta kan bero på något av följande:
 
-- Längden för varje källfil är mindre än tröskelvärdet för alternativet "Minsta titellängd" i 'Inställningar -&gt; Avancerat'.
-- Källfilen är inte en giltig videofil eller är i ett format som HandBrake inte har stöd för.
-- Du kanske inte har läsrättigheter till filen eller ett annan program kanske har låst filen.
-- Källan kan vara kopieringsskyddad eller inkludera DRM. Observera att HandBrake inte har stöd för att ta bort kopieringsskydd.
+- Längden på varje källtitel är under tröskelvärdet för ”Minsta titellängd” i Inställningar &gt; Avancerat.
+- Källfilen är inte en giltig videofil eller har ett format som HandBrake inte stöder.
+- Du kanske saknar läsbehörighet till filen eller så har ett annat program låst filen.
+- Källan kan vara kopieringsskyddad eller innehålla DRM. HandBrake stöder inte borttagning av kopieringsskydd.
 
 Aktivitetsloggen kan innehålla ytterligare information.</value>
   </data>
@@ -386,19 +398,19 @@ Aktivitetsloggen kan innehålla ytterligare information.</value>
     <value>Starta kö</value>
   </data>
   <data name="MainViewModel_CanNotDeleteDefaultPreset" xml:space="preserve">
-    <value>Du kan inte ta bort standardförvalet. Ställ in ett annat förval som standard först.</value>
+    <value>Du kan inte ta bort standardförinställningen. Ange först en annan förinställning som standard.</value>
   </data>
   <data name="MainViewModel_PresetRemove_AreYouSure" xml:space="preserve">
-    <value>Är du säker på att du vill ta bort förvalet:</value>
+    <value>Är du säker på att du vill ta bort förinställningen:</value>
   </data>
   <data name="MainViewModel_EncodeStatusChanged_StatusLabel" xml:space="preserve">
     <value>Kodar: Pass {0} av {1},  {2:00.00}%, Bilder/s: {3:000.0},  Genomsnitt bilder/s: {4:000.0},  Återstående tid: {5},  Förfluten: {6} {7}</value>
   </data>
   <data name="AddPresetViewModel_PresetMustProvideName" xml:space="preserve">
-    <value>Ett förval måste ha ett namn. Fyll i fältet för Förvalsnamn.</value>
+    <value>En förinställning måste ha ett namn. Fyll i fältet Förinställningsnamn.</value>
   </data>
   <data name="AddPresetViewModel_PresetWithSameNameOverwriteWarning" xml:space="preserve">
-    <value>Ett förval med detta namn finns redan. Vill du skriva över det?</value>
+    <value>En förinställning med det här namnet finns redan. Vill du skriva över den?</value>
   </data>
   <data name="AddPresetViewModel_YouMustFirstScanSource" xml:space="preserve">
     <value>Du måste först läsa in en källa för att använda alternativet 'Maximal källa'.</value>
@@ -407,7 +419,7 @@ Aktivitetsloggen kan innehålla ytterligare information.</value>
     <value>Fälten för Anpassad bredd eller höjd måste anges i inställningen 'Anpassad'.</value>
   </data>
   <data name="AddPresetViewModel_UnableToAddPreset" xml:space="preserve">
-    <value>Kunde inte lägga till förval</value>
+    <value>Kunde inte lägga till förinställningen</value>
   </data>
   <data name="UnknownError" xml:space="preserve">
     <value>Okänt fel</value>
@@ -526,13 +538,13 @@ Inga kodade filer kommer att tas bort med denna åtgärd.</value>
     <value>Kunde inte ta bort föregående förhandsvisningsfil. Du kan fortfarande ha en förhandsvisning öppen i din mediaspelare. Stäng den först.</value>
   </data>
   <data name="StaticPreviewViewModel_ScanFirst" xml:space="preserve">
-    <value>Du måste för läsa in en källa och ställa in din kodning innan en förhandsvisning kan skapas.</value>
+    <value>Du måste först läsa in en källa och ställa in din kodning innan en förhandsvisning kan skapas.</value>
   </data>
   <data name="StaticPreviewViewModel_UnableToPlayFile" xml:space="preserve">
     <value>Kunde inte hitta förhandsvisningsfilen. Antingen har filen tagits bort eller att kodningen misslyckades. Titta i aktivitetsloggen för mer information.</value>
   </data>
   <data name="StaticPreviewViewModel_AlreadyEncoding" xml:space="preserve">
-    <value>Handbrake kodar redan en video! Endast en fil kan kodas åt gången.</value>
+    <value>HandBrake kodar redan en video! Endast en fil kan kodas åt gången.</value>
   </data>
   <data name="SubtitlesViewModel_SubDefaults" xml:space="preserve">
     <value>Undertextstandarder</value>
@@ -550,12 +562,12 @@ Inga kodade filer kommer att tas bort med denna åtgärd.</value>
     <value>Arkiverad fil:</value>
   </data>
   <data name="PresetService_UnableToLoad" xml:space="preserve">
-    <value>Kunde inte läsa in förval.</value>
+    <value>Kunde inte läsa in förinställningar.</value>
   </data>
   <data name="PresetService_UnableToLoadPresets" xml:space="preserve">
-    <value>HandBrake kunde inte läsa in din förvalsfil. Den kan ha kommit från en äldre version av HandBrake som inte stöds eller kan vara skadad.
+    <value>HandBrake kunde inte läsa in din förinställningsfil. Den kan ha kommit från en äldre version av HandBrake som inte stöds eller kan vara skadad.
 
-Din gamla förvalsfil arkiverades till:</value>
+Din gamla förinställningsfil arkiverades till:</value>
   </data>
   <data name="Main_QueueFinishedErrors" xml:space="preserve">
     <value> med {0} fel upptäcktes. Titta i Kö-fönstret för mer information.</value>
@@ -585,7 +597,7 @@ Din gamla förvalsfil arkiverades till:</value>
     <value>Kapitelfilens typ stöds inte</value>
   </data>
   <data name="ChaptersViewModel_ValidationFailedWarning" xml:space="preserve">
-    <value>Ogiltig kapitelinformation för detta källmedia</value>
+    <value>Ogiltig kapitelinformation för källmediet</value>
   </data>
   <data name="ChaptersViewModel_ValidateImportedChapters_ChapterCountMismatch" xml:space="preserve">
     <value>Antalet kapitel på ditt källmedia och antalet
@@ -617,8 +629,8 @@ Det är mycket sannolikt så att denna kapitelfil skapades från ett annat käll
     <value>Ett fel inträffade vid försök att stoppa inläsningen. Starta om HandBrake.</value>
   </data>
   <data name="Presets_PresetForceReset" xml:space="preserve">
-    <value>HandBrake kunde inte uppgradera din förvalsfil till ett nytt versionsformat.
-Din förvalsfil kommer att arkiveras och en ny skapas. Du kommer att behöva återskapa dina egna förval.</value>
+    <value>HandBrake kunde inte uppgradera din förinställningsfil till ett nytt versionsformat.
+Förinställningsfilen arkiveras och en ny skapas. Du måste återskapa dina egna förinställningar.</value>
   </data>
   <data name="SettingService_SaveErrorReset" xml:space="preserve">
     <value>Alla inställningar som du ändrar kan behöva nollställas nästa gång HandBrake startas.</value>
@@ -702,7 +714,7 @@ Vill du fortsätta?</value>
     <value>Förhandsvisning ({0}% faktisk storlek)</value>
   </data>
   <data name="OsBitnessWarning" xml:space="preserve">
-    <value>HandBrake kräver en 64 bitars-version av Windows 10 eller senare för att köras.</value>
+    <value>HandBrake kräver en 64-bitarsversion av Windows 10 eller senare för att köras.</value>
   </data>
   <data name="OsVersionWarning" xml:space="preserve">
     <value>HandBrake kräver Windows 10 eller senare för att starta. Version 0.9.9 (XP), 0.10.5 (Vista), 1.3.3 (7 och 8.x) var de sista versionerna att ha stöd för dessa äldre operativsystem.</value>
@@ -720,7 +732,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Systemets urklipp är för närvarande inte tillgängligt.</value>
   </data>
   <data name="Clipboard_Unavailable_Solution" xml:space="preserve">
-    <value>Detta kan bero på ett annat program som övervakar eller låser urklipp för sin egen skull. Du kommer inte kunna använda urklipp tills detta har låsts upp.</value>
+    <value>Detta kan bero på att ett annat program övervakar eller låser urklippet för egen användning. Du kan inte använda urklippet förrän det har låsts upp.</value>
   </data>
   <data name="AboutView_License" xml:space="preserve">
     <value>Licens: </value>
@@ -732,7 +744,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>-- Lägg till ny kategori --</value>
   </data>
   <data name="AddPresetView_AddPreset" xml:space="preserve">
-    <value>Lägg till förval</value>
+    <value>Lägg till förinställning</value>
   </data>
   <data name="AddPresetView_Category" xml:space="preserve">
     <value>Kategori:</value>
@@ -746,9 +758,6 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
   <data name="AddPresetView_SavePictureSize" xml:space="preserve">
     <value>Dimensioner:</value>
   </data>
-  <data name="AudioDefaultView_Behaviours" xml:space="preserve">
-    <value>Val av källspår</value>
-  </data>
   <data name="AudioView_AllowPassThruOf" xml:space="preserve">
     <value>Tillåt genomströmning av:</value>
   </data>
@@ -756,7 +765,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Konfigurera hur ljudspår automatiskt väljs och konfigureras när du väljer en ny titel eller källvideo.</value>
   </data>
   <data name="AudioView_AutoPassthruBehaviour" xml:space="preserve">
-    <value>Beteende för 'Auto Passthru'</value>
+    <value>Beteende för ”automatisk genomströmning”:</value>
   </data>
   <data name="AudioView_Bitrate" xml:space="preserve">
     <value>Bithastighet</value>
@@ -768,16 +777,16 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>DRC</value>
   </data>
   <data name="AudioView_Gain" xml:space="preserve">
-    <value>Gain</value>
+    <value>Förstärkning</value>
   </data>
   <data name="AudioView_Hide" xml:space="preserve">
     <value>Dölj</value>
   </data>
   <data name="AudioView_Mixdown" xml:space="preserve">
-    <value>Mixa om</value>
+    <value>Nedmixning</value>
   </data>
   <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
-    <value>Kodare att falla tillbaka på:</value>
+    <value>Reservkodare:</value>
   </data>
   <data name="AudioView_ReloadDefaults" xml:space="preserve">
     <value>Läs om</value>
@@ -798,7 +807,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>För ytterligare spår:</value>
   </data>
   <data name="AudioView_WhenAutoPassthru" xml:space="preserve">
-    <value>När 'Auto Passthru' har valts som ljudkodeken.</value>
+    <value>När ”automatisk genomströmning” är vald som ljudkodek.</value>
   </data>
   <data name="ChaptersView_ChapterMarkers" xml:space="preserve">
     <value>Kapitelmarkörer</value>
@@ -837,7 +846,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Fortsätt</value>
   </data>
   <data name="CountdownAlterView_WhenDoneAction" xml:space="preserve">
-    <value>Åtgärd när färdig</value>
+    <value>Åtgärd vid slutförande</value>
   </data>
   <data name="ErrorView_ErrorDetails" xml:space="preserve">
     <value>Felinformation:</value>
@@ -846,28 +855,28 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Anpassad:</value>
   </data>
   <data name="FiltersView_Deblock" xml:space="preserve">
-    <value>Deblock:</value>
+    <value>Blockborttagning:</value>
   </data>
   <data name="FiltersView_Decomb" xml:space="preserve">
     <value>Decomb</value>
   </data>
   <data name="FiltersView_Deinterlace" xml:space="preserve">
-    <value>Deinterlace:</value>
+    <value>Avflätning:</value>
   </data>
   <data name="FiltersView_DeinterlacePreset" xml:space="preserve">
-    <value>Förval:</value>
+    <value>Förinställning:</value>
   </data>
   <data name="FiltersView_DeinterlacePresetAuto" xml:space="preserve">
-    <value>Deinterlace-förval</value>
+    <value>Förinställning för avflätning</value>
   </data>
   <data name="FiltersView_Denoise" xml:space="preserve">
-    <value>Denoise:</value>
+    <value>Brusreducering:</value>
   </data>
   <data name="FiltersView_DenoisePresetAuto" xml:space="preserve">
-    <value>Denoise-förval</value>
+    <value>Förinställning för brusreducering</value>
   </data>
   <data name="FiltersView_DenoiseTuneAuto" xml:space="preserve">
-    <value>Justera denoise</value>
+    <value>Finjustering av brusreducering</value>
   </data>
   <data name="FiltersView_Detelecine" xml:space="preserve">
     <value>Detelecine:</value>
@@ -882,22 +891,25 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Gråskala</value>
   </data>
   <data name="FiltersView_InterlaceDetection" xml:space="preserve">
-    <value>Identifiera interlace:</value>
+    <value>Sammanflätningsidentifiering:</value>
   </data>
   <data name="FiltersView_Preset" xml:space="preserve">
-    <value>Förval:</value>
+    <value>Förinställning:</value>
   </data>
   <data name="FiltersView_Rotate" xml:space="preserve">
     <value>Rotering:</value>
   </data>
   <data name="FiltersView_Sharpen" xml:space="preserve">
-    <value>Sharpen:</value>
+    <value>Skärpning:</value>
   </data>
   <data name="FiltersView_SharpenPresetAuto" xml:space="preserve">
-    <value>Sharpen-förval</value>
+    <value>Förinställning för skärpning</value>
   </data>
   <data name="FiltersView_SharpenTuneAuto" xml:space="preserve">
-    <value>Justera sharpen</value>
+    <value>Finjustering av skärpning</value>
+  </data>
+  <data name="FilterView_Tune" xml:space="preserve">
+    <value>Finjustering</value>
   </data>
   <data name="Generic_Add" xml:space="preserve">
     <value>Lägg till</value>
@@ -912,7 +924,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Stäng</value>
   </data>
   <data name="Generic_CopyToClipboard" xml:space="preserve">
-    <value>Kopiera till urklipp</value>
+    <value>Kopiera</value>
   </data>
   <data name="Generic_MoveLeft" xml:space="preserve">
     <value>Flytta vänster</value>
@@ -924,7 +936,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Spara</value>
   </data>
   <data name="LogView_CopyClipboard" xml:space="preserve">
-    <value>Kopiera till urklipp</value>
+    <value>Kopiera</value>
   </data>
   <data name="LogView_EncodeLog" xml:space="preserve">
     <value>Kodningslogg</value>
@@ -972,7 +984,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Kapitel</value>
   </data>
   <data name="MainView_Container" xml:space="preserve">
-    <value>Container</value>
+    <value>Behållare</value>
   </data>
   <data name="MainView_Destination" xml:space="preserve">
     <value>Mål</value>
@@ -1002,10 +1014,10 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>(ändrad)</value>
   </data>
   <data name="MainView_Muxing" xml:space="preserve">
-    <value>Muxar: Detta kan ta en stund...</value>
+    <value>Muxning: Detta kan ta en stund...</value>
   </data>
   <data name="MainView_Options" xml:space="preserve">
-    <value>Inställningar</value>
+    <value>Alternativ</value>
   </data>
   <data name="MainView_OutputSettings" xml:space="preserve">
     <value>Inställningar för utdata</value>
@@ -1017,19 +1029,19 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Dimensioner</value>
   </data>
   <data name="MainView_PresetManage" xml:space="preserve">
-    <value>Redigera förval</value>
+    <value>Redigera förinställning</value>
   </data>
   <data name="MainView_PresetOptionsContextMenu" xml:space="preserve">
-    <value>Kontextmeny för förvalsval</value>
+    <value>Kontextmeny för förinställningsval</value>
   </data>
   <data name="MainView_PresetRemove" xml:space="preserve">
-    <value>Ta bort förval</value>
+    <value>Ta bort förinställning</value>
   </data>
   <data name="MainView_Presets" xml:space="preserve">
-    <value>Förval</value>
+    <value>Förinställningar</value>
   </data>
   <data name="MainView_Preview" xml:space="preserve">
-    <value>Förhandsvisa</value>
+    <value>Förhandsvisning</value>
   </data>
   <data name="MainView_ProgressStatusWithTask" xml:space="preserve">
     <value>{0}, {1:00.00}%, återstående tid: {2}</value>
@@ -1044,10 +1056,10 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Ta bort</value>
   </data>
   <data name="MainView_ResetBuiltInPresets" xml:space="preserve">
-    <value>Nollställ inbyggda förval</value>
+    <value>Nollställ inbyggda förinställningar</value>
   </data>
   <data name="MainView_SaveNewPreset" xml:space="preserve">
-    <value>Spara nytt förval</value>
+    <value>Spara ny förinställning</value>
   </data>
   <data name="MainView_Searching" xml:space="preserve">
     <value>Söker efter starttid</value>
@@ -1056,7 +1068,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Ange som standard</value>
   </data>
   <data name="MainView_ShowPreview" xml:space="preserve">
-    <value>Förhandsvisa</value>
+    <value>Förhandsvisning</value>
   </data>
   <data name="MainView_ShowQueue" xml:space="preserve">
     <value>Kö</value>
@@ -1065,7 +1077,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Källa:</value>
   </data>
   <data name="MainView_SourceOpen" xml:space="preserve">
-    <value>Öppna källa</value>
+    <value>Öppna källfil</value>
   </data>
   <data name="MainView_StartEncode" xml:space="preserve">
     <value>Starta kodning</value>
@@ -1101,7 +1113,7 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Titel:</value>
   </data>
   <data name="MainView_UpdateSelectedPreset" xml:space="preserve">
-    <value>Uppdatera aktuellt förval</value>
+    <value>Uppdatera aktuell förinställning</value>
   </data>
   <data name="MainView_VideoTab" xml:space="preserve">
     <value>Video</value>
@@ -1110,13 +1122,13 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Webboptimerad</value>
   </data>
   <data name="ManagePresetView_ManagePreset" xml:space="preserve">
-    <value>Hantera förval</value>
+    <value>Hantera förinställningar</value>
   </data>
   <data name="MetaDataView_Title" xml:space="preserve">
     <value>Metadata</value>
   </data>
   <data name="OptionsView_EnableDirectXDecoding" xml:space="preserve">
-    <value>Tillåt användning av DirectX Decoding</value>
+    <value>Tillåt användning av DirectX-avkodning</value>
   </data>
   <data name="OptionsView_InvalidFileFormatChars" xml:space="preserve">
     <value>Filformatet som angavs innehåller ogiltiga tecken. Dessa har nu tagits bort.</value>
@@ -1164,10 +1176,10 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Töm logghistorik</value>
   </data>
   <data name="Options_CopyLogToDir" xml:space="preserve">
-    <value>Lägg en kopia av individuella kodningsloggar i en angiven plats:</value>
+    <value>Lägg en kopia av enskilda kodningsloggar på en angiven plats:</value>
   </data>
   <data name="Options_CopyLogToEncDir" xml:space="preserve">
-    <value>Lägg en kopia av individuella kodningsloggar i samma plats som den kodade videon</value>
+    <value>Lägg en kopia av enskilda kodningsloggar på samma plats som den kodade videon</value>
   </data>
   <data name="Options_CurVersion" xml:space="preserve">
     <value>Aktuell version</value>
@@ -1182,10 +1194,10 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Hämta uppdatering</value>
   </data>
   <data name="Options_DVD" xml:space="preserve">
-    <value>Dvd-läsning</value>
+    <value>DVD-läsning</value>
   </data>
   <data name="Options_DvdRead" xml:space="preserve">
-    <value>Inaktivera LibDVDNav. (libdvdread kommer att användas istället)</value>
+    <value>Inaktivera LibDVDNav. (libdvdread kommer att användas i stället)</value>
   </data>
   <data name="Options_Encoding" xml:space="preserve">
     <value>Kodar</value>
@@ -1209,10 +1221,10 @@ Tips: Beteendet för filöverskrivning kan styras i inställningarna.</value>
     <value>Pausa kö om diskutrymmet är lågt</value>
   </data>
   <data name="Options_MinimiseTray" xml:space="preserve">
-    <value>Minimera till aktivitetsfältet (kräver omstart)</value>
+    <value>Minimera till systemfältet (kräver omstart)</value>
   </data>
   <data name="Options_MinTitleScanLength" xml:space="preserve">
-    <value>Minsta speltid i sekunder för dvd och Bluray. Kortare titlar kommer att hoppas över:</value>
+    <value>Minsta titellängd för dvd och Blu-ray i sekunder. Kortare titlar hoppas över:</value>
   </data>
   <data name="Options_KeepDuplicateTitles" xml:space="preserve">
     <value>Behåll dubbletter av titlar på Blu-ray-källor (kräver omstart)</value>
@@ -1288,7 +1300,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Visa loggkatalog</value>
   </data>
   <data name="Options_WhenDone" xml:space="preserve">
-    <value>När färdig</value>
+    <value>Vid slutförande</value>
   </data>
   <data name="Options_x264" xml:space="preserve">
     <value>Inställningar för x264/5</value>
@@ -1356,11 +1368,20 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
   <data name="QueueSelectionView_ChooseTitles" xml:space="preserve">
     <value>Välj titlar:</value>
   </data>
+  <data name="QueueSelectionView_MaxDuration" xml:space="preserve">
+    <value>Maximal längd:</value>
+  </data>
+  <data name="QueueSelectionView_MinDuration" xml:space="preserve">
+    <value>Minimal längd:</value>
+  </data>
+  <data name="QueueSelectionView_TitleCountDisplay" xml:space="preserve">
+    <value>(Visar {0} av {1})</value>
+  </data>
   <data name="QueueSelectionView_Title" xml:space="preserve">
     <value>Lägg till i kö</value>
   </data>
   <data name="QueueSelection_UsingPreset" xml:space="preserve">
-    <value>De valda titlarna kommer att läggas till med förvalet "{0}".</value>
+    <value>De valda titlarna kommer att läggas till med förinställningen "{0}".</value>
   </data>
   <data name="QueueView_Advanced" xml:space="preserve">
     <value>Videoinställningar:</value>
@@ -1385,6 +1406,18 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
   </data>
   <data name="QueueView_Destination" xml:space="preserve">
     <value>Mål:</value>
+  </data>
+  <data name="QueueView_Status" xml:space="preserve">
+    <value>Status:</value>
+  </data>
+  <data name="QueueView_PointToPointTo" xml:space="preserve">
+    <value>till</value>
+  </data>
+  <data name="QueueView_JobStats" xml:space="preserve">
+    <value>Jobb</value>
+  </data>
+  <data name="QueueView_ContentStats" xml:space="preserve">
+    <value>Innehåll</value>
   </data>
   <data name="WhenDone_DoNothing" xml:space="preserve">
     <value>Gör ingenting</value>
@@ -1438,13 +1471,13 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Avsluta HandBrake</value>
   </data>
   <data name="QueueView_ResetAllJobs" xml:space="preserve">
-    <value>Starta om alla jobb igen</value>
+    <value>Försök igen med alla jobb</value>
   </data>
   <data name="QueueView_ResetFailed" xml:space="preserve">
-    <value>Starta om misslyckade</value>
+    <value>Försök igen med misslyckade jobb</value>
   </data>
   <data name="QueueView_ResetSelectedJobs" xml:space="preserve">
-    <value>Starta om valda jobb</value>
+    <value>Återställ valda jobb</value>
   </data>
   <data name="QueueView_Reset" xml:space="preserve">
     <value>Återställ</value>
@@ -1471,13 +1504,13 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Sammandrag</value>
   </data>
   <data name="WhenDone_Suspend" xml:space="preserve">
-    <value>Sov</value>
+    <value>Försätt datorn i viloläge</value>
   </data>
   <data name="QueueView_Video" xml:space="preserve">
     <value>Video:</value>
   </data>
   <data name="QueueView_WhenDone" xml:space="preserve">
-    <value>När färdig:</value>
+    <value>Vid slutförande:</value>
   </data>
   <data name="Shared_AddAllForSelected" xml:space="preserve">
     <value>Lägg till alla återstående valda språk</value>
@@ -1519,7 +1552,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Välj valfri specifik titel:</value>
   </data>
   <data name="SourceSelection_ChooseVideo" xml:space="preserve">
-    <value>Välj sedan den video som du önskar att koda:</value>
+    <value>Välj sedan de videor som du vill koda: </value>
   </data>
   <data name="SourceSelection_File" xml:space="preserve">
     <value>Fil</value>
@@ -1528,7 +1561,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Mapp (läs in flera)</value>
   </data>
   <data name="SourceSelection_OpenDVDBluray" xml:space="preserve">
-    <value>Öppna denna dvd eller Bluray-enhet</value>
+    <value>Öppna denna dvd- eller Blu-ray-enhet</value>
   </data>
   <data name="SourceSelection_OpenFolderWIth" xml:space="preserve">
     <value>Öppna en mapp med en eller flera filer.</value>
@@ -1558,7 +1591,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Använd extern uppspelare</value>
   </data>
   <data name="SubtitlesView_AddCC" xml:space="preserve">
-    <value>Lägg till dold bildtext när möjligt</value>
+    <value>Lägg till Closed Caption-undertexter när de är tillgängliga</value>
   </data>
   <data name="SubtitlesView_AddForeignAudioSearch" xml:space="preserve">
     <value>Lägg till 'Utländsk ljudsökning'</value>
@@ -1573,7 +1606,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Beteende för spårval:</value>
   </data>
   <data name="SubtitleView_AddAllCC" xml:space="preserve">
-    <value>Lägg till alla återstående dolda bildtexter</value>
+    <value>Lägg till alla återstående Closed Caption-undertexter</value>
   </data>
   <data name="SubtitleView_SubtitleDefaultsDescription" xml:space="preserve">
     <value>Konfigurera hur undertextspår automatiskt väljs och konfigureras när du väljer en ny titel eller källvideo.</value>
@@ -1591,7 +1624,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Kapitelmarkörer</value>
   </data>
   <data name="SummaryView_Deblock" xml:space="preserve">
-    <value>Deblock</value>
+    <value>Blockborttagning</value>
   </data>
   <data name="SummaryView_Detelecine" xml:space="preserve">
     <value>Detelecine</value>
@@ -1630,10 +1663,10 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>lagring</value>
   </data>
   <data name="VideoView_MultiPass" xml:space="preserve">
-    <value>Flerpasskodning</value>
+    <value>Kodning med flera pass</value>
   </data>
   <data name="VideoView_AverageBitrate" xml:space="preserve">
-    <value>Genomsnitt bitfrekvens (kbps):</value>
+    <value>Genomsnittlig bithastighet (kbps):</value>
   </data>
   <data name="VideoView_Codec" xml:space="preserve">
     <value>Videokodare:</value>
@@ -1651,19 +1684,19 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Kodningsnivå:</value>
   </data>
   <data name="VideoView_EncoderPreset" xml:space="preserve">
-    <value>Förval för kodare:</value>
+    <value>Förinställning för kodare:</value>
   </data>
   <data name="VideoView_EncoderProfile" xml:space="preserve">
     <value>Kodningsprofil:</value>
   </data>
   <data name="VideoView_EncodeTune" xml:space="preserve">
-    <value>Justera kodare:</value>
+    <value>Finjustering för kodare:</value>
   </data>
   <data name="VideoView_ExtraOptions" xml:space="preserve">
     <value>Avancerade inställningar:</value>
   </data>
   <data name="VideoView_FastDecode" xml:space="preserve">
-    <value>Snabb kodning</value>
+    <value>Snabb avkodning</value>
   </data>
   <data name="VideoView_Framerate" xml:space="preserve">
     <value>Bildfrekvens (bilder/s):</value>
@@ -1678,7 +1711,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Kvalitet:</value>
   </data>
   <data name="VideoView_TurboAnalysisPass" xml:space="preserve">
-    <value>Turboanalyspass</value>
+    <value>Analyspass med turbo</value>
   </data>
   <data name="VideoView_VariableFramerate" xml:space="preserve">
     <value>Variabel bildfrekvens</value>
@@ -1699,7 +1732,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Eller släpp en fil, ett antal filer eller mapp här ...</value>
   </data>
   <data name="SourceSelection_Help" xml:space="preserve">
-    <value>Hjälp</value>
+    <value>Användarhandbok</value>
   </data>
   <data name="Preferences" xml:space="preserve">
     <value>Inställningar</value>
@@ -1720,7 +1753,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>Standard</value>
   </data>
   <data name="SubtitlesView_ForcedOnly" xml:space="preserve">
-    <value>Endast tvingad</value>
+    <value>Endast tvingade</value>
   </data>
   <data name="MainView_About" xml:space="preserve">
     <value>_Om...</value>
@@ -1732,7 +1765,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>_Leta efter uppdateringar</value>
   </data>
   <data name="MainView_Exit" xml:space="preserve">
-    <value>A_vsluta</value>
+    <value>_Avsluta</value>
   </data>
   <data name="MainView_ExportToFile" xml:space="preserve">
     <value>_Exportera till fil</value>
@@ -1741,7 +1774,7 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>_Arkiv</value>
   </data>
   <data name="MainView_HandBrakeDocs" xml:space="preserve">
-    <value>Dokumentation för _HandBrake (HTTPS)</value>
+    <value>HandBrakes _användarhandbok (online)</value>
   </data>
   <data name="MainView_HelpMenu" xml:space="preserve">
     <value>_Hjälp</value>
@@ -1753,19 +1786,19 @@ VLC och MPC-HC stöds. Övriga uppspelare kan också fungera men har inte testat
     <value>_Inställningar</value>
   </data>
   <data name="MainView_PresetsMenu" xml:space="preserve">
-    <value>_Förval</value>
+    <value>_Förinställningar</value>
   </data>
   <data name="MainView_QueueMenu" xml:space="preserve">
     <value>_Kö</value>
   </data>
   <data name="MainView_ResetPresets" xml:space="preserve">
-    <value>_Nollställ inbyggda förval</value>
+    <value>_Nollställ inbyggda förinställningar</value>
   </data>
   <data name="MainView_SetCurrentAsDefault" xml:space="preserve">
     <value>An_ge aktuell som standard</value>
   </data>
   <data name="MainView_ShowPresetPanel" xml:space="preserve">
-    <value>Vi_sa förvalspanel</value>
+    <value>Vi_sa förinställningspanel</value>
   </data>
   <data name="MainView_ShowQueueMenu" xml:space="preserve">
     <value>Visa _kö</value>
@@ -1858,7 +1891,7 @@ Detta kommer inte påverka några kodare som använder bara programvara.</value>
     <value>Portabelt läge: Kunde inte skapa lagringskatalog. Kontrollera att sökvägen är korrekt och är skrivbar.</value>
   </data>
   <data name="Portable_IniFileError" xml:space="preserve">
-    <value>Portabelt läge: Kunde inte läsa portable.ini. Det kan finnas ett fel i denna fil. Försök igen att använda mallen för portable.ini som en guide.</value>
+    <value>Portabelt läge: Kunde inte läsa portable.ini. Det kan finnas ett fel i denna fil. Försök igen och använd portable.ini.template som vägledning.</value>
   </data>
   <data name="OptionsView_FormatOptions" xml:space="preserve">
     <value>Ersättningsalternativ:
@@ -1889,7 +1922,7 @@ Du kan dra/släppa eller ange texten ovan.</value>
     <value>Kön är färdig</value>
   </data>
   <data name="Options_WhenDoneColon" xml:space="preserve">
-    <value>När färdig:</value>
+    <value>Vid slutförande:</value>
   </data>
   <data name="OptionsView_FileCollisionBehaviour" xml:space="preserve">
     <value>Beteende vid filnamnskollisioner:</value>
@@ -1907,7 +1940,7 @@ Du kan dra/släppa eller ange texten ovan.</value>
     <value>FiltersView_DeblockPreset</value>
   </data>
   <data name="FiltersViewAuto_DeblockTune" xml:space="preserve">
-    <value>Justera deblock</value>
+    <value>Finjustering av blockborttagning</value>
   </data>
   <data name="OptionsView_EncodeNotes" xml:space="preserve">
     <value>Observera: Inte alla hårdvarukodare har extra inställningar. Alla tillgängliga hårdvarukodare som stöds på detta system kommer att finnas tillgängliga att väljas på videofliken under rullgardinsmenyn för videokodare.</value>
@@ -1919,15 +1952,15 @@ Du kan dra/släppa eller ange texten ovan.</value>
     <value>HandBrake har upptäckt ofärdiga objekt i kön från senaste gången som programmet kördes. Vill du återskapa dem nu?</value>
   </data>
   <data name="Queue_RecoveryPossible" xml:space="preserve">
-    <value>Återskapande av kö är möjlig</value>
+    <value>Köåterställning möjlig</value>
   </data>
   <data name="PresetService_ImportingBuiltInWarning" xml:space="preserve">
-    <value>Din förvalsfil innehåller inbyggda förval. Importfunktionen har inte stöd för att importera dessa. Använd 'Förvalsmenyn -&gt; Nollställ inbyggda förval' för att återskapa standardförvalen.
+    <value>Din förinställningsfil innehåller inbyggda förinställningar. Importfunktionen har inte stöd för att importera dem. Använd Förinställningsmenyn &gt; Nollställ inbyggda förinställningar för att återställa standardförinställningarna.
 
-Alla andra användarförval som stöds har importerats.</value>
+Användarförinställningar som stöds har importerats.</value>
   </data>
   <data name="Options_PromptBeforeAction" xml:space="preserve">
-    <value>Genomför åtgärden direkt. (detta inaktiverar bekräftelsedialogen på 60 sekunder)</value>
+    <value>Utför åtgärden genast. (Detta inaktiverar bekräftelsedialogen på 60 sekunder)</value>
   </data>
   <data name="Browse" xml:space="preserve">
     <value>Bläddra</value>
@@ -1942,7 +1975,7 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>Exportera kö (endast CLI)</value>
   </data>
   <data name="Options_DarkTheme" xml:space="preserve">
-    <value>Använd mörka temat. (kräver omstart, endast Windows 10)</value>
+    <value>Använd det mörka temat. (kräver omstart, endast Windows 10)</value>
   </data>
   <data name="QueueView_NotAvailable" xml:space="preserve">
     <value>Inte tillgänglig</value>
@@ -1951,16 +1984,16 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>GB</value>
   </data>
   <data name="SystemService_ACMains" xml:space="preserve">
-    <value>Strömadapter ansluten. Återupptar kodningen... ({0} %)</value>
+    <value>Nätström har identifierats. Återupptar kodningen ... ({0} %)</value>
   </data>
   <data name="SystemService_CriticalBattery" xml:space="preserve">
-    <value>Systemets batteri kritiskt lågt! ({0} %)</value>
+    <value>Systembatteriet är kritiskt lågt! ({0} %)</value>
   </data>
   <data name="SystemService_LowBatteryLog" xml:space="preserve">
-    <value>Systemets batteri lågt! ({0} %). Din kodning har pausats.</value>
+    <value>Systembatteriet är lågt! ({0} %). Kodningen har pausats.</value>
   </data>
   <data name="SystemService_LowDiskSpaceLog" xml:space="preserve">
-    <value>Återstående enhetslagring har gått under {0}GB på målenheten. Pausar kodningen...</value>
+    <value>Ledigt utrymme på måldisken har sjunkit under {0} GB. Pausar kodningen ...</value>
   </data>
   <data name="AudioDefaultsView_PaneTitle" xml:space="preserve">
     <value>Automatiskt ljudval</value>
@@ -2014,13 +2047,13 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>Allmänt</value>
   </data>
   <data name="OptionsViewModel_CheckForUpdatesMsg" xml:space="preserve">
-    <value>Klicka på 'Leta efter uppdateringar' för att leta efter nya versioner</value>
+    <value>Klicka på ”Leta efter uppdateringar” för att söka efter nya versioner</value>
   </data>
   <data name="OptionsView_BackButton" xml:space="preserve">
     <value>&lt; Tillbaka</value>
   </data>
   <data name="QueueView_CurrentlyPaused" xml:space="preserve">
-    <value>Pausad för stunden</value>
+    <value>Pausad</value>
   </data>
   <data name="Options_OutputFiles" xml:space="preserve">
     <value>Utdatafiler</value>
@@ -2041,7 +2074,7 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>Alla matchande valda språk</value>
   </data>
   <data name="SubtitleBehaviourModes_FirstMatching" xml:space="preserve">
-    <value>Första matchande valda språk</value>
+    <value>Första matchande valda språket</value>
   </data>
   <data name="SubtitleBehaviourModes_None" xml:space="preserve">
     <value>Ingen</value>
@@ -2071,7 +2104,7 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>Använd alla spår som mallar</value>
   </data>
   <data name="AudioBehaviourModes_FirstMatch" xml:space="preserve">
-    <value>Första matchande valda språk</value>
+    <value>Första matchande valda språket</value>
   </data>
   <data name="AudioBehaviourModes_FirstTrack" xml:space="preserve">
     <value>Använd första spåret som mall</value>
@@ -2140,17 +2173,17 @@ Alla andra användarförval som stöds har importerats.</value>
     <value>Pausa alla körande jobb när batterinivån blir för låg.</value>
   </data>
   <data name="SubtitleView_AddRemainingCC" xml:space="preserve">
-    <value>Lägg till alla återstående dolda bildtexter</value>
+    <value>Lägg till alla återstående Closed Caption-undertexter</value>
   </data>
   <data name="QueueService_DuplicatesQuestion" xml:space="preserve">
-    <value>Dubbletta jobb hittades i köfilen som du försöker att importera. Vill du skriva över befintliga poster?
-Detta kommer även stoppa alla för närvarande körande jobb.</value>
+    <value>Dubblettjobb hittades i köfilen som du försöker importera. Vill du skriva över befintliga poster?
+Detta stoppar även alla körande jobb.</value>
   </data>
   <data name="QueueService_DuplicatesTitle" xml:space="preserve">
     <value>Dubbletter hittades</value>
   </data>
   <data name="OptionsView_EnableQuicksyncLowPower" xml:space="preserve">
-    <value>Aktivera Low Power QuickSync Hardware (där det stöds).</value>
+    <value>Aktivera QuickSync-maskinvara med låg strömförbrukning (där det stöds).</value>
   </data>
   <data name="QueueView_JobInformationNotAvailable" xml:space="preserve">
     <value>Välj ett jobb för att visa sammandragsinformation.</value>
@@ -2162,20 +2195,20 @@ Detta kommer även stoppa alla för närvarande körande jobb.</value>
     <value>Nätverksport som standard för arbetsprocess:</value>
   </data>
   <data name="Presets_NotAvailableForUse" xml:space="preserve">
-    <value>Det förval som du har valt finns inte tillgängligt att använda på detta system.
+    <value>Den förinställning som du har valt är inte tillgänglig på det här systemet.
 
-Detta är vanligtvis en indikation på att ditt system inte har stöd för den hårdvara som krävs för att använda det.
+Det tyder vanligtvis på att systemet inte stöder den maskinvara som krävs.
 
-Välj ett annat förval.</value>
+Välj en annan förinställning.</value>
   </data>
   <data name="OptionsView_ProcessIsolation" xml:space="preserve">
     <value>Processisolering</value>
   </data>
   <data name="OptionsView_ProcessIsolation_Warning1" xml:space="preserve">
-    <value>Observera att denna funktion kommer att starta en HTTP-server som binds till 127.0.0.1 på angiven port.</value>
+    <value>Observera att denna funktion startar en HTTP-server som lyssnar på 127.0.0.1 på den angivna porten.</value>
   </data>
   <data name="OptionsView_ProcessIsolation_Warning2" xml:space="preserve">
-    <value>Om angiven port redan används så kommer den hitta första lediga porten inom +100 från definierad port.</value>
+    <value>Om den angivna porten används hittar programmet den första lediga porten inom 100 portar från den angivna porten.</value>
   </data>
   <data name="OptionsView_SimultaneousEncodes" xml:space="preserve">
     <value>Maximalt antal samtidiga kodningar:</value>
@@ -2184,7 +2217,7 @@ Välj ett annat förval.</value>
     <value>Avbryt</value>
   </data>
   <data name="MainView_SelectedPresets" xml:space="preserve">
-    <value>Förval:</value>
+    <value>Förinställning:</value>
   </data>
   <data name="SummaryView_SameAsSource" xml:space="preserve">
     <value>Samma som källa</value>
@@ -2202,13 +2235,13 @@ Välj ett annat förval.</value>
     <value>Bredd och höjd</value>
   </data>
   <data name="PaddingMode_Height" xml:space="preserve">
-    <value>Höjd (brevlådeformat)</value>
+    <value>Höjd (letterbox)</value>
   </data>
   <data name="PaddingMode_None" xml:space="preserve">
     <value>Ingen</value>
   </data>
   <data name="PaddingMode_Width" xml:space="preserve">
-    <value>Bredd (pelarlådeformat)</value>
+    <value>Bredd (pelarbox)</value>
   </data>
   <data name="PictureSettingsView_Padding" xml:space="preserve">
     <value>Fyll:</value>
@@ -2217,7 +2250,7 @@ Välj ett annat förval.</value>
     <value>Färg:</value>
   </data>
   <data name="PictureSettingsView_Borders" xml:space="preserve">
-    <value>Sorgkanter:</value>
+    <value>Kanter:</value>
   </data>
   <data name="PictureSettingsView_ResAndScaling" xml:space="preserve">
     <value>Upplösning och skalning:</value>
@@ -2265,25 +2298,25 @@ Välj ett annat förval.</value>
     <value>Ingen</value>
   </data>
   <data name="ManagePresetView_DeleteBuiltIn" xml:space="preserve">
-    <value>Ta bort inbyggda förval</value>
+    <value>Ta bort inbyggda förinställningar</value>
   </data>
   <data name="ManagePresetView_Export" xml:space="preserve">
-    <value>Exportera valt förval</value>
+    <value>Exportera vald förinställning</value>
   </data>
   <data name="ManagePresetView_Import" xml:space="preserve">
-    <value>Importera förval från fil</value>
+    <value>Importera förinställning(ar) från fil</value>
   </data>
   <data name="ManagePresetView_PresetInfo" xml:space="preserve">
-    <value>Förvalsinformation:</value>
+    <value>Förinställningsinformation:</value>
   </data>
   <data name="ManagePresetView_RestrictedPreset" xml:space="preserve">
-    <value>Inbyggda förval kan inte ändras.</value>
+    <value>Inbyggda förinställningar kan inte ändras.</value>
   </data>
   <data name="ManagePresetView_SetDefault" xml:space="preserve">
-    <value>Ange valt förval som standard</value>
+    <value>Ange vald förinställning som standard</value>
   </data>
   <data name="PresetManagerView_Delete" xml:space="preserve">
-    <value>Ta bort förval</value>
+    <value>Ta bort förinställning</value>
   </data>
   <data name="OptionsView_NotSupported" xml:space="preserve">
     <value>(stöds inte på detta system)</value>
@@ -2292,7 +2325,7 @@ Välj ett annat förval.</value>
     <value>Stoppa</value>
   </data>
   <data name="String1" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="PresetService_CategoryAlreadyExists" xml:space="preserve">
     <value>Kategorinamnet du angav finns redan. Välj ett annat namn.</value>
@@ -2301,19 +2334,19 @@ Välj ett annat förval.</value>
     <value>Kategorinamnet var tomt. Ange ett namn.</value>
   </data>
   <data name="TextEntryView_EnterName" xml:space="preserve">
-    <value>Ange ett namn:</value>
+    <value>Ange ett namn: </value>
   </data>
   <data name="ManagePresetView_NoPresetSelected" xml:space="preserve">
-    <value>Det finns inget förval valt.</value>
+    <value>Ingen förinställning är vald.</value>
   </data>
   <data name="ManagePresetView_ExportUserPresets" xml:space="preserve">
-    <value>Exportera alla användarförval</value>
+    <value>Exportera alla användarförinställningar</value>
   </data>
   <data name="Options_LowDiskspaceLevelText" xml:space="preserve">
     <value>Nivå vid vilken larm om lågt diskutrymme ska visas:</value>
   </data>
   <data name="OptionsView_SimultaneousHardwareLimitNotice" xml:space="preserve">
-    <value>Observera: Detta är den övre gränsen av samtidiga jobb. Hårdvarubegränsningar kan ha effekt vilket sänker det faktiska antalet samtidiga jobb under kodningar. Inställningen tar effekt vid nästa kökörning eller omstart av programmet.</value>
+    <value>Observera: Detta är den övre gränsen för samtidiga jobb. Maskinvarubegränsningar kan sänka det faktiska antalet samtidiga jobb under kodning. Inställningen träder i kraft vid nästa kökörning eller när programmet startas om.</value>
   </data>
   <data name="Preset_NotAvailable" xml:space="preserve">
     <value>(inte tillgänglig)</value>
@@ -2328,10 +2361,16 @@ Välj ett annat förval.</value>
     <value>Ja</value>
   </data>
   <data name="StaticPreviewView_FineTuning" xml:space="preserve">
-    <value>Inställningar för finjustering</value>
+    <value>Finjustera bildinställningar</value>
   </data>
   <data name="StaticPreviewView_ShowPictureSettingsAdjustment" xml:space="preserve">
     <value>Visa kontroller för beskärningsjustering.</value>
+  </data>
+  <data name="StaticPreviewView_ShowCropBoundaries" xml:space="preserve">
+    <value>Visa beskärningsgränser</value>
+  </data>
+  <data name="StaticPreviewView_ErrorUnableToGenerateImage" xml:space="preserve">
+    <value>Fel: det gick inte att skapa bilden</value>
   </data>
   <data name="DarkTheme_dark" xml:space="preserve">
     <value>Använd mörkt tema</value>
@@ -2345,11 +2384,20 @@ Välj ett annat förval.</value>
   <data name="OptionsView_DarkThemeMode" xml:space="preserve">
     <value>Tema:</value>
   </data>
+  <data name="OptionsView_ThemeImageType" xml:space="preserve">
+    <value>Ikoner:</value>
+  </data>
+  <data name="ThemeImageType_Theme" xml:space="preserve">
+    <value>Följ tema</value>
+  </data>
+  <data name="ThemeImageType_Colour" xml:space="preserve">
+    <value>Färg</value>
+  </data>
   <data name="OptionsView_RequiresRestart" xml:space="preserve">
     <value>(kräver omstart)</value>
   </data>
   <data name="FiltersView_ChromaSmooth" xml:space="preserve">
-    <value>Chroma Smooth:</value>
+    <value>Kromautjämning:</value>
   </data>
   <data name="FiltersView_ColourSpace" xml:space="preserve">
     <value>Färgrymd:</value>
@@ -2361,7 +2409,7 @@ Välj ett annat förval.</value>
     <value>Öppna förhandsvisning</value>
   </data>
   <data name="SummaryView_SourcePreview" xml:space="preserve">
-    <value>Förhandsvisa källa:</value>
+    <value>Källförhandsvisning:</value>
   </data>
   <data name="QueueView_JobStatus" xml:space="preserve">
     <value>Jobbstatus:</value>
@@ -2373,28 +2421,28 @@ Välj ett annat förval.</value>
     <value>Färdig</value>
   </data>
   <data name="QueueView_JobStatus_InitFailed" xml:space="preserve">
-    <value>Ogiltiga inställningar. Titta i loggen för mer information.</value>
+    <value>Ogiltiga inställningar. Se loggen för detaljer.</value>
   </data>
   <data name="QueueView_JobStatus_InvalidInput" xml:space="preserve">
-    <value>Ogiltig inmatning. Titta i loggen för mer information.</value>
+    <value>Ogiltig inmatning. Se loggen för detaljer.</value>
   </data>
   <data name="QueueView_JobStatus_NoErrorCode" xml:space="preserve">
-    <value>Status okänd. Titta i loggen för mer information.</value>
+    <value>Okänd status. Se loggen för detaljer.</value>
   </data>
   <data name="QueueView_JobStatus_ReadError" xml:space="preserve">
     <value>Fel inträffade vid försök att läsa källan.</value>
   </data>
   <data name="QueueView_JobStatus_Unknown" xml:space="preserve">
-    <value>Okänt fel. Titta i loggen för mer information.</value>
+    <value>Okänt fel. Se loggen för detaljer.</value>
   </data>
   <data name="QueueView_JobStatus_WorkerCrash" xml:space="preserve">
-    <value>Arbetsprocessen kraschade. Titta i loggen för mer information.</value>
+    <value>Arbetsprocessen kraschade. Se loggen för detaljer.</value>
   </data>
   <data name="Startup_HbDllMissing" xml:space="preserve">
     <value>Saknar filen "hb.dll". Installera om.</value>
   </data>
   <data name="OptionsView_SafeMode" xml:space="preserve">
-    <value>Varning: Observera att detta är ett byggversion med "Säkert läge" av HandBrake som inte inkluderar stöd för hårdvarukodare. Om du önskar att använda stöd för hårdvarukodare så hämta en version utan Säkert läge från webbsidan.</value>
+    <value>Varning: Observera att detta är en version av HandBrake i ”säkert läge” utan stöd för hårdvarukodare. Hämta en version utan säkert läge från webbplatsen om du vill använda hårdvarukodare.</value>
   </data>
   <data name="PadColour_Black" xml:space="preserve">
     <value>Svart</value>
@@ -2427,19 +2475,19 @@ Välj ett annat förval.</value>
 - Senast använda katalog för detta fönster har nollställts för att förhindra fel nästa gång du försöker söka av en fil.</value>
   </data>
   <data name="PictureSettingsView_MaxHeight" xml:space="preserve">
-    <value>Max höjd:</value>
+    <value>Maximal höjd:</value>
   </data>
   <data name="PictureSettingsView_MaxWidth" xml:space="preserve">
-    <value>Max bredd:</value>
+    <value>Maximal bredd:</value>
   </data>
   <data name="PictureSettingsViewModel_AspectRatioLabel" xml:space="preserve">
     <value>Bildförhållande: {0}</value>
   </data>
   <data name="SummaryView_MetadataPassthru" xml:space="preserve">
-    <value>Skicka igenom vanlig metadata</value>
+    <value>För över vanliga metadata</value>
   </data>
   <data name="OptionsViewModel_InvalidAutonamePath" xml:space="preserve">
-    <value>Standardsökvägen för automatiska namn är inte giltig. {0}får inte vara före {1}</value>
+    <value>Standardsökvägen för automatiska namn är inte giltig. {0} får inte vara före {1}</value>
   </data>
   <data name="FirstRun_EnableUpdateCheck" xml:space="preserve">
     <value>Vill du tillåta att HandBrake automatiskt letar efter uppdateringar?
@@ -2466,10 +2514,10 @@ Du kan ändra ditt val senare genom att ändra alternativet i Inställningar -&g
     <value>Delvis platta</value>
   </data>
   <data name="OptionsView_PresetDisplayMode" xml:space="preserve">
-    <value>Välj hur förval ska visas i menyer:</value>
+    <value>Välj hur förinställningar ska visas i menyer:</value>
   </data>
   <data name="QueueView_SelectedPresets" xml:space="preserve">
-    <value>Förval:</value>
+    <value>Förinställning:</value>
   </data>
   <data name="LogViewModel_Complete" xml:space="preserve">
     <value>[Färdig]</value>
@@ -2481,13 +2529,13 @@ Du kan ändra ditt val senare genom att ändra alternativet i Inställningar -&g
     <value>Utdatans speltid:</value>
   </data>
   <data name="QueueView_MoveToBottom" xml:space="preserve">
-    <value>Flytta nederst</value>
+    <value>Flytta längst ned</value>
   </data>
   <data name="QueueView_MoveToTop" xml:space="preserve">
-    <value>Flytta överst</value>
+    <value>Flytta längst upp</value>
   </data>
   <data name="QueueView_VideoOutputBitrate" xml:space="preserve">
-    <value>Bitfrekvens för utdata:</value>
+    <value>Bithastighet för utdata:</value>
   </data>
   <data name="QueueView_AverageEncodeSpeed" xml:space="preserve">
     <value>Genomsnittlig kodningshastighet:</value>
@@ -2505,19 +2553,19 @@ Du kan ändra ditt val senare genom att ändra alternativet i Inställningar -&g
     <value>Återställ</value>
   </data>
   <data name="OptionsViewModel_ResetHandBrakePresetsQuestion" xml:space="preserve">
-    <value>Är du säker på att du vill nollställa alla inbyggda förval?</value>
+    <value>Är du säker på att du vill nollställa alla inbyggda förinställningar?</value>
   </data>
   <data name="OptionsView_ResetBuildInPresets" xml:space="preserve">
-    <value>Nollställ alla inbyggda förval till HandBrakes standardvärden:</value>
+    <value>Nollställ alla inbyggda förinställningar till HandBrakes standardvärden:</value>
   </data>
   <data name="OptionsView_ResetBuildInPresetsNotice" xml:space="preserve">
-    <value>(användarens förval kommer inte nollställas)</value>
+    <value>(Användarförinställningar nollställs inte)</value>
   </data>
   <data name="OptionsView_ResetSettingsToDefaults" xml:space="preserve">
     <value>Nollställ alla HandBrake-inställningar till standardvärden:</value>
   </data>
   <data name="Options_BuiltInPresets" xml:space="preserve">
-    <value>Inbyggda förval</value>
+    <value>Inbyggda förinställningar</value>
   </data>
   <data name="Options_UserSettings" xml:space="preserve">
     <value>Användarinställningar</value>
@@ -2542,7 +2590,7 @@ Endast köfiler från den aktuella versionen stöds.</value>
     <value>Din HandBrake-kö är färdig!</value>
   </data>
   <data name="OptionsView_NotificationRemovalSubText" xml:space="preserve">
-    <value>Detta kommer även inaktivera alternativet för visning av aviseringar från Windows aktivitetsfält på 'När färdig'-fliken. Återaktivera dessa om du vill återaktivera denna funktion.</value>
+    <value>Detta inaktiverar även alternativet att visa Windows-aktivitetsfältsaviseringar på fliken ”Vid slutförande”. Aktivera dem igen om du vill återställa funktionen.</value>
   </data>
   <data name="OptionsView_NotificationRemovalText" xml:space="preserve">
     <value>Ta bort HandBrake från kontrollpanelen för Windows-aviseringar.</value>
@@ -2557,13 +2605,13 @@ Endast köfiler från den aktuella versionen stöds.</value>
     <value>Töm och avinstallera</value>
   </data>
   <data name="OptionsView_WindowsNotification" xml:space="preserve">
-    <value>Skicka en avisering till Windows aktivitetsfält.</value>
+    <value>Skicka en avisering till Windows-aktivitetsfältet.</value>
   </data>
   <data name="OptionsView_WindowsNotificationsBanner" xml:space="preserve">
     <value>Windows-aviseringar</value>
   </data>
   <data name="Main_QueueMultiJobStatus" xml:space="preserve">
-    <value>{0} jobb färdiga. {1}Jobbar på {2} jobb samt {3} väntar på att behandlas.</value>
+    <value>{0} jobb färdiga. {1}Arbetar med {2} jobb och {3} väntar på att behandlas.</value>
   </data>
   <data name="MainView_AutonameRegenerate" xml:space="preserve">
     <value>Återgenerera (automatiska namn)</value>
@@ -2578,7 +2626,7 @@ Endast köfiler från den aktuella versionen stöds.</value>
     <value>Fäll ut allt</value>
   </data>
   <data name="OptionsView_RightToleftMode" xml:space="preserve">
-    <value>Visningsläge för höger till vänster:</value>
+    <value>Höger-till-vänster-visningsläge:</value>
   </data>
   <data name="RightToLeft_Off" xml:space="preserve">
     <value>Av</value>
@@ -2593,24 +2641,24 @@ Endast köfiler från den aktuella versionen stöds.</value>
     <value>Den aktuella utvecklingsversionen du använder börjar bli gammal. Du borde uppdatera!</value>
   </data>
   <data name="SourceSelection_NightlyUpdateUrl" xml:space="preserve">
-    <value>Hämta via Github</value>
+    <value>Hämta via GitHub</value>
   </data>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
-    <value>Hämta utvecklingsversioner (HTTPS)</value>
+    <value>Hämta utvecklingsversioner (online)</value>
   </data>
   <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
     <value>Aktivera QuickSync Deep Link Hyper Encode</value>
   </data>
   <data name="OptionsView_HyperEncodeDescription" xml:space="preserve">
-    <value>Föredrar användningen av flera mediamotorer som stöds för att snabba upp en enstaka kodning. Inaktivera för att tillåta lastbalansering av parallella kodningar mellan mediamotorer.</value>
+    <value>Föredra användning av flera mediamotorer för att snabba upp en enskild kodning där det stöds. Inaktivera för att lastbalansera flera parallella kodningar mellan mediamotorer.</value>
   </data>
   <data name="MainView_OpenHandBrake" xml:space="preserve">
     <value>Öppna HandBrake</value>
   </data>
   <data name="Startup_UnableToStartInfo" xml:space="preserve">
-    <value>Stöd för hårdvarukodning har inaktiverats eftersom det är en vanlig orsak till uppstartsproblem.
-- Prova att starta om HandBrake.
- - Om problemet kvarstår, kan det bero på gamla utdaterade drivrutiner för grafikkort som orsakar problemet.
+    <value>Stöd för hårdvarukodning har inaktiverats eftersom det ofta orsakar uppstartsproblem.
+- Försök starta om HandBrake.
+- Om problemet kvarstår kan orsaken vara en inaktuell drivrutin för ett integrerat eller separat grafikkort.
 
 Stöd för hårdvarukodning kan återaktiveras i inställningarna.</value>
   </data>
@@ -2624,7 +2672,7 @@ Stöd för hårdvarukodning kan återaktiveras i inställningarna.</value>
     <value>Starta om HandBrake.</value>
   </data>
   <data name="Debug_QueueDataExport" xml:space="preserve">
-    <value>Exportera köstatistik (csv)</value>
+    <value>Exportera köstatistik (CSV)</value>
   </data>
   <data name="Debug_QueueExportDataDone" xml:space="preserve">
     <value>Exportering färdig!</value>
@@ -2639,9 +2687,9 @@ Stöd för hårdvarukodning kan återaktiveras i inställningarna.</value>
     <value>Info</value>
   </data>
   <data name="SubtitleView_NoSubtitlesAdded" xml:space="preserve">
-    <value>Det fanns lades inte till några undertextspår.
+    <value>Det lades inte till några undertextspår.
 
-Detta kan bero på begränsningar i filcontainern som du har valt. Ta en titt på dokumentationen för undertexter för mer information.</value>
+Det kan bero på begränsningar i den valda filbehållaren. Se dokumentationen om undertexter för mer information.</value>
   </data>
   <data name="DarkTheme_None" xml:space="preserve">
     <value>Inget</value>
@@ -2662,7 +2710,10 @@ Detta kan bero på begränsningar i filcontainern som du har valt. Ta en titt p�
     <value>Anpassad</value>
   </data>
   <data name="OptionsView_EnableNvDecSupport" xml:space="preserve">
-    <value>Föredra att använda Nvidia NVDec för avkodning av video när du använder NVEnc-kodaren och hårdvaran finns tillgänglig för användning.</value>
+    <value>Föredra användning av Nvidia NVDec för videoavkodning när NVEnc-kodaren används och maskinvaran är tillgänglig.</value>
+  </data>
+  <data name="OptionsView_EnableAmfDecSupport" xml:space="preserve">
+    <value>Föredra användning av AMF AMFDec för videoavkodning när AMFEnc-kodaren används och maskinvaran är tillgänglig.</value>
   </data>
   <data name="Options_Hardware" xml:space="preserve">
     <value>Hårdvarustöd</value>
@@ -2680,10 +2731,10 @@ Alternativt, välj kryssrutan 'Använd extern uppspelare' nedan.</value>
     <value>Spela upp</value>
   </data>
   <data name="StaticPreviewView_VideoPreview" xml:space="preserve">
-    <value>Förhandsvisa video</value>
+    <value>Videoförhandsvisning</value>
   </data>
   <data name="StaticPreviewViewModel_WebmNotSupported" xml:space="preserve">
-    <value>Inbyggda förvalet finns inte tillgängligt för denna WebM-container. En extern uppspelare måste användas.</value>
+    <value>Den inbyggda förhandsvisningen är inte tillgänglig för WebM-behållaren. En extern uppspelare måste användas.</value>
   </data>
   <data name="StaticPreview_EncodingPreview" xml:space="preserve">
     <value>Kodar förhandsvisning ...</value>
@@ -2698,7 +2749,7 @@ Alternativt, välj kryssrutan 'Använd extern uppspelare' nedan.</value>
     <value>Återställ</value>
   </data>
   <data name="OptionsView_IsoDateFormat" xml:space="preserve">
-    <value>Använd ISO-datumformat (YYYY-MM-DD) istället för systemets format.</value>
+    <value>Använd ISO-datumformat (YYYY-MM-DD) i stället för systemformatet.</value>
   </data>
   <data name="QueueViewModel_ShortEncodeStatus" xml:space="preserve">
     <value>Pass {0} av {1}, {2:00.00}%, {3:000.0} bilder/s, genomsnitt {4:000.0} bilder/s, Klar om: {5}</value>
@@ -2707,28 +2758,28 @@ Alternativt, välj kryssrutan 'Använd extern uppspelare' nedan.</value>
     <value>Söker efter undertexter {0:00.00}%, Klar om: {1}</value>
   </data>
   <data name="QueueView_ExtendedQueueDisplay" xml:space="preserve">
-    <value>Utöka köinfo</value>
+    <value>Visa mer köinformation</value>
   </data>
   <data name="QueueView_MinimalQueueDisplay" xml:space="preserve">
-    <value>Minimera köinfo</value>
+    <value>Visa mindre köinformation</value>
   </data>
   <data name="QueueStats_ShortOutputStats" xml:space="preserve">
     <value>Utdata: {0}, genomsnitt {1} bilder/s</value>
   </data>
   <data name="PresetPane_HidePresetDesc" xml:space="preserve">
-    <value>Dölj beskrivning av förval</value>
+    <value>Dölj beskrivning av förinställning</value>
   </data>
   <data name="PresetPane_ShowPresetDesc" xml:space="preserve">
-    <value>Visa förvalsbeskrivning</value>
+    <value>Visa förinställningsbeskrivning</value>
   </data>
   <data name="TaskTrayStatusManyTitle" xml:space="preserve">
     <value>{0}
 Kodar {1} jobb</value>
   </data>
   <data name="StaticPreviewViewModel_MultipleEncodes" xml:space="preserve">
-    <value>Kunde inte koda en förhandsvisning. Programmet är för närvarande upptaget med att koda en annan fil.
+    <value>Kunde inte koda en förhandsvisning. Programmet kodar för närvarande en annan fil.
 
-För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verktygsmenyn -&gt; Inställningar -&gt; Avancerat -&gt; Processisolering -&gt; "Kör varje köjobb i en separat arbetsprocess"-</value>
+Om du vill tillåta flera samtidiga kodningar aktiverar du ”Processisolering” i Verktygsmenyn &gt; Inställningar &gt; Avancerat &gt; Processisolering &gt; ”Kör varje köjobb i en separat arbetsprocess”.</value>
   </data>
   <data name="AudioView_Quality" xml:space="preserve">
     <value>Kvalitet</value>
@@ -2740,22 +2791,28 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Dokumentation:</value>
   </data>
   <data name="AboutView_GithubTracker" xml:space="preserve">
-    <value>Felhantering via GitHub:</value>
+    <value>Ärendehantering på GitHub:</value>
   </data>
   <data name="AboutView_Website" xml:space="preserve">
     <value>Webbsida: </value>
   </data>
   <data name="MainView_PresetClone" xml:space="preserve">
-    <value>Klona förval</value>
+    <value>Klona förinställning</value>
   </data>
   <data name="PresetPane_MoveDown" xml:space="preserve">
     <value>Flytta neråt</value>
   </data>
   <data name="PresetPane_MoveToBottom" xml:space="preserve">
-    <value>Flytta längst ner</value>
+    <value>Flytta längst ned</value>
+  </data>
+  <data name="PresetPane_Search" xml:space="preserve">
+    <value>Sök ...</value>
+  </data>
+  <data name="PresetPane_ClearSearch" xml:space="preserve">
+    <value>Rensa sökning</value>
   </data>
   <data name="PresetPane_MoveToTop" xml:space="preserve">
-    <value>Flytta överst</value>
+    <value>Flytta längst upp</value>
   </data>
   <data name="PresetPane_MoveUp" xml:space="preserve">
     <value>Flytta uppåt</value>
@@ -2770,7 +2827,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Exkludera filändelser:</value>
   </data>
   <data name="Options_ExcludeExtensionsInfo" xml:space="preserve">
-    <value>Följande filändelser kommer att ignoreras när en mapp söks igenom. Listan är skiftlägeskänslig. "." behövs inte.</value>
+    <value>Följande filändelser ignoreras när en mapp läses in. Listan är inte skiftlägeskänslig. ”.” krävs inte.</value>
   </data>
   <data name="Options_ExtensionExists" xml:space="preserve">
     <value>Denna filändelse finns redan i listan.</value>
@@ -2779,7 +2836,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Filhantering (inläsning)</value>
   </data>
   <data name="Options_RecursiveFolderScan" xml:space="preserve">
-    <value>Sök igenom kataloger rekursivt när mappsökningsläget används.</value>
+    <value>Sök igenom kataloger rekursivt när mappinläsningsläget används.</value>
   </data>
   <data name="AudioView_AudioQuality" xml:space="preserve">
     <value>Kvalitet för ljudspår</value>
@@ -2788,7 +2845,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Namn för ljudspår</value>
   </data>
   <data name="AudioView_BitrateSelection" xml:space="preserve">
-    <value>Bitfrekvens för ljudspår</value>
+    <value>Bithastighet för ljudspår</value>
   </data>
   <data name="AudioView_DeleteTrack" xml:space="preserve">
     <value>Ta bort detta ljudspår</value>
@@ -2818,7 +2875,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Omfångsgränser:</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsDesc" xml:space="preserve">
-    <value>Begränsa längden för titlarna som läggs till i kön.</value>
+    <value>Tillämpa följande gränser när titlar läggs till i kön.</value>
   </data>
   <data name="QueueSelectionView_RangeLimitsEnable" xml:space="preserve">
     <value>Aktivera omfångsgränser</value>
@@ -2830,13 +2887,13 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Starta senare</value>
   </data>
   <data name="QueueView_QueueStartTime" xml:space="preserve">
-    <value>Kön kommer starta automatiskt klockan:</value>
+    <value>Kön kommer att starta automatiskt klockan:</value>
   </data>
   <data name="QueueView_EncodeShutdown" xml:space="preserve">
     <value>Stänger ner kodning ...</value>
   </data>
   <data name="PictureSettingsView_AllowUpscaling" xml:space="preserve">
-    <value>Tillåt uppskalning</value>
+    <value>Avslutar kodningen ...</value>
   </data>
   <data name="PictureSettingsView_OptimalSize" xml:space="preserve">
     <value>Optimal storlek</value>
@@ -2857,16 +2914,16 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Öppna loggfönstret</value>
   </data>
   <data name="OptionsView_EnableNvencEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableQuicksyncEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_EnableVceEncoding" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="OptionsView_ChoiceOfEncoderHint" xml:space="preserve">
-    <value />
+    <value/>
   </data>
   <data name="AnamorphicMode_Custom" xml:space="preserve">
     <value>Anpassad</value>
@@ -2905,7 +2962,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Av</value>
   </data>
   <data name="Options_MaxTitleScanDuration" xml:space="preserve">
-    <value>Maximal längd i sekunder för dvd och blu-ray-titlar. Längre titlar kommer att hoppas över:</value>
+    <value>Maximal titellängd för dvd och Blu-ray i sekunder. Längre titlar hoppas över:</value>
   </data>
   <data name="DefaultRangeMode_Chapters" xml:space="preserve">
     <value>Kapitel</value>
@@ -2923,7 +2980,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Anpassad åtgärd</value>
   </data>
   <data name="OptionsView_CustomActionConfig" xml:space="preserve">
-    <value>Konfiguration för 'Anpassad åtgärd':</value>
+    <value>Konfiguration av ”Anpassad åtgärd”:</value>
   </data>
   <data name="MainView_OpenAutonamePreferences" xml:space="preserve">
     <value>Öppna inställningar för automatisk namngivning</value>
@@ -2936,6 +2993,36 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
   </data>
   <data name="MetaData_Add" xml:space="preserve">
     <value>Lägg till rad</value>
+  </data>
+  <data name="MetaData_Field" xml:space="preserve">
+    <value>Metadatafält</value>
+  </data>
+  <data name="MetaData_ClearAddedFields" xml:space="preserve">
+    <value>Rensa tillagda fält</value>
+  </data>
+  <data name="MetaData_Reset" xml:space="preserve">
+    <value>Återställ metadata</value>
+  </data>
+  <data name="MetaData_ResetPrompt" xml:space="preserve">
+    <value>Vill du återställa metadata till den valda titeln? Alla metadataändringar går förlorade.</value>
+  </data>
+  <data name="MetaData_Export" xml:space="preserve">
+    <value>Exportera metadata...</value>
+  </data>
+  <data name="MetaData_OverwritePrompt" xml:space="preserve">
+    <value>Filen "{0}" finns redan. Vill du skriva över den?</value>
+  </data>
+  <data name="MetaData_ImportSkippedTags" xml:space="preserve">
+    <value>Följande taggar importerades inte eftersom de inte stöds av detta utdataformat:{0}{1}</value>
+  </data>
+  <data name="MetaData_ImportFailed" xml:space="preserve">
+    <value>Det gick inte att importera metadata: {0}</value>
+  </data>
+  <data name="MetaData_ExportFailed" xml:space="preserve">
+    <value>Det gick inte att exportera metadata: {0}</value>
+  </data>
+  <data name="MetaData_InvalidTxtLine" xml:space="preserve">
+    <value>Ogiltiga textmetadata på rad {0}. Förväntat format: nyckel=värde.</value>
   </data>
   <data name="MainView_DebugMenu" xml:space="preserve">
     <value>Felsökningsmeny</value>
@@ -2950,7 +3037,7 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Lägg till i kö - Kvalitetssvepning</value>
   </data>
   <data name="LogView_ChooseLogFile" xml:space="preserve">
-    <value>Välj loggfil :</value>
+    <value>Loggfil:</value>
   </data>
   <data name="LogView_AutoScrolling" xml:space="preserve">
     <value>Automatisk rullning</value>
@@ -2986,10 +3073,10 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Automatisk namngivning:</value>
   </data>
   <data name="AudioDefaultsView_PassthruTrackNames" xml:space="preserve">
-    <value>Passthru-spårnamn</value>
+    <value>Använd källans spårnamn vid genomströmning</value>
   </data>
   <data name="SubtitlesDefaultsView_PassthruTrackName" xml:space="preserve">
-    <value>Passthru-spårnamn</value>
+    <value>Spårnamn för genomströmning</value>
   </data>
   <data name="VideoColourRange_SameAsSource" xml:space="preserve">
     <value>Samma som källa</value>
@@ -3022,10 +3109,10 @@ För att tillåta flera samtidiga kodningar, aktivera "Processisolering" i Verkt
     <value>Överlägg</value>
   </data>
   <data name="OptionsView_PresetUiType" xml:space="preserve">
-    <value>Visa verktygsradens förvalsmeny som:</value>
+    <value>Visa verktygsradens förinställningsmeny som:</value>
   </data>
   <data name="QueueViewModel_CancelErrorWillBeCleared" xml:space="preserve">
-    <value>Kön innehåller för närvarande jobb som är i tillstånden Avbruten eller Fel. Dessa kommer att rensas när kön startar. 
+    <value>Kön innehåller för närvarande jobb med statusen Avbruten eller Fel. Dessa rensas när kön startar.  
 
 Vill du fortsätta?</value>
   </data>
@@ -3035,7 +3122,160 @@ Vill du fortsätta?</value>
   <data name="VideoView_SameAsSource" xml:space="preserve">
     <value>Samma som källa</value>
   </data>
+  <data name="FilterView_Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterView_Preset" xml:space="preserve">
+    <value>Förinställning</value>
+  </data>
+  <data name="FilterView_Custom" xml:space="preserve">
+    <value>Anpassad</value>
+  </data>
+  <data name="AVFilterView_PresetTooltip" xml:space="preserve">
+    <value>Förinställningar för det här filtret.</value>
+  </data>
+  <data name="AVFilterView_TuneTooltip" xml:space="preserve">
+    <value>Finjusteringar för det här filtret.</value>
+  </data>
+  <data name="AVFilterView_CustomOptionsTooltip" xml:space="preserve">
+    <value>Anpassade alternativ för det här filtret.</value>
+  </data>
+  <data name="Filter_Category_Deinterlace" xml:space="preserve">
+    <value>Avflätning</value>
+  </data>
+  <data name="Filter_Category_Denoise" xml:space="preserve">
+    <value>Brusreducering</value>
+  </data>
+  <data name="Filter_Category_Sharpen" xml:space="preserve">
+    <value>Skärpa</value>
+  </data>
+  <data name="Filter_detelecine" xml:space="preserve">
+    <value>Detelecine</value>
+  </data>
+  <data name="Filter_combdetect" xml:space="preserve">
+    <value>Comb-identifiering</value>
+  </data>
+  <data name="Filter_decomb" xml:space="preserve">
+    <value>Decomb</value>
+  </data>
+  <data name="Filter_yadif" xml:space="preserve">
+    <value>Yadif</value>
+  </data>
+  <data name="Filter_bwdif" xml:space="preserve">
+    <value>Bwdif</value>
+  </data>
+  <data name="Filter_deblock" xml:space="preserve">
+    <value>Blockborttagning</value>
+  </data>
+  <data name="Filter_bm3d" xml:space="preserve">
+    <value>BM3D</value>
+  </data>
+  <data name="Filter_nlmeans" xml:space="preserve">
+    <value>NLMeans</value>
+  </data>
+  <data name="Filter_hqdn3d" xml:space="preserve">
+    <value>HQDN3D</value>
+  </data>
+  <data name="Filter_chromasmooth" xml:space="preserve">
+    <value>Kromautjämning</value>
+  </data>
+  <data name="Filter_lapsharp" xml:space="preserve">
+    <value>Lapsharp</value>
+  </data>
+  <data name="Filter_unsharp" xml:space="preserve">
+    <value>Oskarp mask</value>
+  </data>
+  <data name="Filter_grayscale" xml:space="preserve">
+    <value>Gråskala</value>
+  </data>
+  <data name="Filter_colourspace" xml:space="preserve">
+    <value>Färgrymd</value>
+  </data>
   <data name="FiltersView_Tune" xml:space="preserve">
-    <value>Justering:</value>
+    <value>Finjustering</value>
+  </data>
+  <data name="FilterView_AddFilter" xml:space="preserve">
+    <value>Lägg till filter</value>
+  </data>
+  <data name="Filter_deband" xml:space="preserve">
+    <value>Minska bandning</value>
+  </data>
+  <data name="Filter_agate" xml:space="preserve">
+    <value>Brusgrind</value>
+  </data>
+  <data name="Filter_compressor" xml:space="preserve">
+    <value>Kompressor</value>
+  </data>
+  <data name="AudioAdvancedView_Title" xml:space="preserve">
+    <value>Spårinställningar</value>
+  </data>
+  <data name="Filter_adeclick" xml:space="preserve">
+    <value>Klickborttagning</value>
+  </data>
+  <data name="Filter_adeclip" xml:space="preserve">
+    <value>Klippåterställning</value>
+  </data>
+  <data name="Filter_afftdn" xml:space="preserve">
+    <value>FFT-brusreducering</value>
+  </data>
+  <data name="Filter_anlmdn" xml:space="preserve">
+    <value>NLMeans-brusreducering</value>
+  </data>
+  <data name="Filter_acompressor" xml:space="preserve">
+    <value>Kompressor</value>
+  </data>
+  <data name="Filter_alimiter" xml:space="preserve">
+    <value>Begränsare</value>
+  </data>
+  <data name="Filter_dialoguenhance" xml:space="preserve">
+    <value>Dialogförbättring</value>
+  </data>
+  <data name="Filter_crossfeed" xml:space="preserve">
+    <value>Hörlurskorsmatning</value>
+  </data>
+  <data name="Filter_stereowiden" xml:space="preserve">
+    <value>Stereobreddning</value>
+  </data>
+  <data name="Filter_loudnorm" xml:space="preserve">
+    <value>Ljudstyrkenormalisering</value>
+  </data>
+  <data name="LogView_ClearCompletedLogs" xml:space="preserve">
+    <value>Töm färdiga</value>
+  </data>
+  <data name="LogView_LogFiles" xml:space="preserve">
+    <value>Loggfiler: </value>
+  </data>
+  <data name="LogView_LogDirectorySize" xml:space="preserve">
+    <value>Loggkatalogens storlek: </value>
+  </data>
+  <data name="AudioDefaultView_TrackSelectionTab" xml:space="preserve">
+    <value>Spårval</value>
+  </data>
+  <data name="AudioDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>När en källa läses in avgör dessa inställningar vilka ljudspår som läggs till automatiskt och hur de konfigureras för utdata.</value>
+  </data>
+  <data name="SubtitleDefaultView_ExplanationSubTitle" xml:space="preserve">
+    <value>När en källa läses in avgör dessa inställningar vilka undertextspår som läggs till automatiskt och hur de konfigureras för utdata.</value>
+  </data>
+  <data name="AudioDefaultView_TrackNamingTab" xml:space="preserve">
+    <value>Spårnamngivning</value>
+  </data>
+  <data name="AudioDefaultView_PassthruBehaviourTab" xml:space="preserve">
+    <value>Genomströmningsbeteende</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Skapa automatiskt ett namn för utdataspåret utifrån utdatainställningarna.</value>
+  </data>
+  <data name="AudioDefaultView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Om källspåret inte matchar ovanstående kodekar:</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackHelp" xml:space="preserve">
+    <value>Om källspåret inte matchar ovanstående kodekar:</value>
+  </data>
+  <data name="LogView_Search" xml:space="preserve">
+    <value>Sök ...</value>
+  </data>
+  <data name="MetaData_Import" xml:space="preserve">
+    <value>Importera metadata...</value>
   </data>
 </root>

@@ -572,4 +572,14 @@ Die Bitrate variiert von Quelle zu Quelle.</value>
     <value>Bestimmt die Werte der Referenzfarben Schwarz und Weiß.
 Für maximale Kompatibilität auf "Begrenzt" setzen.</value>
   </data>
+  <data name="OptionsView_PresetDisplayToolbarModes" xml:space="preserve">
+    <value>Menü – Zeigt ein vereinfachtes Menü der Voreinstellungen an.
+Overlay – Zeigt ein Bedienfeld, das erweiterte Einstellungen der Voreinstellungen ermöglicht.</value>
+  </data>
+  <data name="AudioDefaultView_AutoNamingTooltip" xml:space="preserve">
+    <value>Erzeugt automatisch einen Namen für die Ausgabespur auf Grundlage der Ausgabeeinstellungen. Dies kann für Spuren gelten, die nach einem „Passthru“-Vorgang unbenannt bleiben, oder für sämtliche Spuren.</value>
+  </data>
+  <data name="AudioView_OtherwiseFallbackEncoder" xml:space="preserve">
+    <value>Falls die Quellspur nicht mit den oben ausgewählten Codecs übereinstimmt, können Sie das Ausweichverhalten festlegen.</value>
+  </data>
 </root>
