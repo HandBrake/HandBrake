@@ -31,7 +31,7 @@ It may be used under the terms of the GNU General Public License. */
     self = [super initWithNibName:@"HBPreviewViewController" bundle:nil];
     if (self)
     {
-        _selectedIndex = 1;
+        _selectedIndex = 0;
         _wantsDisplayLayer = NO;
     }
     return self;

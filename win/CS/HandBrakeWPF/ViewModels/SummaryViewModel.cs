@@ -44,7 +44,7 @@ namespace HandBrakeWPF.ViewModels
         private EncodeTask task;
         private Source source;
         private Title currentTitle;
-        private int selectedPreview = 2;
+        private int selectedPreview = 1;
 
         private bool isPreviousPreviewControlVisible;
         private bool isNextPreviewControlVisible;

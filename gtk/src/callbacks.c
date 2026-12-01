@@ -2821,7 +2821,7 @@ ghb_set_title_settings(signal_user_data_t *ud, GhbValue *settings)
     ghb_dict_set_string(dest_dict, "File", dest);
     g_free(dest);
 
-    ghb_dict_set_int(settings, "preview_frame", 2);
+    ghb_dict_set_int(settings, "preview_frame", 1);
 }
 
 void
