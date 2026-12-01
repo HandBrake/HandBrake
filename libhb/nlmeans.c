@@ -16,7 +16,7 @@
  *     chromaR_strength : chromaR_origin_tune : chromaR_patch_size : chromaR_range : chromaR_frames : chromaR_prefilter
  *
  * Defaults:
- *     8:1:7:3:2:0 for each channel (equivalent to 8:1:7:3:2:0:8:1:7:3:2:0:8:1:7:3:2:0)
+ *     6:1:7:3:2:0 for each channel (equivalent to 6:1:7:3:2:0:6:1:7:3:2:0:6:1:7:3:2:0)
  *
  * Parameters cascade, e.g. 6:0.8:7:3:3:0:4:1 sets:
  *     strength 6, origin tune 0.8 for luma
