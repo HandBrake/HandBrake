@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Sigmund Walrerson <riseofthenorse@live.be>, 2025
+# Sigmund Walrerson <riseofthenorse@live.be>, 2026
 # Stephan Paternotte <stephan@paternottes.net>, 2026
 # 
 #, fuzzy

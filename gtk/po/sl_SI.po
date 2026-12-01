@@ -5,7 +5,7 @@
 # 
 # Translators:
 # Arnold Marko <arnold.marko@gmail.com>, 2024
-# Martin Srebotnjak <miles@filmsi.net>, 2025
+# Martin Srebotnjak <miles@filmsi.net>, 2026
 # Gorzy Gorup <gorupgorazd@gmail.com>, 2026
 # 
 #, fuzzy

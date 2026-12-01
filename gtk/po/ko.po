@@ -5,9 +5,9 @@
 # 
 # Translators:
 # nayoon <belloyv@gmail.com>, 2025
-# Nomis101 <Nomis101@web.de>, 2025
 # JinHee Kim <sinnanjini@gmail.com>, 2025
-# JungHee Lee <daemul72@gmail.com>, 2025
+# Junghee Lee <daemul72@gmail.com>, 2025
+# VenusGirl❤ <venusgirl@outlook.com>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -26,7 +26,7 @@ msgstr ""
 
 #: src/ui/menu.ui:6
 msgid "_File"
-msgstr "_파일"
+msgstr "파일(_F)"
 
 #: src/ui/menu.ui:10 src/ui/menu.ui:456
 msgid "_Open Source…"
@@ -38,7 +38,7 @@ msgstr "디렉터리 열기(_D)…"
 
 #: src/ui/menu.ui:18 src/ui/menu.ui:176
 msgid "_Set Destination…"
-msgstr "대상 지정하기(_S)…"
+msgstr "대상 설정(_S)…"
 
 #: src/ui/menu.ui:26 src/ui/menu.ui:196
 msgid "_Preferences"
@@ -55,15 +55,15 @@ msgstr "대기열(_Q)"
 
 #: src/ui/menu.ui:39
 msgid "_Add"
-msgstr "추가하기(_A)"
+msgstr "추가(_A)"
 
 #: src/ui/menu.ui:43 src/ui/menu.ui:443
 msgid "Add _Multiple…"
-msgstr "여러 개 추가하기(_M)…"
+msgstr "여러 개 추가(_M)…"
 
 #: src/ui/menu.ui:47 src/ui/menu.ui:447
 msgid "Add A_ll"
-msgstr "모두 추가하기(_L)"
+msgstr "모두 추가(_L)"
 
 #: src/ui/menu.ui:53 src/queuehandler.c:1876
 msgid "_Start Encoding"
@@ -75,11 +75,11 @@ msgstr "인코딩 일시 중지(_P)"
 
 #: src/ui/menu.ui:63 src/ui/menu.ui:182 src/ui/menu.ui:334
 msgid "_Import Queue…"
-msgstr "대기열 가져오기…"
+msgstr "대기열 가져오기(_I)…"
 
 #: src/ui/menu.ui:67 src/ui/menu.ui:186 src/ui/menu.ui:338
 msgid "_Export Queue…"
-msgstr "대기열 내보내기…"
+msgstr "대기열 내보내기(_E)…"
 
 #: src/ui/menu.ui:72
 msgid "_View"
@@ -103,7 +103,7 @@ msgstr "프리셋(_P)"
 
 #: src/ui/menu.ui:97 src/ui/menu.ui:219 src/ui/menu.ui:262
 msgid "Set De_fault"
-msgstr "기본값 설정하기(_F)"
+msgstr "기본값 설정(_F)"
 
 #: src/ui/menu.ui:103 src/ui/menu.ui:225
 msgid "_New Preset…"
@@ -122,7 +122,7 @@ msgstr "이름 바꾸기(_R)…"
 
 #: src/ui/menu.ui:115 src/ui/menu.ui:237 src/ui/menu.ui:276
 msgid "_Delete…"
-msgstr "삭제하기(_D)…"
+msgstr "삭제(_D)…"
 
 #: src/ui/menu.ui:121 src/ui/menu.ui:243
 msgid "_Import Preset…"
@@ -194,31 +194,31 @@ msgstr "모든 작업 지우기(_A)"
 
 #: src/ui/menu.ui:346
 msgid "_Add Track"
-msgstr "트랙 추가하기(_A)"
+msgstr "트랙 추가(_A)"
 
 #: src/ui/menu.ui:350 src/ui/menu.ui:419 src/ui/menu.ui:431
 msgid "Add A_ll Tracks"
-msgstr "모든 트랙 추가하기(_L)"
+msgstr "모든 트랙 추가(_L)"
 
 #: src/ui/menu.ui:354 src/ui/menu.ui:435
 msgid "Add _Foreign Audio Scan"
-msgstr "외부 오디오 스캔 추가하기(_F)"
+msgstr "외부 오디오 스캔 추가(_F)"
 
 #: src/ui/menu.ui:360
 msgid "Add External Subtitle File"
-msgstr "외부 자막 파일 추가하기"
+msgstr "외부 자막 파일 추가"
 
 #: src/ui/menu.ui:393
 msgid "Move to _Top"
-msgstr "상단으로 이동하기(_T)"
+msgstr "상단으로 이동(_T)"
 
 #: src/ui/menu.ui:397
 msgid "Move to _Bottom"
-msgstr "하단으로 이동하기(_B)"
+msgstr "하단으로 이동(_B)"
 
 #: src/ui/menu.ui:403
 msgid "_Edit"
-msgstr "편집하기(_E)"
+msgstr "편집(_E)"
 
 #: src/ui/menu.ui:407
 msgid "_Reset"
@@ -226,7 +226,7 @@ msgstr "재설정(_R)"
 
 #: src/ui/menu.ui:415 src/ui/menu.ui:427
 msgid "_Add New Track"
-msgstr "새 트랙 추가하기(_A)"
+msgstr "새 트랙 추가(_A)"
 
 #: src/ui/ghb.ui:93
 msgid ""
