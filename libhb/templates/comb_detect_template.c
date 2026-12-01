@@ -15,7 +15,7 @@
 #   define FUNC(name) name##_##8
 #endif
 
-#if defined (__aarch64__) && !defined(__APPLE__)
+#if defined (__aarch64__)
     #include <arm_neon.h>
 #endif
 static inline void FUNC(draw_mask_box)(hb_filter_private_t *pv)
@@ -134,7 +134,7 @@ static void FUNC(apply_mask)(hb_filter_private_t *pv, hb_buffer_t *b)
     }
 }
 
-#if defined (__aarch64__) && !defined(__APPLE__)
+#if defined (__aarch64__)
 static inline void FUNC(gamma_expand_row)(float *dst, const pixel *src,
                                           const float *lut, int width, int fstride)
 {
