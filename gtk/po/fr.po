@@ -10,8 +10,9 @@
 # Alexis DESMONS, 2022
 # DJ Dakta <djdakta@gmail.com>, 2024
 # Baptiste D <baptiste.darthenay@gmail.com>, 2024
-# Nicolas Moignot <nicolas@moignot.net>, 2025
+# f1ef8e23f3036d0dc3fd7087ee442242_43849a8, 2025
 # Cyprien Liaudet, 2026
+# Thomas <thomas.canniot@outlook.fr>, 2026
 # Tof Bouf, 2026
 # 
 #, fuzzy
@@ -389,7 +390,7 @@ msgstr "Options"
 
 #: src/ui/ghb.ui:322 src/ui/ghb.ui:4617
 msgid "When Done:"
-msgstr "Quand c'est terminé: "
+msgstr "Une fois terminé : "
 
 #: src/ui/ghb.ui:335
 msgid "Show/hide the queue details panel"
@@ -424,31 +425,31 @@ msgstr "Préréglage :"
 
 #: src/ui/ghb.ui:483
 msgid "Source:"
-msgstr "Source :"
+msgstr "Source :"
 
 #: src/ui/ghb.ui:515 src/ui/ghb.ui:4282
 msgid "Title:"
-msgstr "Titre :"
+msgstr "Titre :"
 
 #: src/ui/ghb.ui:546
 msgid "Destination:"
-msgstr "Destination :"
+msgstr "Destination :"
 
 #: src/ui/ghb.ui:578
 msgid "Dimensions:"
-msgstr "Dimensions :"
+msgstr "Dimensions :"
 
 #: src/ui/ghb.ui:605
 msgid "Video:"
-msgstr "Vidéo :"
+msgstr "Vidéo :"
 
 #: src/ui/ghb.ui:632
 msgid "Audio:"
-msgstr "Audio :"
+msgstr "Audio :"
 
 #: src/ui/ghb.ui:659
 msgid "Subtitles:"
-msgstr "Sous-titres :"
+msgstr "Sous-titres :"
 
 #: src/ui/ghb.ui:691
 msgid "Statistics"
@@ -456,27 +457,27 @@ msgstr "Statistiques"
 
 #: src/ui/ghb.ui:720
 msgid "Pass:"
-msgstr "Passe :"
+msgstr "Passe :"
 
 #: src/ui/ghb.ui:748
 msgid "Start Time:"
-msgstr " Heure de début :"
+msgstr " Heure de début :"
 
 #: src/ui/ghb.ui:775
 msgid "End Time:"
-msgstr "Heure de fin :"
+msgstr "Heure de fin :"
 
 #: src/ui/ghb.ui:806
 msgid "Paused Duration:"
-msgstr "Durée de pause :"
+msgstr "Durée de pause :"
 
 #: src/ui/ghb.ui:837
 msgid "Encode Time:"
-msgstr "Durée d'encodage :"
+msgstr "Durée d'encodage :"
 
 #: src/ui/ghb.ui:864
 msgid "File Size:"
-msgstr "Taille du fichier :"
+msgstr "Taille du fichier :"
 
 #: src/ui/ghb.ui:891
 msgid "Status:"
@@ -723,15 +724,15 @@ msgstr "<b>Dimensions de la source</b>"
 
 #: src/ui/ghb.ui:2105 src/ui/ghb.ui:2751
 msgid "Storage Size:"
-msgstr "Dimensions de stockage:"
+msgstr "Dimensions de stockage :"
 
 #: src/ui/ghb.ui:2128 src/ui/ghb.ui:2778
 msgid "Display Size:"
-msgstr "Dimensions d'affichage:"
+msgstr "Dimensions d'affichage :"
 
 #: src/ui/ghb.ui:2151 src/ui/ghb.ui:2845
 msgid "Aspect Ratio:"
-msgstr "Format:"
+msgstr "Format :"
 
 #: src/ui/ghb.ui:2183
 msgid "<b>Orientation &amp; Cropping</b>"
@@ -739,7 +740,7 @@ msgstr "<b>Orientation &amp; Rognage</b>"
 
 #: src/ui/ghb.ui:2202
 msgid "Flipping:"
-msgstr "Inversion:"
+msgstr "Inversion :"
 
 #: src/ui/ghb.ui:2211
 msgid "Horizontal ⇌"
@@ -751,7 +752,7 @@ msgstr "Inverse la vidéo horizontalement."
 
 #: src/ui/ghb.ui:2226
 msgid "Rotation:"
-msgstr "Rotation:"
+msgstr "Rotation :"
 
 #: src/ui/ghb.ui:2237
 msgid "Rotate the video clockwise in 90 degree increments."
@@ -759,7 +760,7 @@ msgstr "Rotation de la vidéo 90 degrés à la fois"
 
 #: src/ui/ghb.ui:2249
 msgid "Cropping:"
-msgstr "Rognage:"
+msgstr "Rognage :"
 
 #: src/ui/ghb.ui:2260
 msgid "How to apply crop settings."
@@ -787,7 +788,7 @@ msgstr "<b>Résolution &amp; Mise à l'échelle</b>"
 
 #: src/ui/ghb.ui:2365
 msgid "Resolution Limit:"
-msgstr "Limite de résolution:"
+msgstr "Limite de résolution :"
 
 #: src/ui/ghb.ui:2375
 msgid "Resolution limits for common video formats."
@@ -795,7 +796,7 @@ msgstr "Limites de résolution pour les formats communs de vidéo."
 
 #: src/ui/ghb.ui:2388
 msgid "Maximum Size:"
-msgstr "Taille maximale:"
+msgstr "Taille maximale :"
 
 #: src/ui/ghb.ui:2400
 msgid "This is the maximum width that the video will be stored at."
@@ -858,7 +859,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:2515
 msgid "Scaled Size:"
-msgstr "Taille mise à l'échelle:"
+msgstr "Taille mise à l'échelle :"
 
 #: src/ui/ghb.ui:2526
 msgid ""
@@ -906,7 +907,7 @@ msgstr "<b>Bordures</b>"
 
 #: src/ui/ghb.ui:2621
 msgid "Fill:"
-msgstr "Remplissage:"
+msgstr "Remplissage :"
 
 #: src/ui/ghb.ui:2633
 msgid "Add a border around the video."
@@ -930,7 +931,7 @@ msgstr "Bordure droite"
 
 #: src/ui/ghb.ui:2701
 msgid "Color:"
-msgstr "Couleur:"
+msgstr "Couleur :"
 
 #: src/ui/ghb.ui:2713
 msgid "Color of border added around video."
@@ -1105,7 +1106,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3175
 msgid "Chroma Smooth Filter:"
-msgstr "Lissage chromatique:"
+msgstr "Lissage chromatique :"
 
 #: src/ui/ghb.ui:3186
 msgid ""
@@ -1145,7 +1146,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3314
 msgid "Colorspace:"
-msgstr "Espace couleur:"
+msgstr "Espace couleur :"
 
 #: src/ui/ghb.ui:3325
 msgid "Translate the colorspace of the source."
@@ -1421,7 +1422,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3781
 msgid "Profile:"
-msgstr "Profil:"
+msgstr "Profil :"
 
 #: src/ui/ghb.ui:3791
 msgid ""
@@ -1435,7 +1436,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3804
 msgid "Level:"
-msgstr "Niveau:"
+msgstr "Niveau :"
 
 #: src/ui/ghb.ui:3814
 msgid ""
@@ -1449,7 +1450,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3830
 msgid "Additional Options:"
-msgstr "Options supplémentaires:"
+msgstr "Options supplémentaires :"
 
 #: src/ui/ghb.ui:3870
 msgid "Audio"
@@ -1561,23 +1562,23 @@ msgstr "Balise"
 
 #: src/ui/ghb.ui:4310
 msgid "Actors:"
-msgstr "Acteurs:"
+msgstr "Acteurs :"
 
 #: src/ui/ghb.ui:4338
 msgid "Director:"
-msgstr "Directeur:"
+msgstr "Directeur :"
 
 #: src/ui/ghb.ui:4366
 msgid "Release Date:"
-msgstr "Date de sortie:"
+msgstr "Date de sortie :"
 
 #: src/ui/ghb.ui:4394
 msgid "Comment:"
-msgstr "Commentaire:"
+msgstr "Commentaire :"
 
 #: src/ui/ghb.ui:4422
 msgid "Genre:"
-msgstr "Genre:"
+msgstr "Genre :"
 
 #: src/ui/ghb.ui:4450 src/ui/ghb.ui:6250 src/ui/ghb.ui:6402
 msgid "Description:"
@@ -1585,11 +1586,11 @@ msgstr "Description:"
 
 #: src/ui/ghb.ui:4478
 msgid "Plot:"
-msgstr "Synopsis:"
+msgstr "Synopsis :"
 
 #: src/ui/ghb.ui:4529
 msgid "<b>Save As:</b>"
-msgstr "<b>Enregistrer sous:</b>"
+msgstr "<b>Enregistrer sous :</b>"
 
 #: src/ui/ghb.ui:4541
 msgid "Destination filename for your encode."
@@ -1597,7 +1598,7 @@ msgstr "Nom de fichier de destination pour l'encodage."
 
 #: src/ui/ghb.ui:4555
 msgid "<b>To:</b>"
-msgstr "<b>De:</b>"
+msgstr "<b>De :</b>"
 
 #: src/ui/ghb.ui:4566
 msgid "Destination directory for your encode."
@@ -1613,7 +1614,7 @@ msgstr "Comportement de la sélection des sous-titres"
 
 #: src/ui/ghb.ui:4673 src/ui/ghb.ui:4955
 msgid "Track Selection Behavior:"
-msgstr "Comportement de la sélection des pistes:"
+msgstr "Comportement de la sélection des pistes :"
 
 #: src/ui/ghb.ui:4684
 msgid "Choose which subtitle tracks of the source media are used."
@@ -1646,7 +1647,7 @@ msgstr "Langues sélectionnées"
 
 #: src/ui/ghb.ui:4797
 msgid "Preferred Language: None"
-msgstr "Langue préférée: Aucune"
+msgstr "Langue préférée : Aucune"
 
 #: src/ui/ghb.ui:4814
 msgid "Add Foreign Audio Scan Pass"
@@ -1718,7 +1719,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:4883
 msgid "Burn-In for deficient players*:"
-msgstr "Incrusté pour lecteurs* déficients."
+msgstr "Incrusté pour lecteurs* déficients :"
 
 #: src/ui/ghb.ui:4889
 msgid "DVD Subtitles"
@@ -1958,7 +1959,7 @@ msgstr "Régler le comportement du nommage automatique."
 
 #: src/ui/ghb.ui:5336
 msgid "Audio encoder settings for each selected track:"
-msgstr "Réglages de l'encodeur pour chaque piste audio selectionnée:"
+msgstr "Réglages de l'encodeur pour chaque piste audio sélectionnée :"
 
 #: src/ui/ghb.ui:5337
 msgid "Each selected source track will be encoded with all selected encoders"
@@ -2338,7 +2339,7 @@ msgstr "Nouveau préréglage"
 
 #: src/ui/ghb.ui:6318
 msgid "Category:"
-msgstr "Catégorie:"
+msgstr "Catégorie :"
 
 #: src/ui/ghb.ui:6328
 msgid "Set the category that this preset will be shown under."
@@ -2346,7 +2347,7 @@ msgstr "Détermine la catégorie sous laquelle ce préréglage sera affiché."
 
 #: src/ui/ghb.ui:6339
 msgid "Category Name:"
-msgstr "Nom de catégorie:"
+msgstr "Nom de catégorie :"
 
 #: src/ui/ghb.ui:6388
 msgid "Default Preset"
@@ -2386,7 +2387,7 @@ msgstr "Cliquez pour basculer en mode plein écran"
 
 #: src/ui/ghb.ui:6564
 msgid "<b>Duration:</b>"
-msgstr "<b>Durée:</b>"
+msgstr "<b>Durée :</b>"
 
 #: src/ui/ghb.ui:6572
 msgid "Set the duration of the live preview in seconds."
@@ -2439,7 +2440,7 @@ msgstr "Liste des pistes de sous-titres disponibles pour votre source."
 
 #: src/ui/ghb.ui:6706 src/ui/ghb.ui:6948
 msgid "Track Name:"
-msgstr "Nom de piste:"
+msgstr "Nom de piste :"
 
 #: src/ui/ghb.ui:6718
 msgid ""
@@ -2461,7 +2462,7 @@ msgstr "Code caractère"
 
 #: src/ui/ghb.ui:6758
 msgid "File:"
-msgstr "Fichier:"
+msgstr "Fichier :"
 
 #: src/ui/ghb.ui:6768
 msgid "Offset (ms)"
@@ -2652,7 +2653,7 @@ msgstr "%ddB"
 
 #: src/audiohandler.c:751
 msgid "Quality: "
-msgstr "Qualité"
+msgstr "Qualité :"
 
 #: src/audiohandler.c:758
 #, c-format
@@ -2988,7 +2989,7 @@ msgstr "Mis en pause"
 
 #: src/callbacks.c:4725
 msgid "Encode Done!"
-msgstr "Encodage terminé!"
+msgstr "Encodage terminé !"
 
 #: src/callbacks.c:4731
 msgid "Encode Canceled."
@@ -3082,11 +3083,11 @@ msgstr "Piste audio étrangère, puis la première piste sélectionnée"
 
 #: src/hb-backend.c:103 src/queuehandler.c:162
 msgid "Chapters:"
-msgstr "Chapitres:"
+msgstr "Chapitres :"
 
 #: src/hb-backend.c:104
 msgid "Seconds:"
-msgstr "Secondes:"
+msgstr "Secondes :"
 
 #: src/hb-backend.c:105 src/queuehandler.c:183
 msgid "Frames:"
@@ -3415,7 +3416,7 @@ msgstr "Réglages de détélécinéma invalides"
 #: src/hb-backend.c:4419 src/hb-backend.c:4450 src/hb-backend.c:4486
 #: src/hb-backend.c:4523 src/hb-backend.c:4548
 msgid "Custom:"
-msgstr "Personnalisé:"
+msgstr "Personnalisé :"
 
 #: src/hb-backend.c:4447 src/hb-backend.c:4455
 msgid "Invalid Comb Detect Settings"
@@ -3428,7 +3429,7 @@ msgstr "Réglages de désentrelacement invalides"
 #: src/hb-backend.c:4484 src/hb-backend.c:4493 src/hb-backend.c:4520
 #: src/hb-backend.c:4545
 msgid "Filter:"
-msgstr "Filtre:"
+msgstr "Filtre :"
 
 #: src/hb-backend.c:4518
 msgid "Invalid Denoise Settings"
@@ -3671,7 +3672,7 @@ msgstr "Charger les préréglages de sauvegarde"
 
 #: src/presets.c:1980
 msgid "Get me out of here!"
-msgstr "Sortez-moi d'ici! "
+msgstr "Sortez-moi d'ici ! "
 
 #: src/presets.c:1981
 msgid ""
@@ -3679,9 +3680,9 @@ msgid ""
 "\n"
 "Would you like to continue?"
 msgstr ""
-"Les préréglages trouvés sont plus récents que ceux supportés par cette version de HandBrake!\n"
+"Les préréglages trouvés sont plus récents que ceux supportés par cette version de HandBrake !\n"
 "\n"
-" Voulez-vous continuer? "
+" Voulez-vous continuer ? "
 
 #: src/presets.c:2161 src/presets.c:2543 src/title-add.c:124
 #: src/title-add.c:134
@@ -3761,7 +3762,7 @@ msgstr "%s (Modifié)"
 
 #: src/queuehandler.c:176
 msgid "Time:"
-msgstr "Temps:"
+msgstr "Temps :"
 
 #: src/queuehandler.c:220
 msgid "Align A/V"
@@ -3947,7 +3948,7 @@ msgstr "Importer la liste d'attente"
 
 #: src/queuehandler.c:1616
 msgid "Low Disk Space: Encoding Paused"
-msgstr "Espace disque insuffisant: encodage mis en pause"
+msgstr "Espace disque insuffisant : encodage mis en pause"
 
 #: src/queuehandler.c:1619
 #, c-format
@@ -4003,7 +4004,7 @@ msgstr "_Reprendre l'encodage"
 #: src/subtitlehandler.c:107
 #, c-format
 msgid "Offset: %dms"
-msgstr "Décalage: %d ms"
+msgstr "Décalage : %d ms"
 
 #: src/subtitlehandler.c:112
 msgid "Burned Into Video"
@@ -4024,7 +4025,7 @@ msgstr "Ajouter des sous-titres"
 #: src/subtitlehandler.c:1453
 #, c-format
 msgid "Preferred Language: %s"
-msgstr "Langue préférée: %s"
+msgstr "Langue préférée : %s"
 
 #: src/subtitlehandler.c:1466
 #, c-format
@@ -4129,11 +4130,11 @@ msgstr ""
 
 #: src/videohandler.c:227
 msgid "The full list of encoder parameters:"
-msgstr "Liste complète des paramètres de l'encodeur:"
+msgstr "Liste complète des paramètres de l'encodeur :"
 
 #: src/videohandler.c:345
 msgid "Warning: lossless"
-msgstr "Attention: encodage sans perte"
+msgstr "Attention : encodage sans perte"
 
 #: data/fr.handbrake.ghb.desktop.in:3
 msgid "Media Transcoder"

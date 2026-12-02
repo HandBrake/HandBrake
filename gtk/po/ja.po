@@ -5,7 +5,6 @@
 # 
 # Translators:
 # Yuichiro Naito, 2024
-# Nomis101 <Nomis101@web.de>, 2025
 # AlphaKodi, 2026
 # 
 #, fuzzy
@@ -1201,13 +1200,13 @@ msgstr ""
 
 #: src/ui/ghb.ui:3470
 msgid "Color Range:"
-msgstr ""
+msgstr "色域:"
 
 #: src/ui/ghb.ui:3481
 msgid ""
 "Color Range. Determines the values of the reference black and white. Set to "
 "limited to maximize compatibility."
-msgstr ""
+msgstr "色域は、黒と白の値を決定します。互換性を最大化するには、限定に設定します。"
 
 #: src/ui/ghb.ui:3501
 msgid "Constant Quality:"
@@ -1325,6 +1324,14 @@ msgid ""
 "Adjust the slider to the right to increase compression efficiency at the expense of encoding speed,\n"
 "or to the left to increase encoding speed at the expense of compression efficiency."
 msgstr ""
+"エンコーダー設定を調節して圧縮効率とエンコード速度のバランスを取ります。\n"
+"\n"
+"これは基本のエンコーダー設定です。\n"
+"チューニング、プロファイル、レベルや他のオプションはこの設定に対して適用されます。\n"
+"品質がより高く、小さいファイルになるよう、通常は可能な限り遅いものを選ぶことをお勧めします。\n"
+"\n"
+"スライダーを右に動かすとエンコード速度を犠牲にして圧縮効率が向上し、\n"
+"逆に左に動かすと圧縮効率を犠牲にしてエンコード速度が上がります。"
 
 #: src/ui/ghb.ui:3693
 msgid "Encoder Preset"
@@ -1413,7 +1420,7 @@ msgstr "オーディオ"
 
 #: src/ui/ghb.ui:3887
 msgid "Add audio tracks to the list"
-msgstr ""
+msgstr "オーディオトラックをリストに追加"
 
 #: src/ui/ghb.ui:3899
 msgid "Show audio default selection options"
@@ -1421,7 +1428,7 @@ msgstr "既定の音声選択オプションを表示する"
 
 #: src/ui/ghb.ui:3913 src/ui/ghb.ui:4067
 msgid "Selection Behavior…"
-msgstr "選択の振る舞い..."
+msgstr "選択方法..."
 
 #: src/ui/ghb.ui:3922
 msgid "Reload all audio settings from defaults"
@@ -1429,7 +1436,7 @@ msgstr "すべてのオーディオ設定をデフォルトから再読み込み
 
 #: src/ui/ghb.ui:3951
 msgid "Remove the selected audio track"
-msgstr ""
+msgstr "選択したオーディオトラックを除去"
 
 #: src/ui/ghb.ui:3965 src/ui/ghb.ui:4119 src/ui/ghb.ui:4765 src/ui/ghb.ui:5041
 msgid "Remove"
@@ -1437,7 +1444,7 @@ msgstr "除去"
 
 #: src/ui/ghb.ui:3974
 msgid "Remove all audio tracks"
-msgstr ""
+msgstr "全オーディオトラックを除去"
 
 #: src/ui/ghb.ui:3988 src/ui/ghb.ui:4142
 msgid "Clear"
@@ -1453,7 +1460,7 @@ msgstr "トラック"
 
 #: src/ui/ghb.ui:4041
 msgid "Add subtitle tracks to the list"
-msgstr ""
+msgstr "字幕トラックをリストに追加"
 
 #: src/ui/ghb.ui:4053
 msgid "Show subtitle default selection options"
@@ -1465,11 +1472,11 @@ msgstr "すべての字幕設定をデフォルトから再読込します"
 
 #: src/ui/ghb.ui:4105
 msgid "Remove the selected subtitle track"
-msgstr ""
+msgstr "選択した字幕トラックを除去"
 
 #: src/ui/ghb.ui:4128
 msgid "Remove all subtitle tracks"
-msgstr ""
+msgstr "全字幕トラックを除去"
 
 #: src/ui/ghb.ui:4178
 msgid "Chapters"
@@ -1565,11 +1572,11 @@ msgstr "保存先ディレクトリ"
 
 #: src/ui/ghb.ui:4647
 msgid "Subtitle Selection Behavior"
-msgstr "サブタイトルの選択行動"
+msgstr "字幕選択方法"
 
 #: src/ui/ghb.ui:4673 src/ui/ghb.ui:4955
 msgid "Track Selection Behavior:"
-msgstr "トラックの選択行動："
+msgstr "トラック選択方法："
 
 #: src/ui/ghb.ui:4684
 msgid "Choose which subtitle tracks of the source media are used."
@@ -1583,6 +1590,10 @@ msgid ""
 "  The first language in this list is your \"preferred\" language and will be used\n"
 "  for determining subtitle selection settings when there is foreign audio."
 msgstr ""
+"字幕に使用したい言語のリストを作成します。\n"
+"これらの言語と一致したトラックが選択方法で選ばれます。\n"
+"\n"
+"リストの1つ目が優先言語となり、外国語音声がない時の字幕選択設定で使用されます。"
 
 #: src/ui/ghb.ui:4752 src/ui/ghb.ui:5028 src/ui/ghb.ui:5440
 msgid "Add"
@@ -1611,6 +1622,10 @@ msgid ""
 "\n"
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
+"既定のオーディオトラックが第一言語でないときに\"吹き替え字幕スキャン\"を追加します。\n"
+"外国語音声を探し、その字幕を作成します。\n"
+"\n"
+"このオプションは言語選択リストで言語を設定しておく必要があります。"
 
 #: src/ui/ghb.ui:4827
 msgid "Add subtitle track if default audio is foreign"
@@ -1622,6 +1637,9 @@ msgid ""
 "\n"
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
+"既定のオーディオトラックが優先言語でないとき、字幕トラックを追加します。\n"
+"\n"
+"このオプションは選択言語リストが設定されている必要があります。"
 
 #: src/ui/ghb.ui:4839
 msgid "Add Closed Captions when available"
@@ -1635,11 +1653,11 @@ msgstr "クローズドキャプションはあらゆるコンテナーにソフ
 
 #: src/ui/ghb.ui:4848 src/ui/ghb.ui:5298
 msgid "Passthru track names"
-msgstr ""
+msgstr "トラック名パススルー"
 
 #: src/ui/ghb.ui:4850
 msgid "Preserve the source track names"
-msgstr ""
+msgstr "ソースのトラック名を残す"
 
 #: src/ui/ghb.ui:4861
 msgid "Burn-In Behavior*:"
@@ -1652,6 +1670,10 @@ msgid ""
 "  Burned-In subtitles are part of the video and can not be disabled during playback.\n"
 "  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
 msgstr ""
+"\"焼き込み\"字幕の動作を設定します。\n"
+"\n"
+"焼き込み字幕は映像の一部であり、再生中に無効化することができません。\n"
+"字幕トラックは1つのみ焼き込みできます！競合した場合、最初に選ばれたものを使用します。"
 
 #: src/ui/ghb.ui:4883
 msgid "Burn-In for deficient players*:"
@@ -1668,6 +1690,10 @@ msgid ""
 "\n"
 "  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
 msgstr ""
+"1つ目に選択されたDVD字幕トラックを焼き込みます。他のDVD字幕は全て破棄されます。\n"
+"再生ソフトウェアやデバイスがDVD字幕をサポートしていない場合のみ、このオプションを使用してください。\n"
+"\n"
+"字幕トラックは1つのみ焼き込みできます！競合した場合、最初に選ばれたものを使用します。"
 
 #: src/ui/ghb.ui:4901
 msgid "Blu-ray Subtitles"
@@ -1680,6 +1706,10 @@ msgid ""
 "\n"
 "  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
 msgstr ""
+"1つ目に選択されたBlu-ray字幕トラックを焼き込みます。他のBlu-ray字幕は全て破棄されます。\n"
+"再生ソフトウェアやデバイスがBlu-ray字幕をサポートしていない場合のみ、このオプションを使用してください。\n"
+"\n"
+"字幕トラックは1つのみ焼き込みできます！ 競合した場合、最初に選ばれたものを使用します。"
 
 #: src/ui/ghb.ui:4916
 msgid ""
@@ -1695,7 +1725,7 @@ msgstr "焼き付けることのできる字幕はひとつだけです。複数
 
 #: src/ui/ghb.ui:4925
 msgid "Audio Selection Behavior"
-msgstr "オーディオ選択の動作"
+msgstr "オーディオ選択方法"
 
 #: src/ui/ghb.ui:4966
 msgid "Choose which audio tracks of the source media are used."
@@ -1869,15 +1899,15 @@ msgstr "オーディオパススルーに適したトラックが見つからな
 
 #: src/ui/ghb.ui:5300
 msgid "Preserve the source track names."
-msgstr ""
+msgstr "ソースのトラック名を残します。"
 
 #: src/ui/ghb.ui:5314
 msgid "Autonaming:"
-msgstr ""
+msgstr "自動命名:"
 
 #: src/ui/ghb.ui:5320
 msgid "Set the automatic naming behaviour."
-msgstr ""
+msgstr "自動名前付けの動作を設定します。"
 
 #: src/ui/ghb.ui:5336
 msgid "Audio encoder settings for each selected track:"
@@ -2146,7 +2176,7 @@ msgstr "アイテムが完了するたびに通知を表示する"
 
 #: src/ui/ghb.ui:5897
 msgid "Send file to:"
-msgstr ""
+msgstr "ファイルを送る:"
 
 #: src/ui/ghb.ui:5920
 msgid "Advanced"
@@ -2154,11 +2184,11 @@ msgstr "詳細"
 
 #: src/ui/ghb.ui:5933
 msgid "Select the language to use for the HandBrake user interface."
-msgstr ""
+msgstr "HandBrakeユーザーインターフェースの言語を選択します。"
 
 #: src/ui/ghb.ui:5936
 msgid "Display Language:"
-msgstr ""
+msgstr "表示言語:"
 
 #: src/ui/ghb.ui:5956
 msgid "Set a custom directory for Handbrake temporary files"
@@ -2188,7 +2218,7 @@ msgstr "一時ディレクトリ"
 
 #: src/ui/ghb.ui:6007
 msgid "Constant Quality fractional granularity"
-msgstr "固定品質の分画粒度"
+msgstr "固定品質ステップ"
 
 #: src/ui/ghb.ui:6019
 msgid "Use dvdnav (instead of libdvdread)"
@@ -2274,15 +2304,15 @@ msgstr "プレビューフレームを選択します。"
 msgid ""
 "Encode and play a short sequence of video starting from the current preview "
 "position."
-msgstr "現在のプレビューポジションからの短いシーケンスをエンコードおよび再生します。"
+msgstr "現在のプレビュー位置から短い部分をエンコードして再生します。"
 
 #: src/ui/ghb.ui:6527
 msgid "Preview Video Position"
-msgstr "プレビュービデオ位置"
+msgstr "ビデオ位置をプレビュー"
 
 #: src/ui/ghb.ui:6540
 msgid "Preview Encode Progress"
-msgstr "プレビューエンコード進捗"
+msgstr "エンコード進捗をプレビュー"
 
 #: src/ui/ghb.ui:6549
 msgid "Click to toggle full screen mode"
@@ -2426,7 +2456,7 @@ msgstr "デフォルトトラックの設定"
 
 #: src/ui/ghb.ui:6887 src/audiohandler.c:1508
 msgid "Edit Audio Track"
-msgstr "音声トラックを編集"
+msgstr "オーディオトラックを編集"
 
 #: src/ui/ghb.ui:6938
 msgid "List of audio tracks available from your source."
@@ -2596,7 +2626,7 @@ msgstr ""
 
 #: src/audiohandler.c:1416
 msgid "Add Audio Track"
-msgstr "音声トラックを追加"
+msgstr "オーディオトラックを追加"
 
 #: src/audiohandler.c:1830
 msgid ""
@@ -2690,7 +2720,7 @@ msgstr "%d-ビット"
 #: src/callbacks.c:2282
 msgid "Audio Track"
 msgid_plural "Audio Tracks"
-msgstr[0] "音声トラック"
+msgstr[0] "オーディオトラック"
 
 #: src/callbacks.c:2285
 msgid "Subtitle Track"
@@ -2713,7 +2743,7 @@ msgstr "VFR(可変フレームレート)"
 #, c-format
 msgid "+ %d more audio track"
 msgid_plural "+ %d more audio tracks"
-msgstr[0] "+ %d つの追加の音声トラック"
+msgstr[0] "+ %d つの追加のオーディオトラック"
 
 #: src/callbacks.c:2464 src/queuehandler.c:587 src/queuehandler.c:1022
 #: src/subtitlehandler.c:415 src/subtitlehandler.c:1297
@@ -2746,7 +2776,7 @@ msgstr[0] "+ %d つの追加の字幕トラック"
 
 #: src/callbacks.c:2668
 msgid "storage"
-msgstr "格納"
+msgstr "ストレージ"
 
 #: src/callbacks.c:2669
 msgid "display"
@@ -2771,7 +2801,7 @@ msgstr "新規動画"
 
 #: src/callbacks.c:3803
 msgid "Settings Changed"
-msgstr ""
+msgstr "設定が変更されました"
 
 #: src/callbacks.c:3804
 msgid "You must restart HandBrake now."
@@ -2801,7 +2831,7 @@ msgstr "現在のエンコードをキャンセルして次を開始"
 
 #: src/callbacks.c:4117
 msgid "Finish Current and Stop"
-msgstr "電流の終了と停止"
+msgstr "現在のエンコードを完了して停止"
 
 #: src/callbacks.c:4117 src/callbacks.c:4141 src/queuehandler.c:1702
 msgid "Continue Encoding"
@@ -3064,11 +3094,11 @@ msgstr "ソースと同じ"
 
 #: src/hb-backend.c:256
 msgid "Limited"
-msgstr ""
+msgstr "限定"
 
 #: src/hb-backend.c:257
 msgid "Full"
-msgstr ""
+msgstr "フル"
 
 #: src/hb-backend.c:267
 msgid "4320p 8K Ultra HD"
@@ -3244,7 +3274,7 @@ msgstr "常に"
 
 #: src/hb-backend.c:425
 msgid "Use System Language"
-msgstr ""
+msgstr "システム言語を使う"
 
 #: src/hb-backend.c:1728
 msgid "(NTSC Film)"
@@ -3522,7 +3552,7 @@ msgstr "省電力モードが有効化されました。"
 #: src/notifications.c:151
 #, c-format
 msgid "%s free space remaining."
-msgstr ""
+msgstr "%s空いています。"
 
 #: src/notifications.c:158 src/queuehandler.c:1171
 msgid "Encoding Paused"
@@ -3831,6 +3861,9 @@ msgid ""
 "Destination: %s\n"
 "Encode may be incomplete if you proceed."
 msgstr ""
+"出力先のファイルシステムがいっぱいです: %s 空いています。\n"
+"出力先:%s\n"
+"続行すると、エンコードは正常完了しないかもしれません。"
 
 #: src/queuehandler.c:1624
 msgid "Resume, I've fixed the problem"
@@ -3906,7 +3939,7 @@ msgstr "デフォルト音声が %2$s でない場合 %1$s 字幕トラックを
 #: src/subtitlehandler.c:1471
 #, c-format
 msgid "Add subtitle track if default audio is not your preferred language"
-msgstr "デフォルト音声が既定の言語でないときに字幕トラックを追加します"
+msgstr "既定のオーディオが優先言語でないときに字幕トラックを追加"
 
 #: src/title-add.c:103 src/title-add.c:112
 msgid "Invalid Destination"

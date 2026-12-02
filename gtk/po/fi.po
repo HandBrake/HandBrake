@@ -5,7 +5,7 @@
 # 
 # Translators:
 # Jaakko Saarikko <jaakko.saarikko@protonmail.com>, 2022
-# heidi.wenger, 2024
+# heidi.wenger, 2026
 # Tommi Nieminen <translator@legisign.org>, 2026
 # 
 #, fuzzy

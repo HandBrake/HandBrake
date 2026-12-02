@@ -6,8 +6,8 @@
 # Translators:
 # YFdyh000 <yfdyh000@gmail.com>, 2024
 # 玉堂白鹤 <yjwork@qq.com>, 2025
-# Tyson Tan <tysontanx@gmail.com>, 2025
 # 普鲁文 <pluwen@gmail.com>, 2026
+# Tyson Tan <tysontanx@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-15 17:30+0100\n"
 "PO-Revision-Date: 2018-10-10 18:14+0000\n"
-"Last-Translator: 普鲁文 <pluwen@gmail.com>, 2026\n"
+"Last-Translator: Tyson Tan <tysontanx@gmail.com>, 2026\n"
 "Language-Team: Chinese (https://app.transifex.com/HandBrakeProject/teams/92423/zh/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -693,7 +693,7 @@ msgstr "轨道："
 
 #: src/ui/ghb.ui:1907
 msgid "Filters:"
-msgstr "过滤："
+msgstr "滤镜："
 
 #: src/ui/ghb.ui:1940
 msgid "Size:"
@@ -936,7 +936,7 @@ msgstr "自动"
 
 #: src/ui/ghb.ui:2874
 msgid "Filters"
-msgstr "过滤"
+msgstr "滤镜"
 
 #: src/ui/ghb.ui:2884
 msgid "Detelecine:"
@@ -948,7 +948,7 @@ msgid ""
 "\n"
 "Telecining is a process that adjusts film framerates that are 24fps to NTSC video frame rates which are 30fps."
 msgstr ""
-"此过滤器用于消除在电影胶片转录视频信号时产生的“梳状”纹理。\n"
+"此滤镜用于消除在电影胶片转录视频信号时产生的“梳状”纹理。\n"
 "\n"
 "电影胶片转录视频信号 (telecining) 是将 24fps 胶卷转录为 30fps NTSC 视频的操作。"
 
@@ -958,7 +958,7 @@ msgid ""
 "\n"
 "JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
 msgstr ""
-"自定义去梳状纹理过滤字符串格式\n"
+"自定义去梳状纹理滤镜字符串格式\n"
 "\n"
 "JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
 
@@ -975,7 +975,7 @@ msgid ""
 msgstr ""
 "此滤镜检测隔行扫描帧。\n"
 "\n"
-"如果启用了去隔行扫描过滤，那么只有被过滤器判定为隔行扫描的帧才会进行去隔行扫描。"
+"如果启用了去隔行扫描滤镜，那么只有被滤镜判定为隔行扫描的帧才会进行去隔行扫描。"
 
 #: src/ui/ghb.ui:2952
 msgid ""
@@ -984,7 +984,7 @@ msgid ""
 "Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
 "Block Thresh: Block Width: Block Height"
 msgstr ""
-"自定义隔行扫描检测过滤字符串格式\n"
+"自定义隔行扫描检测滤镜字符串格式\n"
 "\n"
 "Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
 "Block Thresh: Block Width: Block Height"
@@ -1000,10 +1000,10 @@ msgid ""
 "The decomb filter supports a variety of interpolation algorithms.\n"
 "The deinterlace filter is a classic YADIF deinterlacer.\n"
 msgstr ""
-"选择使用去梳状纹理 (decomb) 还是去隔行扫描 (deinterlace) 过滤。\n"
+"选择使用去梳状纹理 (decomb) 还是去隔行扫描 (deinterlace) 滤镜。\n"
 "\n"
-"去梳状纹理过滤 (decomb) 支持各种插值算法。\n"
-"去隔行扫描过滤 (deinterlace) 是经典的 YADIF 去隔行扫描过滤器。\n"
+"去梳状纹理滤镜 (decomb) 支持各种插值算法。\n"
+"去隔行扫描滤镜 (deinterlace) 是经典的 YADIF 去隔行扫描滤镜。\n"
 
 #: src/ui/ghb.ui:3006
 msgid ""
@@ -1013,22 +1013,22 @@ msgid ""
 "    The deinterlace filter is a classic YADIF deinterlacer.\n"
 "    "
 msgstr ""
-"选择使用去梳状纹理 (decomb) 还是去隔行扫描 (deinterlace) 过滤的选项。\n"
+"选择使用去梳状纹理 (decomb) 还是去隔行扫描 (deinterlace) 滤镜的选项。\n"
 "\n"
-"    去梳状纹理过滤 (decomb) 支持各种插值算法。\n"
-"    去隔行过滤扫描 (deinterlace) 是经典的 YADIF 去隔行扫描过滤器。"
+"    去梳状纹理滤镜 (decomb) 支持各种插值算法。\n"
+"    去隔行过滤扫描滤镜 (deinterlace) 是经典的 YADIF 去隔行扫描滤镜。"
 
 #: src/ui/ghb.ui:3033
 msgid "Deblock Filter:"
-msgstr "去块过滤："
+msgstr "去块滤镜："
 
 #: src/ui/ghb.ui:3044
 msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
-"去块过滤可消除一种常见的压缩伪影。\n"
-"如果源视频出现“块状”失真，此过滤器或许有助于消除其影响。"
+"去块滤镜可消除一种常见的压缩伪影。\n"
+"如果源视频出现“块状”失真，此滤镜或许有助于消除其影响。"
 
 #: src/ui/ghb.ui:3061 src/ui/ghb.ui:3141 src/ui/ghb.ui:3203 src/ui/ghb.ui:3281
 #: src/ui/ghb.ui:3720 src/hb-backend.c:4522 src/hb-backend.c:4547
@@ -1040,8 +1040,8 @@ msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "    If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
-"去块过滤可消除一种常见的压缩伪影。\n"
-"    如果源视频出现“块状”失真，此过滤器或许有助于消除其影响。"
+"去块滤镜可消除一种常见的压缩伪影。\n"
+"    如果源视频出现“块状”失真，此滤镜或许有助于消除其影响。"
 
 #: src/ui/ghb.ui:3077 src/ui/ghb.ui:3219
 msgid ""
@@ -1049,13 +1049,13 @@ msgid ""
 "\n"
 "    strength=weak|strong:thresh=0-100:blocksize=4-512"
 msgstr ""
-"自定义去块过滤字符串格式\n"
+"自定义去块滤镜字符串格式\n"
 "\n"
 "    strength=weak|strong:thresh=0-100:blocksize=4-512"
 
 #: src/ui/ghb.ui:3094
 msgid "Denoise Filter:"
-msgstr "降噪过滤："
+msgstr "降噪滤镜："
 
 #: src/ui/ghb.ui:3105
 msgid ""
@@ -1063,9 +1063,9 @@ msgid ""
 "Film grain and other types of high frequency noise are difficult to compress.\n"
 "Using this filter on such sources can result in smaller file sizes."
 msgstr ""
-"降噪过滤可减少或消除噪点和颗粒感。\n"
+"降噪滤镜可减少或消除噪点和颗粒感。\n"
 "胶片颗粒和其他类型的高频噪点对压缩不友好。\n"
-"使用此过滤器处理这类视频有助于减小文件体积。"
+"使用此滤镜处理这类视频有助于减小文件体积。"
 
 #: src/ui/ghb.ui:3130 src/ui/ghb.ui:3148
 msgid ""
@@ -1073,9 +1073,9 @@ msgid ""
 "    Film grain and other types of high frequency noise are difficult to compress.\n"
 "    Using this filter on such sources can result in smaller file sizes."
 msgstr ""
-"降噪过滤可减少或消除噪点和颗粒感。\n"
+"降噪滤镜可减少或消除噪点和颗粒感。\n"
 "    胶片颗粒和其他类型的高频噪点对压缩不友好。\n"
-"    使用此过滤器处理这类视频有助于减小文件体积。"
+"    使用此滤镜处理这类视频有助于减小文件体积。"
 
 #: src/ui/ghb.ui:3158 src/ui/ghb.ui:3297
 msgid ""
@@ -1083,13 +1083,13 @@ msgid ""
 "\n"
 "    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
 msgstr ""
-"自定义降噪过滤字符串格式\n"
+"自定义降噪滤镜字符串格式\n"
 "\n"
 "    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
 
 #: src/ui/ghb.ui:3175
 msgid "Chroma Smooth Filter:"
-msgstr "色品平滑过滤："
+msgstr "色品平滑滤镜："
 
 #: src/ui/ghb.ui:3186
 msgid ""
@@ -1097,7 +1097,7 @@ msgid ""
 "Lower resolution analog source content may benefit from this filter."
 msgstr ""
 "色品平滑滤镜可消除常见的颜色伪影。\n"
-"低分辨率的模拟视频可通过此过滤器改善效果。"
+"低分辨率的模拟视频可通过此滤镜改善效果。"
 
 #: src/ui/ghb.ui:3210
 msgid ""
@@ -1105,7 +1105,7 @@ msgid ""
 "    Lower resolution analog source content may benefit from this filter."
 msgstr ""
 "色品平滑滤镜可消除常见的颜色伪影。\n"
-"    低分辨率的模拟视频可通过此过滤器改善效果。"
+"    低分辨率的模拟视频可通过此滤镜改善效果。"
 
 #: src/ui/ghb.ui:3236
 msgid "Sharpen Filter:"
@@ -3356,7 +3356,7 @@ msgstr "无效的去隔行扫描设置"
 #: src/hb-backend.c:4484 src/hb-backend.c:4493 src/hb-backend.c:4520
 #: src/hb-backend.c:4545
 msgid "Filter:"
-msgstr "过滤："
+msgstr "滤镜："
 
 #: src/hb-backend.c:4518
 msgid "Invalid Denoise Settings"

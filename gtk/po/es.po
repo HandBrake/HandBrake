@@ -1180,7 +1180,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3432
 msgid "Constant Framerate"
-msgstr "Velocidad de Fotograma constante"
+msgstr "Velocidad de Fotogramas constante"
 
 #: src/ui/ghb.ui:3433
 msgid "Enables constant framerate output."
@@ -1204,7 +1204,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3452
 msgid "Variable Framerate"
-msgstr "Tasa de fotogramas variable"
+msgstr "Velocidad de Fotogramas variable"
 
 #: src/ui/ghb.ui:3453
 msgid ""
@@ -4056,9 +4056,8 @@ msgid ""
 "The file “%s” already exists.\n"
 "Do you want to overwrite it?"
 msgstr ""
-"El archivo “%s” ya existe.\n"
-"¿Quieres sobreescribirlo?\n"
-"​"
+"El archivo “%s” ya existe. \n"
+"¿Quieres sobreescribirlo?"
 
 #: src/title-add.c:135
 #, c-format

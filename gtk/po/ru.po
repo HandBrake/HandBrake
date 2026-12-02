@@ -6,7 +6,6 @@
 # Translators:
 # Ilya Ilyushenok <ilya4795@gmail.com>, 2024
 # Victor, 2025
-# Nomis101 <Nomis101@web.de>, 2025
 # VictorR2007 <victorr2007@yandex.ru>, 2026
 # 
 #, fuzzy

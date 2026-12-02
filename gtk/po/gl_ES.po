@@ -1030,7 +1030,7 @@ msgstr ""
 #: src/ui/ghb.ui:3061 src/ui/ghb.ui:3141 src/ui/ghb.ui:3203 src/ui/ghb.ui:3281
 #: src/ui/ghb.ui:3720 src/hb-backend.c:4522 src/hb-backend.c:4547
 msgid "Tune:"
-msgstr "Optimizar:"
+msgstr "Afinar:"
 
 #: src/ui/ghb.ui:3068
 msgid ""
@@ -1337,9 +1337,10 @@ msgid ""
 msgstr ""
 "Axusta a configuración do codificador para intercambiar eficiencia de compresión por velocidade de codificación.\n"
 "\n"
-"Isto establece a túa configuración predeterminada do codificador. Aplicaranselle Temas, perfís, niveis e cadeas de opcións extra.\n"
-"\n"
-"Xeralmente, deberías establecer esta opción no máis lento que poidas aguantar, xa que configuracións máis lentas dan como resultado mellor calidade ou ficheiros máis pequenos.\n"
+"Isto establece a túa configuración predeterminada do codificador.\n"
+"Aplicaranse afinacións, perfís, niveis e cadeas de opcións extra.\n"
+"Xeralmente, deberías establecer esta opción no máis lento que poidas aguantar,\n"
+"xa que configuracións máis lentas dan como resultado mellor calidade ou ficheiros máis pequenos.\n"
 "\n"
 "Move o deslizante á dereita para aumentar a eficiencia da compresión á conta da velocidade de codificación,\n"
 "ou á esquerda para aumentar a velocidade de codificación á conta da eficiencia da compresión."
@@ -1356,7 +1357,7 @@ msgid ""
 "characteristics of the output file.  Changes will be applied after the\n"
 "preset but before all other parameters."
 msgstr ""
-"Axustar as configuracións para optimizar escenarios comúns.\n"
+"Afinar as configuracións para optimizar escenarios comúns.\n"
 "\n"
 "Isto pode mellorar a eficiencia para características específicas da fonte\n"
 "ou establecer características do ficheiro de saída. Os cambios aplicarase despois da\n"
@@ -3779,7 +3780,7 @@ msgstr "%sPredefinición %s"
 #: src/queuehandler.c:341
 #, c-format
 msgid "%sTune %s"
-msgstr "%sOptimizar %s"
+msgstr "%sAfinar %s"
 
 #: src/queuehandler.c:346
 #, c-format

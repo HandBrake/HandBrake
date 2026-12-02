@@ -4,8 +4,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2024
 # Åke Engelbrektson, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-15 17:30+0100\n"
 "PO-Revision-Date: 2018-10-10 18:14+0000\n"
-"Last-Translator: Åke Engelbrektson, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (Sweden) (https://app.transifex.com/HandBrakeProject/teams/92423/sv_SE/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -28,15 +28,15 @@ msgstr "_Arkiv"
 
 #: src/ui/menu.ui:10 src/ui/menu.ui:456
 msgid "_Open Source…"
-msgstr "_Öppna källfil..."
+msgstr "_Öppna källfil…"
 
 #: src/ui/menu.ui:14 src/ui/menu.ui:460
 msgid "Open _Directory…"
-msgstr "Öppna _mapp..."
+msgstr "Öppna _mapp…"
 
 #: src/ui/menu.ui:18 src/ui/menu.ui:176
 msgid "_Set Destination…"
-msgstr "_Ange målmapp..."
+msgstr "_Ange målmapp…"
 
 #: src/ui/menu.ui:26 src/ui/menu.ui:196
 msgid "_Preferences"
@@ -45,7 +45,7 @@ msgstr "_Inställningar"
 #. Toss up a warning dialog
 #: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3802
 msgid "_Quit"
-msgstr "A_vsluta"
+msgstr "_Avsluta"
 
 #: src/ui/menu.ui:35 src/ui/menu.ui:80
 msgid "_Queue"
@@ -57,7 +57,7 @@ msgstr "_Lägg till"
 
 #: src/ui/menu.ui:43 src/ui/menu.ui:443
 msgid "Add _Multiple…"
-msgstr "Lägg till _flera..."
+msgstr "Lägg till _flera…"
 
 #: src/ui/menu.ui:47 src/ui/menu.ui:447
 msgid "Add A_ll"
@@ -73,11 +73,11 @@ msgstr "_Pausa kodning"
 
 #: src/ui/menu.ui:63 src/ui/menu.ui:182 src/ui/menu.ui:334
 msgid "_Import Queue…"
-msgstr "_Importera kö..."
+msgstr "_Importera kö…"
 
 #: src/ui/menu.ui:67 src/ui/menu.ui:186 src/ui/menu.ui:338
 msgid "_Export Queue…"
-msgstr "_Exportera kö..."
+msgstr "_Exportera kö…"
 
 #: src/ui/menu.ui:72
 msgid "_View"
@@ -85,7 +85,7 @@ msgstr "_Visa"
 
 #: src/ui/menu.ui:76
 msgid "Presets _List"
-msgstr "Förvals_lista"
+msgstr "Förinställnings_lista"
 
 #: src/ui/menu.ui:84
 msgid "_Preview"
@@ -97,7 +97,7 @@ msgstr "_Aktivitetsfönster"
 
 #: src/ui/menu.ui:93
 msgid "_Presets"
-msgstr "_Förval"
+msgstr "_Förinställningar"
 
 #: src/ui/menu.ui:97 src/ui/menu.ui:219 src/ui/menu.ui:262
 msgid "Set De_fault"
@@ -105,7 +105,7 @@ msgstr "Ange som sta_ndard"
 
 #: src/ui/menu.ui:103 src/ui/menu.ui:225
 msgid "_New Preset…"
-msgstr "_Nytt förval..."
+msgstr "_Ny förinställning…"
 
 #: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6199
 #: src/ui/ghb.ui:6289 src/ui/ghb.ui:6629 src/ui/ghb.ui:6901
@@ -116,23 +116,23 @@ msgstr "_Spara"
 
 #: src/ui/menu.ui:111 src/ui/menu.ui:233 src/ui/menu.ui:272
 msgid "_Rename…"
-msgstr "_Byt namn..."
+msgstr "_Byt namn…"
 
 #: src/ui/menu.ui:115 src/ui/menu.ui:237 src/ui/menu.ui:276
 msgid "_Delete…"
-msgstr "_Ta bort..."
+msgstr "_Ta bort…"
 
 #: src/ui/menu.ui:121 src/ui/menu.ui:243
 msgid "_Import Preset…"
-msgstr "_Importera förval..."
+msgstr "_Importera förinställning…"
 
 #: src/ui/menu.ui:125 src/ui/menu.ui:247 src/ui/menu.ui:282
 msgid "_Export Preset…"
-msgstr "_Exportera förval..."
+msgstr "_Exportera förinställning…"
 
 #: src/ui/menu.ui:131 src/ui/menu.ui:253
 msgid "Reset _Built-in Presets"
-msgstr "Återställ _inbyggda förval"
+msgstr "Återställ _inbyggda förinställningar"
 
 #: src/ui/menu.ui:140 src/ui/menu.ui:200
 msgid "_Help"
@@ -148,7 +148,7 @@ msgstr "_Om"
 
 #: src/ui/menu.ui:158
 msgid "HandBrake For _Dummies"
-msgstr "HandBrake For _Dummies"
+msgstr "HandBrake för _nybörjare"
 
 #: src/ui/menu.ui:204
 msgid "A_bout HandBrake"
@@ -250,13 +250,9 @@ msgid ""
 "This is useful for creating a \"forced\" track\n"
 "in your output."
 msgstr ""
-"Ange standard för undertextspår.\n"
-"\n"
-"De flesta spelare visar automatiskt detta\n"
-"undertextspår när videon spelas upp.\n"
-"\n"
-"Detta är användbart för att skapa ett\n"
-"\"obligatoriskt\" spår i din utdata."
+"Ange standardundertextspår. De flesta uppspelare visar automatiskt detta "
+"undertextspår när videon spelas upp. Detta är användbart för att skapa ett "
+"”tvingat” spår i utdata."
 
 #: src/ui/ghb.ui:107
 msgid "<b>Default</b>"
@@ -271,16 +267,13 @@ msgid ""
 "subtitles during scenes where someone is speaking\n"
 "a foreign language."
 msgstr ""
-"Använd endast undertexter som har flaggats\n"
-"som obligatoriska i källans undertextspår\n"
-"\n"
-"\"Obligatoriska\" undertexter används vanligen\n"
-"för att visa undertext i scener där någon pratar\n"
-"ett främmande språk."
+"Använd endast undertexter som har markerats som tvingade i källans "
+"undertextspår. ”Tvingade” undertexter används vanligen för att visa text i "
+"scener där någon talar ett främmande språk."
 
 #: src/ui/ghb.ui:117
 msgid "<b>Forced Only</b>"
-msgstr "<b>Endast obligatorisk</b>"
+msgstr "<b>Endast tvingade</b>"
 
 #: src/ui/ghb.ui:121
 msgid ""
@@ -291,12 +284,9 @@ msgid ""
 "does not coincide with the start of the video.\n"
 "This setting allows you to synchronize the files."
 msgstr ""
-"Lägg till (eller ta bort) en förskjutning (i millisek.)\n"
-"i början på SRT-undertextspåret.\n"
-"\n"
-"Ofta sammanfaller inte starten på en extern\n"
-"SRT-fil, med början på videon.\n"
-"Denna inställning låter dig synkronisera filerna."
+"Lägg till (eller dra ifrån) en förskjutning i millisekunder vid början av "
+"SRT-undertextspåret. Ofta sammanfaller inte början av en extern SRT-fil med "
+"början av videon. Den här inställningen låter dig synkronisera filerna."
 
 #: src/ui/ghb.ui:127
 msgid "<b>SRT Offset</b>"
@@ -316,17 +306,11 @@ msgid ""
 "language scene.  This option is best used in\n"
 "conjunction with the \"Forced\" option."
 msgstr ""
-"Källfilens undertextspår\n"
-"\n"
-"Du kan välja fritt bland undertexter\n"
-"som identifieras i källfilen.\n"
-"\n"
-"Det finns också ett speciellt spåralternativ\n"
-"\"Främmande ljudsökning\".  Detta alternativ lägger\n"
-"till ett extra pass i omkodningen, som söker efter\n"
-"undertexter som kan motsvara en scen på ett\n"
-"främmande språk.  Det här alternativet används bäst\n"
-"tillsammans med alternativet  \"Obligatorisk\"."
+"Källans undertextspår. Du kan välja bland de undertexter som identifieras i "
+"källfilen. Det finns också ett särskilt spåralternativ, ”Främmande "
+"ljudsökning”. Det lägger till ett extra pass i kodningen som söker efter "
+"undertexter som kan motsvara en scen på ett främmande språk. Alternativet "
+"används bäst tillsammans med ”Endast tvingade”."
 
 #: src/ui/ghb.ui:142
 msgid "<b>Track</b>"
@@ -334,11 +318,11 @@ msgstr "<b>Spår</b>"
 
 #: src/ui/ghb.ui:146 src/ui/ghb.ui:1440
 msgid "Presets"
-msgstr "Förval"
+msgstr "Förinställningar"
 
 #: src/ui/ghb.ui:157
 msgid "Save as new preset"
-msgstr "Spara som nytt förval"
+msgstr "Spara som ny förinställning"
 
 #: src/ui/ghb.ui:166 src/ui/ghb.ui:430
 msgid "Actions"
@@ -346,7 +330,7 @@ msgstr "Åtgärder"
 
 #: src/ui/ghb.ui:205
 msgid "HandBrake Queue"
-msgstr "Handbrake-kö"
+msgstr "HandBrake-kö"
 
 #: src/ui/ghb.ui:212 src/ui/ghb.ui:1416 src/queuehandler.c:1849
 #: src/queuehandler.c:1862
@@ -356,7 +340,7 @@ msgstr "Starta kodning"
 #: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4233
 #: src/queuehandler.c:1848 src/queuehandler.c:1861
 msgid "Start"
-msgstr "Start"
+msgstr "Starta"
 
 #: src/ui/ghb.ui:221 src/ui/ghb.ui:1424 src/queuehandler.c:1893
 #: src/queuehandler.c:1906
@@ -382,11 +366,11 @@ msgstr "Alternativ"
 
 #: src/ui/ghb.ui:322 src/ui/ghb.ui:4617
 msgid "When Done:"
-msgstr "Vid slutfört:"
+msgstr "Vid slutförande:"
 
 #: src/ui/ghb.ui:335
 msgid "Show/hide the queue details panel"
-msgstr "Visa/Dölj köns detaljpanel"
+msgstr "Visa/dölj ködetaljpanelen"
 
 #: src/ui/ghb.ui:364 src/ui/ghb.ui:1733
 msgid "Summary"
@@ -397,8 +381,8 @@ msgid ""
 "Mark selected queue entry as pending.\n"
 "Resets the queue job to pending and ready to run again."
 msgstr ""
-"Märk markerad köpost som väntande.\n"
-"Återställer köat jobb till väntande och klart att köra igen."
+"Markera vald köpost som väntande. Återställer köjobbet till väntande och "
+"klart att köras igen."
 
 #: src/ui/ghb.ui:397
 msgid "Reset"
@@ -413,7 +397,7 @@ msgstr "Redigera"
 #: src/hb-backend.c:4449 src/hb-backend.c:4457 src/hb-backend.c:4485
 #: src/hb-backend.c:4494 src/hb-backend.c:4521 src/hb-backend.c:4546
 msgid "Preset:"
-msgstr "Förval:"
+msgstr "Förinställning:"
 
 #: src/ui/ghb.ui:483
 msgid "Source:"
@@ -518,7 +502,7 @@ msgstr "Lägg till i kön"
 
 #: src/ui/ghb.ui:1439
 msgid "Show Presets Window"
-msgstr "Visa förvalsfönster"
+msgstr "Visa förinställningsfönster"
 
 #: src/ui/ghb.ui:1447
 msgid "Show Preview Window"
@@ -566,9 +550,8 @@ msgid ""
 "By default the longest title is chosen.\n"
 "This is often the feature title of a DVD."
 msgstr ""
-"Ange titel att koda om.\n"
-"Som standard väljs den längsta titeln.\n"
-"Detta är ofta titeln på en DVD-skiva."
+"Ange den titel som ska kodas. Som standard väljs den längsta titeln. Det är "
+"ofta huvudtiteln på en DVD-skiva."
 
 #: src/ui/ghb.ui:1580
 msgid "<b>Angle:</b>"
@@ -576,7 +559,7 @@ msgstr "<b>Vinkel:</b>"
 
 #: src/ui/ghb.ui:1588
 msgid "For multi-angle DVD's, select the desired angle to encode."
-msgstr "För flervinklade DVD:er, välj önskad vinkling att koda."
+msgstr "För DVD-skivor med flera vinklar väljer du önskad vinkel att koda."
 
 #: src/ui/ghb.ui:1599
 msgid "<b>Range:</b>"
@@ -584,11 +567,11 @@ msgstr "<b>Intervall:</b>"
 
 #: src/ui/ghb.ui:1605
 msgid "Range of title to encode. Can be chapters, seconds, or frames."
-msgstr "Intervall att koda om. Kan vara avsnitt, sekunder eller bildrutor."
+msgstr "Intervall att koda. Kan vara avsnitt, sekunder eller bildrutor."
 
 #: src/ui/ghb.ui:1613
 msgid "Set the first chapter to encode."
-msgstr "Ange första avsnittet att koda om."
+msgstr "Ange det första avsnittet att koda."
 
 #: src/ui/ghb.ui:1624
 msgid "-"
@@ -596,15 +579,15 @@ msgstr "-"
 
 #: src/ui/ghb.ui:1631
 msgid "Set the last chapter to encode."
-msgstr "Ange sista avsnittet att koda om."
+msgstr "Ange det sista avsnittet att koda."
 
 #: src/ui/ghb.ui:1649
 msgid "<b>Preset:</b>"
-msgstr "<b>Förval:</b>"
+msgstr "<b>Förinställning:</b>"
 
 #: src/ui/ghb.ui:1666
 msgid "Choose Preset"
-msgstr "Välj förval"
+msgstr "Välj förinställning"
 
 #: src/ui/ghb.ui:1675
 msgid "<u><i>Modified</i></u>"
@@ -619,16 +602,16 @@ msgid ""
 "Reload the settings for the currently selected preset.\n"
 "Modifications will be discarded."
 msgstr ""
-"Läs in inställningarna för aktuellt förval igen.\n"
-"Ändringar kommer att tas bort."
+"Läs in inställningarna för den aktuella förinställningen igen. Ändringar "
+"förkastas."
 
 #: src/ui/ghb.ui:1693
 msgid "Save New Preset"
-msgstr "Spara nytt förval"
+msgstr "Spara ny förinställning"
 
 #: src/ui/ghb.ui:1696
 msgid "Save the current settings to a new Preset."
-msgstr "Spara aktuella inställningar som ett nytt förval."
+msgstr "Spara de aktuella inställningarna som en ny förinställning."
 
 #: src/ui/ghb.ui:1746
 msgid "Format:"
@@ -671,11 +654,11 @@ msgstr "iPod 5G-stöd"
 
 #: src/ui/ghb.ui:1803
 msgid "Add iPod Atom needed by some older iPods."
-msgstr "Lägg till iPod Atom, nödvändiga för vissa äldre iPod:ar."
+msgstr "Lägg till iPod Atom som behövs av vissa äldre iPod-enheter."
 
 #: src/ui/ghb.ui:1815
 msgid "Passthru Common Metadata"
-msgstr "Genomströmma vanlig metadata"
+msgstr "För över vanliga metadata"
 
 #: src/ui/ghb.ui:1817
 msgid "Copy metadata from source to output."
@@ -707,7 +690,7 @@ msgstr "Förhandsgranskning av video"
 
 #: src/ui/ghb.ui:2076
 msgid "Dimensions"
-msgstr "Storlek"
+msgstr "Dimensioner"
 
 #: src/ui/ghb.ui:2090
 msgid "<b>Source Dimensions</b>"
@@ -723,7 +706,7 @@ msgstr "Visningsstorlek:"
 
 #: src/ui/ghb.ui:2151 src/ui/ghb.ui:2845
 msgid "Aspect Ratio:"
-msgstr "Proportioner:"
+msgstr "Bildförhållande:"
 
 #: src/ui/ghb.ui:2183
 msgid "<b>Orientation &amp; Cropping</b>"
@@ -755,7 +738,7 @@ msgstr "Beskärning:"
 
 #: src/ui/ghb.ui:2260
 msgid "How to apply crop settings."
-msgstr "Hur man tillämpar beskärningsinställningar."
+msgstr "Så här tillämpas beskärningsinställningarna."
 
 #: src/ui/ghb.ui:2274
 msgid "Left Crop"
@@ -791,11 +774,11 @@ msgstr "Maximal storlek:"
 
 #: src/ui/ghb.ui:2400
 msgid "This is the maximum width that the video will be stored at."
-msgstr "Detta är den maximala bredden som videon lagras i."
+msgstr "Den maximala bredd som videon lagras med."
 
 #: src/ui/ghb.ui:2425
 msgid "This is the maximum height that the video will be stored at."
-msgstr "Detta är den maximala höjden som videon lagras i."
+msgstr "Den maximala höjd som videon lagras med."
 
 #: src/ui/ghb.ui:2437
 msgid "Anamorphic:"
@@ -819,7 +802,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:2464
 msgid "Pixel Aspect:"
-msgstr "Pixelproportion:"
+msgstr "Bildpunktsförhållande:"
 
 #: src/ui/ghb.ui:2475
 msgid ""
@@ -828,10 +811,9 @@ msgid ""
 "A 1:1 ratio defines a square pixel.  Other values define rectangular shapes.\n"
 "Players will scale the image in order to achieve the specified aspect."
 msgstr ""
-"Pixelproportioner definierar formen på bildpunkterna.\n"
-"\n"
-"Förhållandet 1:1 definierar en kvadratisk bildpunkt. Andra värden definierar rektangulära former.\n"
-"Mediaspelare skalar bilden för att uppnå specificerade proportioner."
+"Bildpunktsförhållandet anger formen på bildpunkterna. Ett förhållande på 1:1"
+" ger kvadratiska bildpunkter. Andra värden ger rektangulära bildpunkter. "
+"Uppspelare skalar bilden för att uppnå det angivna bildförhållandet."
 
 #: src/ui/ghb.ui:2490
 msgid ":"
@@ -843,9 +825,9 @@ msgid ""
 "A 1:1 ratio defines a square pixel.  Other values define rectangular shapes.\n"
 "Players will scale the image in order to achieve the specified aspect."
 msgstr ""
-"Pixelproportioner definierar formen på bildpunkterna.\n"
-"Förhållandet 1:1 definierar en kvadratisk bildpunkt. Andra värden definierar rektangulära former.\n"
-"Mediaspelare skalar bilden för att uppnå specificerade proportioner."
+"Bildpunktsförhållandet anger formen på bildpunkterna. Ett förhållande på 1:1"
+" ger kvadratiska bildpunkter. Andra värden ger rektangulära bildpunkter. "
+"Uppspelare skalar bilden för att uppnå det angivna bildförhållandet."
 
 #: src/ui/ghb.ui:2515
 msgid "Scaled Size:"
@@ -856,8 +838,8 @@ msgid ""
 "This is the width that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
 msgstr ""
-"Detta är den bredd som videon kommer att sparas i.\n"
-"Den verkliga skärmstorleken kommer att differentieras om pixelproportionerna inte är 1:1."
+"Detta är den bredd som videon lagras med. De faktiska visningsdimensionerna "
+"skiljer sig om bildpunktsförhållandet inte är 1:1."
 
 #: src/ui/ghb.ui:2539 src/ui/ghb.ui:2801
 msgid "×"
@@ -868,8 +850,8 @@ msgid ""
 "This is the height that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
 msgstr ""
-"Detta är den höjd som videon kommer att sparas i.\n"
-"Den verkliga skärmstorleken kommer att differentieras om pixelproportionerna inte är 1:1."
+"Detta är den höjd som videon lagras med. De faktiska visningsdimensionerna "
+"skiljer sig om bildpunktsförhållandet inte är 1:1."
 
 #: src/ui/ghb.ui:2562
 msgid "Optimal Size"
@@ -905,19 +887,19 @@ msgstr "Lägg till en kant runt videon."
 
 #: src/ui/ghb.ui:2646
 msgid "Left Pad"
-msgstr "Vänster sida"
+msgstr "Fyll vänster"
 
 #: src/ui/ghb.ui:2660
 msgid "Top Pad"
-msgstr "Översida"
+msgstr "Fyll upptill"
 
 #: src/ui/ghb.ui:2674
 msgid "Bottom Pad"
-msgstr "Undersida"
+msgstr "Fyll nedtill"
 
 #: src/ui/ghb.ui:2688
 msgid "Right Pad"
-msgstr "Höger sida"
+msgstr "Fyll höger"
 
 #: src/ui/ghb.ui:2701
 msgid "Color:"
@@ -954,9 +936,8 @@ msgid ""
 "\n"
 "Telecining is a process that adjusts film framerates that are 24fps to NTSC video frame rates which are 30fps."
 msgstr ""
-"Detta filter tar bort \"kamning\", artefakter som är resultatet av telecining.\n"
-"\n"
-"Telecining är en process som justerar filmbildfrekvens på 24fps till NTSC videobildfrekvens på 30fps."
+"Detta filter tar bort kamningsartefakter som uppstår vid telecine. Telecine "
+"anpassar filmbildfrekvensen 24 fps till NTSC-videons bildfrekvens på 30 fps."
 
 #: src/ui/ghb.ui:2911 src/ui/ghb.ui:3337
 msgid ""
@@ -991,10 +972,9 @@ msgid ""
 "Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
 "Block Thresh: Block Width: Block Height"
 msgstr ""
-"Custom interlace detection filter string format\n"
-"\n"
-"Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
-"Block Thresh: Block Width: Block Height"
+"Anpassat strängformat för sammanflätningsidentifiering: Mode:Spatial "
+"Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode: Block Thresh: Block "
+"Width: Block Height"
 
 #: src/ui/ghb.ui:2968
 msgid "Deinterlace:"
@@ -1020,7 +1000,7 @@ msgid ""
 "    The deinterlace filter is a classic YADIF deinterlacer.\n"
 "    "
 msgstr ""
-"Välj  Decomb eller Avflätning.\n"
+"Välj filteralternativen Decomb eller Avflätning.\n"
 "\n"
 "Decomb-filtret stödjer en mängd interpoleringsalgoritmer.\n"
 "Avflätningsfiltret är en klassisk YADIF-avflätare."
@@ -1035,7 +1015,7 @@ msgid ""
 "If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
 "Blockborttagningsfiltret tar bort en vanlig typ av komprimeringsartefakt.\n"
-"Tillämpas på avkodad, komprimerad video för att förbättra visuell kvalitet genom att jämna ut vassa kanter."
+"Om källan har blockighet kan filtret hjälpa till att minska den."
 
 #: src/ui/ghb.ui:3061 src/ui/ghb.ui:3141 src/ui/ghb.ui:3203 src/ui/ghb.ui:3281
 #: src/ui/ghb.ui:3720 src/hb-backend.c:4522 src/hb-backend.c:4547
@@ -1048,7 +1028,7 @@ msgid ""
 "    If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
 "Blockborttagningsfiltret tar bort en vanlig typ av komprimeringsartefakt.\n"
-"Tillämpas på avkodad, komprimerad video för att förbättra visuell kvalitet genom att jämna ut vassa kanter."
+"    Om källan har blockighet kan filtret hjälpa till att minska den."
 
 #: src/ui/ghb.ui:3077 src/ui/ghb.ui:3219
 msgid ""
@@ -1072,7 +1052,7 @@ msgid ""
 msgstr ""
 "Brusreduceringsfilter reducerar eller tar bort förekomst av brus och kornighet.\n"
 "Grynighet och andra typer av högfrekvent brus är svårt att komprimera.\n"
-"Användning av detta filter på sådana källor, kan resultera i mindre filstorlek."
+"Användning av detta filter på sådana källor kan resultera i mindre filstorlek."
 
 #: src/ui/ghb.ui:3130 src/ui/ghb.ui:3148
 msgid ""
@@ -1081,8 +1061,8 @@ msgid ""
 "    Using this filter on such sources can result in smaller file sizes."
 msgstr ""
 "Brusreduceringsfilter reducerar eller tar bort förekomst av brus och kornighet.\n"
-"Grynighet och andra typer av högfrekvent brus är svårt att komprimera.\n"
-"Användning av detta filter på sådana källor, kan resultera i mindre filstorlek."
+"    Grynighet och andra typer av högfrekvent brus är svårt att komprimera.\n"
+"    Användning av detta filter på sådana källor kan resultera i mindre filstorlek."
 
 #: src/ui/ghb.ui:3158 src/ui/ghb.ui:3297
 msgid ""
@@ -1140,7 +1120,7 @@ msgstr "Färgrymd:"
 
 #: src/ui/ghb.ui:3325
 msgid "Translate the colorspace of the source."
-msgstr "Översätt färgrymden från källan."
+msgstr "Konvertera källans färgrymd."
 
 #: src/ui/ghb.ui:3351 src/hb-backend.c:4991
 msgid "Grayscale"
@@ -1148,7 +1128,7 @@ msgstr "Gråskala"
 
 #: src/ui/ghb.ui:3353
 msgid "If enabled, filter colour components out of video."
-msgstr "Om aktiverad, filtreras färgkomponenter bort från videon."
+msgstr "Om den är aktiverad filtreras färgkomponenterna bort från videon."
 
 #: src/ui/ghb.ui:3370 src/callbacks.c:5831
 msgid "Video"
@@ -1175,8 +1155,8 @@ msgid ""
 msgstr ""
 "Bildfrekvens för utdata.\n"
 "\n"
-"\"Samma som källan\" rekommenderas, om din video har\n"
-"en variabel bildfrekvens. \"Samma som källan\" bevarar den."
+"”Samma som källan” rekommenderas om din video har\n"
+"en variabel bildfrekvens. ”Samma som källan” bevarar den."
 
 #: src/ui/ghb.ui:3432
 msgid "Constant Framerate"
@@ -1188,7 +1168,7 @@ msgstr "Aktiverar konstant bildfrekvens i utdata."
 
 #: src/ui/ghb.ui:3440
 msgid "Peak Framerate (VFR)"
-msgstr "Toppad bildfrekvens (VFR)"
+msgstr "Maximal bildfrekvens (VFR)"
 
 #: src/ui/ghb.ui:3441
 msgid ""
@@ -1197,8 +1177,8 @@ msgid ""
 "\n"
 "    VFR is not compatible with some players."
 msgstr ""
-"Möjliggör variabel bildfrekvens med en topp\n"
-"Hastigheten bestäms av inställningen för bildhastighet.\n"
+"Aktiverar variabel bildfrekvens med en toppgräns.\n"
+"Toppbildfrekvensen bestäms av inställningen för bildfrekvens.\n"
 "\n"
 "VFR är inte kompatibelt med vissa spelare."
 
@@ -1225,8 +1205,8 @@ msgid ""
 "Color Range. Determines the values of the reference black and white. Set to "
 "limited to maximize compatibility."
 msgstr ""
-"Färgomfång. Bestämmer värdena för referensen svart och vitt. Ställ in "
-"begränsad för att maximera kompatibilitet."
+"Färgomfång. Anger värdena för referenssvart och referensvitt. Välj Begränsat"
+" för att maximera kompatibiliteten."
 
 #: src/ui/ghb.ui:3501
 msgid "Constant Quality:"
@@ -1248,17 +1228,17 @@ msgid ""
 "  These encoders do not have a lossless mode."
 msgstr ""
 "Ange önskad kvalitetsfaktor.\n"
-"Kodaren har en viss målkvalitet.\n"
-"Skalan som används av enskilda kodare är olika.\n"
+"  Kodaren riktar in sig på en viss kvalitet.\n"
+"  Skalan som används av varje videokodare skiljer sig åt.\n"
 "\n"
-"Skalan för x264 är logaritmisk och lägre värden motsvarar högre kvalitet.\n"
-"Små minskningar i värdet, resulterar alltså i progressivt högre ökningar i\n"
-"resulterande filstorlek. 0-värde innebär förlustfri kodning och resulterar i\n"
-"en filstorlek som är större än den ursprungliga källan, om inte källan också\n"
-"är förlustfri.\n"
+"  x264:s skala är logaritmisk och lägre värden motsvarar högre kvalitet.\n"
+"  Små minskningar i värdet ger successivt större ökningar\n"
+"  i den resulterande filstorleken. Värdet 0 innebär förlustfri kodning och ger\n"
+"  en fil som är större än den ursprungliga källan, såvida inte källan\n"
+"  också var förlustfri.\n"
 "\n"
-"FFMpeg- och Theora-skalan är mer linjär.\n"
-"Dessa kodare har inget förlustfritt läge."
+"  FFmpeg:s och Theoras skala är mer linjär.\n"
+"  Dessa kodare har inget förlustfritt läge."
 
 #: src/ui/ghb.ui:3541
 msgid ""
@@ -1276,16 +1256,16 @@ msgid ""
 "These encoders do not have a lossless mode."
 msgstr ""
 "Ange önskad kvalitetsfaktor.\n"
-"Kodaren har en viss målkvalitet.\n"
-"Skalan som används av enskilda kodare är olika.\n"
+"Kodaren riktar in sig på en viss kvalitet.\n"
+"Skalan som används av varje videokodare skiljer sig åt.\n"
 "\n"
-"Skalan för x264 är logaritmisk och lägre värden motsvarar högre kvalitet.\n"
-"Små minskningar i värdet, resulterar alltså i progressivt högre ökningar i\n"
-"resulterande filstorlek. 0-värde innebär förlustfri kodning och resulterar i\n"
-"en filstorlek som är större än den ursprungliga källan, om inte källan också\n"
-"är förlustfri.\n"
+"x264:s skala är logaritmisk och lägre värden motsvarar högre kvalitet.\n"
+"Små minskningar i värdet ger successivt större ökningar\n"
+"i den resulterande filstorleken. Värdet 0 innebär förlustfri kodning och ger\n"
+"en fil som är större än den ursprungliga källan, såvida inte källan\n"
+"också var förlustfri.\n"
 "\n"
-"FFMpeg- och Theora-skalan är mer linjär.\n"
+"FFmpeg:s och Theoras skala är mer linjär.\n"
 "Dessa kodare har inget förlustfritt läge."
 
 #: src/ui/ghb.ui:3557 src/ui/ghb.ui:7073 src/audiohandler.c:1790
@@ -1304,16 +1284,15 @@ msgid ""
 "But the average over a long duration will be the value set here.  If you need\n"
 "to limit instantaneous bitrate, look into x264's vbv-bufsize and vbv-maxrate settings."
 msgstr ""
-"Ange genomsnittlig bithastighet.\n"
-"\n"
-"Den momentana bithastigheten kan vara mycket högre eller lägre vid någon tidpunkt,\n"
-"men genomsnittet under en lång tid blir det värde som anges här. Om du behöver för\n"
-"begränsa den momentana bithastigheten, kan du titta på x264-inställningarna för\n"
-"vbv-bufsize och vbv-maxrate."
+"Ange den genomsnittliga bithastigheten. Den momentana bithastigheten kan "
+"vara mycket högre eller lägre vid varje given tidpunkt, men genomsnittet "
+"över längre tid blir värdet som anges här. Om du behöver begränsa den "
+"momentana bithastigheten kan du använda x264-inställningarna vbv-bufsize och"
+" vbv-maxrate."
 
 #: src/ui/ghb.ui:3615
 msgid "Multi-Pass Encoding"
-msgstr "Multipasskodning"
+msgstr "Kodning med flera pass"
 
 #: src/ui/ghb.ui:3617
 msgid ""
@@ -1331,7 +1310,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3628
 msgid "Turbo Analysis Pass"
-msgstr "Turboanalyspass"
+msgstr "Analyspass med turbo"
 
 #: src/ui/ghb.ui:3630
 msgid ""
@@ -1364,7 +1343,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:3693
 msgid "Encoder Preset"
-msgstr "Kodningförval"
+msgstr "Kodarförinställning"
 
 #: src/ui/ghb.ui:3730
 msgid ""
@@ -1378,7 +1357,7 @@ msgstr ""
 "\n"
 "Detta kan förbättra effektiviteten för vissa källegenskaper eller\n"
 "utdatafilens egenskaper. Ändringar kommer att tillämpas efter\n"
-"förvalet, men före alla andra parametrar."
+"förinställningen, men före alla andra parametrar."
 
 #: src/ui/ghb.ui:3744
 msgid "Fast Decode"
@@ -1409,10 +1388,10 @@ msgid ""
 msgstr ""
 "Minimera fördröjningen mellan indata till kodaren och utdata.\n"
 "\n"
-"Detta är användbart för direktströmmar (live streams). \n"
+"Detta är användbart för direktsändningar.\n"
 "\n"
-"Eftersom HandBrake inte är lämplig för direktsändningsändamål,\n"
-"är denna inställning av litet värde här."
+"Eftersom HandBrake inte är lämpligt för direktsändningar\n"
+"har den här inställningen litet värde här."
 
 #: src/ui/ghb.ui:3781
 msgid "Profile:"
@@ -1460,7 +1439,7 @@ msgstr "Visa standardalternativ för ljud"
 
 #: src/ui/ghb.ui:3913 src/ui/ghb.ui:4067
 msgid "Selection Behavior…"
-msgstr "Urvalsbeteende..."
+msgstr "Valbeteende…"
 
 #: src/ui/ghb.ui:3922
 msgid "Reload all audio settings from defaults"
@@ -1580,7 +1559,7 @@ msgstr "Beskrivning:"
 
 #: src/ui/ghb.ui:4478
 msgid "Plot:"
-msgstr "Graf:"
+msgstr "Handling"
 
 #: src/ui/ghb.ui:4529
 msgid "<b>Save As:</b>"
@@ -1588,7 +1567,7 @@ msgstr "<b>Spara som:</b>"
 
 #: src/ui/ghb.ui:4541
 msgid "Destination filename for your encode."
-msgstr "Målfilsnamn för din omkodning."
+msgstr "Målfilsnamn för din kodning."
 
 #: src/ui/ghb.ui:4555
 msgid "<b>To:</b>"
@@ -1596,7 +1575,7 @@ msgstr "<b>Till:</b>"
 
 #: src/ui/ghb.ui:4566
 msgid "Destination directory for your encode."
-msgstr "Målmapp för din omkodning."
+msgstr "Målmapp för din kodning."
 
 #: src/ui/ghb.ui:4568 src/title-add.c:480
 msgid "Destination Directory"
@@ -1612,7 +1591,7 @@ msgstr "Beteende för val av spår:"
 
 #: src/ui/ghb.ui:4684
 msgid "Choose which subtitle tracks of the source media are used."
-msgstr "Välj vilket undertextspår som skall användas."
+msgstr "Välj vilka undertextspår från källmediet som ska användas."
 
 #: src/ui/ghb.ui:4734
 msgid ""
@@ -1623,10 +1602,10 @@ msgid ""
 "  for determining subtitle selection settings when there is foreign audio."
 msgstr ""
 "Skapa en lista över de språk som du vill kunna välja undertexter för.\n"
-"Spår som matchar dessa språk kommer att väljas med hjälp av det valda urvalsbeteendet.\n"
+"Spår som matchar dessa språk väljs med hjälp av det valda urvalsbeteendet.\n"
 "\n"
-"Första språket i listan är ditt \"föredragna\" språk och kommer att användas\n"
-"för att avgöra undertextvalet vid förekomst av främmande språk."
+"Det första språket i listan är ditt ”föredragna” språk och används\n"
+"för att avgöra undertextvalet när det finns främmande ljud."
 
 #: src/ui/ghb.ui:4752 src/ui/ghb.ui:5028 src/ui/ghb.ui:5440
 msgid "Add"
@@ -1638,7 +1617,7 @@ msgstr "Tillgängliga språk"
 
 #: src/ui/ghb.ui:4787 src/ui/ghb.ui:5063
 msgid "Selected Languages"
-msgstr "Välj språk"
+msgstr "Valda språk"
 
 #: src/ui/ghb.ui:4797
 msgid "Preferred Language: None"
@@ -1655,14 +1634,15 @@ msgid ""
 "\n"
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
-"Lägg till \"Främmande ljudsökning\" när standardljudspåret är ditt föredragna språk.\n"
+"Lägg till ”Främmande ljudsökning” när standardljudspåret är ditt föredragna språk.\n"
 "Detta sökpass hittar korta sekvenser på främmande språk och tillhandahåller undertexter för dem.\n"
 "\n"
-"Detta alternativ kräver att ett språk har valts från listan med \"Tillgängliga språk\"."
+"Detta alternativ kräver att ett språk har valts i listan med ”Valda språk”."
 
 #: src/ui/ghb.ui:4827
 msgid "Add subtitle track if default audio is foreign"
-msgstr "Lägg till undertextspår om standardspråket är främmande"
+msgstr ""
+"Lägg till ett undertextspår om standardljudspåret är på ett främmande språk"
 
 #: src/ui/ghb.ui:4829
 msgid ""
@@ -1670,29 +1650,29 @@ msgid ""
 "\n"
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
-"Lägg till ett undertextspår, när standardljudspåret inte är ditt föredragna språk.\n"
+"Lägg till ett undertextspår när standardljudspåret inte är ditt föredragna språk.\n"
 "\n"
-"Detta alternativ kräver att ett språk har valts från listan med \"Tillgängliga språk\"."
+"Detta alternativ kräver att ett språk har valts från listan med ”Tillgängliga språk”."
 
 #: src/ui/ghb.ui:4839
 msgid "Add Closed Captions when available"
-msgstr "Lägg till textning när det finns tillgängligt"
+msgstr "Lägg till Closed Caption-undertexter när de är tillgängliga"
 
 #: src/ui/ghb.ui:4841
 msgid ""
 "Closed captions are text subtitles that can be added to any container as a "
 "soft subtitle track"
 msgstr ""
-"Stängd textning är undertexter som kan läggas till i valfri behållare, som "
-"ett fristående undertextspår"
+"Closed Caption-undertexter är textundertexter som kan läggas till i valfri "
+"behållare som ett valbart undertextspår."
 
 #: src/ui/ghb.ui:4848 src/ui/ghb.ui:5298
 msgid "Passthru track names"
-msgstr "Genomströmnings spårnamn"
+msgstr "Spårnamn för genomströmning"
 
 #: src/ui/ghb.ui:4850
 msgid "Preserve the source track names"
-msgstr "Bevara källspårnamnet"
+msgstr "Bevara källspårnamnen"
 
 #: src/ui/ghb.ui:4861
 msgid "Burn-In Behavior*:"
@@ -1768,7 +1748,7 @@ msgstr "Beteende för val av ljud"
 
 #: src/ui/ghb.ui:4966
 msgid "Choose which audio tracks of the source media are used."
-msgstr "Välj vilket källljudspår som skall användas."
+msgstr "Välj vilket källjudspår som ska användas."
 
 #: src/ui/ghb.ui:5014
 msgid ""
@@ -1791,8 +1771,8 @@ msgid ""
 "Enable this if your playback device supports MP2.\n"
 "This permits MP2 passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer MP2.\n"
-"Detta tillåter att MP2-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för MP2. Då kan "
+"MP2-genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5111
 msgid "MP3"
@@ -1803,8 +1783,8 @@ msgid ""
 "Enable this if your playback device supports MP3.\n"
 "This permits MP3 passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer MP3.\n"
-"Detta tillåter att MP3-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för MP3. Då kan "
+"MP3-genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5126
 msgid "AC-3"
@@ -1815,8 +1795,8 @@ msgid ""
 "Enable this if your playback device supports AC-3.\n"
 "This permits AC-3 passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer AC-3.\n"
-"Detta tillåter att AC-3-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för AC-3. Då kan "
+"AC-3-genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5141
 msgid "EAC-3"
@@ -1827,8 +1807,8 @@ msgid ""
 "Enable this if your playback device supports EAC-3.\n"
 "This permits EAC-3 passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer EAC-3.\n"
-"Detta tillåter att EAC-3-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för EAC-3. Då kan "
+"EAC-3-genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5156
 msgid "DTS"
@@ -1839,8 +1819,8 @@ msgid ""
 "Enable this if your playback device supports DTS.\n"
 "This permits DTS passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer DTS.\n"
-"Detta tillåter att DTS-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för DTS. Då kan DTS-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5171
 msgid "DTS-HD"
@@ -1851,8 +1831,8 @@ msgid ""
 "Enable this if your playback device supports DTS-HD.\n"
 "This permits DTS-HD passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer DTS-HD.\n"
-"Detta tillåter att DTS-HD-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för DTS-HD. Då kan DTS-HD-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5186
 msgid "TrueHD"
@@ -1863,8 +1843,8 @@ msgid ""
 "Enable this if your playback device supports TrueHD.\n"
 "This permits TrueHD passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer ThrueHD.\n"
-"Detta tillåter att ThrueHD-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för TrueHD. Då kan TrueHD-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5201
 msgid "ALAC"
@@ -1875,8 +1855,8 @@ msgid ""
 "Enable this if your playback device supports ALAC.\n"
 "This permits ALAC passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer ALAC.\n"
-"Detta låter ALAC-genomströmning väljas när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för ALAC. Då kan ALAC-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5216
 msgid "FLAC"
@@ -1887,8 +1867,8 @@ msgid ""
 "Enable this if your playback device supports FLAC.\n"
 "This permits FLAC passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer FLAC.\n"
-"Detta tillåter att FLAC-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för FLAC. Då kan FLAC-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5231
 msgid "AAC"
@@ -1899,8 +1879,8 @@ msgid ""
 "Enable this if your playback device supports AAC.\n"
 "This permits AAC passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer AAC.\n"
-"Detta tillåter att AAC-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för AAC. Då kan AAC-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5246
 msgid "Vorbis"
@@ -1911,8 +1891,8 @@ msgid ""
 "Enable this if your playback device supports Vorbis.\n"
 "This permits Vorbis passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer Vorbis.\n"
-"Detta låter Vorbis-genomströmning väljas när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för Vorbis. Då kan Vorbis-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5261
 msgid "Opus"
@@ -1923,24 +1903,24 @@ msgid ""
 "Enable this if your playback device supports Opus.\n"
 "This permits Opus passthru to be selected when automatic passthru selection is enabled."
 msgstr ""
-"Aktivera detta om din uppspelningsenhet stödjer Opus.\n"
-"Detta tillåter att Opus-genomströmning väljs när automatisk genomströmning är aktiverat."
+"Aktivera detta om din uppspelningsenhet har stöd för Opus. Då kan Opus-"
+"genomströmning väljas när automatiskt genomströmningsval är aktiverat."
 
 #: src/ui/ghb.ui:5284
 msgid "Passthru Fallback:"
-msgstr "Genomströmningsreserv:"
+msgstr "Reservkodning vid genomströmning:"
 
 #: src/ui/ghb.ui:5290
 msgid ""
 "Set the audio codec to encode with when a suitable track can not be found "
 "for audio passthru."
 msgstr ""
-"Ange ljudkodek att koda om med, när ett passande spår för ljudgenomströmning"
-" inte kan hittas."
+"Ange den ljudkodek som ska användas när ett passande spår för "
+"ljudgenomströmning inte kan hittas."
 
 #: src/ui/ghb.ui:5300
 msgid "Preserve the source track names."
-msgstr "Bevara källspårnamnet."
+msgstr "Bevara källspårnamnen."
 
 #: src/ui/ghb.ui:5314
 msgid "Autonaming:"
@@ -1948,7 +1928,7 @@ msgstr "Automatisk namngivning:"
 
 #: src/ui/ghb.ui:5320
 msgid "Set the automatic naming behaviour."
-msgstr "Ange beteende för autonamngivning."
+msgstr "Ange beteendet för automatisk namngivning."
 
 #: src/ui/ghb.ui:5336
 msgid "Audio encoder settings for each selected track:"
@@ -1968,7 +1948,7 @@ msgstr "Bithastighet/Kvalitet"
 
 #: src/ui/ghb.ui:5359
 msgid "Mixdown"
-msgstr "Nermixning"
+msgstr "Nedmixning"
 
 #: src/ui/ghb.ui:5365
 msgid "Samplerate"
@@ -2070,8 +2050,7 @@ msgid ""
 msgstr ""
 "Tillgängliga alternativ: {source-path} {source} {title} {preset} {chapters} "
 "{date} {time} {creation-date} {creation-time} {modification-date} "
-"{modification-time} {codec} {bit-depth}  {quality} {bitrate} {width} "
-"{height}"
+"{modification-time} {codec} {bit-depth} {quality} {bitrate} {width} {height}"
 
 #: src/ui/ghb.ui:5616
 msgid "Use iPod/iTunes friendly (.m4v) file extension for MP4"
@@ -2091,7 +2070,7 @@ msgstr "Max varaktighet för DVD-/Blu-ray-titel (sekunder)"
 
 #: src/ui/ghb.ui:5693
 msgid "Keep duplicate titles"
-msgstr "Bevara duplicerade titlar"
+msgstr "Behåll dubblettitlar"
 
 #: src/ui/ghb.ui:5699
 msgid "Use the same settings for all titles in a batch"
@@ -2130,8 +2109,8 @@ msgid ""
 "The following file extensions will be ignored when scanning a folder. The "
 "list is case insensitive."
 msgstr ""
-"Följande filändelser kommer att undantas när en mapp genomsöks. Listan är "
-"skiftlägeskänslig. "
+"Följande filändelser ignoreras när en mapp genomsöks. Listan är inte "
+"skiftlägeskänslig."
 
 #: src/ui/ghb.ui:5742
 msgctxt "Queue tab in Preferences window"
@@ -2159,8 +2138,8 @@ msgid ""
 "By default, completed jobs remain in the queue and are marked as complete.\n"
 "  Check this if you want the queue to clean itself up by deleting completed jobs."
 msgstr ""
-"Som standard, behålls slutförda arbeten i kön och markeras som slutförda.\n"
-"Markera det här, om du vill att kön skall rensa sig själv och ta bort slutförda arbeten."
+"Som standard behålls slutförda arbeten i kön och markeras som slutförda.\n"
+"Markera det här om du vill att kön ska rensa sig själv och ta bort slutförda arbeten."
 
 #: src/ui/ghb.ui:5799
 msgid "Power Saving"
@@ -2210,7 +2189,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:5853
 msgid "When Done"
-msgstr "Vid slutfört"
+msgstr "Vid slutförande"
 
 #: src/ui/ghb.ui:5865
 msgid "Default action when queue is completed:"
@@ -2234,7 +2213,7 @@ msgstr "Avancerat"
 
 #: src/ui/ghb.ui:5933
 msgid "Select the language to use for the HandBrake user interface."
-msgstr "Välj det språk som skall användas i HandBrakes användargränssnitt."
+msgstr "Välj det språk som ska användas i HandBrakes användargränssnitt."
 
 #: src/ui/ghb.ui:5936
 msgid "Display Language:"
@@ -2242,7 +2221,7 @@ msgstr "Visningsspråk:"
 
 #: src/ui/ghb.ui:5956
 msgid "Set a custom directory for Handbrake temporary files"
-msgstr "Ange en anpassad katalog för Handbrakes temporära filer"
+msgstr "Ange en anpassad katalog för HandBrakes temporära filer"
 
 #: src/ui/ghb.ui:5958 src/ui/ghb.ui:5974
 msgid ""
@@ -2268,7 +2247,7 @@ msgstr "Temp-katalog"
 
 #: src/ui/ghb.ui:6007
 msgid "Constant Quality fractional granularity"
-msgstr "Fraktionerad kornighet i konstant kvalitet"
+msgstr "Fraktionell detaljnivå vid konstant kvalitet"
 
 #: src/ui/ghb.ui:6019
 msgid "Use dvdnav (instead of libdvdread)"
@@ -2276,15 +2255,15 @@ msgstr "Använd dvdnav (istället för libdvdread)"
 
 #: src/ui/ghb.ui:6037
 msgid "Put individual encode logs in same location as movie"
-msgstr "Spara individuella omkodningsloggar i samma mapp som filmen"
+msgstr "Spara enskilda kodningsloggar i samma mapp som filmen"
 
 #: src/ui/ghb.ui:6057
 msgid "Activity Log Verbosity Level"
-msgstr "Utförlig aktivitetslogg"
+msgstr "Detaljnivå för aktivitetslogg"
 
 #: src/ui/ghb.ui:6076
 msgid "Activity Log Longevity"
-msgstr "Varaktig aktivitetslogg"
+msgstr "Lagringstid för aktivitetslogg"
 
 #: src/ui/ghb.ui:6089
 msgid "Scale down High Definition previews"
@@ -2312,15 +2291,15 @@ msgstr "Tillåt HandBrake för nybörjare"
 
 #: src/ui/ghb.ui:6185
 msgid "Rename Preset"
-msgstr "Byt namn på förvalet"
+msgstr "Byt namn på förinställningen"
 
 #: src/ui/ghb.ui:6229 src/ui/ghb.ui:6363
 msgid "Preset Name:"
-msgstr "Förvalsnamn:"
+msgstr "Förinställningsnamn:"
 
 #: src/ui/ghb.ui:6275
 msgid "New Preset"
-msgstr "Nytt förval"
+msgstr "Ny förinställning"
 
 #: src/ui/ghb.ui:6318
 msgid "Category:"
@@ -2328,7 +2307,7 @@ msgstr "Kategori:"
 
 #: src/ui/ghb.ui:6328
 msgid "Set the category that this preset will be shown under."
-msgstr "Ange under vilken kategori detta förval skall visas."
+msgstr "Ange under vilken kategori den här förinställningen ska visas."
 
 #: src/ui/ghb.ui:6339
 msgid "Category Name:"
@@ -2336,31 +2315,31 @@ msgstr "Kategorinamn:"
 
 #: src/ui/ghb.ui:6388
 msgid "Default Preset"
-msgstr "Standardförval"
+msgstr "Standardförinställning"
 
 #: src/ui/ghb.ui:6390
 msgid "Make this the default Preset when HandBrake starts"
-msgstr "Gör det här till standardförval när HandBrake startas"
+msgstr "Gör det här till standardförinställning när HandBrake startas"
 
 #: src/ui/ghb.ui:6429
 msgid "HandBrake Preview"
-msgstr "Handbrake förhandsvisning"
+msgstr "HandBrake-förhandsgranskning"
 
 #: src/ui/ghb.ui:6499
 msgid "Select preview frames."
-msgstr "Välj förhandsgranskningsrutor."
+msgstr "Välj förhandsbildrutor."
 
 #: src/ui/ghb.ui:6514 src/preview.c:167
 msgid ""
 "Encode and play a short sequence of video starting from the current preview "
 "position."
 msgstr ""
-"Koda om och spela upp en kort sekvens av videon, med början från aktuell "
-"förhandsgranskningsposition."
+"Koda och spela upp en kort videosekvens från den aktuella "
+"förhandsgranskningspositionen."
 
 #: src/ui/ghb.ui:6527
 msgid "Preview Video Position"
-msgstr "Förhandsgranska videoposition"
+msgstr "Videoposition för förhandsgranskning"
 
 #: src/ui/ghb.ui:6540
 msgid "Preview Encode Progress"
@@ -2368,7 +2347,7 @@ msgstr "Förhandsgranska kodningsförloppet"
 
 #: src/ui/ghb.ui:6549
 msgid "Click to toggle full screen mode"
-msgstr "Klicka för att helskärmsläge på/av"
+msgstr "Klicka för att växla helskärmsläge."
 
 #: src/ui/ghb.ui:6564
 msgid "<b>Duration:</b>"
@@ -2396,7 +2375,7 @@ msgstr "Importera SRT"
 
 #: src/ui/ghb.ui:6654
 msgid "Enable settings to import an SRT subtitle file"
-msgstr "Aktivera inställningar för import av SRT undertextfil"
+msgstr "Aktivera inställningar för import av en SRT-undertextfil"
 
 #: src/ui/ghb.ui:6661
 msgid "Import SSA"
@@ -2404,7 +2383,7 @@ msgstr "Importera SSA"
 
 #: src/ui/ghb.ui:6662
 msgid "Enable settings to import an SSA subtitle file"
-msgstr "Aktivera inställningar för import av SSA undertextfil"
+msgstr "Aktivera inställningar för import av en SSA-undertextfil"
 
 #: src/ui/ghb.ui:6670
 msgid "Embedded Subtitle List"
@@ -2489,7 +2468,7 @@ msgstr ""
 
 #: src/ui/ghb.ui:6844 src/subtitlehandler.c:116
 msgid "Forced Subtitles Only"
-msgstr "Endast obligatoriska undertexter"
+msgstr "Endast tvingade undertexter"
 
 #: src/ui/ghb.ui:6858
 msgid "Burn into video"
@@ -2540,14 +2519,14 @@ msgid ""
 "For source audio that has a wide dynamic range (very loud and very soft sequences),\n"
 "DRC allows you to 'compress' the range by making loud sounds softer and soft sounds louder."
 msgstr ""
-"<b>Komprimering av dynamiskt intervall:</b> Justera dynamiskt intervall för utdataljudspår.\n"
-"\n"
-"För källjud som har ett brett dynamiskt intervall (mycket högt och mycket låga sekvenser),\n"
-"Låter DRC dig \"komprimera\" intervallet genom att göra höga ljud lägre och låga ljud högre."
+"<b>Dynamisk omfångskomprimering:</b> Justera det dynamiska omfånget för "
+"ljudspåret i utdata. För källjud med stort dynamiskt omfång (mycket höga och"
+" mycket tysta sekvenser) gör DRC att du kan komprimera omfånget genom att "
+"göra höga ljud tystare och tysta ljud högre."
 
 #: src/ui/ghb.ui:7051 src/audiohandler.c:1773
 msgid "Set the audio codec to encode this track with."
-msgstr "Ange ljudkodek att koda om detta spår med."
+msgstr "Ange ljudkodek att koda det här spåret med."
 
 #: src/ui/ghb.ui:7066 src/audiohandler.c:1787
 msgid "Bitrate"
@@ -2563,7 +2542,7 @@ msgstr "Aktivera kvalitetsinställningar"
 
 #: src/ui/ghb.ui:7085 src/audiohandler.c:1805
 msgid "Set the bitrate to encode this track with."
-msgstr "Ange bithastighet att koda om detta spår med."
+msgstr "Ange bithastighet att koda det här spåret med."
 
 #: src/ui/ghb.ui:7095
 msgid ""
@@ -2578,7 +2557,7 @@ msgstr "00.0"
 
 #: src/ui/ghb.ui:7128 src/audiohandler.c:1857
 msgid "Set the mixdown of the output audio track."
-msgstr "Ange nermixning för utdataljudet."
+msgstr "Ange nedmixning för ljudspåret i utdata."
 
 #: src/ui/ghb.ui:7139 src/audiohandler.c:1870
 msgid "Set the sample rate of the output audio track."
@@ -2609,7 +2588,7 @@ msgstr "Av"
 
 #: src/ui/ghb-chapter-row.ui:38
 msgid "Chapter Title"
-msgstr "Avsnittstitel"
+msgstr "Kapitelrubrik"
 
 #: src/ui/ghb-file-button.ui:23 src/ghb-file-button.c:293
 msgid "(None)"
@@ -2814,13 +2793,13 @@ msgstr "Främmande ljudsökning"
 #: src/queuehandler.c:627
 #, c-format
 msgid ", Forced Only"
-msgstr ", Endast tvingad"
+msgstr ", Endast tvingade"
 
 #: src/callbacks.c:2471 src/callbacks.c:2503 src/queuehandler.c:594
 #: src/queuehandler.c:631
 #, c-format
 msgid ", Burned"
-msgstr ", Bränd"
+msgstr ", Inbränd"
 
 #: src/callbacks.c:2475 src/callbacks.c:2507 src/queuehandler.c:598
 #: src/queuehandler.c:635
@@ -2841,15 +2820,15 @@ msgstr "lagring"
 
 #: src/callbacks.c:2669
 msgid "display"
-msgstr "skärm"
+msgstr "visning"
 
 #: src/callbacks.c:2670
 msgid "Pixel Aspect Ratio"
-msgstr "Pixelproportioner"
+msgstr "Bildpunktsförhållande"
 
 #: src/callbacks.c:2671
 msgid "Display Aspect Ratio"
-msgstr "Skärmproportioner"
+msgstr "Visningsbildförhållande"
 
 #: src/callbacks.c:2806 src/hb-backend.c:2315 src/hb-backend.c:2436
 #: src/hb-backend.c:2448
@@ -2956,7 +2935,7 @@ msgstr "Genomsöker titel %d av %d..."
 #: src/callbacks.c:4611
 #, c-format
 msgid "Scanning title %d of %d preview %d..."
-msgstr "Genomsöker %d av %d förhandsgranskning %d..."
+msgstr "Genomsöker titel %d av %d, förhandsvisning %d..."
 
 #: src/callbacks.c:4698
 msgid "Paused"
@@ -2964,15 +2943,15 @@ msgstr "Pausad"
 
 #: src/callbacks.c:4725
 msgid "Encode Done!"
-msgstr "Omkodning klar!"
+msgstr "Kodning klar!"
 
 #: src/callbacks.c:4731
 msgid "Encode Canceled."
-msgstr "Omkodning avbruten."
+msgstr "Kodningen avbröts."
 
 #: src/callbacks.c:4736
 msgid "Encode Failed."
-msgstr "Omkodning misslyckades."
+msgstr "Kodningen misslyckades."
 
 #: src/callbacks.c:4778
 msgid "Muxing: This may take a while..."
@@ -2980,7 +2959,7 @@ msgstr "Muxning: Detta kan ta en stund..."
 
 #: src/callbacks.c:5700 src/callbacks.c:5707 src/callbacks.c:5715
 msgid "Your encode is complete."
-msgstr "Din omkodning är slutförd."
+msgstr "Kodningen är slutförd."
 
 #: src/callbacks.c:5701
 msgid "Quitting HandBrake"
@@ -3038,7 +3017,7 @@ msgstr "Alla"
 
 #: src/hb-backend.c:67 src/hb-backend.c:92
 msgid "First Matching Selected Languages"
-msgstr "Första matchande av valda språk"
+msgstr "Första matchande valda språk"
 
 #: src/hb-backend.c:68 src/hb-backend.c:93
 msgid "All Matching Selected Languages"
@@ -3046,19 +3025,19 @@ msgstr "Alla matchande valda språk"
 
 #: src/hb-backend.c:79
 msgid "Foreign Audio Subtitle Track"
-msgstr "Främmande språks undertextspår"
+msgstr "Undertextspår för främmande språk"
 
 #: src/hb-backend.c:80
 msgid "First Selected Track"
-msgstr "Först valda spår"
+msgstr "Första valda spåret"
 
 #: src/hb-backend.c:81
 msgid "Foreign Audio, then First Selected Track"
-msgstr "Främmande ljudspråk, sedan först valda spår"
+msgstr "Främmande ljud, sedan första valda spåret"
 
 #: src/hb-backend.c:103 src/queuehandler.c:162
 msgid "Chapters:"
-msgstr "Avsnitt:"
+msgstr "Kapitel:"
 
 #: src/hb-backend.c:104
 msgid "Seconds:"
@@ -3127,11 +3106,11 @@ msgstr "HQDN3D"
 
 #: src/hb-backend.c:218
 msgid "Unsharp"
-msgstr "Oskärpa"
+msgstr "Oskarp mask"
 
 #: src/hb-backend.c:219
 msgid "Lapsharp"
-msgstr "Laserskärpa"
+msgstr "LapSharp"
 
 #: src/hb-backend.c:230
 msgid "Conservative"
@@ -3192,11 +3171,11 @@ msgstr "480p NTSC"
 
 #: src/hb-backend.c:286
 msgid "Height (Letterbox)"
-msgstr "Höjd (Letterbox)"
+msgstr "Höjd (letterbox)"
 
 #: src/hb-backend.c:287
 msgid "Width (Pillarbox)"
-msgstr "Bredd (Pillarbox)"
+msgstr "Bredd (pelarbox)"
 
 #: src/hb-backend.c:288
 msgid "Width &amp; Height"
@@ -3399,7 +3378,7 @@ msgstr "Ogiltiga comb detect-inställningar"
 
 #: src/hb-backend.c:4482 src/hb-backend.c:4491
 msgid "Invalid Deinterlace Settings"
-msgstr "Ogiltiga detelecine-inställningar"
+msgstr "Ogiltiga avflätningsinställningar"
 
 #: src/hb-backend.c:4484 src/hb-backend.c:4493 src/hb-backend.c:4520
 #: src/hb-backend.c:4545
@@ -3425,7 +3404,7 @@ msgstr ""
 "Theora stöds inte i MP4-behållaren.\n"
 "\n"
 "Du bör välja en annan videokodek eller behållare.\n"
-"Om du fortsätter, kommer FFMPEG att användas."
+"Om du fortsätter används FFMPEG."
 
 #. webm only supports vp8, vp9 and av1.
 #: src/hb-backend.c:4581
@@ -3435,10 +3414,10 @@ msgid ""
 "You should choose a different video codec or container.\n"
 "If you continue, one will be chosen for you."
 msgstr ""
-"Endast VP8, VP9 och AV1 stöds i WebM-behållare.\n"
+"Endast VP8, VP9 och AV1 stöds i WebM-behållaren.\n"
 "\n"
 "Du bör välja en annan videokodek eller behållare.\n"
-"Om du fortsätter, kommer en att väljas åt dig."
+"Om du fortsätter väljs en åt dig."
 
 #: src/hb-backend.c:4589 src/hb-backend.c:4640 src/hb-backend.c:4657
 #: src/hb-backend.c:4674 src/hb-backend.c:4731 src/hb-backend.c:4784
@@ -3477,7 +3456,7 @@ msgid ""
 "You should change your subtitle selections.\n"
 "If you continue, some subtitles will be lost."
 msgstr ""
-"WebM i HandBrake, stödjer endast inbrända undertexter.\n"
+"WebM i HandBrake stödjer endast inbrända undertexter.\n"
 "\n"
 "Du bör ändra dina undertextinställningar.\n"
 "Om du fortsätter kommer vissa undertexter att förloras."
@@ -3493,10 +3472,10 @@ msgid ""
 "You should choose a valid file.\n"
 "If you continue, this subtitle will be ignored."
 msgstr ""
-"SRT-filen finns inte, eller är ingen reguljär fil.\n"
+"SRT-filen finns inte eller är inte en vanlig fil.\n"
 "\n"
-"Du måste välja en giltig fil.\n"
-"Om du fortsätter, kommer undertexten att undantas."
+"Välj en giltig fil.\n"
+"Om du fortsätter ignoreras undertexten."
 
 #: src/hb-backend.c:4731 src/hb-backend.c:4784
 msgid "Invalid Audio Selection"
@@ -3509,10 +3488,10 @@ msgid ""
 "You should choose a different audio codec.\n"
 "If you continue, one will be chosen for you."
 msgstr ""
-"Källan stödjer inte genomströmning.\n"
+"Källan stöder inte genomströmning.\n"
 "\n"
 "Du bör välja en annan ljudkodek.\n"
-"Om du fortsätter, kommer en att väljas åt dig."
+"Om du fortsätter väljs en åt dig."
 
 #: src/hb-backend.c:4785
 #, c-format
@@ -3522,10 +3501,8 @@ msgid ""
 "You should choose a different audio codec.\n"
 "If you continue, one will be chosen for you."
 msgstr ""
-"%s stöds inte i %s-behållaren.\n"
-"\n"
-"Välj en annan videokodek.\n"
-"Om du fortsätter, kommer en att väljas åt dig."
+"%s stöds inte i %s-behållaren. Välj en annan ljudkodek. Om du fortsätter "
+"väljs en åt dig."
 
 #: src/hb-backend.c:4967
 msgid "Comb Detect"
@@ -3561,7 +3538,7 @@ msgstr "Kromautjämning"
 
 #: src/hb-backend.c:4985
 msgid "Sharpen (Unsharp)"
-msgstr "Skärpa (Oskärpa)"
+msgstr "Skärpa (oskarp mask)"
 
 #: src/hb-backend.c:4987
 msgid "Rotate"
@@ -3591,11 +3568,11 @@ msgstr[1] "%d objekt har slutfört kodning"
 
 #: src/notifications.c:107
 msgid "Put down that cocktail…"
-msgstr "Ställ ner den där drinken..."
+msgstr "Ställ ner den där drinken…"
 
 #: src/notifications.c:117
 msgid "Encode Complete"
-msgstr "Omkodning slutförd"
+msgstr "Kodning slutförd"
 
 #: src/notifications.c:117
 msgid "Encode Failed"
@@ -3607,7 +3584,7 @@ msgstr "Batterinivån är låg."
 
 #: src/notifications.c:143
 msgid "Charger has been disconnected."
-msgstr "Laddaren av kopplats bort."
+msgstr "Laddaren har kopplats bort."
 
 #: src/notifications.c:146
 msgid "Power Saver mode has been activated."
@@ -3624,15 +3601,15 @@ msgstr "Kodning pausad"
 
 #: src/presets.c:52
 msgid "My Presets"
-msgstr "Mina förval"
+msgstr "Mina förinställningar"
 
 #: src/presets.c:87
 msgid "Preset Name"
-msgstr "Förvalsnamn"
+msgstr "Förinställningsnamn"
 
 #: src/presets.c:1318
 msgid "ghb_presets_menu_init: Failed to find presets folder."
-msgstr "ghb_presets_menu_init: Kunde inte hitta förvalsmappen."
+msgstr "ghb_presets_menu_init: Kunde inte hitta förinställningsmappen."
 
 #: src/presets.c:1493
 msgid "Failed to find parent folder when adding child."
@@ -3640,7 +3617,7 @@ msgstr "Kunde inte hitta överordnad mapp när undermapp lades till."
 
 #: src/presets.c:1980
 msgid "Load backup presets"
-msgstr "Läs in säkerhetskopierade förval"
+msgstr "Läs in säkerhetskopierade förinställningar"
 
 #: src/presets.c:1980
 msgid "Get me out of here!"
@@ -3652,9 +3629,8 @@ msgid ""
 "\n"
 "Would you like to continue?"
 msgstr ""
-"Funna mallar är nyare än vad som stöds av den här HandBrake-versionen!\n"
-"\n"
-"Vill du fortsätta?"
+"De hittade förinställningarna är nyare än vad den här versionen av HandBrake"
+" stöder. Vill du fortsätta?"
 
 #: src/presets.c:2161 src/presets.c:2543 src/title-add.c:124
 #: src/title-add.c:134
@@ -3663,24 +3639,24 @@ msgstr "Skriv över"
 
 #: src/presets.c:2162 src/presets.c:2544
 msgid "Overwrite Preset?"
-msgstr "Vill du skriva över förvalet?"
+msgstr "Vill du skriva över förinställningen?"
 
 #: src/presets.c:2163 src/presets.c:2545
 #, c-format
 msgid "The preset “%s” already exists. Do you want to overwrite it?"
-msgstr "Förvalet \"%s\" finns redan. Vill du skriva över den?"
+msgstr "Förinställningen ”%s” finns redan. Vill du skriva över den?"
 
 #: src/presets.c:2252
 msgid "Import Preset"
-msgstr "Importera förval"
+msgstr "Importera förinställning"
 
 #: src/presets.c:2258
 msgid "Presets (*.json)"
-msgstr "Förval (*.json)"
+msgstr "Förinställningar (*.json)"
 
 #: src/presets.c:2367
 msgid "Export Preset"
-msgstr "Exportera förval"
+msgstr "Exportera förinställning"
 
 #: src/presets.c:2768
 msgid "_Delete"
@@ -3692,7 +3668,7 @@ msgstr "Vill du ta bort mappen?"
 
 #: src/presets.c:2769
 msgid "Delete Preset?"
-msgstr "Vill du ta bort förvalet?"
+msgstr "Vill du ta bort förinställningen?"
 
 #: src/presets.c:2770
 #, c-format
@@ -3700,7 +3676,7 @@ msgid ""
 "Are you sure you want to delete “%s”?\n"
 "Deleted items cannot be recovered."
 msgstr ""
-"Vill du verkligen ta bort \"%s\"?\n"
+"Vill du verkligen ta bort ”%s”?\n"
 "Borttagna objekt kan inte återställas."
 
 #: src/preview.c:154
@@ -3748,9 +3724,7 @@ msgid ""
 "%d:%d Pixel Aspect Ratio\n"
 "%s Display Aspect Ratio"
 msgstr ""
-"%d:%d:%d:%d Beskär\n"
-"%dx%d lagring, %dx%d visning\n"
-"%d:%d Pixel-bildförhållande\n"
+"%d:%d:%d:%d Beskär %dx%d lagring, %dx%d visning %d:%d Bildpunktsförhållande "
 "%s Visningsbildförhållande"
 
 #: src/queuehandler.c:291
@@ -3766,12 +3740,12 @@ msgstr "%s, Konstant kvalitet %.4g(%s)"
 #: src/queuehandler.c:304
 #, c-format
 msgid " (Multi Pass)"
-msgstr " (Multipass)"
+msgstr " (Flera pass)"
 
 #: src/queuehandler.c:336
 #, c-format
 msgid "%sPreset %s"
-msgstr "%sFörval %s"
+msgstr "%sFörinställning %s"
 
 #: src/queuehandler.c:341
 #, c-format
@@ -3795,7 +3769,7 @@ msgid ""
 "Constant Framerate %s fps"
 msgstr ""
 "\n"
-"Konstant bildfrekvens %s fps"
+"Konstant bildfrekvens %s bilder/s"
 
 #: src/queuehandler.c:372
 #, c-format
@@ -3804,7 +3778,7 @@ msgid ""
 "Peak Framerate %s fps (may be lower)"
 msgstr ""
 "\n"
-"Peak-bildfrekvens %s fps (kan vara lägre)"
+"Maximal bildfrekvens %s bilder/s (kan vara lägre)"
 
 #: src/queuehandler.c:377
 #, c-format
@@ -3813,7 +3787,7 @@ msgid ""
 "Variable Framerate %s fps"
 msgstr ""
 "\n"
-"Variabel bildfrekvens %s fps"
+"Variabel bildfrekvens %s bilder/s"
 
 #: src/queuehandler.c:545
 msgid "kbps"
@@ -3839,13 +3813,13 @@ msgstr "Misslyckad"
 #: src/queuehandler.c:1258
 #, c-format
 msgid "%d Day %02d:%02d:%02d"
-msgstr "%d Dag %02d:%02d:%02d"
+msgstr "%d dag %02d:%02d:%02d"
 
 #: src/queuehandler.c:743 src/queuehandler.c:771 src/queuehandler.c:1233
 #: src/queuehandler.c:1261
 #, c-format
 msgid "%d Days %02d:%02d:%02d"
-msgstr "%d Dagar %02d:%02d:%02d"
+msgstr "%d dagar %02d:%02d:%02d"
 
 #: src/queuehandler.c:784 src/queuehandler.c:1274
 msgid "B"
@@ -3925,9 +3899,8 @@ msgid ""
 "Destination: %s\n"
 "Encode may be incomplete if you proceed."
 msgstr ""
-"Destinationens filsystem är nästan fullt: %s ledigt.\n"
-"Destination: %s\n"
-"Kodningen kanske inte blir komplett om du fortsätter."
+"Målfilssystemet är nästan fullt: %s ledigt. Mål: %s. Kodningen kanske inte "
+"slutförs om du fortsätter."
 
 #: src/queuehandler.c:1624
 msgid "Resume, I've fixed the problem"
@@ -3951,11 +3924,11 @@ msgstr "Stopp"
 
 #: src/queuehandler.c:1843 src/queuehandler.c:1856
 msgid "Stop Encoding"
-msgstr "Stoppa omkodning"
+msgstr "Stoppa kodningen"
 
 #: src/queuehandler.c:1868
 msgid "S_top Encoding"
-msgstr "S_toppa omkodning"
+msgstr "S_toppa kodningen"
 
 #: src/queuehandler.c:1886 src/queuehandler.c:1899
 msgid "Resume"
@@ -3963,11 +3936,11 @@ msgstr "Återuppta"
 
 #: src/queuehandler.c:1887 src/queuehandler.c:1900
 msgid "Resume Encoding"
-msgstr "Återuppta omkodning"
+msgstr "Återuppta kodningen"
 
 #: src/queuehandler.c:1911
 msgid "_Resume Encoding"
-msgstr "_Återuppta omkodning"
+msgstr "_Återuppta kodningen"
 
 #: src/subtitlehandler.c:107
 #, c-format
@@ -4030,7 +4003,7 @@ msgid ""
 "The file “%s” already exists.\n"
 "Do you want to overwrite it?"
 msgstr ""
-"Filen \"%s\" finns redan.\n"
+"Filen ”%s” finns redan.\n"
 "Vill du skriva över den?"
 
 #: src/title-add.c:135
@@ -4070,7 +4043,7 @@ msgid ""
 "the output file name.\n"
 msgstr ""
 "Det finns en annan titel med samma målfilsnamn.\n"
-"Denna titel kommer inte att läggas till i kön, om du\n"
+"Den här titeln läggs inte till i kön om du\n"
 "inte först ändrar utdatafilens namn.\n"
 
 #: src/title-add.c:832
@@ -4085,9 +4058,7 @@ msgstr "Kan inte lägga till titlar"
 msgid ""
 "The filenames are not unique. Please choose\n"
 "a unique destination filename for each title."
-msgstr ""
-"Filnamnen är inte unika. Välj ett unikt\n"
-"målfilnamn för varje titel."
+msgstr "Filnamnen är inte unika. Välj ett unikt målfilnamn för varje titel."
 
 #: src/videohandler.c:154
 msgid "Additional advanced arguments that can be passed to the video encoder."
@@ -4095,7 +4066,7 @@ msgstr "Ytterligare avancerade argument som kan skickas till videokodaren."
 
 #: src/videohandler.c:227
 msgid "The full list of encoder parameters:"
-msgstr "Full lista över kodningsparametrar:"
+msgstr "Den fullständiga listan över kodningsparametrar:"
 
 #: src/videohandler.c:345
 msgid "Warning: lossless"
@@ -4103,7 +4074,7 @@ msgstr "Varning: Förlustfri"
 
 #: data/fr.handbrake.ghb.desktop.in:3
 msgid "Media Transcoder"
-msgstr "Mediaomkodare"
+msgstr "Medieomkodare"
 
 #: data/fr.handbrake.ghb.desktop.in:4
 msgid "Transcodes DVD, Blu-ray, and other media"

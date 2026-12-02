@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ghb 0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-15 17:30+0100\n"
+"POT-Creation-Date: 2026-11-18 10:13+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -39,7 +39,7 @@ msgid "_Preferences"
 msgstr ""
 
 #. Toss up a warning dialog
-#: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3802
+#: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3803
 msgid "_Quit"
 msgstr ""
 
@@ -103,10 +103,10 @@ msgstr ""
 msgid "_New Preset…"
 msgstr ""
 
-#: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6199
-#: src/ui/ghb.ui:6289 src/ui/ghb.ui:6629 src/ui/ghb.ui:6901
-#: src/callbacks.c:2123 src/chapters.c:455 src/ghb-file-button.c:219
-#: src/presets.c:2369 src/queuehandler.c:1386
+#: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6203
+#: src/ui/ghb.ui:6293 src/ui/ghb.ui:6633 src/ui/ghb.ui:6905
+#: src/callbacks.c:2124 src/chapters.c:455 src/ghb-file-button.c:219
+#: src/presets.c:2383 src/queuehandler.c:1386
 msgid "_Save"
 msgstr ""
 
@@ -233,7 +233,7 @@ msgstr ""
 msgid "<b>Burned In</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:100 src/ui/ghb.ui:6870
+#: src/ui/ghb.ui:100 src/ui/ghb.ui:6874
 msgid ""
 "Set the default output subtitle track.\n"
 "\n"
@@ -248,7 +248,7 @@ msgstr ""
 msgid "<b>Default</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:111 src/ui/ghb.ui:6846
+#: src/ui/ghb.ui:111 src/ui/ghb.ui:6850
 msgid ""
 "Use only subtitles that have been flagged\n"
 "as forced in the source subtitle track\n"
@@ -316,7 +316,7 @@ msgstr ""
 msgid "Start Encoding"
 msgstr ""
 
-#: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4233
+#: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4222
 #: src/queuehandler.c:1848 src/queuehandler.c:1861
 msgid "Start"
 msgstr ""
@@ -343,7 +343,7 @@ msgstr ""
 msgid "Options"
 msgstr ""
 
-#: src/ui/ghb.ui:322 src/ui/ghb.ui:4617
+#: src/ui/ghb.ui:322 src/ui/ghb.ui:4606
 msgid "When Done:"
 msgstr ""
 
@@ -351,7 +351,7 @@ msgstr ""
 msgid "Show/hide the queue details panel"
 msgstr ""
 
-#: src/ui/ghb.ui:364 src/ui/ghb.ui:1733
+#: src/ui/ghb.ui:364 src/ui/ghb.ui:1751
 msgid "Summary"
 msgstr ""
 
@@ -369,8 +369,8 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: src/ui/ghb.ui:456 src/ui/ghb.ui:2999 src/ui/ghb.ui:3123 src/ui/ghb.ui:3264
-#: src/ui/ghb.ui:3661 src/hb-backend.c:4418 src/hb-backend.c:4425
+#: src/ui/ghb.ui:456 src/ui/ghb.ui:2988 src/ui/ghb.ui:3112 src/ui/ghb.ui:3253
+#: src/ui/ghb.ui:3650 src/hb-backend.c:4418 src/hb-backend.c:4425
 #: src/hb-backend.c:4449 src/hb-backend.c:4457 src/hb-backend.c:4485
 #: src/hb-backend.c:4494 src/hb-backend.c:4521 src/hb-backend.c:4546
 msgid "Preset:"
@@ -380,7 +380,7 @@ msgstr ""
 msgid "Source:"
 msgstr ""
 
-#: src/ui/ghb.ui:515 src/ui/ghb.ui:4282
+#: src/ui/ghb.ui:515 src/ui/ghb.ui:4271
 msgid "Title:"
 msgstr ""
 
@@ -447,8 +447,8 @@ msgstr ""
 
 #: src/ui/ghb.ui:1303
 msgid ""
-"Copyright © 2008-2024 John Stebbins\n"
-"Copyright © 2004-2024, HandBrake Devs"
+"Copyright © 2008-2026 John Stebbins\n"
+"Copyright © 2004-2026, HandBrake Devs"
 msgstr ""
 
 #: src/ui/ghb.ui:1305
@@ -459,11 +459,11 @@ msgstr ""
 msgid "HandBrake"
 msgstr ""
 
-#: src/ui/ghb.ui:1363 src/callbacks.c:4630
+#: src/ui/ghb.ui:1363 src/callbacks.c:4631
 msgid "Choose Video Source"
 msgstr ""
 
-#: src/ui/ghb.ui:1364 src/callbacks.c:1855 src/callbacks.c:4629
+#: src/ui/ghb.ui:1364 src/callbacks.c:1856 src/callbacks.c:4630
 msgid "Open Source"
 msgstr ""
 
@@ -511,7 +511,7 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: src/ui/ghb.ui:1526 src/callbacks.c:4602
+#: src/ui/ghb.ui:1526 src/callbacks.c:4603
 msgid "Scanning..."
 msgstr ""
 
@@ -554,202 +554,202 @@ msgstr ""
 msgid "Set the last chapter to encode."
 msgstr ""
 
-#: src/ui/ghb.ui:1649
+#: src/ui/ghb.ui:1646 src/ui/ghb.ui:6568
+msgid "<b>Duration:</b>"
+msgstr ""
+
+#: src/ui/ghb.ui:1655
+msgid "hh:mm:ss"
+msgstr ""
+
+#: src/ui/ghb.ui:1667
 msgid "<b>Preset:</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:1666
+#: src/ui/ghb.ui:1684
 msgid "Choose Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:1675
+#: src/ui/ghb.ui:1693
 msgid "<u><i>Modified</i></u>"
 msgstr ""
 
-#: src/ui/ghb.ui:1681 src/ui/ghb.ui:3936 src/ui/ghb.ui:4090
+#: src/ui/ghb.ui:1699 src/ui/ghb.ui:3925 src/ui/ghb.ui:4079
 msgid "Reload"
 msgstr ""
 
-#: src/ui/ghb.ui:1684
+#: src/ui/ghb.ui:1702
 msgid ""
 "Reload the settings for the currently selected preset.\n"
 "Modifications will be discarded."
 msgstr ""
 
-#: src/ui/ghb.ui:1693
+#: src/ui/ghb.ui:1711
 msgid "Save New Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:1696
+#: src/ui/ghb.ui:1714
 msgid "Save the current settings to a new Preset."
 msgstr ""
 
-#: src/ui/ghb.ui:1746
+#: src/ui/ghb.ui:1764
 msgid "Format:"
 msgstr ""
 
-#: src/ui/ghb.ui:1760
+#: src/ui/ghb.ui:1778
 msgid "Format to mux encoded tracks to."
 msgstr ""
 
-#: src/ui/ghb.ui:1770 src/queuehandler.c:225
+#: src/ui/ghb.ui:1788 src/queuehandler.c:225
 msgid "Web Optimized"
 msgstr ""
 
-#: src/ui/ghb.ui:1772
+#: src/ui/ghb.ui:1790
 msgid ""
 "Optimize the layout of the MP4 file for progressive download.\n"
 "This allows a player to initiate playback before downloading the entire file."
 msgstr ""
 
-#: src/ui/ghb.ui:1785
+#: src/ui/ghb.ui:1803
 msgid "Align A/V Start"
 msgstr ""
 
-#: src/ui/ghb.ui:1787
+#: src/ui/ghb.ui:1805
 msgid ""
 "Aligns the initial timestamps of all audio and video streams by\n"
 "inserting blank frames or dropping frames. May improve audio/video\n"
 "sync for broken players that do not honor MP4 edit lists."
 msgstr ""
 
-#: src/ui/ghb.ui:1801
+#: src/ui/ghb.ui:1819
 msgid "iPod 5G Support"
 msgstr ""
 
-#: src/ui/ghb.ui:1803
+#: src/ui/ghb.ui:1821
 msgid "Add iPod Atom needed by some older iPods."
 msgstr ""
 
-#: src/ui/ghb.ui:1815
+#: src/ui/ghb.ui:1833
 msgid "Passthru Common Metadata"
 msgstr ""
 
-#: src/ui/ghb.ui:1817
+#: src/ui/ghb.ui:1835
 msgid "Copy metadata from source to output."
 msgstr ""
 
-#: src/ui/ghb.ui:1850
-msgid "Duration:"
-msgstr ""
-
 #: src/ui/ghb.ui:1863
-msgid "hh:mm:ss"
-msgstr ""
-
-#: src/ui/ghb.ui:1874
 msgid "Tracks:"
 msgstr ""
 
-#: src/ui/ghb.ui:1907
+#: src/ui/ghb.ui:1896
 msgid "Filters:"
 msgstr ""
 
-#: src/ui/ghb.ui:1940
+#: src/ui/ghb.ui:1929
 msgid "Size:"
 msgstr ""
 
-#: src/ui/ghb.ui:1987 src/ui/ghb.ui:2018 src/ui/ghb.ui:6454
+#: src/ui/ghb.ui:1976 src/ui/ghb.ui:2007 src/ui/ghb.ui:6458
 msgid "Video Preview"
 msgstr ""
 
-#: src/ui/ghb.ui:2076
+#: src/ui/ghb.ui:2065
 msgid "Dimensions"
 msgstr ""
 
-#: src/ui/ghb.ui:2090
+#: src/ui/ghb.ui:2079
 msgid "<b>Source Dimensions</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:2105 src/ui/ghb.ui:2751
+#: src/ui/ghb.ui:2094 src/ui/ghb.ui:2740
 msgid "Storage Size:"
 msgstr ""
 
-#: src/ui/ghb.ui:2128 src/ui/ghb.ui:2778
+#: src/ui/ghb.ui:2117 src/ui/ghb.ui:2767
 msgid "Display Size:"
 msgstr ""
 
-#: src/ui/ghb.ui:2151 src/ui/ghb.ui:2845
+#: src/ui/ghb.ui:2140 src/ui/ghb.ui:2834
 msgid "Aspect Ratio:"
 msgstr ""
 
-#: src/ui/ghb.ui:2183
+#: src/ui/ghb.ui:2172
 msgid "<b>Orientation &amp; Cropping</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:2202
+#: src/ui/ghb.ui:2191
 msgid "Flipping:"
 msgstr ""
 
-#: src/ui/ghb.ui:2211
+#: src/ui/ghb.ui:2200
 msgid "Horizontal ⇌"
 msgstr ""
 
-#: src/ui/ghb.ui:2213
+#: src/ui/ghb.ui:2202
 msgid "Flip video horizontally."
 msgstr ""
 
-#: src/ui/ghb.ui:2226
+#: src/ui/ghb.ui:2215
 msgid "Rotation:"
 msgstr ""
 
-#: src/ui/ghb.ui:2237
+#: src/ui/ghb.ui:2226
 msgid "Rotate the video clockwise in 90 degree increments."
 msgstr ""
 
-#: src/ui/ghb.ui:2249
+#: src/ui/ghb.ui:2238
 msgid "Cropping:"
 msgstr ""
 
-#: src/ui/ghb.ui:2260
+#: src/ui/ghb.ui:2249
 msgid "How to apply crop settings."
 msgstr ""
 
-#: src/ui/ghb.ui:2274
+#: src/ui/ghb.ui:2263
 msgid "Left Crop"
 msgstr ""
 
-#: src/ui/ghb.ui:2288
+#: src/ui/ghb.ui:2277
 msgid "Top Crop"
 msgstr ""
 
-#: src/ui/ghb.ui:2302
+#: src/ui/ghb.ui:2291
 msgid "Bottom Crop"
 msgstr ""
 
-#: src/ui/ghb.ui:2316
+#: src/ui/ghb.ui:2305
 msgid "Right Crop"
 msgstr ""
 
-#: src/ui/ghb.ui:2347
+#: src/ui/ghb.ui:2336
 msgid "<b>Resolution &amp; Scaling</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:2365
+#: src/ui/ghb.ui:2354
 msgid "Resolution Limit:"
 msgstr ""
 
-#: src/ui/ghb.ui:2375
+#: src/ui/ghb.ui:2364
 msgid "Resolution limits for common video formats."
 msgstr ""
 
-#: src/ui/ghb.ui:2388
+#: src/ui/ghb.ui:2377
 msgid "Maximum Size:"
 msgstr ""
 
-#: src/ui/ghb.ui:2400
+#: src/ui/ghb.ui:2389
 msgid "This is the maximum width that the video will be stored at."
 msgstr ""
 
-#: src/ui/ghb.ui:2425
+#: src/ui/ghb.ui:2414
 msgid "This is the maximum height that the video will be stored at."
 msgstr ""
 
-#: src/ui/ghb.ui:2437
+#: src/ui/ghb.ui:2426
 msgid "Anamorphic:"
 msgstr ""
 
-#: src/ui/ghb.ui:2447
+#: src/ui/ghb.ui:2436
 msgid ""
 "<b>Anamorphic Modes:</b><small><tt>\n"
 "    Automatic - Use a pixel aspect ratio that maximizes\n"
@@ -759,11 +759,11 @@ msgid ""
 "    Custom    - Enter a custom pixel aspect ratio.</tt></small>"
 msgstr ""
 
-#: src/ui/ghb.ui:2464
+#: src/ui/ghb.ui:2453
 msgid "Pixel Aspect:"
 msgstr ""
 
-#: src/ui/ghb.ui:2475
+#: src/ui/ghb.ui:2464
 msgid ""
 "Pixel aspect defines the shape of the pixels.\n"
 "\n"
@@ -772,11 +772,11 @@ msgid ""
 "Players will scale the image in order to achieve the specified aspect."
 msgstr ""
 
-#: src/ui/ghb.ui:2490
+#: src/ui/ghb.ui:2479
 msgid ":"
 msgstr ""
 
-#: src/ui/ghb.ui:2501
+#: src/ui/ghb.ui:2490
 msgid ""
 "Pixel aspect defines the shape of the pixels.\n"
 "A 1:1 ratio defines a square pixel.  Other values define rectangular "
@@ -784,102 +784,102 @@ msgid ""
 "Players will scale the image in order to achieve the specified aspect."
 msgstr ""
 
-#: src/ui/ghb.ui:2515
+#: src/ui/ghb.ui:2504
 msgid "Scaled Size:"
 msgstr ""
 
-#: src/ui/ghb.ui:2526
+#: src/ui/ghb.ui:2515
 msgid ""
 "This is the width that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not "
 "1:1."
 msgstr ""
 
-#: src/ui/ghb.ui:2539 src/ui/ghb.ui:2801
+#: src/ui/ghb.ui:2528 src/ui/ghb.ui:2790
 msgid "×"
 msgstr ""
 
-#: src/ui/ghb.ui:2550
+#: src/ui/ghb.ui:2539
 msgid ""
 "This is the height that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not "
 "1:1."
 msgstr ""
 
-#: src/ui/ghb.ui:2562
+#: src/ui/ghb.ui:2551
 msgid "Optimal Size"
 msgstr ""
 
-#: src/ui/ghb.ui:2564
+#: src/ui/ghb.ui:2553
 msgid "Use highest resolution permitted by above settings."
 msgstr ""
 
-#: src/ui/ghb.ui:2576
+#: src/ui/ghb.ui:2565
 msgid "Allow Upscaling"
 msgstr ""
 
-#: src/ui/ghb.ui:2578
+#: src/ui/ghb.ui:2567
 msgid "If not enabled, scaled dimensions will be limited to source dimensions."
 msgstr ""
 
-#: src/ui/ghb.ui:2602
+#: src/ui/ghb.ui:2591
 msgid "<b>Borders</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:2621
+#: src/ui/ghb.ui:2610
 msgid "Fill:"
 msgstr ""
 
-#: src/ui/ghb.ui:2633
+#: src/ui/ghb.ui:2622
 msgid "Add a border around the video."
 msgstr ""
 
-#: src/ui/ghb.ui:2646
+#: src/ui/ghb.ui:2635
 msgid "Left Pad"
 msgstr ""
 
-#: src/ui/ghb.ui:2660
+#: src/ui/ghb.ui:2649
 msgid "Top Pad"
 msgstr ""
 
-#: src/ui/ghb.ui:2674
+#: src/ui/ghb.ui:2663
 msgid "Bottom Pad"
 msgstr ""
 
-#: src/ui/ghb.ui:2688
+#: src/ui/ghb.ui:2677
 msgid "Right Pad"
 msgstr ""
 
-#: src/ui/ghb.ui:2701
+#: src/ui/ghb.ui:2690
 msgid "Color:"
 msgstr ""
 
-#: src/ui/ghb.ui:2713
+#: src/ui/ghb.ui:2702
 msgid "Color of border added around video."
 msgstr ""
 
-#: src/ui/ghb.ui:2737
+#: src/ui/ghb.ui:2726
 msgid "<b>Final Dimensions</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:2789 src/ui/ghb.ui:2812 src/ui/ghb.ui:2825
+#: src/ui/ghb.ui:2778 src/ui/ghb.ui:2801 src/ui/ghb.ui:2814
 msgid "Changing the display size will stretch the video."
 msgstr ""
 
-#: src/ui/ghb.ui:2823 src/hb-backend.c:128 src/hb-backend.c:231
+#: src/ui/ghb.ui:2812 src/hb-backend.c:128 src/hb-backend.c:231
 #: src/hb-backend.c:315
 msgid "Automatic"
 msgstr ""
 
-#: src/ui/ghb.ui:2874
+#: src/ui/ghb.ui:2863
 msgid "Filters"
 msgstr ""
 
-#: src/ui/ghb.ui:2884
+#: src/ui/ghb.ui:2873
 msgid "Detelecine:"
 msgstr ""
 
-#: src/ui/ghb.ui:2895
+#: src/ui/ghb.ui:2884
 msgid ""
 "This filter removes 'combing' artifacts that are the result of telecining.\n"
 "\n"
@@ -887,18 +887,18 @@ msgid ""
 "video frame rates which are 30fps."
 msgstr ""
 
-#: src/ui/ghb.ui:2911 src/ui/ghb.ui:3337
+#: src/ui/ghb.ui:2900 src/ui/ghb.ui:3326
 msgid ""
 "Custom detelecine filter string format\n"
 "\n"
 "JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
 msgstr ""
 
-#: src/ui/ghb.ui:2926
+#: src/ui/ghb.ui:2915
 msgid "Interlace Detection:"
 msgstr ""
 
-#: src/ui/ghb.ui:2937
+#: src/ui/ghb.ui:2926
 msgid ""
 "This filter detects interlaced frames.\n"
 "\n"
@@ -906,7 +906,7 @@ msgid ""
 "to be interlaced will be deinterlaced."
 msgstr ""
 
-#: src/ui/ghb.ui:2952
+#: src/ui/ghb.ui:2941
 msgid ""
 "Custom interlace detection filter string format\n"
 "\n"
@@ -914,11 +914,11 @@ msgid ""
 "Block Thresh: Block Width: Block Height"
 msgstr ""
 
-#: src/ui/ghb.ui:2968
+#: src/ui/ghb.ui:2957
 msgid "Deinterlace:"
 msgstr ""
 
-#: src/ui/ghb.ui:2979
+#: src/ui/ghb.ui:2968
 msgid ""
 "Choose decomb or deinterlace filter.\n"
 "\n"
@@ -926,7 +926,7 @@ msgid ""
 "The deinterlace filter is a classic YADIF deinterlacer.\n"
 msgstr ""
 
-#: src/ui/ghb.ui:3006
+#: src/ui/ghb.ui:2995
 msgid ""
 "Choose decomb or deinterlace filter options.\n"
 "\n"
@@ -935,39 +935,39 @@ msgid ""
 "    "
 msgstr ""
 
-#: src/ui/ghb.ui:3033
+#: src/ui/ghb.ui:3022
 msgid "Deblock Filter:"
 msgstr ""
 
-#: src/ui/ghb.ui:3044
+#: src/ui/ghb.ui:3033
 msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
 
-#: src/ui/ghb.ui:3061 src/ui/ghb.ui:3141 src/ui/ghb.ui:3203 src/ui/ghb.ui:3281
-#: src/ui/ghb.ui:3720 src/hb-backend.c:4522 src/hb-backend.c:4547
+#: src/ui/ghb.ui:3050 src/ui/ghb.ui:3130 src/ui/ghb.ui:3192 src/ui/ghb.ui:3270
+#: src/ui/ghb.ui:3709 src/hb-backend.c:4522 src/hb-backend.c:4547
 msgid "Tune:"
 msgstr ""
 
-#: src/ui/ghb.ui:3068
+#: src/ui/ghb.ui:3057
 msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "    If your source exhibits 'blockiness', this filter may help clean it up."
 msgstr ""
 
-#: src/ui/ghb.ui:3077 src/ui/ghb.ui:3219
+#: src/ui/ghb.ui:3066 src/ui/ghb.ui:3208
 msgid ""
 "Custom deblock filter string format\n"
 "\n"
 "    strength=weak|strong:thresh=0-100:blocksize=4-512"
 msgstr ""
 
-#: src/ui/ghb.ui:3094
+#: src/ui/ghb.ui:3083
 msgid "Denoise Filter:"
 msgstr ""
 
-#: src/ui/ghb.ui:3105
+#: src/ui/ghb.ui:3094
 msgid ""
 "Denoise filtering reduces or removes the appearance of noise and grain.\n"
 "Film grain and other types of high frequency noise are difficult to "
@@ -975,7 +975,7 @@ msgid ""
 "Using this filter on such sources can result in smaller file sizes."
 msgstr ""
 
-#: src/ui/ghb.ui:3130 src/ui/ghb.ui:3148
+#: src/ui/ghb.ui:3119 src/ui/ghb.ui:3137
 msgid ""
 "Denoise filtering reduces or removes the appearance of noise and grain.\n"
 "    Film grain and other types of high frequency noise are difficult to "
@@ -983,78 +983,78 @@ msgid ""
 "    Using this filter on such sources can result in smaller file sizes."
 msgstr ""
 
-#: src/ui/ghb.ui:3158 src/ui/ghb.ui:3297
+#: src/ui/ghb.ui:3147 src/ui/ghb.ui:3286
 msgid ""
 "Custom denoise filter string format\n"
 "\n"
 "    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
 msgstr ""
 
-#: src/ui/ghb.ui:3175
+#: src/ui/ghb.ui:3164
 msgid "Chroma Smooth Filter:"
 msgstr ""
 
-#: src/ui/ghb.ui:3186
+#: src/ui/ghb.ui:3175
 msgid ""
 "The chroma smooth filter removes common color artifacts.\n"
 "Lower resolution analog source content may benefit from this filter."
 msgstr ""
 
-#: src/ui/ghb.ui:3210
+#: src/ui/ghb.ui:3199
 msgid ""
 "The chroma smooth filter removes common color artifacts.\n"
 "    Lower resolution analog source content may benefit from this filter."
 msgstr ""
 
-#: src/ui/ghb.ui:3236
+#: src/ui/ghb.ui:3225
 msgid "Sharpen Filter:"
 msgstr ""
 
-#: src/ui/ghb.ui:3247
+#: src/ui/ghb.ui:3236
 msgid ""
 "Sharpen filtering enhances edges and other\n"
 "high frequency components in the video."
 msgstr ""
 
-#: src/ui/ghb.ui:3271 src/ui/ghb.ui:3288
+#: src/ui/ghb.ui:3260 src/ui/ghb.ui:3277
 msgid ""
 "Sharpen filtering enhances edges and other\n"
 "    high frequency components in the video."
 msgstr ""
 
-#: src/ui/ghb.ui:3314
+#: src/ui/ghb.ui:3303
 msgid "Colorspace:"
 msgstr ""
 
-#: src/ui/ghb.ui:3325
+#: src/ui/ghb.ui:3314
 msgid "Translate the colorspace of the source."
 msgstr ""
 
-#: src/ui/ghb.ui:3351 src/hb-backend.c:4991
+#: src/ui/ghb.ui:3340 src/hb-backend.c:4991
 msgid "Grayscale"
 msgstr ""
 
-#: src/ui/ghb.ui:3353
+#: src/ui/ghb.ui:3342
 msgid "If enabled, filter colour components out of video."
 msgstr ""
 
-#: src/ui/ghb.ui:3370 src/callbacks.c:5831
+#: src/ui/ghb.ui:3359 src/callbacks.c:5881
 msgid "Video"
 msgstr ""
 
-#: src/ui/ghb.ui:3385
+#: src/ui/ghb.ui:3374
 msgid "Video Encoder:"
 msgstr ""
 
-#: src/ui/ghb.ui:3395
+#: src/ui/ghb.ui:3384
 msgid "Available video encoders."
 msgstr ""
 
-#: src/ui/ghb.ui:3406
+#: src/ui/ghb.ui:3395
 msgid "Framerate:"
 msgstr ""
 
-#: src/ui/ghb.ui:3416
+#: src/ui/ghb.ui:3405
 msgid ""
 "Output framerate.\n"
 "\n"
@@ -1062,19 +1062,19 @@ msgid ""
 "a variable framerate, 'Same as source' will preserve it."
 msgstr ""
 
-#: src/ui/ghb.ui:3432
+#: src/ui/ghb.ui:3421
 msgid "Constant Framerate"
 msgstr ""
 
-#: src/ui/ghb.ui:3433
+#: src/ui/ghb.ui:3422
 msgid "Enables constant framerate output."
 msgstr ""
 
-#: src/ui/ghb.ui:3440
+#: src/ui/ghb.ui:3429
 msgid "Peak Framerate (VFR)"
 msgstr ""
 
-#: src/ui/ghb.ui:3441
+#: src/ui/ghb.ui:3430
 msgid ""
 "Enables variable framerate output with a peak\n"
 "    rate determined by the framerate setting.\n"
@@ -1082,32 +1082,32 @@ msgid ""
 "    VFR is not compatible with some players."
 msgstr ""
 
-#: src/ui/ghb.ui:3452
+#: src/ui/ghb.ui:3441
 msgid "Variable Framerate"
 msgstr ""
 
-#: src/ui/ghb.ui:3453
+#: src/ui/ghb.ui:3442
 msgid ""
 "Enables variable framerate output.\n"
 "\n"
 "    VFR is not compatible with some players."
 msgstr ""
 
-#: src/ui/ghb.ui:3470
+#: src/ui/ghb.ui:3459
 msgid "Color Range:"
 msgstr ""
 
-#: src/ui/ghb.ui:3481
+#: src/ui/ghb.ui:3470
 msgid ""
 "Color Range. Determines the values of the reference black and white. Set to "
 "limited to maximize compatibility."
 msgstr ""
 
-#: src/ui/ghb.ui:3501
+#: src/ui/ghb.ui:3490
 msgid "Constant Quality:"
 msgstr ""
 
-#: src/ui/ghb.ui:3502
+#: src/ui/ghb.ui:3491
 msgid ""
 "Set the desired quality factor.\n"
 "  The encoder targets a certain quality.\n"
@@ -1124,7 +1124,7 @@ msgid ""
 "  These encoders do not have a lossless mode."
 msgstr ""
 
-#: src/ui/ghb.ui:3541
+#: src/ui/ghb.ui:3530
 msgid ""
 "Set the desired quality factor.\n"
 "The encoder targets a certain quality.\n"
@@ -1140,15 +1140,15 @@ msgid ""
 "These encoders do not have a lossless mode."
 msgstr ""
 
-#: src/ui/ghb.ui:3557 src/ui/ghb.ui:7073 src/audiohandler.c:1790
+#: src/ui/ghb.ui:3546 src/ui/ghb.ui:7077 src/audiohandler.c:1794
 msgid "Quality"
 msgstr ""
 
-#: src/ui/ghb.ui:3568
+#: src/ui/ghb.ui:3557
 msgid "Bitrate (kbps):    "
 msgstr ""
 
-#: src/ui/ghb.ui:3569 src/ui/ghb.ui:3586
+#: src/ui/ghb.ui:3558 src/ui/ghb.ui:3575
 msgid ""
 "Set the average bitrate.\n"
 "\n"
@@ -1159,11 +1159,11 @@ msgid ""
 "settings."
 msgstr ""
 
-#: src/ui/ghb.ui:3615
+#: src/ui/ghb.ui:3604
 msgid "Multi-Pass Encoding"
 msgstr ""
 
-#: src/ui/ghb.ui:3617
+#: src/ui/ghb.ui:3606
 msgid ""
 "Perform Multi Pass Encoding.\n"
 "\n"
@@ -1173,17 +1173,17 @@ msgid ""
 "to make bitrate allocation decisions."
 msgstr ""
 
-#: src/ui/ghb.ui:3628
+#: src/ui/ghb.ui:3617
 msgid "Turbo Analysis Pass"
 msgstr ""
 
-#: src/ui/ghb.ui:3630
+#: src/ui/ghb.ui:3619
 msgid ""
 "During the analysis pass of a multi pass encode, use settings that speed "
 "things along."
 msgstr ""
 
-#: src/ui/ghb.ui:3675
+#: src/ui/ghb.ui:3664
 msgid ""
 "Adjusts encoder settings to trade off compression efficiency against "
 "encoding speed.\n"
@@ -1200,11 +1200,11 @@ msgid ""
 "efficiency."
 msgstr ""
 
-#: src/ui/ghb.ui:3693
+#: src/ui/ghb.ui:3682
 msgid "Encoder Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:3730
+#: src/ui/ghb.ui:3719
 msgid ""
 "Tune settings to optimize for common scenarios.\n"
 "\n"
@@ -1213,22 +1213,22 @@ msgid ""
 "preset but before all other parameters."
 msgstr ""
 
-#: src/ui/ghb.ui:3744
+#: src/ui/ghb.ui:3733
 msgid "Fast Decode"
 msgstr ""
 
-#: src/ui/ghb.ui:3746
+#: src/ui/ghb.ui:3735
 msgid ""
 "Reduce decoder CPU usage.\n"
 "\n"
 "Set this if your device is struggling to play the output (dropped frames)."
 msgstr ""
 
-#: src/ui/ghb.ui:3761
+#: src/ui/ghb.ui:3750
 msgid "Zero Latency"
 msgstr ""
 
-#: src/ui/ghb.ui:3763
+#: src/ui/ghb.ui:3752
 msgid ""
 "Minimize latency between input to encoder and output of decoder.\n"
 "\n"
@@ -1238,201 +1238,201 @@ msgid ""
 "this setting is of little value here."
 msgstr ""
 
-#: src/ui/ghb.ui:3781
+#: src/ui/ghb.ui:3770
 msgid "Profile:"
 msgstr ""
 
-#: src/ui/ghb.ui:3791
+#: src/ui/ghb.ui:3780
 msgid ""
 "Sets and ensures compliance with the specified profile.\n"
 "\n"
 "Overrides all other settings."
 msgstr ""
 
-#: src/ui/ghb.ui:3804
+#: src/ui/ghb.ui:3793
 msgid "Level:"
 msgstr ""
 
-#: src/ui/ghb.ui:3814
+#: src/ui/ghb.ui:3803
 msgid ""
 "Sets and ensures compliance with the specified level.\n"
 "\n"
 "Overrides all other settings."
 msgstr ""
 
-#: src/ui/ghb.ui:3830
+#: src/ui/ghb.ui:3819
 msgid "Additional Options:"
 msgstr ""
 
-#: src/ui/ghb.ui:3870
+#: src/ui/ghb.ui:3859
 msgid "Audio"
 msgstr ""
 
-#: src/ui/ghb.ui:3887
+#: src/ui/ghb.ui:3876
 msgid "Add audio tracks to the list"
 msgstr ""
 
-#: src/ui/ghb.ui:3899
+#: src/ui/ghb.ui:3888
 msgid "Show audio default selection options"
 msgstr ""
 
-#: src/ui/ghb.ui:3913 src/ui/ghb.ui:4067
+#: src/ui/ghb.ui:3902 src/ui/ghb.ui:4056
 msgid "Selection Behavior…"
 msgstr ""
 
-#: src/ui/ghb.ui:3922
+#: src/ui/ghb.ui:3911
 msgid "Reload all audio settings from defaults"
 msgstr ""
 
-#: src/ui/ghb.ui:3951
+#: src/ui/ghb.ui:3940
 msgid "Remove the selected audio track"
 msgstr ""
 
-#: src/ui/ghb.ui:3965 src/ui/ghb.ui:4119 src/ui/ghb.ui:4765 src/ui/ghb.ui:5041
+#: src/ui/ghb.ui:3954 src/ui/ghb.ui:4108 src/ui/ghb.ui:4754 src/ui/ghb.ui:5030
 msgid "Remove"
 msgstr ""
 
-#: src/ui/ghb.ui:3974
+#: src/ui/ghb.ui:3963
 msgid "Remove all audio tracks"
 msgstr ""
 
-#: src/ui/ghb.ui:3988 src/ui/ghb.ui:4142
+#: src/ui/ghb.ui:3977 src/ui/ghb.ui:4131
 msgid "Clear"
 msgstr ""
 
-#: src/ui/ghb.ui:4024
+#: src/ui/ghb.ui:4013
 msgid "Subtitles"
 msgstr ""
 
-#: src/ui/ghb.ui:4040
+#: src/ui/ghb.ui:4029
 msgid "Tracks"
 msgstr ""
 
-#: src/ui/ghb.ui:4041
+#: src/ui/ghb.ui:4030
 msgid "Add subtitle tracks to the list"
 msgstr ""
 
-#: src/ui/ghb.ui:4053
+#: src/ui/ghb.ui:4042
 msgid "Show subtitle default selection options"
 msgstr ""
 
-#: src/ui/ghb.ui:4076
+#: src/ui/ghb.ui:4065
 msgid "Reload all subtitle settings from defaults"
 msgstr ""
 
-#: src/ui/ghb.ui:4105
+#: src/ui/ghb.ui:4094
 msgid "Remove the selected subtitle track"
 msgstr ""
 
-#: src/ui/ghb.ui:4128
+#: src/ui/ghb.ui:4117
 msgid "Remove all subtitle tracks"
 msgstr ""
 
-#: src/ui/ghb.ui:4178
+#: src/ui/ghb.ui:4167
 msgid "Chapters"
 msgstr ""
 
-#: src/ui/ghb.ui:4189 src/callbacks.c:2521 src/queuehandler.c:215
+#: src/ui/ghb.ui:4178 src/callbacks.c:2522 src/queuehandler.c:215
 msgid "Chapter Markers"
 msgstr ""
 
-#: src/ui/ghb.ui:4191
+#: src/ui/ghb.ui:4180
 msgid "Add chapter markers to output file."
 msgstr ""
 
-#: src/ui/ghb.ui:4198
+#: src/ui/ghb.ui:4187
 msgid "Import Chapters"
 msgstr ""
 
-#: src/ui/ghb.ui:4200
+#: src/ui/ghb.ui:4189
 msgid "Import chapter list from an XML file"
 msgstr ""
 
-#: src/ui/ghb.ui:4208
+#: src/ui/ghb.ui:4197
 msgid "Export Chapters"
 msgstr ""
 
-#: src/ui/ghb.ui:4210
+#: src/ui/ghb.ui:4199
 msgid "Export chapter list as an XML file"
 msgstr ""
 
-#: src/ui/ghb.ui:4226
+#: src/ui/ghb.ui:4215
 msgid "Index"
 msgstr ""
 
-#: src/ui/ghb.ui:4240
+#: src/ui/ghb.ui:4229
 msgid "Duration"
 msgstr ""
 
-#: src/ui/ghb.ui:4246
+#: src/ui/ghb.ui:4235
 msgid "Title"
 msgstr ""
 
-#: src/ui/ghb.ui:4272
+#: src/ui/ghb.ui:4261
 msgid "Tags"
 msgstr ""
 
-#: src/ui/ghb.ui:4310
+#: src/ui/ghb.ui:4299
 msgid "Actors:"
 msgstr ""
 
-#: src/ui/ghb.ui:4338
+#: src/ui/ghb.ui:4327
 msgid "Director:"
 msgstr ""
 
-#: src/ui/ghb.ui:4366
+#: src/ui/ghb.ui:4355
 msgid "Release Date:"
 msgstr ""
 
-#: src/ui/ghb.ui:4394
+#: src/ui/ghb.ui:4383
 msgid "Comment:"
 msgstr ""
 
-#: src/ui/ghb.ui:4422
+#: src/ui/ghb.ui:4411
 msgid "Genre:"
 msgstr ""
 
-#: src/ui/ghb.ui:4450 src/ui/ghb.ui:6250 src/ui/ghb.ui:6402
+#: src/ui/ghb.ui:4439 src/ui/ghb.ui:6254 src/ui/ghb.ui:6406
 msgid "Description:"
 msgstr ""
 
-#: src/ui/ghb.ui:4478
+#: src/ui/ghb.ui:4467
 msgid "Plot:"
 msgstr ""
 
-#: src/ui/ghb.ui:4529
+#: src/ui/ghb.ui:4518
 msgid "<b>Save As:</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:4541
+#: src/ui/ghb.ui:4530
 msgid "Destination filename for your encode."
 msgstr ""
 
-#: src/ui/ghb.ui:4555
+#: src/ui/ghb.ui:4544
 msgid "<b>To:</b>"
 msgstr ""
 
-#: src/ui/ghb.ui:4566
+#: src/ui/ghb.ui:4555
 msgid "Destination directory for your encode."
 msgstr ""
 
-#: src/ui/ghb.ui:4568 src/title-add.c:480
+#: src/ui/ghb.ui:4557 src/title-add.c:480
 msgid "Destination Directory"
 msgstr ""
 
-#: src/ui/ghb.ui:4647
+#: src/ui/ghb.ui:4636
 msgid "Subtitle Selection Behavior"
 msgstr ""
 
-#: src/ui/ghb.ui:4673 src/ui/ghb.ui:4955
+#: src/ui/ghb.ui:4662 src/ui/ghb.ui:4944
 msgid "Track Selection Behavior:"
 msgstr ""
 
-#: src/ui/ghb.ui:4684
+#: src/ui/ghb.ui:4673
 msgid "Choose which subtitle tracks of the source media are used."
 msgstr ""
 
-#: src/ui/ghb.ui:4734
+#: src/ui/ghb.ui:4723
 msgid ""
 "Create a list of languages you would like to select subtitles for.\n"
 "  Tracks matching these languages will be selected using the chosen "
@@ -1443,27 +1443,27 @@ msgid ""
 "  for determining subtitle selection settings when there is foreign audio."
 msgstr ""
 
-#: src/ui/ghb.ui:4752 src/ui/ghb.ui:5028 src/ui/ghb.ui:5440
+#: src/ui/ghb.ui:4741 src/ui/ghb.ui:5017 src/ui/ghb.ui:5444
 msgid "Add"
 msgstr ""
 
-#: src/ui/ghb.ui:4778 src/ui/ghb.ui:5054
+#: src/ui/ghb.ui:4767 src/ui/ghb.ui:5043
 msgid "Available Languages"
 msgstr ""
 
-#: src/ui/ghb.ui:4787 src/ui/ghb.ui:5063
+#: src/ui/ghb.ui:4776 src/ui/ghb.ui:5052
 msgid "Selected Languages"
 msgstr ""
 
-#: src/ui/ghb.ui:4797
+#: src/ui/ghb.ui:4786
 msgid "Preferred Language: None"
 msgstr ""
 
-#: src/ui/ghb.ui:4814
+#: src/ui/ghb.ui:4803
 msgid "Add Foreign Audio Scan Pass"
 msgstr ""
 
-#: src/ui/ghb.ui:4816
+#: src/ui/ghb.ui:4805
 msgid ""
 "Add \"Foreign Audio Scan\" when the default audio track is your preferred "
 "language.\n"
@@ -1473,11 +1473,11 @@ msgid ""
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
 
-#: src/ui/ghb.ui:4827
+#: src/ui/ghb.ui:4816
 msgid "Add subtitle track if default audio is foreign"
 msgstr ""
 
-#: src/ui/ghb.ui:4829
+#: src/ui/ghb.ui:4818
 msgid ""
 "When the default audio track is not your preferred language, add a subtitle "
 "track.\n"
@@ -1485,29 +1485,29 @@ msgid ""
 "  This option requires a language to be set in the Selected Languages list."
 msgstr ""
 
-#: src/ui/ghb.ui:4839
+#: src/ui/ghb.ui:4828
 msgid "Add Closed Captions when available"
 msgstr ""
 
-#: src/ui/ghb.ui:4841
+#: src/ui/ghb.ui:4830
 msgid ""
 "Closed captions are text subtitles that can be added to any container as a "
 "soft subtitle track"
 msgstr ""
 
-#: src/ui/ghb.ui:4848 src/ui/ghb.ui:5298
+#: src/ui/ghb.ui:4837 src/ui/ghb.ui:5302
 msgid "Passthru track names"
 msgstr ""
 
-#: src/ui/ghb.ui:4850
+#: src/ui/ghb.ui:4839
 msgid "Preserve the source track names"
 msgstr ""
 
-#: src/ui/ghb.ui:4861
+#: src/ui/ghb.ui:4850
 msgid "Burn-In Behavior*:"
 msgstr ""
 
-#: src/ui/ghb.ui:4868
+#: src/ui/ghb.ui:4857
 msgid ""
 "Set the behavior of subtitle \"Burn-In\".\n"
 "\n"
@@ -1517,15 +1517,15 @@ msgid ""
 "first chosen wins."
 msgstr ""
 
-#: src/ui/ghb.ui:4883
+#: src/ui/ghb.ui:4872
 msgid "Burn-In for deficient players*:"
 msgstr ""
 
-#: src/ui/ghb.ui:4889
+#: src/ui/ghb.ui:4878
 msgid "DVD Subtitles"
 msgstr ""
 
-#: src/ui/ghb.ui:4891
+#: src/ui/ghb.ui:4880
 msgid ""
 "Burn the first selected DVD subtitle track. All other DVD subtitle tracks "
 "will be discarded.\n"
@@ -1536,11 +1536,11 @@ msgid ""
 "first chosen wins."
 msgstr ""
 
-#: src/ui/ghb.ui:4901
+#: src/ui/ghb.ui:4890
 msgid "Blu-ray Subtitles"
 msgstr ""
 
-#: src/ui/ghb.ui:4903
+#: src/ui/ghb.ui:4892
 msgid ""
 "Burn the first selected Blu-ray subtitle track. All other Blu-ray subtitle "
 "tracks will be discarded.\n"
@@ -1551,332 +1551,343 @@ msgid ""
 "first chosen wins."
 msgstr ""
 
-#: src/ui/ghb.ui:4916
+#: src/ui/ghb.ui:4905
 msgid ""
 "<small>* Only one of the above subtitle burn options will be applied, "
 "starting with the top.</small>"
 msgstr ""
 
-#: src/ui/ghb.ui:4917
+#: src/ui/ghb.ui:4906
 msgid ""
 "Only one subtitle track can be burned! Since conflicts can occur, the first "
 "chosen wins."
 msgstr ""
 
-#: src/ui/ghb.ui:4925
+#: src/ui/ghb.ui:4914
 msgid "Audio Selection Behavior"
 msgstr ""
 
-#: src/ui/ghb.ui:4966
+#: src/ui/ghb.ui:4955
 msgid "Choose which audio tracks of the source media are used."
 msgstr ""
 
-#: src/ui/ghb.ui:5014
+#: src/ui/ghb.ui:5003
 msgid ""
 "Create a list of languages you would like to select audio for.\n"
 "Tracks matching these languages will be selected using the chosen Selection "
 "Behavior."
 msgstr ""
 
-#: src/ui/ghb.ui:5087
+#: src/ui/ghb.ui:5076
 msgid "Auto Passthru:"
 msgstr ""
 
-#: src/ui/ghb.ui:5096
+#: src/ui/ghb.ui:5085
 msgid "MP2"
 msgstr ""
 
-#: src/ui/ghb.ui:5098
+#: src/ui/ghb.ui:5087
 msgid ""
 "Enable this if your playback device supports MP2.\n"
 "This permits MP2 passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5111
+#: src/ui/ghb.ui:5100
 msgid "MP3"
 msgstr ""
 
-#: src/ui/ghb.ui:5113
+#: src/ui/ghb.ui:5102
 msgid ""
 "Enable this if your playback device supports MP3.\n"
 "This permits MP3 passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5126
+#: src/ui/ghb.ui:5115
 msgid "AC-3"
 msgstr ""
 
-#: src/ui/ghb.ui:5128
+#: src/ui/ghb.ui:5117
 msgid ""
 "Enable this if your playback device supports AC-3.\n"
 "This permits AC-3 passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5141
+#: src/ui/ghb.ui:5130
 msgid "EAC-3"
 msgstr ""
 
-#: src/ui/ghb.ui:5143
+#: src/ui/ghb.ui:5132
 msgid ""
 "Enable this if your playback device supports EAC-3.\n"
 "This permits EAC-3 passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5156
+#: src/ui/ghb.ui:5145
 msgid "DTS"
 msgstr ""
 
-#: src/ui/ghb.ui:5158
+#: src/ui/ghb.ui:5147
 msgid ""
 "Enable this if your playback device supports DTS.\n"
 "This permits DTS passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5171
+#: src/ui/ghb.ui:5160
 msgid "DTS-HD"
 msgstr ""
 
-#: src/ui/ghb.ui:5173
+#: src/ui/ghb.ui:5162
 msgid ""
 "Enable this if your playback device supports DTS-HD.\n"
 "This permits DTS-HD passthru to be selected when automatic passthru "
 "selection is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5186
+#: src/ui/ghb.ui:5175
 msgid "TrueHD"
 msgstr ""
 
-#: src/ui/ghb.ui:5188
+#: src/ui/ghb.ui:5177
 msgid ""
 "Enable this if your playback device supports TrueHD.\n"
 "This permits TrueHD passthru to be selected when automatic passthru "
 "selection is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5201
+#: src/ui/ghb.ui:5190
 msgid "ALAC"
 msgstr ""
 
-#: src/ui/ghb.ui:5203
+#: src/ui/ghb.ui:5192
 msgid ""
 "Enable this if your playback device supports ALAC.\n"
 "This permits ALAC passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5216
+#: src/ui/ghb.ui:5205
 msgid "FLAC"
 msgstr ""
 
-#: src/ui/ghb.ui:5218
+#: src/ui/ghb.ui:5207
 msgid ""
 "Enable this if your playback device supports FLAC.\n"
 "This permits FLAC passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5231
+#: src/ui/ghb.ui:5220
 msgid "AAC"
 msgstr ""
 
-#: src/ui/ghb.ui:5233
+#: src/ui/ghb.ui:5222
 msgid ""
 "Enable this if your playback device supports AAC.\n"
 "This permits AAC passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5246
+#: src/ui/ghb.ui:5235
 msgid "Vorbis"
 msgstr ""
 
-#: src/ui/ghb.ui:5248
+#: src/ui/ghb.ui:5237
 msgid ""
 "Enable this if your playback device supports Vorbis.\n"
 "This permits Vorbis passthru to be selected when automatic passthru "
 "selection is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5261
+#: src/ui/ghb.ui:5250
 msgid "Opus"
 msgstr ""
 
-#: src/ui/ghb.ui:5263
+#: src/ui/ghb.ui:5252
 msgid ""
 "Enable this if your playback device supports Opus.\n"
 "This permits Opus passthru to be selected when automatic passthru selection "
 "is enabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5284
+#: src/ui/ghb.ui:5265
+msgid "PCM"
+msgstr ""
+
+#: src/ui/ghb.ui:5267
+msgid ""
+"Enable this if your playback device supports PCM.\n"
+"This permits PCM passthru to be selected when automatic passthru selection "
+"is enabled."
+msgstr ""
+
+#: src/ui/ghb.ui:5288
 msgid "Passthru Fallback:"
 msgstr ""
 
-#: src/ui/ghb.ui:5290
+#: src/ui/ghb.ui:5294
 msgid ""
 "Set the audio codec to encode with when a suitable track can not be found "
 "for audio passthru."
 msgstr ""
 
-#: src/ui/ghb.ui:5300
+#: src/ui/ghb.ui:5304
 msgid "Preserve the source track names."
 msgstr ""
 
-#: src/ui/ghb.ui:5314
+#: src/ui/ghb.ui:5318
 msgid "Autonaming:"
 msgstr ""
 
-#: src/ui/ghb.ui:5320
+#: src/ui/ghb.ui:5324
 msgid "Set the automatic naming behaviour."
 msgstr ""
 
-#: src/ui/ghb.ui:5336
+#: src/ui/ghb.ui:5340
 msgid "Audio encoder settings for each selected track:"
 msgstr ""
 
-#: src/ui/ghb.ui:5337
+#: src/ui/ghb.ui:5341
 msgid "Each selected source track will be encoded with all selected encoders"
 msgstr ""
 
-#: src/ui/ghb.ui:5347 src/ui/ghb.ui:6984
+#: src/ui/ghb.ui:5351 src/ui/ghb.ui:6988
 msgid "Encoder"
 msgstr ""
 
-#: src/ui/ghb.ui:5353 src/ui/ghb.ui:6993
+#: src/ui/ghb.ui:5357 src/ui/ghb.ui:6997
 msgid "Bitrate/Quality"
 msgstr ""
 
-#: src/ui/ghb.ui:5359
+#: src/ui/ghb.ui:5363
 msgid "Mixdown"
 msgstr ""
 
-#: src/ui/ghb.ui:5365
+#: src/ui/ghb.ui:5369
 msgid "Samplerate"
 msgstr ""
 
-#: src/ui/ghb.ui:5371 src/ui/ghb.ui:7024 src/queuehandler.c:550
+#: src/ui/ghb.ui:5375 src/ui/ghb.ui:7028 src/queuehandler.c:550
 msgid "Gain"
 msgstr ""
 
-#: src/ui/ghb.ui:5377 src/ui/ghb.ui:7039
+#: src/ui/ghb.ui:5381 src/ui/ghb.ui:7043
 msgid "DRC"
 msgstr ""
 
-#: src/ui/ghb.ui:5405
+#: src/ui/ghb.ui:5409
 msgid "Add Track"
 msgstr ""
 
-#: src/ui/ghb.ui:5406
+#: src/ui/ghb.ui:5410
 msgid ""
 "Add an audio encoder.\n"
 "Each selected source track will be encoded with all selected encoders."
 msgstr ""
 
-#: src/ui/ghb.ui:5413
+#: src/ui/ghb.ui:5417
 msgid "Use only first encoder for secondary audio"
 msgstr ""
 
-#: src/ui/ghb.ui:5415
+#: src/ui/ghb.ui:5419
 msgid ""
 "Only the primary audio track will be encoded with the full encoder list.\n"
 "  All other secondary audio output tracks will be encoded with first encoder "
 "only."
 msgstr ""
 
-#: src/ui/ghb.ui:5428
+#: src/ui/ghb.ui:5432
 msgid "Add Multiple Titles"
 msgstr ""
 
-#: src/ui/ghb.ui:5434 src/ui/ghb.ui:6193 src/ui/ghb.ui:6283 src/ui/ghb.ui:6623
-#: src/ui/ghb.ui:6895 src/hb-backend.c:4590 src/hb-backend.c:4640
+#: src/ui/ghb.ui:5438 src/ui/ghb.ui:6197 src/ui/ghb.ui:6287 src/ui/ghb.ui:6627
+#: src/ui/ghb.ui:6899 src/hb-backend.c:4590 src/hb-backend.c:4640
 #: src/hb-backend.c:4657 src/hb-backend.c:4674 src/hb-backend.c:4731
-#: src/hb-backend.c:4784 src/presets.c:2161 src/presets.c:2543
-#: src/presets.c:2768 src/title-add.c:124 src/title-add.c:134
+#: src/hb-backend.c:4784 src/presets.c:2175 src/presets.c:2557
+#: src/presets.c:2782 src/title-add.c:124 src/title-add.c:134
 msgid "Cancel"
 msgstr ""
 
-#: src/ui/ghb.ui:5458
+#: src/ui/ghb.ui:5462
 msgid "Select All"
 msgstr ""
 
-#: src/ui/ghb.ui:5460
+#: src/ui/ghb.ui:5464
 msgid "Mark all titles for adding to the queue"
 msgstr ""
 
-#: src/ui/ghb.ui:5469
+#: src/ui/ghb.ui:5473
 msgid "Clear All"
 msgstr ""
 
-#: src/ui/ghb.ui:5471
+#: src/ui/ghb.ui:5475
 msgid "Unmark all titles"
 msgstr ""
 
-#: src/ui/ghb.ui:5480
+#: src/ui/ghb.ui:5484
 msgid "Invert Selection"
 msgstr ""
 
-#: src/ui/ghb.ui:5513 src/title-add.c:357
+#: src/ui/ghb.ui:5517 src/title-add.c:357
 msgid "Destination files OK.  No duplicates detected."
 msgstr ""
 
-#: src/ui/ghb.ui:5525
+#: src/ui/ghb.ui:5529
 msgid "Preferences"
 msgstr ""
 
-#: src/ui/ghb.ui:5570
+#: src/ui/ghb.ui:5574
 msgid "General"
 msgstr ""
 
-#: src/ui/ghb.ui:5577
+#: src/ui/ghb.ui:5581
 msgid "Use automatic naming (uses modified source name)"
 msgstr ""
 
-#: src/ui/ghb.ui:5579
+#: src/ui/ghb.ui:5583
 msgid "Create destination filename from source filename or volume label"
 msgstr ""
 
-#: src/ui/ghb.ui:5594
+#: src/ui/ghb.ui:5598
 msgid "Auto-Name Template"
 msgstr ""
 
-#: src/ui/ghb.ui:5602
+#: src/ui/ghb.ui:5606
 msgid ""
 "Available Options: {source-path} {source} {title} {preset} {chapters} {date} "
 "{time} {creation-date} {creation-time} {modification-date} {modification-"
 "time} {codec} {bit-depth} {quality} {bitrate} {width} {height}"
 msgstr ""
 
-#: src/ui/ghb.ui:5616
+#: src/ui/ghb.ui:5620
 msgid "Use iPod/iTunes friendly (.m4v) file extension for MP4"
 msgstr ""
 
-#: src/ui/ghb.ui:5627
+#: src/ui/ghb.ui:5631
 msgid "Number of previews"
 msgstr ""
 
-#: src/ui/ghb.ui:5650
+#: src/ui/ghb.ui:5654
 msgid "Minimum DVD/Blu-ray title duration (seconds)"
 msgstr ""
 
-#: src/ui/ghb.ui:5673
+#: src/ui/ghb.ui:5677
 msgid "Maximum DVD/Blu-ray title duration (seconds)"
 msgstr ""
 
-#: src/ui/ghb.ui:5693
+#: src/ui/ghb.ui:5697
 msgid "Keep duplicate titles"
 msgstr ""
 
-#: src/ui/ghb.ui:5699
+#: src/ui/ghb.ui:5703
 msgid "Use the same settings for all titles in a batch"
 msgstr ""
 
-#: src/ui/ghb.ui:5701
+#: src/ui/ghb.ui:5705
 msgid ""
 "When checked, every title will use the same settings when adding a\n"
 "batch of titles to the queue.\n"
@@ -1885,128 +1896,128 @@ msgid ""
 "independently."
 msgstr ""
 
-#: src/ui/ghb.ui:5711
+#: src/ui/ghb.ui:5715
 msgid "Show preview image in Summary tab"
 msgstr ""
 
-#: src/ui/ghb.ui:5714
+#: src/ui/ghb.ui:5718
 msgid ""
 "Uncheck this if you want to hide the video preview image on the Summary tab "
 "for privacy reasons."
 msgstr ""
 
-#: src/ui/ghb.ui:5723
+#: src/ui/ghb.ui:5727
 msgid "Excluded File Extensions:"
 msgstr ""
 
-#: src/ui/ghb.ui:5732
+#: src/ui/ghb.ui:5736
 msgid ""
 "The following file extensions will be ignored when scanning a folder. The "
 "list is case insensitive."
 msgstr ""
 
-#: src/ui/ghb.ui:5742
+#: src/ui/ghb.ui:5746
 msgctxt "Queue tab in Preferences window"
 msgid "Queue"
 msgstr ""
 
-#: src/ui/ghb.ui:5755
+#: src/ui/ghb.ui:5759
 msgid "Pause queue if disk space is lower than:"
 msgstr ""
 
-#: src/ui/ghb.ui:5771
+#: src/ui/ghb.ui:5775
 msgid "Disk Free Space Limit"
 msgstr ""
 
-#: src/ui/ghb.ui:5779 src/queuehandler.c:798 src/queuehandler.c:1288
+#: src/ui/ghb.ui:5783 src/queuehandler.c:798 src/queuehandler.c:1288
 msgid "GB"
 msgstr ""
 
-#: src/ui/ghb.ui:5789
+#: src/ui/ghb.ui:5793
 msgid "Clear completed jobs after an encode completes"
 msgstr ""
 
-#: src/ui/ghb.ui:5791
+#: src/ui/ghb.ui:5795
 msgid ""
 "By default, completed jobs remain in the queue and are marked as complete.\n"
 "  Check this if you want the queue to clean itself up by deleting completed "
 "jobs."
 msgstr ""
 
-#: src/ui/ghb.ui:5799
+#: src/ui/ghb.ui:5803
 msgid "Power Saving"
 msgstr ""
 
-#: src/ui/ghb.ui:5813
+#: src/ui/ghb.ui:5817
 msgid "Pause encoding when in Power Saver mode"
 msgstr ""
 
-#: src/ui/ghb.ui:5817
+#: src/ui/ghb.ui:5821
 msgid ""
 "If checked, encoding will be paused when the device\n"
 "enters Power Saver mode. Encoding will resume when\n"
 "Power Saver mode is disabled."
 msgstr ""
 
-#: src/ui/ghb.ui:5825
+#: src/ui/ghb.ui:5829
 msgid "Pause encoding when on battery power"
 msgstr ""
 
-#: src/ui/ghb.ui:5829
+#: src/ui/ghb.ui:5833
 msgid ""
 "If checked, encoding will be paused when charger is\n"
 "unplugged. Encoding will resume when reconnected to\n"
 "a mains power source."
 msgstr ""
 
-#: src/ui/ghb.ui:5837
+#: src/ui/ghb.ui:5841
 msgid "Pause encoding when battery is low"
 msgstr ""
 
-#: src/ui/ghb.ui:5841
+#: src/ui/ghb.ui:5845
 msgid ""
 "If checked, encoding will be paused when the battery\n"
 "level is low. Encoding will resume when the\n"
 "battery is charged."
 msgstr ""
 
-#: src/ui/ghb.ui:5853
+#: src/ui/ghb.ui:5857
 msgid "When Done"
 msgstr ""
 
-#: src/ui/ghb.ui:5865
+#: src/ui/ghb.ui:5869
 msgid "Default action when queue is completed:"
 msgstr ""
 
-#: src/ui/ghb.ui:5878
+#: src/ui/ghb.ui:5882
 msgid "Show notification when queue is completed"
 msgstr ""
 
-#: src/ui/ghb.ui:5886
+#: src/ui/ghb.ui:5890
 msgid "Show notification when each item is completed"
 msgstr ""
 
-#: src/ui/ghb.ui:5897
+#: src/ui/ghb.ui:5901
 msgid "Send file to:"
 msgstr ""
 
-#: src/ui/ghb.ui:5920
+#: src/ui/ghb.ui:5924
 msgid "Advanced"
 msgstr ""
 
-#: src/ui/ghb.ui:5933
+#: src/ui/ghb.ui:5937
 msgid "Select the language to use for the HandBrake user interface."
 msgstr ""
 
-#: src/ui/ghb.ui:5936
+#: src/ui/ghb.ui:5940
 msgid "Display Language:"
 msgstr ""
 
-#: src/ui/ghb.ui:5956
+#: src/ui/ghb.ui:5960
 msgid "Set a custom directory for Handbrake temporary files"
 msgstr ""
 
-#: src/ui/ghb.ui:5958 src/ui/ghb.ui:5974
+#: src/ui/ghb.ui:5962 src/ui/ghb.ui:5978
 msgid ""
 "Temporary files that HandBrake creates will be placed under this directory.\n"
 "\n"
@@ -2020,198 +2031,194 @@ msgid ""
 "memory size and may be too small for things like the 2-pass stats file."
 msgstr ""
 
-#: src/ui/ghb.ui:5983
+#: src/ui/ghb.ui:5987
 msgid "Temp Directory"
 msgstr ""
 
-#: src/ui/ghb.ui:6007
+#: src/ui/ghb.ui:6011
 msgid "Constant Quality fractional granularity"
 msgstr ""
 
-#: src/ui/ghb.ui:6019
+#: src/ui/ghb.ui:6023
 msgid "Use dvdnav (instead of libdvdread)"
 msgstr ""
 
-#: src/ui/ghb.ui:6037
+#: src/ui/ghb.ui:6041
 msgid "Put individual encode logs in same location as movie"
 msgstr ""
 
-#: src/ui/ghb.ui:6057
+#: src/ui/ghb.ui:6061
 msgid "Activity Log Verbosity Level"
 msgstr ""
 
-#: src/ui/ghb.ui:6076
+#: src/ui/ghb.ui:6080
 msgid "Activity Log Longevity"
 msgstr ""
 
-#: src/ui/ghb.ui:6089
+#: src/ui/ghb.ui:6093
 msgid "Scale down High Definition previews"
 msgstr ""
 
-#: src/ui/ghb.ui:6101
+#: src/ui/ghb.ui:6105
 msgid "Automatically Scan DVD when loaded"
 msgstr ""
 
-#: src/ui/ghb.ui:6103
+#: src/ui/ghb.ui:6107
 msgid "Scans the DVD whenever a new disc is loaded"
 msgstr ""
 
-#: src/ui/ghb.ui:6130
+#: src/ui/ghb.ui:6134
 msgid "Activity Window Font Size"
 msgstr ""
 
-#: src/ui/ghb.ui:6148
+#: src/ui/ghb.ui:6152
 msgid "Allow Tweaks"
 msgstr ""
 
-#: src/ui/ghb.ui:6161
+#: src/ui/ghb.ui:6165
 msgid "Allow HandBrake For Dummies"
 msgstr ""
 
-#: src/ui/ghb.ui:6185
+#: src/ui/ghb.ui:6189
 msgid "Rename Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:6229 src/ui/ghb.ui:6363
+#: src/ui/ghb.ui:6233 src/ui/ghb.ui:6367
 msgid "Preset Name:"
 msgstr ""
 
-#: src/ui/ghb.ui:6275
+#: src/ui/ghb.ui:6279
 msgid "New Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:6318
+#: src/ui/ghb.ui:6322
 msgid "Category:"
 msgstr ""
 
-#: src/ui/ghb.ui:6328
+#: src/ui/ghb.ui:6332
 msgid "Set the category that this preset will be shown under."
 msgstr ""
 
-#: src/ui/ghb.ui:6339
+#: src/ui/ghb.ui:6343
 msgid "Category Name:"
 msgstr ""
 
-#: src/ui/ghb.ui:6388
+#: src/ui/ghb.ui:6392
 msgid "Default Preset"
 msgstr ""
 
-#: src/ui/ghb.ui:6390
+#: src/ui/ghb.ui:6394
 msgid "Make this the default Preset when HandBrake starts"
 msgstr ""
 
-#: src/ui/ghb.ui:6429
+#: src/ui/ghb.ui:6433
 msgid "HandBrake Preview"
 msgstr ""
 
-#: src/ui/ghb.ui:6499
+#: src/ui/ghb.ui:6503
 msgid "Select preview frames."
 msgstr ""
 
-#: src/ui/ghb.ui:6514 src/preview.c:167
+#: src/ui/ghb.ui:6518 src/preview.c:170
 msgid ""
 "Encode and play a short sequence of video starting from the current preview "
 "position."
 msgstr ""
 
-#: src/ui/ghb.ui:6527
+#: src/ui/ghb.ui:6531
 msgid "Preview Video Position"
 msgstr ""
 
-#: src/ui/ghb.ui:6540
+#: src/ui/ghb.ui:6544
 msgid "Preview Encode Progress"
 msgstr ""
 
-#: src/ui/ghb.ui:6549
+#: src/ui/ghb.ui:6553
 msgid "Click to toggle full screen mode"
 msgstr ""
 
-#: src/ui/ghb.ui:6564
-msgid "<b>Duration:</b>"
-msgstr ""
-
-#: src/ui/ghb.ui:6572
+#: src/ui/ghb.ui:6576
 msgid "Set the duration of the live preview in seconds."
 msgstr ""
 
-#: src/ui/ghb.ui:6582
+#: src/ui/ghb.ui:6586
 msgid "Source Resolution"
 msgstr ""
 
-#: src/ui/ghb.ui:6585
+#: src/ui/ghb.ui:6589
 msgid "Reset preview window to the source video's resolution"
 msgstr ""
 
-#: src/ui/ghb.ui:6615 src/subtitlehandler.c:1811
+#: src/ui/ghb.ui:6619 src/subtitlehandler.c:1811
 msgid "Edit Subtitles"
 msgstr ""
 
-#: src/ui/ghb.ui:6653
+#: src/ui/ghb.ui:6657
 msgid "Import SRT"
 msgstr ""
 
-#: src/ui/ghb.ui:6654
+#: src/ui/ghb.ui:6658
 msgid "Enable settings to import an SRT subtitle file"
 msgstr ""
 
-#: src/ui/ghb.ui:6661
+#: src/ui/ghb.ui:6665
 msgid "Import SSA"
 msgstr ""
 
-#: src/ui/ghb.ui:6662
+#: src/ui/ghb.ui:6666
 msgid "Enable settings to import an SSA subtitle file"
 msgstr ""
 
-#: src/ui/ghb.ui:6670
+#: src/ui/ghb.ui:6674
 msgid "Embedded Subtitle List"
 msgstr ""
 
-#: src/ui/ghb.ui:6671
+#: src/ui/ghb.ui:6675
 msgid "Enable settings to select embedded subtitles"
 msgstr ""
 
-#: src/ui/ghb.ui:6686 src/ui/ghb.ui:6927
+#: src/ui/ghb.ui:6690 src/ui/ghb.ui:6931
 msgid "Source Track"
 msgstr ""
 
-#: src/ui/ghb.ui:6696
+#: src/ui/ghb.ui:6700
 msgid "List of subtitle tracks available from your source."
 msgstr ""
 
-#: src/ui/ghb.ui:6706 src/ui/ghb.ui:6948
+#: src/ui/ghb.ui:6710 src/ui/ghb.ui:6952
 msgid "Track Name:"
 msgstr ""
 
-#: src/ui/ghb.ui:6718
+#: src/ui/ghb.ui:6722
 msgid ""
 "Set the subtitle track name.\n"
 "\n"
 "Players may use this in the subtitle selection list."
 msgstr ""
 
-#: src/ui/ghb.ui:6740
+#: src/ui/ghb.ui:6744
 msgid "Language"
 msgstr ""
 
-#: src/ui/ghb.ui:6749
+#: src/ui/ghb.ui:6753
 msgid "Character Code"
 msgstr ""
 
-#: src/ui/ghb.ui:6758
+#: src/ui/ghb.ui:6762
 msgid "File:"
 msgstr ""
 
-#: src/ui/ghb.ui:6768
+#: src/ui/ghb.ui:6772
 msgid "Offset (ms)"
 msgstr ""
 
-#: src/ui/ghb.ui:6778
+#: src/ui/ghb.ui:6782
 msgid ""
 "Set the language of this subtitle.\n"
 "This value will be used by players in subtitle menus."
 msgstr ""
 
-#: src/ui/ghb.ui:6790
+#: src/ui/ghb.ui:6794
 msgid ""
 "Set the character code used by the SRT file you are importing.\n"
 "\n"
@@ -2220,60 +2227,60 @@ msgid ""
 "The source's character code is needed in order to perform this translation."
 msgstr ""
 
-#: src/ui/ghb.ui:6811
+#: src/ui/ghb.ui:6815
 msgid "Select the SRT file to import."
 msgstr ""
 
-#: src/ui/ghb.ui:6813
+#: src/ui/ghb.ui:6817
 msgid "Import File"
 msgstr ""
 
-#: src/ui/ghb.ui:6827
+#: src/ui/ghb.ui:6831
 msgid "Adjust the offset in milliseconds between video and SRT timestamps"
 msgstr ""
 
-#: src/ui/ghb.ui:6844 src/subtitlehandler.c:116
+#: src/ui/ghb.ui:6848 src/subtitlehandler.c:116
 msgid "Forced Subtitles Only"
 msgstr ""
 
-#: src/ui/ghb.ui:6858
+#: src/ui/ghb.ui:6862
 msgid "Burn into video"
 msgstr ""
 
-#: src/ui/ghb.ui:6860
+#: src/ui/ghb.ui:6864
 msgid ""
 "Render the subtitle over the video.\n"
 "The subtitle will be part of the video and can not be disabled."
 msgstr ""
 
-#: src/ui/ghb.ui:6868
+#: src/ui/ghb.ui:6872
 msgid "Set Default Track"
 msgstr ""
 
-#: src/ui/ghb.ui:6887 src/audiohandler.c:1508
+#: src/ui/ghb.ui:6891 src/audiohandler.c:1512
 msgid "Edit Audio Track"
 msgstr ""
 
-#: src/ui/ghb.ui:6938
+#: src/ui/ghb.ui:6942
 msgid "List of audio tracks available from your source."
 msgstr ""
 
-#: src/ui/ghb.ui:6960
+#: src/ui/ghb.ui:6964
 msgid ""
 "Set the audio track name.\n"
 "\n"
 "Players may use this in the audio selection list."
 msgstr ""
 
-#: src/ui/ghb.ui:7004
+#: src/ui/ghb.ui:7008
 msgid "Mix"
 msgstr ""
 
-#: src/ui/ghb.ui:7013
+#: src/ui/ghb.ui:7017
 msgid "Sample Rate"
 msgstr ""
 
-#: src/ui/ghb.ui:7035 src/ui/ghb.ui:7183 src/audiohandler.c:1922
+#: src/ui/ghb.ui:7039 src/ui/ghb.ui:7187 src/audiohandler.c:1926
 msgid ""
 "<b>Dynamic Range Compression:</b> Adjust the dynamic range of the output "
 "audio track.\n"
@@ -2284,58 +2291,58 @@ msgid ""
 "sounds louder."
 msgstr ""
 
-#: src/ui/ghb.ui:7051 src/audiohandler.c:1773
+#: src/ui/ghb.ui:7055 src/audiohandler.c:1777
 msgid "Set the audio codec to encode this track with."
 msgstr ""
 
-#: src/ui/ghb.ui:7066 src/audiohandler.c:1787
+#: src/ui/ghb.ui:7070 src/audiohandler.c:1791
 msgid "Bitrate"
 msgstr ""
 
-#: src/ui/ghb.ui:7067
+#: src/ui/ghb.ui:7071
 msgid "Enable bitrate setting"
 msgstr ""
 
-#: src/ui/ghb.ui:7074
+#: src/ui/ghb.ui:7078
 msgid "Enable quality setting"
 msgstr ""
 
-#: src/ui/ghb.ui:7085 src/audiohandler.c:1805
+#: src/ui/ghb.ui:7089 src/audiohandler.c:1809
 msgid "Set the bitrate to encode this track with."
 msgstr ""
 
-#: src/ui/ghb.ui:7095
+#: src/ui/ghb.ui:7099
 msgid ""
 "<b>Quality:</b> For output codec's that support it, adjust the quality of "
 "the output."
 msgstr ""
 
-#: src/ui/ghb.ui:7112
+#: src/ui/ghb.ui:7116
 msgid "00.0"
 msgstr ""
 
-#: src/ui/ghb.ui:7128 src/audiohandler.c:1857
+#: src/ui/ghb.ui:7132 src/audiohandler.c:1861
 msgid "Set the mixdown of the output audio track."
 msgstr ""
 
-#: src/ui/ghb.ui:7139 src/audiohandler.c:1870
+#: src/ui/ghb.ui:7143 src/audiohandler.c:1874
 msgid "Set the sample rate of the output audio track."
 msgstr ""
 
-#: src/ui/ghb.ui:7153 src/audiohandler.c:1891
+#: src/ui/ghb.ui:7157 src/audiohandler.c:1895
 msgid ""
 "<b>Audio Gain:</b> Adjust the amplification or attenuation of the output "
 "audio track."
 msgstr ""
 
 #. Audio Gain Label
-#: src/ui/ghb.ui:7166 src/audiohandler.c:1902
+#: src/ui/ghb.ui:7170 src/audiohandler.c:1906
 msgid "0dB"
 msgstr ""
 
 #. Audio DRC Label
-#: src/ui/ghb.ui:7196 src/audiohandler.c:427 src/audiohandler.c:779
-#: src/audiohandler.c:1190 src/audiohandler.c:1936 src/callbacks.c:5687
+#: src/ui/ghb.ui:7200 src/audiohandler.c:431 src/audiohandler.c:783
+#: src/audiohandler.c:1194 src/audiohandler.c:1940 src/callbacks.c:5737
 #: src/hb-backend.c:192 src/hb-backend.c:205 src/hb-backend.c:217
 #: src/hb-backend.c:242 src/hb-backend.c:325 src/hb-backend.c:337
 #: src/hb-backend.c:349 src/hb-backend.c:410
@@ -2363,41 +2370,41 @@ msgstr ""
 msgid "Encode Progress"
 msgstr ""
 
-#: src/audiohandler.c:439 src/audiohandler.c:775 src/audiohandler.c:1260
+#: src/audiohandler.c:443 src/audiohandler.c:779 src/audiohandler.c:1264
 #, c-format
 msgid "%ddB"
 msgstr ""
 
-#: src/audiohandler.c:751
+#: src/audiohandler.c:755
 msgid "Quality: "
 msgstr ""
 
-#: src/audiohandler.c:758
+#: src/audiohandler.c:762
 #, c-format
 msgid "Bitrate: %dkbps\n"
 msgstr ""
 
-#: src/audiohandler.c:770
+#: src/audiohandler.c:774
 #, c-format
 msgid "%.4gkHz"
 msgstr ""
 
-#: src/audiohandler.c:785
+#: src/audiohandler.c:789
 #, c-format
 msgid "<small>%d - %s (%.4gkHz)</small>"
 msgstr ""
 
-#: src/audiohandler.c:790
+#: src/audiohandler.c:794
 #, c-format
 msgid "Bitrate: %.4gkbps"
 msgstr ""
 
-#: src/audiohandler.c:796
+#: src/audiohandler.c:800
 #, c-format
 msgid "<small>Passthru</small>"
 msgstr ""
 
-#: src/audiohandler.c:805
+#: src/audiohandler.c:809
 #, c-format
 msgid ""
 "%sGain: %s\n"
@@ -2405,327 +2412,357 @@ msgid ""
 "Track Name: %s"
 msgstr ""
 
-#: src/audiohandler.c:810
+#: src/audiohandler.c:814
 #, c-format
 msgid ""
 "%sGain: %s\n"
 "DRC: %s"
 msgstr ""
 
-#: src/audiohandler.c:1416
+#: src/audiohandler.c:1420
 msgid "Add Audio Track"
 msgstr ""
 
-#: src/audiohandler.c:1830
+#: src/audiohandler.c:1834
 msgid ""
 "<b>Audio Quality:</b>\n"
 "For encoders that support it, adjust the quality of the output."
 msgstr ""
 
-#: src/audiohandler.c:1953
+#: src/audiohandler.c:1957
 msgid "Remove this audio encoder"
 msgstr ""
 
-#: src/callbacks.c:279
+#: src/callbacks.c:282
 msgid "An encode is in progress."
 msgstr ""
 
-#: src/callbacks.c:1107 src/callbacks.c:1118 src/callbacks.c:1774
+#: src/callbacks.c:1110 src/callbacks.c:1121 src/callbacks.c:1775
 msgid "Not Selected"
 msgstr ""
 
-#: src/callbacks.c:1116
+#: src/callbacks.c:1119
 msgid "Detected DVD devices:"
 msgstr ""
 
 #. This needs to be in scanning and working since scanning
 #. happens fast enough that it can be missed
-#: src/callbacks.c:1443 src/callbacks.c:4687
+#: src/callbacks.c:1444 src/callbacks.c:4688
 msgid "Scanning ..."
 msgstr ""
 
-#: src/callbacks.c:1475 src/callbacks.c:1476 src/callbacks.c:1498
-#: src/callbacks.c:1499
+#: src/callbacks.c:1476 src/callbacks.c:1477 src/callbacks.c:1499
+#: src/callbacks.c:1500
 msgid "Stop Scan"
 msgstr ""
 
-#: src/callbacks.c:1855
+#: src/callbacks.c:1856
 msgid "Open Source Directory"
 msgstr ""
 
-#: src/callbacks.c:1858 src/chapters.c:483 src/ghb-file-button.c:222
-#: src/presets.c:2254 src/queuehandler.c:1469
+#: src/callbacks.c:1859 src/chapters.c:483 src/ghb-file-button.c:222
+#: src/presets.c:2268 src/queuehandler.c:1469
 msgid "_Open"
 msgstr ""
 
-#: src/callbacks.c:1859 src/callbacks.c:2124 src/chapters.c:456
-#: src/chapters.c:484 src/ghb-file-button.c:355 src/presets.c:2255
-#: src/presets.c:2370 src/queuehandler.c:1387 src/queuehandler.c:1470
+#: src/callbacks.c:1860 src/callbacks.c:2125 src/chapters.c:456
+#: src/chapters.c:484 src/ghb-file-button.c:355 src/presets.c:2269
+#: src/presets.c:2384 src/queuehandler.c:1387 src/queuehandler.c:1470
 msgid "_Cancel"
 msgstr ""
 
-#: src/callbacks.c:1866
+#: src/callbacks.c:1867
 msgid "Recursively scan directories"
 msgstr ""
 
-#: src/callbacks.c:1878
+#: src/callbacks.c:1879
 msgid "Single Title"
 msgstr ""
 
-#: src/callbacks.c:2235 src/callbacks.c:2379
+#: src/callbacks.c:2236 src/callbacks.c:2380
 msgid "FPS"
 msgstr ""
 
-#: src/callbacks.c:2239
+#: src/callbacks.c:2240
 #, c-format
 msgid "Dolby Vision %d.%d"
 msgstr ""
 
-#: src/callbacks.c:2243 src/callbacks.c:2246
+#: src/callbacks.c:2244 src/callbacks.c:2247
 msgid "HDR10+"
 msgstr ""
 
-#: src/callbacks.c:2248
+#: src/callbacks.c:2249
 msgid "HDR10"
 msgstr ""
 
-#: src/callbacks.c:2250
+#: src/callbacks.c:2251
 msgid "HDR"
 msgstr ""
 
-#: src/callbacks.c:2252
+#: src/callbacks.c:2253
 msgid "SDR"
 msgstr ""
 
 #. TRANSLATORS: This is the bit depth of the video
-#: src/callbacks.c:2260
+#: src/callbacks.c:2261
 #, c-format
 msgid "%d-bit"
 msgstr ""
 
-#: src/callbacks.c:2282
+#: src/callbacks.c:2283
 msgid "Audio Track"
 msgid_plural "Audio Tracks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/callbacks.c:2285
+#: src/callbacks.c:2286
 msgid "Subtitle Track"
 msgid_plural "Subtitle Tracks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/callbacks.c:2383
+#: src/callbacks.c:2384
 msgid "CFR"
 msgstr ""
 
-#: src/callbacks.c:2387
+#: src/callbacks.c:2388
 msgid "PFR"
 msgstr ""
 
-#: src/callbacks.c:2391
+#: src/callbacks.c:2392
 msgid "VFR"
 msgstr ""
 
-#: src/callbacks.c:2433
+#: src/callbacks.c:2434
 #, c-format
 msgid "+ %d more audio track"
 msgid_plural "+ %d more audio tracks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/callbacks.c:2464 src/queuehandler.c:587 src/queuehandler.c:1022
+#: src/callbacks.c:2465 src/queuehandler.c:587 src/queuehandler.c:1022
 #: src/subtitlehandler.c:415 src/subtitlehandler.c:1297
 msgid "Foreign Audio Scan"
 msgstr ""
 
-#: src/callbacks.c:2467 src/callbacks.c:2499 src/queuehandler.c:590
+#: src/callbacks.c:2468 src/callbacks.c:2500 src/queuehandler.c:590
 #: src/queuehandler.c:627
 #, c-format
 msgid ", Forced Only"
 msgstr ""
 
-#: src/callbacks.c:2471 src/callbacks.c:2503 src/queuehandler.c:594
+#: src/callbacks.c:2472 src/callbacks.c:2504 src/queuehandler.c:594
 #: src/queuehandler.c:631
 #, c-format
 msgid ", Burned"
 msgstr ""
 
-#: src/callbacks.c:2475 src/callbacks.c:2507 src/queuehandler.c:598
+#: src/callbacks.c:2476 src/callbacks.c:2508 src/queuehandler.c:598
 #: src/queuehandler.c:635
 #, c-format
 msgid ", Default"
 msgstr ""
 
-#: src/callbacks.c:2513
+#: src/callbacks.c:2514
 #, c-format
 msgid "+ %d more subtitle track"
 msgid_plural "+ %d more subtitle tracks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/callbacks.c:2668
+#: src/callbacks.c:2669
 msgid "storage"
 msgstr ""
 
-#: src/callbacks.c:2669
+#: src/callbacks.c:2670
 msgid "display"
 msgstr ""
 
-#: src/callbacks.c:2670
+#: src/callbacks.c:2671
 msgid "Pixel Aspect Ratio"
 msgstr ""
 
-#: src/callbacks.c:2671
+#: src/callbacks.c:2672
 msgid "Display Aspect Ratio"
 msgstr ""
 
-#: src/callbacks.c:2806 src/hb-backend.c:2315 src/hb-backend.c:2436
+#: src/callbacks.c:2807 src/hb-backend.c:2315 src/hb-backend.c:2436
 #: src/hb-backend.c:2448
 msgid "No Title Found"
 msgstr ""
 
-#: src/callbacks.c:2807
+#: src/callbacks.c:2808
 msgid "New Video"
 msgstr ""
 
-#: src/callbacks.c:3803
+#: src/callbacks.c:3804
 msgid "Settings Changed"
 msgstr ""
 
-#: src/callbacks.c:3804
+#: src/callbacks.c:3805
 msgid "You must restart HandBrake now."
 msgstr ""
 
-#: src/callbacks.c:3831 src/callbacks.c:3841 src/callbacks.c:3859
-#: src/callbacks.c:3908
+#: src/callbacks.c:3832 src/callbacks.c:3842 src/callbacks.c:3860
+#: src/callbacks.c:3909
 #, c-format
 msgid "%s in %d seconds…"
 msgstr ""
 
-#: src/callbacks.c:4114
+#: src/callbacks.c:4115
 msgid "Stop Encoding?"
 msgstr ""
 
-#: src/callbacks.c:4115 src/callbacks.c:4140 src/queuehandler.c:1701
+#: src/callbacks.c:4116 src/callbacks.c:4141 src/queuehandler.c:1701
 msgid "Your movie will be lost if you don't continue encoding."
 msgstr ""
 
-#: src/callbacks.c:4116 src/queuehandler.c:1626
+#: src/callbacks.c:4117 src/queuehandler.c:1626
 msgid "Cancel Current and Stop"
 msgstr ""
 
-#: src/callbacks.c:4116
+#: src/callbacks.c:4117
 msgid "Cancel Current, Start Next"
 msgstr ""
 
-#: src/callbacks.c:4117
+#: src/callbacks.c:4118
 msgid "Finish Current and Stop"
 msgstr ""
 
-#: src/callbacks.c:4117 src/callbacks.c:4141 src/queuehandler.c:1702
+#: src/callbacks.c:4118 src/callbacks.c:4142 src/queuehandler.c:1702
 msgid "Continue Encoding"
 msgstr ""
 
-#: src/callbacks.c:4139
+#: src/callbacks.c:4140
 msgid "Quit HandBrake?"
 msgstr ""
 
-#: src/callbacks.c:4141
+#: src/callbacks.c:4142
 msgid "Cancel All and Quit"
 msgstr ""
 
-#: src/callbacks.c:4307
+#: src/callbacks.c:4308
 #, c-format
 msgid "%d encode pending"
 msgid_plural "%d encodes pending"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/callbacks.c:4366 src/callbacks.c:4434
+#: src/callbacks.c:4367 src/callbacks.c:4435
 #, c-format
 msgid "job %d of %d, "
 msgstr ""
 
-#: src/callbacks.c:4376
+#: src/callbacks.c:4377
 #, c-format
 msgid "pass %d (subtitle scan) of %d, "
 msgstr ""
 
-#: src/callbacks.c:4381
+#: src/callbacks.c:4382
 #, c-format
 msgid "pass %d of %d, "
 msgstr ""
 
-#: src/callbacks.c:4394
+#: src/callbacks.c:4395
 #, c-format
 msgid "Encoding: %s%s%.2f %% (%.2f fps, avg %.2f fps, ETA %02dh%02dm%02ds)"
 msgstr ""
 
-#: src/callbacks.c:4404 src/callbacks.c:4444
+#: src/callbacks.c:4405 src/callbacks.c:4445
 #, c-format
 msgid "Encoding: %s%s%.2f %% (ETA %02dh%02dm%02ds)"
 msgstr ""
 
-#: src/callbacks.c:4414 src/callbacks.c:4453
+#: src/callbacks.c:4415 src/callbacks.c:4454
 #, c-format
 msgid "Encoding: %s%s%.2f %%"
 msgstr ""
 
-#: src/callbacks.c:4440
+#: src/callbacks.c:4441
 #, c-format
 msgid "Searching for start time, "
 msgstr ""
 
-#: src/callbacks.c:4607
+#: src/callbacks.c:4608
 #, c-format
 msgid "Scanning title %d of %d..."
 msgstr ""
 
-#: src/callbacks.c:4611
+#: src/callbacks.c:4612
 #, c-format
 msgid "Scanning title %d of %d preview %d..."
 msgstr ""
 
-#: src/callbacks.c:4698
+#: src/callbacks.c:4699
 msgid "Paused"
 msgstr ""
 
-#: src/callbacks.c:4725
+#: src/callbacks.c:4726
 msgid "Encode Done!"
 msgstr ""
 
-#: src/callbacks.c:4731
+#: src/callbacks.c:4732
 msgid "Encode Canceled."
 msgstr ""
 
-#: src/callbacks.c:4736
+#: src/callbacks.c:4737
 msgid "Encode Failed."
 msgstr ""
 
-#: src/callbacks.c:4778
+#: src/callbacks.c:4784
 msgid "Muxing: This may take a while..."
 msgstr ""
 
-#: src/callbacks.c:5700 src/callbacks.c:5707 src/callbacks.c:5715
+#: src/callbacks.c:5319
+#, c-format
+msgid ""
+"“%s” is not a valid directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to "
+"use the default temporary directory on the next launch."
+msgstr ""
+
+#: src/callbacks.c:5325
+#, c-format
+msgid ""
+"“%s” is not a writable directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to "
+"use the default temporary directory on the next launch."
+msgstr ""
+
+#: src/callbacks.c:5335
+msgid "_Open Preferences"
+msgstr ""
+
+#: src/callbacks.c:5335
+msgid "_Reset and Quit"
+msgstr ""
+
+#: src/callbacks.c:5336
+msgid "Custom Temporary Directory Unavailable"
+msgstr ""
+
+#: src/callbacks.c:5750 src/callbacks.c:5757 src/callbacks.c:5765
 msgid "Your encode is complete."
 msgstr ""
 
-#: src/callbacks.c:5701
+#: src/callbacks.c:5751
 msgid "Quitting HandBrake"
 msgstr ""
 
-#: src/callbacks.c:5708
+#: src/callbacks.c:5758
 msgid "Putting computer to sleep"
 msgstr ""
 
-#: src/callbacks.c:5716
+#: src/callbacks.c:5766
 msgid "Shutting down the computer"
 msgstr ""
 
 #. Add filters
-#: src/callbacks.c:5830 src/chapters.c:458 src/chapters.c:486
-#: src/presets.c:2257 src/queuehandler.c:1473
+#: src/callbacks.c:5880 src/chapters.c:458 src/chapters.c:486
+#: src/presets.c:2271 src/queuehandler.c:1473
 msgid "All Files"
 msgstr ""
 
@@ -3331,23 +3368,23 @@ msgstr ""
 msgid "Preset Name"
 msgstr ""
 
-#: src/presets.c:1318
+#: src/presets.c:1315
 msgid "ghb_presets_menu_init: Failed to find presets folder."
 msgstr ""
 
-#: src/presets.c:1493
+#: src/presets.c:1491
 msgid "Failed to find parent folder when adding child."
 msgstr ""
 
-#: src/presets.c:1980
+#: src/presets.c:1994
 msgid "Load backup presets"
 msgstr ""
 
-#: src/presets.c:1980
+#: src/presets.c:1994
 msgid "Get me out of here!"
 msgstr ""
 
-#: src/presets.c:1981
+#: src/presets.c:1995
 msgid ""
 "Presets found are newer than what is supported by this version of "
 "HandBrake!\n"
@@ -3355,68 +3392,68 @@ msgid ""
 "Would you like to continue?"
 msgstr ""
 
-#: src/presets.c:2161 src/presets.c:2543 src/title-add.c:124
+#: src/presets.c:2175 src/presets.c:2557 src/title-add.c:124
 #: src/title-add.c:134
 msgid "Overwrite"
 msgstr ""
 
-#: src/presets.c:2162 src/presets.c:2544
+#: src/presets.c:2176 src/presets.c:2558
 msgid "Overwrite Preset?"
 msgstr ""
 
-#: src/presets.c:2163 src/presets.c:2545
+#: src/presets.c:2177 src/presets.c:2559
 #, c-format
 msgid "The preset “%s” already exists. Do you want to overwrite it?"
 msgstr ""
 
-#: src/presets.c:2252
+#: src/presets.c:2266
 msgid "Import Preset"
 msgstr ""
 
-#: src/presets.c:2258
+#: src/presets.c:2272
 msgid "Presets (*.json)"
 msgstr ""
 
-#: src/presets.c:2367
+#: src/presets.c:2381
 msgid "Export Preset"
 msgstr ""
 
-#: src/presets.c:2768
+#: src/presets.c:2782
 msgid "_Delete"
 msgstr ""
 
-#: src/presets.c:2769
+#: src/presets.c:2783
 msgid "Delete Folder?"
 msgstr ""
 
-#: src/presets.c:2769
+#: src/presets.c:2783
 msgid "Delete Preset?"
 msgstr ""
 
-#: src/presets.c:2770
+#: src/presets.c:2784
 #, c-format
 msgid ""
 "Are you sure you want to delete “%s”?\n"
 "Deleted items cannot be recovered."
 msgstr ""
 
-#: src/preview.c:154
+#: src/preview.c:157
 msgid "Pause Preview"
 msgstr ""
 
-#: src/preview.c:158
+#: src/preview.c:161
 msgid "Stop Encoding Preview"
 msgstr ""
 
-#: src/preview.c:162
+#: src/preview.c:165
 msgid "Play Preview"
 msgstr ""
 
-#: src/preview.c:288
+#: src/preview.c:291
 msgid "Playback Error"
 msgstr ""
 
-#: src/preview.c:291
+#: src/preview.c:294
 msgid "The video could not be played. For more details, see the Activity Log."
 msgstr ""
 
@@ -3693,7 +3730,7 @@ msgstr ""
 
 #: src/title-add.c:104
 #, c-format
-msgid "“%s” is is not a valid directory."
+msgid "“%s” is not a valid directory."
 msgstr ""
 
 #: src/title-add.c:113

@@ -1659,7 +1659,7 @@ msgstr ""
 "Aghjunghje« Analisa di traccia audio straniera » quandu a traccia audio predefinita hè in a vostra lingua preferita.\n"
 "  Stu passu ricerca e corte sequenze di traccia audio straniera per pruvedele sottutituli.\n"
 "\n"
-"  St'ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
+"  St’ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
 
 #: src/ui/ghb.ui:4827
 msgid "Add subtitle track if default audio is foreign"
@@ -1675,7 +1675,7 @@ msgid ""
 msgstr ""
 "Quandu a traccia audio predefinita ùn hè micca in a vostra lingua preferita, aghjunghje una traccia di sottutitulu.\n"
 "\n"
-"St'ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
+"St’ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
 
 #: src/ui/ghb.ui:4839
 msgid "Add Closed Captions when available"
