@@ -51,7 +51,7 @@ jobs:
             The HandBrake Bot
 
   discussion-greeting:
-    if: github.event_name == 'discussion'
+    if: github.event_name == 'discussion' && github.event.action == 'created'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/github-script@v9
