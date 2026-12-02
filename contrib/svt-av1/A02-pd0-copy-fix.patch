@@ -1,0 +1,30 @@
+From a8f68e42048a03423168e32f85a2b7242d9ade4a Mon Sep 17 00:00:00 2001
+From: Nomis101 <Nomis101@web.de>
+Date: Sun, 22 Nov 2026 20:01:37 +0100
+Subject: [PATCH] PD0: don't copy source samples into the neighbour arrays when
+ intra is skipped
+
+md_encode_block_pd0() copies source samples into ctx->recon_neigh_y whenever pd0_use_src_samples is set (all-intra or HBD MD pictures). The PD0 neighbour arrays are only assigned in svt_aom_init_sb_data() when intra is not skipped,
+and with --hbd-mds 1 the PD1 path never assigns the 8-bit recon_neigh_y either.
+
+On an inter picture with skip_intra set, a mode decision thread that has not yet processed an intra-enabled SB therefore dereferences a NULL recon_neigh_y (SIGSEGV in svt_aom_pick_partition_pd0, fault address 0x10 =
+offsetof(NeighborArrayUnit, top_array)). If the thread did process one before, it writes into a stale neighbour array of a previous picture.
+
+The samples are only used for intra prediction, so skip the copy when intra is skipped, matching mode_decision_update_neighbor_arrays_pd0().
+---
+ Source/Lib/Codec/product_coding_loop.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/Source/Lib/Codec/product_coding_loop.c b/Source/Lib/Codec/product_coding_loop.c
+index 303ae8f9d..18124dee2 100644
+--- a/Source/Lib/Codec/product_coding_loop.c
++++ b/Source/Lib/Codec/product_coding_loop.c
+@@ -8571,7 +8571,7 @@ static void md_encode_block_pd0(PictureControlSet* pcs, ModeDecisionContext* ctx
+ 
+     generate_md_stage_0_cand_pd0(ctx, &fast_candidate_total_count, pcs);
+ 
+-    if (ctx->pd0_use_src_samples) {
++    if (ctx->pd0_use_src_samples && !ctx->skip_intra) {
+         uint8_t* src_y = input_pic->y_buffer + input_origin_index;
+         memcpy(
+             svt_aom_na_top_ptr(ctx->recon_neigh_y, ctx->blk_org_x), src_y - input_pic->y_stride, ctx->blk_geom->bwidth);
