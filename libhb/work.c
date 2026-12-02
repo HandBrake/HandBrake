@@ -1692,14 +1692,13 @@ static void sanitize_dynamic_hdr_metadata_passthru(hb_job_t *job)
 #endif
     }
 
-#if HB_PROJECT_FEATURE_QSV
-    // QSV decoder does not propagate
+    // QSV and AMF decoders does not propagate
     // the dynamic hdr side data
     if (job->passthru_dynamic_hdr_metadata)
     {
         job->hw_decode &= ~HB_DECODE_QSV;
+        job->hw_decode &= ~HB_DECODE_AMFDEC;
     }
-#endif
 }
 
 /**
