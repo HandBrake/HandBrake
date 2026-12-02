@@ -413,6 +413,13 @@ int encavcodecInit( hb_work_object_t * w, hb_job_t * job )
                     codec_name = "vp9_vaapi";
                     break;
 #endif
+#if HB_PROJECT_FEATURE_QSV
+                case HB_VCODEC_FFMPEG_QSV_VP9:
+                case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+                    hb_log("encavcodecInit: VP9 (Intel Quick Sync Video)");
+                    codec_name = "vp9_qsv";
+                    break;
+#endif
                 default:
                     hb_log("encavcodecInit: VP9 (libvpx)");
                     codec_name = "libvpx-vp9";
@@ -736,7 +743,8 @@ int encavcodecInit( hb_work_object_t * w, hb_job_t * job )
 
         //Set constant quality for libvpx
         if ( w->codec_param == AV_CODEC_ID_VP8 ||
-             w->codec_param == AV_CODEC_ID_VP9 )
+             (w->codec_param == AV_CODEC_ID_VP9 &&
+              !(job->vcodec & HB_VCODEC_QSV_MASK)) )
         {
             if (w->codec_param == AV_CODEC_ID_VP9 && job->vquality == 0)
             {
@@ -2071,6 +2079,8 @@ static int apply_encoder_preset(int vcodec, AVCodecContext *context,
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             preset = hb_map_qsv_preset_name(preset);
             av_dict_set( av_opts, "preset", preset, 0);
             hb_log("encavcodec: encoding with preset %s", preset);
@@ -2273,6 +2283,8 @@ const char* const* hb_av_preset_get_names(int encoder)
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             return hb_qsv_preset_get_names();
 #endif
 
@@ -2420,10 +2432,12 @@ const int* hb_av_get_pix_fmts(int encoder, const char *profile)
         case HB_VCODEC_FFMPEG_QSV_H264:
         case HB_VCODEC_FFMPEG_QSV_H265:
         case HB_VCODEC_FFMPEG_QSV_AV1:
+        case HB_VCODEC_FFMPEG_QSV_VP9:
             return qsv_pix_formats;
 
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             return qsv_10bit_pix_formats;
 
         case HB_VCODEC_FFMPEG_MPEG2:
