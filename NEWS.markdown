@@ -94,7 +94,7 @@ Download available from Microsoft:
   - Added a preference to set the default range selection in the UI
   - Added a way to manually add a "Stop" action to the queue
   - Added support for selecting audio filters per track
-  - Redesigned Filters Tab to accomondate new and future filters
+  - Redesigned Filters Tab to accommodate new and future filters
   - Enabled proper VideoToolbox VBV options on macOS 27 and later
   - Enabled a new VideoToolbox "Constant Quality Factor" rate control mode on macOS 27
   - Enabled Core audio HE-AAC encoder quality based rate control
@@ -104,7 +104,7 @@ Download available from Microsoft:
 ### Windows
 
   - Minor UI visual refresh including usability and accessibility changes throughout the entire UI
-  - Redesigned Filters Tab to accomondate new and future filters
+  - Redesigned Filters Tab to accommodate new and future filters
   - Added option for showing crop boundaries on the Preview Window
   - Added support for NVEnc and NVDEC on Nvidia ARM devices
   - Added support for selecting audio filters per track
