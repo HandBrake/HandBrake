@@ -1118,7 +1118,8 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
                 }
             }
         }
-        if (HB_CHECK_MFX_VERSION(version, 1, 8))
+        // VP9 hardware encode supports CBR, VBR and CQP only
+        if (HB_CHECK_MFX_VERSION(version, 1, 8) && info->codec_id != MFX_CODEC_VP9)
         {
             init_video_param(&inputParam);
             inputParam.mfx.CodecId           = info->codec_id;
@@ -3653,11 +3654,11 @@ void hb_qsv_video_quality_get_limits(uint32_t codec, float *low, float *high,
 
             case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             case HB_VCODEC_FFMPEG_QSV_VP9:
-                if (details->hb_qsv_info_vp9 != NULL) caps = details->hb_qsv_info_vp9->capabilities;
+                // CQP only, QP range is 0-255
                 *direction   = 1;
                 *granularity = 1.;
-                *low         = (caps & HB_QSV_CAP_RATECONTROL_ICQ) ? 1. : 0.;
-                *high        = 51.;
+                *low         = 0.;
+                *high        = 255.;
                 break;
 
             case HB_VCODEC_FFMPEG_QSV_H264:
