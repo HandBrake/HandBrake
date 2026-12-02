@@ -78,6 +78,18 @@ class FlatpakManifest:
             self.build_path += ['/usr/lib/sdk/llvm22/bin'];
             self.ld_path    += ['/usr/lib/sdk/llvm22/lib'];
 
+        if "vce" in features:
+            self.manifest.setdefault("add-extensions", OrderedDict())["org.freedesktop.Platform.amd.amf"] = OrderedDict([
+               ("directory", "lib/amf"),
+               ("version", "26.08"),
+               ("add-ld-path", "."),
+               ("autodelete", False),
+               ("no-autodownload", True),
+               ("download-if", "have-kernel-module-amdgpu"),
+               ("autoprune-unless", "have-kernel-module-amdgpu"),
+            ])
+            self.hbmodule.setdefault("post-install", []).append("install -d /app/lib/amf")
+
         if "libdovi" in features:
             self.extensions += ['org.freedesktop.Sdk.Extension.rust-stable'];
             self.build_path += ['/usr/lib/sdk/rust-stable/bin'];
