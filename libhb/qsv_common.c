@@ -1780,9 +1780,13 @@ static void log_decoder_capabilities(const int log_level, const hb_qsv_adapter_d
         strcat(buffer, " av1 (8bit: yes, 10bit: yes)");
     }
 
-    if (hb_qsv_decode_vp9_is_supported(adapter_details->index))
+    if (hb_qsv_decode_vp9_10_bit_is_supported(adapter_details->index))
     {
         strcat(buffer, " vp9 (8bit: yes, 10bit: yes)");
+    }
+    else if (hb_qsv_decode_vp9_is_supported(adapter_details->index))
+    {
+        strcat(buffer, " vp9 (8bit: yes, 10bit: no)");
     }
 
     if (hb_qsv_decode_vvc_is_supported(adapter_details->index))
@@ -2126,15 +2130,40 @@ int hb_qsv_decode_h265_10_bit_is_supported(int adapter_index)
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G6;
 }
 
+// Several MFX platforms are mapped to a newer generation than their media
+// engine, so a few capabilities need the exact platform code name
+static int hb_qsv_platform_is(int adapter_index, int codename)
+{
+    const hb_qsv_adapter_details_t *details = hb_qsv_get_adapters_details_by_index(adapter_index);
+    return details != NULL && details->platform.CodeName == codename;
+}
+
 int hb_qsv_decode_av1_is_supported(int adapter_index)
 {
+    // Elkhart Lake and Jasper Lake are mapped to Tiger Lake, but have no AV1 decoder
+    if (hb_qsv_platform_is(adapter_index, MFX_PLATFORM_ELKHARTLAKE) ||
+        hb_qsv_platform_is(adapter_index, MFX_PLATFORM_JASPERLAKE))
+    {
+        return 0;
+    }
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G8;
 }
 
 int hb_qsv_decode_vp9_is_supported(int adapter_index)
 {
-    // Fixed function VP9 decode (8 and 10 bit 4:2:0) starts with Kaby Lake
+    // Fixed function VP9 decode (8 bit 4:2:0) starts with Kaby Lake
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G6;
+}
+
+int hb_qsv_decode_vp9_10_bit_is_supported(int adapter_index)
+{
+    // Apollo Lake and Gemini Lake are mapped to Kaby Lake, but only decode 8 bit VP9
+    if (hb_qsv_platform_is(adapter_index, MFX_PLATFORM_APOLLOLAKE) ||
+        hb_qsv_platform_is(adapter_index, MFX_PLATFORM_GEMINILAKE))
+    {
+        return 0;
+    }
+    return hb_qsv_decode_vp9_is_supported(adapter_index);
 }
 
 int hb_qsv_decode_vvc_is_supported(int adapter_index)
@@ -2183,12 +2212,15 @@ int hb_qsv_decode_is_codec_supported(int adapter_index, int video_codec_param, i
             break;
         case AV_CODEC_ID_VP9:
             if (pix_fmt == AV_PIX_FMT_NV12     ||
-                pix_fmt == AV_PIX_FMT_P010LE   ||
                 pix_fmt == AV_PIX_FMT_YUV420P  ||
-                pix_fmt == AV_PIX_FMT_YUVJ420P ||
-                pix_fmt == AV_PIX_FMT_YUV420P10)
+                pix_fmt == AV_PIX_FMT_YUVJ420P)
             {
                 return hb_qsv_decode_vp9_is_supported(adapter_index);
+            }
+            else if (pix_fmt == AV_PIX_FMT_P010LE ||
+                     pix_fmt == AV_PIX_FMT_YUV420P10)
+            {
+                return hb_qsv_decode_vp9_10_bit_is_supported(adapter_index);
             }
             break;
         case AV_CODEC_ID_VVC:
