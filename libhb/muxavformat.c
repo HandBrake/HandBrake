@@ -443,6 +443,8 @@ static int avformatInit( hb_mux_object_t * m )
         case HB_VCODEC_FFMPEG_VP9:
         case HB_VCODEC_FFMPEG_VP9_10BIT:
         case HB_VCODEC_FFMPEG_VAAPI_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             track->st->codecpar->codec_id = AV_CODEC_ID_VP9;
             break;
 
