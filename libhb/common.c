@@ -1939,9 +1939,12 @@ float hb_video_quality_get_default(uint32_t codec)
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+            return 25.;
+
+        // CQP only, QP range is 0-255, roughly 4 x the libvpx CRF default of 31
         case HB_VCODEC_FFMPEG_QSV_VP9:
         case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
-            return 25.;
+            return 124.;
 
         case HB_VCODEC_FFMPEG_VAAPI_VP8:
         case HB_VCODEC_FFMPEG_VAAPI_VP9:
