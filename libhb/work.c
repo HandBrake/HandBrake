@@ -1542,6 +1542,59 @@ static void update_dolby_vision_level(hb_job_t *job)
     job->dovi.dv_level = hb_dovi_level(job->width, pps, max_rate, 1);
 }
 
+static void sanitize_stereo_3d(hb_job_t *job)
+{
+    int angle = 0, hflip = 0;
+    int crop_top = 0, crop_bottom = 0, crop_left = 0, crop_right = 0;
+
+    hb_filter_object_t *filter = hb_filter_find(job->list_filter, HB_FILTER_ROTATE);
+    if (filter != NULL)
+    {
+        hb_dict_t *settings = filter->settings;
+        if (settings != NULL)
+        {
+            angle = hb_dict_get_int(settings, "angle");
+            hflip = hb_dict_get_int(settings, "hflip");
+        }
+    }
+
+    filter = hb_filter_find(job->list_filter, HB_FILTER_CROP_SCALE);
+    if (filter != NULL)
+    {
+        hb_dict_t *settings = filter->settings;
+        if (settings != NULL)
+        {
+            hb_geometry_crop_t title_geo = {0};
+            title_geo.geometry = job->title->geometry;
+
+            if (angle || hflip)
+            {
+                hb_rotate_geometry(&title_geo, &title_geo, angle, hflip);
+            }
+
+            crop_top    = hb_dict_get_int(settings, "crop-top");
+            crop_bottom = hb_dict_get_int(settings, "crop-bottom");
+            crop_left   = hb_dict_get_int(settings, "crop-left");
+            crop_right  = hb_dict_get_int(settings, "crop-right");
+
+            if (job->stereo_3d.type == HB_STEREO3D_SIDEBYSIDE &&
+                (crop_left  >= title_geo.geometry.width / 2 ||
+                 crop_right >= title_geo.geometry.width / 2))
+            {
+                job->stereo_3d.type = HB_STEREO3D_UNSET;
+                job->spherical_mapping.projection = HB_SPHERICAL_UNSET;
+            }
+            else if (job->stereo_3d.type == HB_STEREO3D_TOPBOTTOM &&
+                     (crop_top    >= title_geo.geometry.height / 2 ||
+                      crop_bottom >= title_geo.geometry.height / 2))
+            {
+                job->stereo_3d.type = HB_STEREO3D_UNSET;
+                job->spherical_mapping.projection = HB_SPHERICAL_UNSET;
+            }
+        }
+    }
+}
+
 static void sanitize_dynamic_hdr_metadata_passthru(hb_job_t *job)
 {
     hb_list_t *list = job->list_filter;
@@ -1777,6 +1830,7 @@ static void do_job(hb_job_t *job)
 
         sanitize_filter_list_pre(job, title->geometry);
         sanitize_dynamic_hdr_metadata_passthru(job);
+        sanitize_stereo_3d(job);
 
         job->hw_pix_fmt = AV_PIX_FMT_NONE;
 
