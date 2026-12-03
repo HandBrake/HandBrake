@@ -434,7 +434,8 @@ static GhbBinding widget_bindings[] =
     {"PresetCategory", "active-id", "new", "PresetCategoryEntryLabel", "visible"},
     {"DiskFreeCheck", "active", NULL, "DiskFreeLimitGB", "sensitive"},
     {"LimitMaxDuration", "active", NULL, "MaxTitleDuration", "sensitive"},
-    {"SendFileTo", "active", NULL, "SendFileToTarget", "sensitive"}
+    {"SendFileTo", "active", NULL, "SendFileToTarget", "sensitive"},
+    {"QueueDoneCommand", "active", NULL, "QueueDoneCommandTarget", "sensitive"}
 };
 
 void
@@ -4477,6 +4478,7 @@ flatpak_spawn_disallowed (GDBusConnection *connection, const char *name,
                           gpointer user_data)
 {
     gtk_widget_set_sensitive(ghb_builder_widget("SendFileTo"), FALSE);
+    gtk_widget_set_sensitive(ghb_builder_widget("QueueDoneCommand"), FALSE);
     g_bus_unwatch_name(flatpak_spawn_watch_id);
 }
 
