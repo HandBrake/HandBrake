@@ -3,9 +3,9 @@ __deps__ := LIBUDFREAD
 $(eval $(call import.MODULE.defs,LIBBLURAY,libbluray,$(__deps__)))
 $(eval $(call import.CONTRIB.defs,LIBBLURAY))
 
-LIBBLURAY.FETCH.url     = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/libbluray-1.5.1.tar.bz2
-LIBBLURAY.FETCH.url    += https://code.videolan.org/videolan/libbluray/-/archive/1.5.1/libbluray-1.5.1.tar.bz2
-LIBBLURAY.FETCH.sha256  = 0f415b559d7f074ba78db259f61c3c61458057263a0181aaafdee1856b0fb17f
+LIBBLURAY.FETCH.url     = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/libbluray-1.5.2.tar.bz2
+LIBBLURAY.FETCH.url    += https://code.videolan.org/videolan/libbluray/-/archive/1.5.2/libbluray-1.5.2.tar.bz2
+LIBBLURAY.FETCH.sha256  = c7e2d9946132335fd19390831df289a5a6bcc32c432d6661a01da24c0817c072
 
 LIBBLURAY.build_dir             = build/
 LIBBLURAY.CONFIGURE.exe         = $(MESON.exe) setup
