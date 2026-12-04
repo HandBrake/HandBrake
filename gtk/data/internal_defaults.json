@@ -122,6 +122,8 @@
         "NotifyOnEncodeDone": false,
         "NotifyOnQueueDone": true,
         "CustomNotificationMessage": "",
+        "QueueDoneCommand": false,
+        "QueueDoneCommandTarget": "",
         "SrtDir": "",
         "window_width": 1,
         "window_height": 1,
