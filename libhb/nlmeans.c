@@ -86,7 +86,8 @@
 
 #define NLMEANS_STRENGTH_MAX 63
 #define NLMEANS_PATCH_SIZE_MAX 15
-#define NLMEANS_FRAMES_MAX  32
+#define NLMEANS_RANGE_MAX 63
+#define NLMEANS_FRAMES_MAX 16
 #define NLMEANS_EXPSIZE     128
 
 typedef struct
@@ -361,6 +362,7 @@ static int nlmeans_init(hb_filter_object_t *filter,
         if (pv->patch_size[c] > NLMEANS_PATCH_SIZE_MAX) { pv->patch_size[c] = NLMEANS_PATCH_SIZE_MAX; }
         if (pv->range[c] % 2 == 0)      { pv->range[c]--; }
         if (pv->range[c] < 1)           { pv->range[c] = 1; }
+        if (pv->range[c] > NLMEANS_RANGE_MAX) { pv->range[c] = NLMEANS_RANGE_MAX; }
         if (pv->nframes[c] < 1)         { pv->nframes[c] = 1; }
         if (pv->nframes[c] > NLMEANS_FRAMES_MAX) { pv->nframes[c] = NLMEANS_FRAMES_MAX; }
         if (pv->prefilter[c] < 0)       { pv->prefilter[c] = 0; }
