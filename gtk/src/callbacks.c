@@ -72,6 +72,7 @@ static void queue_done_action(signal_user_data_t *ud);
 static gboolean has_drive = FALSE;
 static GtkFileChooser *source_dialog = NULL;
 static void source_dialog_start_scan(GtkFileChooser *chooser, int title_id);
+static void send_to_external_app(gboolean final, gint index, signal_user_data_t *ud);
 
 #if !defined(_WIN32)
 #define DBUS_LOGIND_SERVICE         "org.freedesktop.login1"
@@ -4348,6 +4349,7 @@ ghb_start_next_job(signal_user_data_t *ud)
     // Nothing pending
     uninhibit_suspend();
     ghb_send_notification(GHB_NOTIFY_QUEUE_DONE, 0, ud);
+    send_to_external_app(TRUE, 0, ud);
     queue_done_action(ud);
     ghb_update_pending(ud);
     gtk_widget_set_visible(progress, FALSE);
@@ -4498,10 +4500,12 @@ ghb_check_send_to_available (void)
 }
 
 static void
-send_to_external_app(gint index, signal_user_data_t * ud)
+send_to_external_app(gboolean final, gint index, signal_user_data_t * ud)
 {
-    gboolean send_file_to = ghb_dict_get_bool(ud->prefs, "SendFileTo");
-    const gchar * send_file_to_target = ghb_dict_get_string(ud->prefs, "SendFileToTarget");
+    gboolean send_file_to = ghb_dict_get_bool(ud->prefs,
+                    final ? "QueueDoneCommand" : "SendFileTo");
+    const gchar * send_file_to_target = ghb_dict_get_string(ud->prefs,
+                    final ? "QueueDoneCommandTarget" : "SendFileToTarget");
     if (send_file_to && send_file_to_target != NULL && send_file_to_target[0] != '\0')
     {
         if (is_flatpak && !flatpak_spawn_enable)
@@ -4510,12 +4514,16 @@ send_to_external_app(gint index, signal_user_data_t * ud)
                     "doesn't have the --talk-name=org.freedesktop.Flatpak override");
             return;
         }
-        GhbValue *queueDict, *jobDict, *destDict;
-        queueDict = ghb_array_get(ud->queue, index);
-        jobDict = ghb_dict_get(queueDict, "Job");
-        destDict = ghb_dict_get(jobDict, "Destination");
+        gchar * file = NULL;
+        if (!final)
+        {
+            GhbValue *queueDict, *jobDict, *destDict;
+            queueDict = ghb_array_get(ud->queue, index);
+            jobDict = ghb_dict_get(queueDict, "Job");
+            destDict = ghb_dict_get(jobDict, "Destination");
 
-        gchar * file = g_shell_quote(ghb_dict_get_string(destDict, "File"));
+            file = g_shell_quote(ghb_dict_get_string(destDict, "File"));
+        }
         gchar * command_str;
         if (is_flatpak)
         {
@@ -4727,7 +4735,7 @@ ghb_backend_events(signal_user_data_t *ud)
             case GHB_ERROR_NONE:
                 gtk_label_set_text(work_status, _("Encode Done!"));
                 qstatus = GHB_QUEUE_DONE;
-                send_to_external_app(index, ud);
+                send_to_external_app(FALSE, index, ud);
                 ghb_send_notification (GHB_NOTIFY_ITEM_DONE, index, ud);
                 break;
             case GHB_ERROR_CANCELED:
