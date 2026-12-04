@@ -40,6 +40,12 @@ namespace HandBrakeWPF.Services.Encode.Factories
                     return "Main 10";
                 case "mainstillpicture":
                     return "Main Still Picture";
+                case "ss":
+                    return "Spatially Scalable";
+                case "snr":
+                    return "SNR Scalable";
+                case "simple":
+                    return "Simple";
             }
 
             return shortName;
