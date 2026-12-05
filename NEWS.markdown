@@ -51,7 +51,7 @@ Download available from Microsoft:
 #### Subtitles
 
 - Improved the tx3g decoder
-- Fixed the SSA to tx3g conversion styles when subtitles lines overlaps
+- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
 - Fixed overlapping subtitles when the output container is set to MOV
 
 #### Command line interface
@@ -69,7 +69,7 @@ Download available from Microsoft:
   - Jansson 2.15.1 (JSON architecture)
   - LAME 4.0 (MP3 audio encoding)
   - libass 0.17.5 (subtitles)
-  - libbluray 1.5.1 (Blu-ray decoding)
+  - libbluray 1.5.2 (Blu-ray decoding)
   - libdav1d 1.5.5 (AV1 decoding)
   - libdovi 3.4.0 (Dolby Vision dynamic metadata)
   - libdvdread 7.1.1 (DVD decoding)
