@@ -661,9 +661,9 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                                 double origin_tune,
                                 int n,
                                 int r,
-                          const float *exptable,
-                          const float  weight_fact_table,
-                          const uint64_t diff_max,
+                          const float *weight_table,
+                          const float  weight_table_index_factor,
+                          const uint64_t weight_table_diff2_max,
                                 hb_mem_t *pixelsum,
                                 hb_mem_t *integral)
 {
@@ -757,18 +757,17 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                     for (int x = 0; x < dst_w; x++)
                     {
 
-                        // Difference between patches
-                        const integral_pixel diff = (integral_pixel)(integral_ptr2[n] - integral_ptr2[0] - integral_ptr1[n] + integral_ptr1[0]);
+                        // Squared difference between patches
+                        const integral_pixel diff2 = (integral_pixel)(integral_ptr2[n] - integral_ptr2[0] - integral_ptr1[n] + integral_ptr1[0]);
 
                         // Sum pixel with weight
-                        if (diff < diff_max)
+                        if (diff2 < weight_table_diff2_max)
                         {
-                            const int diffidx = (int)(diff * weight_fact_table);
+                            const int diff2_index = (int)(diff2 * weight_table_index_factor);
 
-                            if (diffidx < NLMEANS_EXPSIZE)
+                            if (diff2_index < NLMEANS_WEIGHT_TABLE_SIZE)
                             {
-                                //float weight = exp(-diff*weightFact);
-                                const float weight = exptable[diffidx];
+                                const float weight = weight_table[diff2_index];
 
                                 tmp_data[y*dst_w + x].weight_sum += weight;
                                 tmp_data[y*dst_w + x].pixel_sum  += weight * compare[(y+dy)*bw + x + dx];
