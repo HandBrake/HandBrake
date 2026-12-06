@@ -253,7 +253,7 @@ static hb_buffer_t * adjust_frame_rate( hb_filter_private_t * pv,
         else
         {
             // Compute a simpler metric, the difference between where
-            // a timestamp would be if the frame rate were costant
+            // a timestamp would be if the frame rate were constant
             // and where it's currently is.
             while (penultimate->s.start > pv->cfr_stop)
             {
