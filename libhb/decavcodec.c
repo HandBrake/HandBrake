@@ -1449,7 +1449,7 @@ static int decodeFrame( hb_work_private_t * pv, packet_info_t * packet_info )
             }
             else
             {
-                // HWAccel failed back to the software decoder
+                // HWAccel fell back to the software decoder
                 av_frame_ref(pv->frame, pv->hw_frame);
                 av_frame_unref(pv->hw_frame);
                 if (ret < 0)
