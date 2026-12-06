@@ -772,7 +772,7 @@ static void blend8onbi1x(const hb_blend_private_t *pv, hb_buffer_t *dst, const h
         {
             alpha = a_in[xx << wshift] << shift;
 
-            // Blend averge U and alpha
+            // Blend average U and alpha
             u_out[((left >> wshift) + xx) * 2] =
                 ((uint32_t)u_out[((left >> wshift) + xx) * 2] * (max - alpha) +
                  ((uint32_t)av_bswap16(u_in[xx])) * alpha) / max;

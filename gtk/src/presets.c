@@ -3182,7 +3182,7 @@ presets_row_expanded_cb(
 
 // Makes a copy of the preset and assigns "PresetFullName" which
 // is use to look up the preset in the preset list should the need
-// arrise, e.g. saving changes to the preset.
+// arise, e.g. saving changes to the preset.
 GhbValue*
 ghb_get_current_preset(signal_user_data_t *ud)
 {

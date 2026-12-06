@@ -235,7 +235,7 @@ static uint64_t dca_downmix_mask(int hb_mixdown, int normalized, const AVChannel
      * For DTS-HD MA, doing a decoder downmix vs. an hb_audio_resample
      * downmix can result in significant differences e.g. in terms of
      * output bitrate using 24-bit FLAC. Letting the decoder decode
-     * the full bistream at least ensures decoding is lossless, at
+     * the full bitstream at least ensures decoding is lossless, at
      * the expense of losing custom downmix coefficients that may
      * exist in the bitstream. So, no decoder downmix for DTS.
      *
@@ -415,7 +415,7 @@ static int decavcodecaInit( hb_work_object_t * w, hb_job_t * job )
          * Some codecs (e.g. truehd) contain embedded downmixes for multiple layouts.
          * Others (e.g. ac3/eac3, dca) contain embedded downmix coefficients instead.
          *
-         * When applicable, configure corresponding decoder to peform the required downmix.
+         * When applicable, configure corresponding decoder to perform the required downmix.
          */
         char mixname[256];
         char *downmix = NULL;
@@ -1449,7 +1449,7 @@ static int decodeFrame( hb_work_private_t * pv, packet_info_t * packet_info )
             }
             else
             {
-                // HWAccel falled back to the software decoder
+                // HWAccel failed back to the software decoder
                 av_frame_ref(pv->frame, pv->hw_frame);
                 av_frame_unref(pv->hw_frame);
                 if (ret < 0)
