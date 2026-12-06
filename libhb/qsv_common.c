@@ -44,6 +44,7 @@ typedef struct hb_qsv_adapter_details
     hb_qsv_info_t *hb_qsv_info_avc;
     hb_qsv_info_t *hb_qsv_info_hevc;
     hb_qsv_info_t *hb_qsv_info_av1;
+    hb_qsv_info_t *hb_qsv_info_vp9;
     // API versions
     mfxVersion qsv_software_version;
     mfxVersion qsv_hardware_version;
@@ -55,6 +56,8 @@ typedef struct hb_qsv_adapter_details
     hb_qsv_info_t qsv_hardware_info_hevc;
     // AV1 implementations
     hb_qsv_info_t qsv_hardware_info_av1;
+    // VP9 implementations
+    hb_qsv_info_t qsv_hardware_info_vp9;
     // Extended device information
     mfxExtendedDeviceId extended_device_id;
 } hb_qsv_adapter_details_t;
@@ -75,6 +78,7 @@ static void init_adapter_details(hb_qsv_adapter_details_t *adapter_details)
     adapter_details->hb_qsv_info_avc                       = NULL;
     adapter_details->hb_qsv_info_hevc                      = NULL;
     adapter_details->hb_qsv_info_av1                       = NULL;
+    adapter_details->hb_qsv_info_vp9                       = NULL;
     // API versions
     adapter_details->qsv_software_version.Version          = 0;
     adapter_details->qsv_hardware_version.Version          = 0;
@@ -99,6 +103,11 @@ static void init_adapter_details(hb_qsv_adapter_details_t *adapter_details)
     adapter_details->qsv_hardware_info_av1.available      = 0;
     adapter_details->qsv_hardware_info_av1.codec_id       = MFX_CODEC_AV1;
     adapter_details->qsv_hardware_info_av1.implementation = MFX_IMPL_HARDWARE_ANY|MFX_IMPL_VIA_ANY;
+
+    // VP9 implementations
+    adapter_details->qsv_hardware_info_vp9.available      = 0;
+    adapter_details->qsv_hardware_info_vp9.codec_id       = MFX_CODEC_VP9;
+    adapter_details->qsv_hardware_info_vp9.implementation = MFX_IMPL_HARDWARE_ANY|MFX_IMPL_VIA_ANY;
 }
 
 // QSV info about adapters
@@ -142,6 +151,26 @@ static const char * const hb_qsv_av1_profiles_names[] =
 {
     "auto",
     "main",
+    NULL,
+};
+static hb_triplet_t hb_qsv_vp9_profiles[] =
+{
+    { "Profile 0",          "profile0",         MFX_PROFILE_VP9_0,       },
+    { "Profile 1",          "profile1",         MFX_PROFILE_VP9_1,       },
+    { "Profile 2",          "profile2",         MFX_PROFILE_VP9_2,       },
+    { "Profile 3",          "profile3",         MFX_PROFILE_VP9_3,       },
+    { NULL,                                                              },
+};
+static const char * const hb_qsv_vp9_profiles_names_8bit[] =
+{
+    "auto",
+    "profile0",
+    NULL,
+};
+static const char * const hb_qsv_vp9_profiles_names_10bit[] =
+{
+    "auto",
+    "profile2",
     NULL,
 };
 static hb_triplet_t hb_qsv_vpp_scale_modes[] =
@@ -265,6 +294,10 @@ static int qsv_impl_set_preferred(hb_qsv_adapter_details_t *details, const char 
         if (details->qsv_hardware_info_av1.available)
         {
             details->hb_qsv_info_av1 = &details->qsv_hardware_info_av1;
+        }
+        if (details->qsv_hardware_info_vp9.available)
+        {
+            details->hb_qsv_info_vp9 = &details->qsv_hardware_info_vp9;
         }
         return 0;
     }
@@ -636,7 +669,9 @@ int hb_qsv_available()
                        (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_H265) ? HB_VCODEC_FFMPEG_QSV_H265 : 0) |
                        (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_H265_10BIT) ? HB_VCODEC_FFMPEG_QSV_H265_10BIT : 0) |
                        (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_AV1) ? HB_VCODEC_FFMPEG_QSV_AV1 : 0) |
-                       (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_AV1_10BIT) ? HB_VCODEC_FFMPEG_QSV_AV1_10BIT : 0));
+                       (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_AV1_10BIT) ? HB_VCODEC_FFMPEG_QSV_AV1_10BIT : 0) |
+                       (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_VP9) ? HB_VCODEC_FFMPEG_QSV_VP9 : 0) |
+                       (hb_qsv_video_encoder_is_available(HB_VCODEC_FFMPEG_QSV_VP9_10BIT) ? HB_VCODEC_FFMPEG_QSV_VP9_10BIT : 0));
     return qsv_init_result;
 }
 
@@ -648,7 +683,8 @@ int hb_qsv_hyper_encode_available(int adapter_index)
     {
         return (details->hb_qsv_info_avc != NULL && details->hb_qsv_info_avc->capabilities & HB_QSV_CAP_HYPERENCODE) ||
             (details->hb_qsv_info_hevc != NULL && details->hb_qsv_info_hevc->capabilities & HB_QSV_CAP_HYPERENCODE) ||
-            (details->hb_qsv_info_av1 != NULL && details->hb_qsv_info_av1->capabilities & HB_QSV_CAP_HYPERENCODE);
+            (details->hb_qsv_info_av1 != NULL && details->hb_qsv_info_av1->capabilities & HB_QSV_CAP_HYPERENCODE) ||
+            (details->hb_qsv_info_vp9 != NULL && details->hb_qsv_info_vp9->capabilities & HB_QSV_CAP_HYPERENCODE);
     }
     else
     {
@@ -663,7 +699,9 @@ int hb_qsv_is_ffmpeg_supported_codec(int vcodec)
         vcodec == HB_VCODEC_FFMPEG_QSV_H265 ||
         vcodec == HB_VCODEC_FFMPEG_QSV_H265_10BIT ||
         vcodec == HB_VCODEC_FFMPEG_QSV_AV1 ||
-        vcodec == HB_VCODEC_FFMPEG_QSV_AV1_10BIT
+        vcodec == HB_VCODEC_FFMPEG_QSV_AV1_10BIT ||
+        vcodec == HB_VCODEC_FFMPEG_QSV_VP9 ||
+        vcodec == HB_VCODEC_FFMPEG_QSV_VP9_10BIT
         )
     {
         return 1;
@@ -707,6 +745,9 @@ int hb_qsv_adapter_video_encoder_is_available(int adapter_index, int encoder)
             case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
             case HB_VCODEC_FFMPEG_QSV_AV1:
                 return details->hb_qsv_info_av1 != NULL && details->hb_qsv_info_av1->available;
+            case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            case HB_VCODEC_FFMPEG_QSV_VP9:
+                return details->hb_qsv_info_vp9 != NULL && details->hb_qsv_info_vp9->available;
             default:
                 return 0;
         }
@@ -1077,7 +1118,8 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
                 }
             }
         }
-        if (HB_CHECK_MFX_VERSION(version, 1, 8))
+        // VP9 hardware encode supports CBR, VBR and CQP only
+        if (HB_CHECK_MFX_VERSION(version, 1, 8) && info->codec_id != MFX_CODEC_VP9)
         {
             init_video_param(&inputParam);
             inputParam.mfx.CodecId           = info->codec_id;
@@ -1684,6 +1726,12 @@ static int hb_qsv_collect_adapters_details(hb_list_t *hb_qsv_adapter_details_lis
                         query_capabilities(session, details->index, details->qsv_hardware_version, &details->qsv_hardware_info_av1, MFX_CODINGOPTION_ON);
                         details->qsv_hardware_info_av1.implementation = hw_impl | hw_preference;
                     }
+                    if (hb_qsv_hardware_generation(hb_qsv_get_platform(details->index)) >= QSV_G7)
+                    {
+                        // VP9 hardware encode is low power (VDEnc) only
+                        query_capabilities(session, details->index, details->qsv_hardware_version, &details->qsv_hardware_info_vp9, MFX_CODINGOPTION_ON);
+                        details->qsv_hardware_info_vp9.implementation = hw_impl | hw_preference;
+                    }
                     // now that we know which hardware encoders are
                     // available, we can set the preferred implementation
                     qsv_impl_set_preferred(details, "hardware");
@@ -1730,6 +1778,15 @@ static void log_decoder_capabilities(const int log_level, const hb_qsv_adapter_d
     if (hb_qsv_decode_av1_is_supported(adapter_details->index))
     {
         strcat(buffer, " av1 (8bit: yes, 10bit: yes)");
+    }
+
+    if (hb_qsv_decode_vp9_10_bit_is_supported(adapter_details->index))
+    {
+        strcat(buffer, " vp9 (8bit: yes, 10bit: yes)");
+    }
+    else if (hb_qsv_decode_vp9_is_supported(adapter_details->index))
+    {
+        strcat(buffer, " vp9 (8bit: yes, 10bit: no)");
     }
 
     if (hb_qsv_decode_vvc_is_supported(adapter_details->index))
@@ -1931,6 +1988,22 @@ static void hb_qsv_adapter_info_print(const hb_qsv_adapter_details_t *adapter_de
     {
         hb_log(" - AV1 encoder: no");
     }
+    if (adapter_details->hb_qsv_info_vp9 != NULL && adapter_details->hb_qsv_info_vp9->available)
+    {
+        hb_log(" - VP9 encoder: yes (8bit: yes, 10bit: yes)");
+        hb_log("    - preferred implementation: %s %s",
+                hb_qsv_impl_get_name(adapter_details->hb_qsv_info_vp9->implementation),
+                hb_qsv_impl_get_via_name(adapter_details->hb_qsv_info_vp9->implementation));
+        if (adapter_details->qsv_hardware_info_vp9.available)
+        {
+            log_encoder_capabilities(1, adapter_details->qsv_hardware_info_vp9.capabilities,
+                                "    - capabilities (hardware): ");
+        }
+    }
+    else
+    {
+        hb_log(" - VP9 encoder: no");
+    }
 }
 
 void hb_qsv_info_print()
@@ -1994,6 +2067,9 @@ hb_qsv_info_t* hb_qsv_encoder_info_get(int adapter_index, int encoder)
             case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
             case HB_VCODEC_FFMPEG_QSV_AV1:
                 return details->hb_qsv_info_av1;
+            case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            case HB_VCODEC_FFMPEG_QSV_VP9:
+                return details->hb_qsv_info_vp9;
             default:
                 return NULL;
         }
@@ -2016,6 +2092,9 @@ const char* hb_qsv_decode_get_codec_name(enum AVCodecID codec_id)
 
         case AV_CODEC_ID_AV1:
             return "av1_qsv";
+
+        case AV_CODEC_ID_VP9:
+            return "vp9_qsv";
 
         case AV_CODEC_ID_VVC:
             return "vvc_qsv";
@@ -2051,9 +2130,40 @@ int hb_qsv_decode_h265_10_bit_is_supported(int adapter_index)
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G6;
 }
 
+// Several MFX platforms are mapped to a newer generation than their media
+// engine, so a few capabilities need the exact platform code name
+static int hb_qsv_platform_is(int adapter_index, int codename)
+{
+    const hb_qsv_adapter_details_t *details = hb_qsv_get_adapters_details_by_index(adapter_index);
+    return details != NULL && details->platform.CodeName == codename;
+}
+
 int hb_qsv_decode_av1_is_supported(int adapter_index)
 {
+    // Elkhart Lake and Jasper Lake are mapped to Tiger Lake, but have no AV1 decoder
+    if (hb_qsv_platform_is(adapter_index, MFX_PLATFORM_ELKHARTLAKE) ||
+        hb_qsv_platform_is(adapter_index, MFX_PLATFORM_JASPERLAKE))
+    {
+        return 0;
+    }
     return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G8;
+}
+
+int hb_qsv_decode_vp9_is_supported(int adapter_index)
+{
+    // Fixed function VP9 decode (8 bit 4:2:0) starts with Kaby Lake
+    return hb_qsv_hardware_generation(hb_qsv_get_platform(adapter_index)) >= QSV_G6;
+}
+
+int hb_qsv_decode_vp9_10_bit_is_supported(int adapter_index)
+{
+    // Apollo Lake and Gemini Lake are mapped to Kaby Lake, but only decode 8 bit VP9
+    if (hb_qsv_platform_is(adapter_index, MFX_PLATFORM_APOLLOLAKE) ||
+        hb_qsv_platform_is(adapter_index, MFX_PLATFORM_GEMINILAKE))
+    {
+        return 0;
+    }
+    return hb_qsv_decode_vp9_is_supported(adapter_index);
 }
 
 int hb_qsv_decode_vvc_is_supported(int adapter_index)
@@ -2098,6 +2208,19 @@ int hb_qsv_decode_is_codec_supported(int adapter_index, int video_codec_param, i
                 pix_fmt == AV_PIX_FMT_YUV420P10)
             {
                 return hb_qsv_decode_av1_is_supported(adapter_index);
+            }
+            break;
+        case AV_CODEC_ID_VP9:
+            if (pix_fmt == AV_PIX_FMT_NV12     ||
+                pix_fmt == AV_PIX_FMT_YUV420P  ||
+                pix_fmt == AV_PIX_FMT_YUVJ420P)
+            {
+                return hb_qsv_decode_vp9_is_supported(adapter_index);
+            }
+            else if (pix_fmt == AV_PIX_FMT_P010LE ||
+                     pix_fmt == AV_PIX_FMT_YUV420P10)
+            {
+                return hb_qsv_decode_vp9_10_bit_is_supported(adapter_index);
             }
             break;
         case AV_CODEC_ID_VVC:
@@ -2496,7 +2619,8 @@ int hb_qsv_select_ffmpeg_options(qsv_data_t * qsv_data, hb_job_t *job, AVDiction
             {
                 upper_limit = 63;
             }
-            if (param->videoParam->mfx.CodecId == MFX_CODEC_AV1)
+            if (param->videoParam->mfx.CodecId == MFX_CODEC_AV1 ||
+                param->videoParam->mfx.CodecId == MFX_CODEC_VP9)
             {
                 upper_limit = 255;
             }
@@ -2573,7 +2697,12 @@ int hb_qsv_select_ffmpeg_options(qsv_data_t * qsv_data, hb_job_t *job, AVDiction
     // set the GOP structure
     if (param->gop.gop_ref_dist < 0)
     {
-        if ((hw_generation >= QSV_G8) &&
+        if (param->videoParam->mfx.CodecId == MFX_CODEC_VP9)
+        {
+            // VP9 hardware encode does not use B-frames
+            param->gop.gop_ref_dist = 1;
+        }
+        else if ((hw_generation >= QSV_G8) &&
             (param->videoParam->mfx.CodecId == MFX_CODEC_HEVC ||
             param->videoParam->mfx.CodecId == MFX_CODEC_AV1))
         {
@@ -3401,6 +3530,10 @@ int hb_qsv_profile_parse(hb_qsv_param_t *param, hb_qsv_info_t *info, const char 
                 }
                 break;
 
+            case MFX_CODEC_VP9:
+                profile = hb_triplet4key(hb_qsv_vp9_profiles, profile_key);
+                break;
+
             default:
                 break;
         }
@@ -3426,6 +3559,14 @@ int hb_qsv_profile_parse(hb_qsv_param_t *param, hb_qsv_info_t *info, const char 
               hb_qsv_hardware_generation(hb_qsv_get_platform(hb_qsv_get_adapter_index())) > QSV_G8)
     {
         profile = &hb_qsv_av1_profiles[0];
+        param->videoParam->mfx.CodecProfile = profile->value;
+    }
+    /* VP9 10 bits defaults to Profile 2 */
+    else if (((profile_key != NULL && !strcasecmp(profile_key, "auto")) || profile_key == NULL) &&
+              codec == HB_VCODEC_FFMPEG_QSV_VP9_10BIT &&
+              param->videoParam->mfx.CodecId == MFX_CODEC_VP9)
+    {
+        profile = &hb_qsv_vp9_profiles[2];
         param->videoParam->mfx.CodecProfile = profile->value;
     }
     return 0;
@@ -3456,6 +3597,10 @@ const char* const* hb_qsv_profile_get_names(int encoder)
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
             return hb_qsv_av1_profiles_names;
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+            return hb_qsv_vp9_profiles_names_8bit;
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            return hb_qsv_vp9_profiles_names_10bit;
         default:
             return NULL;
     }
@@ -3500,6 +3645,11 @@ const char* hb_qsv_video_quality_get_name(uint32_t codec)
                 if (details->hb_qsv_info_av1 != NULL) caps = details->hb_qsv_info_av1->capabilities;
                 break;
 
+            case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            case HB_VCODEC_FFMPEG_QSV_VP9:
+                if (details->hb_qsv_info_vp9 != NULL) caps = details->hb_qsv_info_vp9->capabilities;
+                break;
+
             default:
                 break;
         }
@@ -3532,6 +3682,15 @@ void hb_qsv_video_quality_get_limits(uint32_t codec, float *low, float *high,
                 *granularity = 1.;
                 *low         = (caps & HB_QSV_CAP_RATECONTROL_ICQ) ? 1. : 0.;
                 *high        = 51.;
+                break;
+
+            case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            case HB_VCODEC_FFMPEG_QSV_VP9:
+                // CQP only, QP range is 0-255
+                *direction   = 1;
+                *granularity = 1.;
+                *low         = 0.;
+                *high        = 255.;
                 break;
 
             case HB_VCODEC_FFMPEG_QSV_H264:
@@ -3800,6 +3959,8 @@ static const int qsv_encoders[] =
     HB_VCODEC_FFMPEG_QSV_H265_10BIT,
     HB_VCODEC_FFMPEG_QSV_AV1,
     HB_VCODEC_FFMPEG_QSV_AV1_10BIT,
+    HB_VCODEC_FFMPEG_QSV_VP9,
+    HB_VCODEC_FFMPEG_QSV_VP9_10BIT,
     HB_VCODEC_INVALID
 };
 
