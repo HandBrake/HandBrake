@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ghb 0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-12-15 17:30+0100\n"
+"POT-Creation-Date: 2026-11-18 10:13+0100\n"
 "PO-Revision-Date: 2018-10-10 18:14+0000\n"
 "Last-Translator: Patriccollu di Santa Maria è Sichè <Patrick.Santa-Maria@laposte.net>, 2026\n"
 "Language-Team: Corsican (https://app.transifex.com/HandBrakeProject/teams/92423/co/)\n"
@@ -42,7 +42,7 @@ msgid "_Preferences"
 msgstr "_Preferenze"
 
 #. Toss up a warning dialog
-#: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3802
+#: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3803
 msgid "_Quit"
 msgstr "_Esce"
 
@@ -106,10 +106,10 @@ msgstr "_Sceglie predefinitu"
 msgid "_New Preset…"
 msgstr "_Nova prerigatura…"
 
-#: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6199
-#: src/ui/ghb.ui:6289 src/ui/ghb.ui:6629 src/ui/ghb.ui:6901
-#: src/callbacks.c:2123 src/chapters.c:455 src/ghb-file-button.c:219
-#: src/presets.c:2369 src/queuehandler.c:1386
+#: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6203
+#: src/ui/ghb.ui:6293 src/ui/ghb.ui:6633 src/ui/ghb.ui:6905
+#: src/callbacks.c:2124 src/chapters.c:455 src/ghb-file-button.c:219
+#: src/presets.c:2383 src/queuehandler.c:1386
 msgid "_Save"
 msgstr "_Arregistrà"
 
@@ -239,7 +239,7 @@ msgstr ""
 msgid "<b>Burned In</b>"
 msgstr "<b>Intarsiati</b>"
 
-#: src/ui/ghb.ui:100 src/ui/ghb.ui:6870
+#: src/ui/ghb.ui:100 src/ui/ghb.ui:6874
 msgid ""
 "Set the default output subtitle track.\n"
 "\n"
@@ -261,7 +261,7 @@ msgstr ""
 msgid "<b>Default</b>"
 msgstr "<b>Predefinitu</b>"
 
-#: src/ui/ghb.ui:111 src/ui/ghb.ui:6846
+#: src/ui/ghb.ui:111 src/ui/ghb.ui:6850
 msgid ""
 "Use only subtitles that have been flagged\n"
 "as forced in the source subtitle track\n"
@@ -352,7 +352,7 @@ msgstr "Fila d’attesa HandBrake"
 msgid "Start Encoding"
 msgstr "Principià a cudificazione"
 
-#: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4233
+#: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4222
 #: src/queuehandler.c:1848 src/queuehandler.c:1861
 msgid "Start"
 msgstr "Principià"
@@ -379,7 +379,7 @@ msgstr "0 travagli in attesa"
 msgid "Options"
 msgstr "Ozzioni"
 
-#: src/ui/ghb.ui:322 src/ui/ghb.ui:4617
+#: src/ui/ghb.ui:322 src/ui/ghb.ui:4606
 msgid "When Done:"
 msgstr "Quandu hè compiu :"
 
@@ -387,7 +387,7 @@ msgstr "Quandu hè compiu :"
 msgid "Show/hide the queue details panel"
 msgstr "Affissà o piattà a finestra di i detaglii di fila d’attesa"
 
-#: src/ui/ghb.ui:364 src/ui/ghb.ui:1733
+#: src/ui/ghb.ui:364 src/ui/ghb.ui:1751
 msgid "Summary"
 msgstr "Riassuntu"
 
@@ -407,8 +407,8 @@ msgstr "Reinizià"
 msgid "Edit"
 msgstr "Mudificà"
 
-#: src/ui/ghb.ui:456 src/ui/ghb.ui:2999 src/ui/ghb.ui:3123 src/ui/ghb.ui:3264
-#: src/ui/ghb.ui:3661 src/hb-backend.c:4418 src/hb-backend.c:4425
+#: src/ui/ghb.ui:456 src/ui/ghb.ui:2988 src/ui/ghb.ui:3112 src/ui/ghb.ui:3253
+#: src/ui/ghb.ui:3650 src/hb-backend.c:4418 src/hb-backend.c:4425
 #: src/hb-backend.c:4449 src/hb-backend.c:4457 src/hb-backend.c:4485
 #: src/hb-backend.c:4494 src/hb-backend.c:4521 src/hb-backend.c:4546
 msgid "Preset:"
@@ -418,7 +418,7 @@ msgstr "Prerigatura :"
 msgid "Source:"
 msgstr "Fonte :"
 
-#: src/ui/ghb.ui:515 src/ui/ghb.ui:4282
+#: src/ui/ghb.ui:515 src/ui/ghb.ui:4271
 msgid "Title:"
 msgstr "Titulu :"
 
@@ -485,11 +485,11 @@ msgstr "Apprupositu d’HandBrake"
 
 #: src/ui/ghb.ui:1303
 msgid ""
-"Copyright © 2008-2024 John Stebbins\n"
-"Copyright © 2004-2024, HandBrake Devs"
+"Copyright © 2008-2026 John Stebbins\n"
+"Copyright © 2004-2026, HandBrake Devs"
 msgstr ""
-"Diritti d’autore © 2008-2024 John Stebbins\n"
-"Diritti d’autore © 2004-2024, HandBrake Devs"
+"Diritti d’autore © 2008-2026 John Stebbins\n"
+"Diritti d’autore © 2004-20226, HandBrake Devs"
 
 #: src/ui/ghb.ui:1305
 msgid "Multithreaded video transcoder"
@@ -499,11 +499,11 @@ msgstr "Trascudificatore « multithread » di video"
 msgid "HandBrake"
 msgstr "HandBrake"
 
-#: src/ui/ghb.ui:1363 src/callbacks.c:4630
+#: src/ui/ghb.ui:1363 src/callbacks.c:4631
 msgid "Choose Video Source"
 msgstr "Sceglie a video di fonte"
 
-#: src/ui/ghb.ui:1364 src/callbacks.c:1855 src/callbacks.c:4629
+#: src/ui/ghb.ui:1364 src/callbacks.c:1856 src/callbacks.c:4630
 msgid "Open Source"
 msgstr "Apre a fonte"
 
@@ -551,7 +551,7 @@ msgstr "<b>Fonte :</b>"
 msgid "None"
 msgstr "Nisunu"
 
-#: src/ui/ghb.ui:1526 src/callbacks.c:4602
+#: src/ui/ghb.ui:1526 src/callbacks.c:4603
 msgid "Scanning..."
 msgstr "Verificazione…"
 
@@ -599,23 +599,31 @@ msgstr "-"
 msgid "Set the last chapter to encode."
 msgstr "Definisce l’ultimu capitulu à cudificà."
 
-#: src/ui/ghb.ui:1649
+#: src/ui/ghb.ui:1646 src/ui/ghb.ui:6568
+msgid "<b>Duration:</b>"
+msgstr "<b>Durata :</b>"
+
+#: src/ui/ghb.ui:1655
+msgid "hh:mm:ss"
+msgstr "oo:mm:ss"
+
+#: src/ui/ghb.ui:1667
 msgid "<b>Preset:</b>"
 msgstr "<b>Prerigatura :</b>"
 
-#: src/ui/ghb.ui:1666
+#: src/ui/ghb.ui:1684
 msgid "Choose Preset"
 msgstr "Sceglie a prerigatura"
 
-#: src/ui/ghb.ui:1675
+#: src/ui/ghb.ui:1693
 msgid "<u><i>Modified</i></u>"
 msgstr "<u><i>Mudificata</i></u>"
 
-#: src/ui/ghb.ui:1681 src/ui/ghb.ui:3936 src/ui/ghb.ui:4090
+#: src/ui/ghb.ui:1699 src/ui/ghb.ui:3925 src/ui/ghb.ui:4079
 msgid "Reload"
 msgstr "Ricaricà"
 
-#: src/ui/ghb.ui:1684
+#: src/ui/ghb.ui:1702
 msgid ""
 "Reload the settings for the currently selected preset.\n"
 "Modifications will be discarded."
@@ -623,27 +631,27 @@ msgstr ""
 "Ricaricà i parametri per a prerigatura attualmente selezziunata.\n"
 "I cambiamenti seranu persi."
 
-#: src/ui/ghb.ui:1693
+#: src/ui/ghb.ui:1711
 msgid "Save New Preset"
 msgstr "Arregistrà a nova prerigatura"
 
-#: src/ui/ghb.ui:1696
+#: src/ui/ghb.ui:1714
 msgid "Save the current settings to a new Preset."
 msgstr "Arregistrà i parametri attuale in una nova prerigatura."
 
-#: src/ui/ghb.ui:1746
+#: src/ui/ghb.ui:1764
 msgid "Format:"
 msgstr "Furmatu :"
 
-#: src/ui/ghb.ui:1760
+#: src/ui/ghb.ui:1778
 msgid "Format to mux encoded tracks to."
 msgstr "Furmatu ver di e traccie cudificate in mux."
 
-#: src/ui/ghb.ui:1770 src/queuehandler.c:225
+#: src/ui/ghb.ui:1788 src/queuehandler.c:225
 msgid "Web Optimized"
 msgstr "Megliuratu per u Web"
 
-#: src/ui/ghb.ui:1772
+#: src/ui/ghb.ui:1790
 msgid ""
 "Optimize the layout of the MP4 file for progressive download.\n"
 "This allows a player to initiate playback before downloading the entire file."
@@ -651,11 +659,11 @@ msgstr ""
 "Megliureghja a dispusizione di u schedariu MP4 per un scaricamentu prugressivu.\n"
 "Què permette à u lettore di principià a lettura nanzu a fine di u scaricamentu."
 
-#: src/ui/ghb.ui:1785
+#: src/ui/ghb.ui:1803
 msgid "Align A/V Start"
 msgstr "Alineà u principiu di l’audio/video"
 
-#: src/ui/ghb.ui:1787
+#: src/ui/ghb.ui:1805
 msgid ""
 "Aligns the initial timestamps of all audio and video streams by\n"
 "inserting blank frames or dropping frames. May improve audio/video\n"
@@ -666,143 +674,135 @@ msgstr ""
 "sincrunizazione audio/video per i lettori disfunziunendu chì ùn\n"
 "rispettanu micca e liste di mudificazioni MP4."
 
-#: src/ui/ghb.ui:1801
+#: src/ui/ghb.ui:1819
 msgid "iPod 5G Support"
 msgstr "Ghjestione di l’iPod 5G"
 
-#: src/ui/ghb.ui:1803
+#: src/ui/ghb.ui:1821
 msgid "Add iPod Atom needed by some older iPods."
 msgstr "Aghjunghje l’iPod Atom richiestu per certi iPod anziani."
 
-#: src/ui/ghb.ui:1815
+#: src/ui/ghb.ui:1833
 msgid "Passthru Common Metadata"
 msgstr "Cunservazione di i metadati cumuni"
 
-#: src/ui/ghb.ui:1817
+#: src/ui/ghb.ui:1835
 msgid "Copy metadata from source to output."
 msgstr "Cupià i metadati da a fonte ver di a destinazione."
 
-#: src/ui/ghb.ui:1850
-msgid "Duration:"
-msgstr "Durata :"
-
 #: src/ui/ghb.ui:1863
-msgid "hh:mm:ss"
-msgstr "oo:mm:ss"
-
-#: src/ui/ghb.ui:1874
 msgid "Tracks:"
 msgstr "Traccie :"
 
-#: src/ui/ghb.ui:1907
+#: src/ui/ghb.ui:1896
 msgid "Filters:"
 msgstr "Filtri :"
 
-#: src/ui/ghb.ui:1940
+#: src/ui/ghb.ui:1929
 msgid "Size:"
 msgstr "Dimensione :"
 
-#: src/ui/ghb.ui:1987 src/ui/ghb.ui:2018 src/ui/ghb.ui:6454
+#: src/ui/ghb.ui:1976 src/ui/ghb.ui:2007 src/ui/ghb.ui:6458
 msgid "Video Preview"
 msgstr "Fighjulata di a video"
 
-#: src/ui/ghb.ui:2076
+#: src/ui/ghb.ui:2065
 msgid "Dimensions"
 msgstr "Dimensioni"
 
-#: src/ui/ghb.ui:2090
+#: src/ui/ghb.ui:2079
 msgid "<b>Source Dimensions</b>"
 msgstr "<b>Dimensioni di a fonte</b>"
 
-#: src/ui/ghb.ui:2105 src/ui/ghb.ui:2751
+#: src/ui/ghb.ui:2094 src/ui/ghb.ui:2740
 msgid "Storage Size:"
 msgstr "Dimensione d’allucamentu :"
 
-#: src/ui/ghb.ui:2128 src/ui/ghb.ui:2778
+#: src/ui/ghb.ui:2117 src/ui/ghb.ui:2767
 msgid "Display Size:"
 msgstr "Dimensione d’affissera :"
 
-#: src/ui/ghb.ui:2151 src/ui/ghb.ui:2845
+#: src/ui/ghb.ui:2140 src/ui/ghb.ui:2834
 msgid "Aspect Ratio:"
 msgstr "Prupurzioni :"
 
-#: src/ui/ghb.ui:2183
+#: src/ui/ghb.ui:2172
 msgid "<b>Orientation &amp; Cropping</b>"
 msgstr "<b>Orientazione è inquadratura</b>"
 
-#: src/ui/ghb.ui:2202
+#: src/ui/ghb.ui:2191
 msgid "Flipping:"
 msgstr "Rivultamentu :"
 
-#: src/ui/ghb.ui:2211
+#: src/ui/ghb.ui:2200
 msgid "Horizontal ⇌"
 msgstr "Orizuntale  "
 
-#: src/ui/ghb.ui:2213
+#: src/ui/ghb.ui:2202
 msgid "Flip video horizontally."
 msgstr "Rivultà orizuntalmente a video."
 
-#: src/ui/ghb.ui:2226
+#: src/ui/ghb.ui:2215
 msgid "Rotation:"
 msgstr "Rutazione :"
 
-#: src/ui/ghb.ui:2237
+#: src/ui/ghb.ui:2226
 msgid "Rotate the video clockwise in 90 degree increments."
 msgstr "Rutazione di u filmu di 90 gradi in u sensu orariu."
 
-#: src/ui/ghb.ui:2249
+#: src/ui/ghb.ui:2238
 msgid "Cropping:"
 msgstr "Inquadratura :"
 
-#: src/ui/ghb.ui:2260
+#: src/ui/ghb.ui:2249
 msgid "How to apply crop settings."
 msgstr "Cumu appiecà i parametri d’inquadratura."
 
-#: src/ui/ghb.ui:2274
+#: src/ui/ghb.ui:2263
 msgid "Left Crop"
 msgstr "Runzicatura à manca"
 
-#: src/ui/ghb.ui:2288
+#: src/ui/ghb.ui:2277
 msgid "Top Crop"
 msgstr "Runzicatura insù"
 
-#: src/ui/ghb.ui:2302
+#: src/ui/ghb.ui:2291
 msgid "Bottom Crop"
 msgstr "Runzicatura inghjò"
 
-#: src/ui/ghb.ui:2316
+#: src/ui/ghb.ui:2305
 msgid "Right Crop"
 msgstr "Runzicatura à dritta"
 
-#: src/ui/ghb.ui:2347
+#: src/ui/ghb.ui:2336
 msgid "<b>Resolution &amp; Scaling</b>"
 msgstr "<b>Risuluzione è messa à a scala</b>"
 
-#: src/ui/ghb.ui:2365
+#: src/ui/ghb.ui:2354
 msgid "Resolution Limit:"
 msgstr "Cunfina di risuluzione :"
 
-#: src/ui/ghb.ui:2375
+#: src/ui/ghb.ui:2364
 msgid "Resolution limits for common video formats."
 msgstr "Cunfine di risuluzione per i furmati cumuni di video."
 
-#: src/ui/ghb.ui:2388
+#: src/ui/ghb.ui:2377
 msgid "Maximum Size:"
 msgstr "Dimensione massima :"
 
-#: src/ui/ghb.ui:2400
+#: src/ui/ghb.ui:2389
 msgid "This is the maximum width that the video will be stored at."
 msgstr "Ghjè a larghezza massima cù quella a video serà arregistrata."
 
-#: src/ui/ghb.ui:2425
+#: src/ui/ghb.ui:2414
 msgid "This is the maximum height that the video will be stored at."
 msgstr "Ghjè l’altezza massima cù quella a video serà arregistrata."
 
-#: src/ui/ghb.ui:2437
+#: src/ui/ghb.ui:2426
 msgid "Anamorphic:"
 msgstr "Anamorficu :"
 
-#: src/ui/ghb.ui:2447
+#: src/ui/ghb.ui:2436
 msgid ""
 "<b>Anamorphic Modes:</b><small><tt>\n"
 "    Automatic - Use a pixel aspect ratio that maximizes\n"
@@ -818,11 +818,11 @@ msgstr ""
 "    Nisunu      - Sfurzà un raportu larghezza/altezza di pixel di 1:1.\n"
 "    Persunalizatu    - Stampittà un raportu larghezza/altezza di pixel.</tt></small>"
 
-#: src/ui/ghb.ui:2464
+#: src/ui/ghb.ui:2453
 msgid "Pixel Aspect:"
 msgstr "Aspettu di fiura (pixel) :"
 
-#: src/ui/ghb.ui:2475
+#: src/ui/ghb.ui:2464
 msgid ""
 "Pixel aspect defines the shape of the pixels.\n"
 "\n"
@@ -834,11 +834,11 @@ msgstr ""
 "Un raportu 1:1 definisce un pixel quadratu.  D’altri valori definiscenu forme rettangulare.\n"
 "I lettori cambieranu e dimensioni di a fiura per currisponde à l’aspettu specificatu."
 
-#: src/ui/ghb.ui:2490
+#: src/ui/ghb.ui:2479
 msgid ":"
 msgstr ":"
 
-#: src/ui/ghb.ui:2501
+#: src/ui/ghb.ui:2490
 msgid ""
 "Pixel aspect defines the shape of the pixels.\n"
 "A 1:1 ratio defines a square pixel.  Other values define rectangular shapes.\n"
@@ -848,11 +848,11 @@ msgstr ""
 "Un raportu 1:1 definisce un pixel quadratu.  D’altri valori definiscenu forme rettangulare.\n"
 "I lettori cambieranu e dimensioni di a fiura per currisponde à l’aspettu specificatu."
 
-#: src/ui/ghb.ui:2515
+#: src/ui/ghb.ui:2504
 msgid "Scaled Size:"
 msgstr "Dimensione à a scala :"
 
-#: src/ui/ghb.ui:2526
+#: src/ui/ghb.ui:2515
 msgid ""
 "This is the width that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
@@ -860,11 +860,11 @@ msgstr ""
 "Ghjè a larghezza cù quella a video serà arregistrata.\n"
 "E vere dimensioni d’affisera seranu sfarente s’è u raportu larghezza/altezza ùn hè micca 1:1."
 
-#: src/ui/ghb.ui:2539 src/ui/ghb.ui:2801
+#: src/ui/ghb.ui:2528 src/ui/ghb.ui:2790
 msgid "×"
 msgstr "×"
 
-#: src/ui/ghb.ui:2550
+#: src/ui/ghb.ui:2539
 msgid ""
 "This is the height that the video will be stored at.\n"
 "The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
@@ -872,83 +872,83 @@ msgstr ""
 "Ghjè l’altezza impiegata per l’allucamentu di a video.\n"
 "E vere dimensioni d’affisera seranu sfarente s’è u raportu larghezza/altezza ùn hè micca 1:1."
 
-#: src/ui/ghb.ui:2562
+#: src/ui/ghb.ui:2551
 msgid "Optimal Size"
 msgstr "Dimensione ottimale"
 
-#: src/ui/ghb.ui:2564
+#: src/ui/ghb.ui:2553
 msgid "Use highest resolution permitted by above settings."
 msgstr "Impiegà a risuluzione a più alta permessa da i parametri insù."
 
-#: src/ui/ghb.ui:2576
+#: src/ui/ghb.ui:2565
 msgid "Allow Upscaling"
 msgstr "Permette a culata in gamma"
 
-#: src/ui/ghb.ui:2578
+#: src/ui/ghb.ui:2567
 msgid ""
 "If not enabled, scaled dimensions will be limited to source dimensions."
 msgstr ""
 "S’è l’ozzione hè disattivata, e dimensioni à a scala seranu cunfinate à "
 "quelle di a fonte."
 
-#: src/ui/ghb.ui:2602
+#: src/ui/ghb.ui:2591
 msgid "<b>Borders</b>"
 msgstr "<b>Bordi</b>"
 
-#: src/ui/ghb.ui:2621
+#: src/ui/ghb.ui:2610
 msgid "Fill:"
 msgstr "Riempiimentu :"
 
-#: src/ui/ghb.ui:2633
+#: src/ui/ghb.ui:2622
 msgid "Add a border around the video."
 msgstr "Aghjunghje un bordu à u giru di a video."
 
-#: src/ui/ghb.ui:2646
+#: src/ui/ghb.ui:2635
 msgid "Left Pad"
 msgstr "Riempiimentu à manca"
 
-#: src/ui/ghb.ui:2660
+#: src/ui/ghb.ui:2649
 msgid "Top Pad"
 msgstr "Riempiimentu à u principiu"
 
-#: src/ui/ghb.ui:2674
+#: src/ui/ghb.ui:2663
 msgid "Bottom Pad"
 msgstr "Riempiimentu à a fine"
 
-#: src/ui/ghb.ui:2688
+#: src/ui/ghb.ui:2677
 msgid "Right Pad"
 msgstr "Riempiimentu à diritta"
 
-#: src/ui/ghb.ui:2701
+#: src/ui/ghb.ui:2690
 msgid "Color:"
 msgstr "Culore :"
 
-#: src/ui/ghb.ui:2713
+#: src/ui/ghb.ui:2702
 msgid "Color of border added around video."
 msgstr "Culore di u bordu aghjuntu à u giru di a video."
 
-#: src/ui/ghb.ui:2737
+#: src/ui/ghb.ui:2726
 msgid "<b>Final Dimensions</b>"
 msgstr "<b>Dimensioni finale</b>"
 
-#: src/ui/ghb.ui:2789 src/ui/ghb.ui:2812 src/ui/ghb.ui:2825
+#: src/ui/ghb.ui:2778 src/ui/ghb.ui:2801 src/ui/ghb.ui:2814
 msgid "Changing the display size will stretch the video."
 msgstr "U cambiamentu di dimensione di l’affissera stinzerà a video."
 
-#: src/ui/ghb.ui:2823 src/hb-backend.c:128 src/hb-backend.c:231
+#: src/ui/ghb.ui:2812 src/hb-backend.c:128 src/hb-backend.c:231
 #: src/hb-backend.c:315
 msgid "Automatic"
 msgstr "Autumaticu"
 
-#: src/ui/ghb.ui:2874
+#: src/ui/ghb.ui:2863
 msgid "Filters"
 msgstr "Filtri"
 
-#: src/ui/ghb.ui:2884
+#: src/ui/ghb.ui:2873
 msgid "Detelecine:"
 msgstr "Detelesinema :"
 
-#: src/ui/ghb.ui:2895
+#: src/ui/ghb.ui:2884
 msgid ""
 "This filter removes 'combing' artifacts that are the result of telecining.\n"
 "\n"
@@ -958,7 +958,7 @@ msgstr ""
 "\n"
 "U telesinema hè u prucessu chì adatteghja a cadenza di fiura di filmi di 24 fps ver di quella di e video NTSC à 30 fps."
 
-#: src/ui/ghb.ui:2911 src/ui/ghb.ui:3337
+#: src/ui/ghb.ui:2900 src/ui/ghb.ui:3326
 msgid ""
 "Custom detelecine filter string format\n"
 "\n"
@@ -968,11 +968,11 @@ msgstr ""
 "\n"
 "JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
 
-#: src/ui/ghb.ui:2926
+#: src/ui/ghb.ui:2915
 msgid "Interlace Detection:"
 msgstr "Avventata di l’intricciamentu :"
 
-#: src/ui/ghb.ui:2937
+#: src/ui/ghb.ui:2926
 msgid ""
 "This filter detects interlaced frames.\n"
 "\n"
@@ -983,7 +983,7 @@ msgstr ""
 "\n"
 "S’è un filtru di disintricciamentu hè attivatu, solu e fiure scuperte da stu filtru cum’è essendu intricciate seranu disintricciate."
 
-#: src/ui/ghb.ui:2952
+#: src/ui/ghb.ui:2941
 msgid ""
 "Custom interlace detection filter string format\n"
 "\n"
@@ -995,11 +995,11 @@ msgstr ""
 "Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
 "Block Thresh: Block Width: Block Height"
 
-#: src/ui/ghb.ui:2968
+#: src/ui/ghb.ui:2957
 msgid "Deinterlace:"
 msgstr "Disintricciamentu :"
 
-#: src/ui/ghb.ui:2979
+#: src/ui/ghb.ui:2968
 msgid ""
 "Choose decomb or deinterlace filter.\n"
 "\n"
@@ -1011,7 +1011,7 @@ msgstr ""
 "U filtru di dipettinera accetta cudificazioni numerose d’interpulazione.\n"
 "U filtru di disintricciament hè un disintricciatore YADIF classicu.\n"
 
-#: src/ui/ghb.ui:3006
+#: src/ui/ghb.ui:2995
 msgid ""
 "Choose decomb or deinterlace filter options.\n"
 "\n"
@@ -1025,11 +1025,11 @@ msgstr ""
 "    U filtru di disintricciament hè un disintricciatore YADIF classicu.\n"
 "    "
 
-#: src/ui/ghb.ui:3033
+#: src/ui/ghb.ui:3022
 msgid "Deblock Filter:"
 msgstr "Filtru di sblucchime :"
 
-#: src/ui/ghb.ui:3044
+#: src/ui/ghb.ui:3033
 msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "If your source exhibits 'blockiness', this filter may help clean it up."
@@ -1037,12 +1037,12 @@ msgstr ""
 "U filtru di sblucchime caccia un tipu classicu d’effetti parassiti di cumpressione.\n"
 "S’è a vostra fonte fà vede certi effetti parassiti di bloccu, stu filtru pò aiutà à nettalli."
 
-#: src/ui/ghb.ui:3061 src/ui/ghb.ui:3141 src/ui/ghb.ui:3203 src/ui/ghb.ui:3281
-#: src/ui/ghb.ui:3720 src/hb-backend.c:4522 src/hb-backend.c:4547
+#: src/ui/ghb.ui:3050 src/ui/ghb.ui:3130 src/ui/ghb.ui:3192 src/ui/ghb.ui:3270
+#: src/ui/ghb.ui:3709 src/hb-backend.c:4522 src/hb-backend.c:4547
 msgid "Tune:"
 msgstr "Rigatura :"
 
-#: src/ui/ghb.ui:3068
+#: src/ui/ghb.ui:3057
 msgid ""
 "The deblocking filter removes a common type of compression artifact.\n"
 "    If your source exhibits 'blockiness', this filter may help clean it up."
@@ -1050,7 +1050,7 @@ msgstr ""
 "U filtru di sblucchime caccia un tipu classicu d’effetti parassiti di cumpressione.\n"
 "    S’è a vostra fonte fà vede certi effetti parassiti di bloccu, stu filtru pò aiutà à nettalli."
 
-#: src/ui/ghb.ui:3077 src/ui/ghb.ui:3219
+#: src/ui/ghb.ui:3066 src/ui/ghb.ui:3208
 msgid ""
 "Custom deblock filter string format\n"
 "\n"
@@ -1060,11 +1060,11 @@ msgstr ""
 "\n"
 "    strength=weak|strong:thresh=0-100:blocksize=4-512"
 
-#: src/ui/ghb.ui:3094
+#: src/ui/ghb.ui:3083
 msgid "Denoise Filter:"
 msgstr "Filtru di riduzzione di trostu :"
 
-#: src/ui/ghb.ui:3105
+#: src/ui/ghb.ui:3094
 msgid ""
 "Denoise filtering reduces or removes the appearance of noise and grain.\n"
 "Film grain and other types of high frequency noise are difficult to compress.\n"
@@ -1074,7 +1074,7 @@ msgstr ""
 "U granellu d’un filmu è l’altri tipi di trostu d’alta frequenza sò difficiule à cumprime.\n"
 "L’impiegu di stu filtru nant’à quelle fonti permette di riduce a dimensione di i schedarii."
 
-#: src/ui/ghb.ui:3130 src/ui/ghb.ui:3148
+#: src/ui/ghb.ui:3119 src/ui/ghb.ui:3137
 msgid ""
 "Denoise filtering reduces or removes the appearance of noise and grain.\n"
 "    Film grain and other types of high frequency noise are difficult to compress.\n"
@@ -1084,7 +1084,7 @@ msgstr ""
 "    U granellu d’un filmu è l’altri tipi di trostu d’alta frequenza sò difficiule à cumprime.\n"
 "    L’impiegu di stu filtru nant’à quelle fonti permette di riduce a dimensione di i schedarii."
 
-#: src/ui/ghb.ui:3158 src/ui/ghb.ui:3297
+#: src/ui/ghb.ui:3147 src/ui/ghb.ui:3286
 msgid ""
 "Custom denoise filter string format\n"
 "\n"
@@ -1094,11 +1094,11 @@ msgstr ""
 "\n"
 "    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
 
-#: src/ui/ghb.ui:3175
+#: src/ui/ghb.ui:3164
 msgid "Chroma Smooth Filter:"
 msgstr "Filtru d’allisciata cromatica :"
 
-#: src/ui/ghb.ui:3186
+#: src/ui/ghb.ui:3175
 msgid ""
 "The chroma smooth filter removes common color artifacts.\n"
 "Lower resolution analog source content may benefit from this filter."
@@ -1106,7 +1106,7 @@ msgstr ""
 "U filtru d’allisciata cromatica caccia l’effetti parassiti cumuni di culore.\n"
 "E fonti analogichi di risuluzione debule ponu prufittà di stu filtru."
 
-#: src/ui/ghb.ui:3210
+#: src/ui/ghb.ui:3199
 msgid ""
 "The chroma smooth filter removes common color artifacts.\n"
 "    Lower resolution analog source content may benefit from this filter."
@@ -1114,11 +1114,11 @@ msgstr ""
 "U filtru d’allisciata cromatica caccia l’effetti parassiti cumuni di culore.\n"
 "    E fonti analogichi di risuluzione debule ponu prufittà di stu filtru."
 
-#: src/ui/ghb.ui:3236
+#: src/ui/ghb.ui:3225
 msgid "Sharpen Filter:"
 msgstr "Filtru d’arrutata :"
 
-#: src/ui/ghb.ui:3247
+#: src/ui/ghb.ui:3236
 msgid ""
 "Sharpen filtering enhances edges and other\n"
 "high frequency components in the video."
@@ -1126,7 +1126,7 @@ msgstr ""
 "U filtru d’arrutata amendeghja i bordi è\n"
 "l’altri cumpunenti d’alta frequenza in u filmu."
 
-#: src/ui/ghb.ui:3271 src/ui/ghb.ui:3288
+#: src/ui/ghb.ui:3260 src/ui/ghb.ui:3277
 msgid ""
 "Sharpen filtering enhances edges and other\n"
 "    high frequency components in the video."
@@ -1134,39 +1134,39 @@ msgstr ""
 "U filtru d’arrutata amendeghja i bordi è\n"
 "    l’altri cumpunenti d’alta frequenza in u filmu."
 
-#: src/ui/ghb.ui:3314
+#: src/ui/ghb.ui:3303
 msgid "Colorspace:"
 msgstr "Spaziu culorimetricu :"
 
-#: src/ui/ghb.ui:3325
+#: src/ui/ghb.ui:3314
 msgid "Translate the colorspace of the source."
 msgstr "Cunvertisce u spaziu culorimetricu di a fonte."
 
-#: src/ui/ghb.ui:3351 src/hb-backend.c:4991
+#: src/ui/ghb.ui:3340 src/hb-backend.c:4991
 msgid "Grayscale"
 msgstr "Scala di grisgiu"
 
-#: src/ui/ghb.ui:3353
+#: src/ui/ghb.ui:3342
 msgid "If enabled, filter colour components out of video."
 msgstr "Attivà st’ozzione per filtrà i cumpunenti di culore di u filmu."
 
-#: src/ui/ghb.ui:3370 src/callbacks.c:5831
+#: src/ui/ghb.ui:3359 src/callbacks.c:5881
 msgid "Video"
 msgstr "Video"
 
-#: src/ui/ghb.ui:3385
+#: src/ui/ghb.ui:3374
 msgid "Video Encoder:"
 msgstr "Cudificatore video :"
 
-#: src/ui/ghb.ui:3395
+#: src/ui/ghb.ui:3384
 msgid "Available video encoders."
 msgstr "Cudificatori video dispunibule."
 
-#: src/ui/ghb.ui:3406
+#: src/ui/ghb.ui:3395
 msgid "Framerate:"
 msgstr "Frequenza di fiure :"
 
-#: src/ui/ghb.ui:3416
+#: src/ui/ghb.ui:3405
 msgid ""
 "Output framerate.\n"
 "\n"
@@ -1177,19 +1177,19 @@ msgstr ""
 "\n"
 "« Listessa chì a fonte » hè ricumandatu. S’è a vostra video di fonte hà una frequenza di fiure variabile, st’ozzione a preserverà."
 
-#: src/ui/ghb.ui:3432
+#: src/ui/ghb.ui:3421
 msgid "Constant Framerate"
 msgstr "Frequenza di fiure custente"
 
-#: src/ui/ghb.ui:3433
+#: src/ui/ghb.ui:3422
 msgid "Enables constant framerate output."
 msgstr "Attiveghja una frequenza di fiure custente in esciuta."
 
-#: src/ui/ghb.ui:3440
+#: src/ui/ghb.ui:3429
 msgid "Peak Framerate (VFR)"
 msgstr "Frequenza di fiure di cresta (VFR)"
 
-#: src/ui/ghb.ui:3441
+#: src/ui/ghb.ui:3430
 msgid ""
 "Enables variable framerate output with a peak\n"
 "    rate determined by the framerate setting.\n"
@@ -1202,11 +1202,11 @@ msgstr ""
 "\n"
 "    VFR ùn hè micca cumpatibile cù certi lettori."
 
-#: src/ui/ghb.ui:3452
+#: src/ui/ghb.ui:3441
 msgid "Variable Framerate"
 msgstr "Frequenza di fiure variabile (VFR)"
 
-#: src/ui/ghb.ui:3453
+#: src/ui/ghb.ui:3442
 msgid ""
 "Enables variable framerate output.\n"
 "\n"
@@ -1216,11 +1216,11 @@ msgstr ""
 "\n"
 "    VFR ùn hè micca cumpatibile cù certi lettori."
 
-#: src/ui/ghb.ui:3470
+#: src/ui/ghb.ui:3459
 msgid "Color Range:"
 msgstr "Gamma di culore :"
 
-#: src/ui/ghb.ui:3481
+#: src/ui/ghb.ui:3470
 msgid ""
 "Color Range. Determines the values of the reference black and white. Set to "
 "limited to maximize compatibility."
@@ -1228,11 +1228,11 @@ msgstr ""
 "Gamma di culore. Determineghja i valori di u neru è di u biancu di "
 "referenza. Definitu cum’è limitatu per aumentà a cumpatibilità."
 
-#: src/ui/ghb.ui:3501
+#: src/ui/ghb.ui:3490
 msgid "Constant Quality:"
 msgstr "Qualità custente :"
 
-#: src/ui/ghb.ui:3502
+#: src/ui/ghb.ui:3491
 msgid ""
 "Set the desired quality factor.\n"
 "  The encoder targets a certain quality.\n"
@@ -1260,7 +1260,7 @@ msgstr ""
 "  A scala di FFMpeg è Theora hè più lineare.\n"
 "  Sti cudificatori ùn anu micca di modu senza perdita."
 
-#: src/ui/ghb.ui:3541
+#: src/ui/ghb.ui:3530
 msgid ""
 "Set the desired quality factor.\n"
 "The encoder targets a certain quality.\n"
@@ -1289,15 +1289,15 @@ msgstr ""
 "A scala di FFMpeg è Theora hè più lineare.\n"
 "Sti cudificatori ùn anu micca di modu senza perdita."
 
-#: src/ui/ghb.ui:3557 src/ui/ghb.ui:7073 src/audiohandler.c:1790
+#: src/ui/ghb.ui:3546 src/ui/ghb.ui:7077 src/audiohandler.c:1794
 msgid "Quality"
 msgstr "Qualità"
 
-#: src/ui/ghb.ui:3568
+#: src/ui/ghb.ui:3557
 msgid "Bitrate (kbps):    "
 msgstr "Flussu binariu (kbps) :    "
 
-#: src/ui/ghb.ui:3569 src/ui/ghb.ui:3586
+#: src/ui/ghb.ui:3558 src/ui/ghb.ui:3575
 msgid ""
 "Set the average bitrate.\n"
 "\n"
@@ -1311,11 +1311,11 @@ msgstr ""
 "Ma a mediana, nant’à una longa durata, serà u valore definitu quì.  S’ella hè bisognu\n"
 "di limità u flussu istantaneu, fighjate i parametri vbv-bufsize è vbv-maxrate di u x264."
 
-#: src/ui/ghb.ui:3615
+#: src/ui/ghb.ui:3604
 msgid "Multi-Pass Encoding"
 msgstr "Cudificazione à parechji passi"
 
-#: src/ui/ghb.ui:3617
+#: src/ui/ghb.ui:3606
 msgid ""
 "Perform Multi Pass Encoding.\n"
 "\n"
@@ -1329,11 +1329,11 @@ msgstr ""
 "e statistiche sò cullettate nant’à a video. Eppò, à u passu finale, quelle\n"
 "statistiche sò impiegate per fà a scelta di l’allucamentu di u flussu binariu."
 
-#: src/ui/ghb.ui:3628
+#: src/ui/ghb.ui:3617
 msgid "Turbo Analysis Pass"
 msgstr "Passu d’analisa in modu Turbo"
 
-#: src/ui/ghb.ui:3630
+#: src/ui/ghb.ui:3619
 msgid ""
 "During the analysis pass of a multi pass encode, use settings that speed "
 "things along."
@@ -1341,7 +1341,7 @@ msgstr ""
 "Durante u passu d’analisa d’una cudificazione à parechji passi, impiegate "
 "parametri chì acceleranu u trattamentu."
 
-#: src/ui/ghb.ui:3675
+#: src/ui/ghb.ui:3664
 msgid ""
 "Adjusts encoder settings to trade off compression efficiency against encoding speed.\n"
 "\n"
@@ -1363,11 +1363,11 @@ msgstr ""
 "\n"
 "Trascinate u cursore versu à diritta per aumentà a faccindaghjine di a cumpressione à dannu di a vitezza di a cudificazione, o versu à manca per aumentà a vitezza di a cudificazione à dannu di a faccindaghjine di a cumpressione."
 
-#: src/ui/ghb.ui:3693
+#: src/ui/ghb.ui:3682
 msgid "Encoder Preset"
 msgstr "Prerigatura di u cudificatore"
 
-#: src/ui/ghb.ui:3730
+#: src/ui/ghb.ui:3719
 msgid ""
 "Tune settings to optimize for common scenarios.\n"
 "\n"
@@ -1381,11 +1381,11 @@ msgstr ""
 "o di e caratteristiche definite di u schedariu d’esciuta.  I cambiamenti\n"
 "seranu appiecati dopu a prerigatura ma nanzu tutti l’altri parametri."
 
-#: src/ui/ghb.ui:3744
+#: src/ui/ghb.ui:3733
 msgid "Fast Decode"
 msgstr "Discudificazione rapida"
 
-#: src/ui/ghb.ui:3746
+#: src/ui/ghb.ui:3735
 msgid ""
 "Reduce decoder CPU usage.\n"
 "\n"
@@ -1395,11 +1395,11 @@ msgstr ""
 "\n"
 "Attivate st’ozzione s’è u vostru apparechju ùn leghje micca bè u schedariu d’esciuta (perdita di fiure)."
 
-#: src/ui/ghb.ui:3761
+#: src/ui/ghb.ui:3750
 msgid "Zero Latency"
 msgstr "Cumportu d’attesa à zeru"
 
-#: src/ui/ghb.ui:3763
+#: src/ui/ghb.ui:3752
 msgid ""
 "Minimize latency between input to encoder and output of decoder.\n"
 "\n"
@@ -1415,11 +1415,11 @@ msgstr ""
 "Cum’è HandBrake ùn hè micca adattatu à a diffusione da flussi\n"
 "in direttu, stu parametru hè di pocu valore quì."
 
-#: src/ui/ghb.ui:3781
+#: src/ui/ghb.ui:3770
 msgid "Profile:"
 msgstr "Prufilu :"
 
-#: src/ui/ghb.ui:3791
+#: src/ui/ghb.ui:3780
 msgid ""
 "Sets and ensures compliance with the specified profile.\n"
 "\n"
@@ -1429,11 +1429,11 @@ msgstr ""
 "\n"
 "Supraneghja tutti l’altri parametri."
 
-#: src/ui/ghb.ui:3804
+#: src/ui/ghb.ui:3793
 msgid "Level:"
 msgstr "Livellu :"
 
-#: src/ui/ghb.ui:3814
+#: src/ui/ghb.ui:3803
 msgid ""
 "Sets and ensures compliance with the specified level.\n"
 "\n"
@@ -1443,179 +1443,179 @@ msgstr ""
 "\n"
 "Supraneghja tutti l’altri parametri."
 
-#: src/ui/ghb.ui:3830
+#: src/ui/ghb.ui:3819
 msgid "Additional Options:"
 msgstr "Ozzioni addiziunale :"
 
-#: src/ui/ghb.ui:3870
+#: src/ui/ghb.ui:3859
 msgid "Audio"
 msgstr "Audio"
 
-#: src/ui/ghb.ui:3887
+#: src/ui/ghb.ui:3876
 msgid "Add audio tracks to the list"
 msgstr "Aghjunghje e traccie audio à a lista"
 
-#: src/ui/ghb.ui:3899
+#: src/ui/ghb.ui:3888
 msgid "Show audio default selection options"
 msgstr "Affissà l’ozzioni predefinite di selezzione audio"
 
-#: src/ui/ghb.ui:3913 src/ui/ghb.ui:4067
+#: src/ui/ghb.ui:3902 src/ui/ghb.ui:4056
 msgid "Selection Behavior…"
 msgstr "Cumpurtamentu di a selezzione…"
 
-#: src/ui/ghb.ui:3922
+#: src/ui/ghb.ui:3911
 msgid "Reload all audio settings from defaults"
 msgstr "Ricaricà tutte e predefinizioni di i parametri audio"
 
-#: src/ui/ghb.ui:3951
+#: src/ui/ghb.ui:3940
 msgid "Remove the selected audio track"
 msgstr "Caccià a traccia audio selezziunata"
 
-#: src/ui/ghb.ui:3965 src/ui/ghb.ui:4119 src/ui/ghb.ui:4765 src/ui/ghb.ui:5041
+#: src/ui/ghb.ui:3954 src/ui/ghb.ui:4108 src/ui/ghb.ui:4754 src/ui/ghb.ui:5030
 msgid "Remove"
 msgstr "Caccià"
 
-#: src/ui/ghb.ui:3974
+#: src/ui/ghb.ui:3963
 msgid "Remove all audio tracks"
 msgstr "Caccià tutte e traccie audio"
 
-#: src/ui/ghb.ui:3988 src/ui/ghb.ui:4142
+#: src/ui/ghb.ui:3977 src/ui/ghb.ui:4131
 msgid "Clear"
 msgstr "Squassà"
 
-#: src/ui/ghb.ui:4024
+#: src/ui/ghb.ui:4013
 msgid "Subtitles"
 msgstr "Sottutituli"
 
-#: src/ui/ghb.ui:4040
+#: src/ui/ghb.ui:4029
 msgid "Tracks"
 msgstr "Traccie"
 
-#: src/ui/ghb.ui:4041
+#: src/ui/ghb.ui:4030
 msgid "Add subtitle tracks to the list"
 msgstr "Aghjunghje e traccie di sottutitulu à a lista"
 
-#: src/ui/ghb.ui:4053
+#: src/ui/ghb.ui:4042
 msgid "Show subtitle default selection options"
 msgstr "Affissà l’ozzioni predefinite di selezzione di sottutitulu"
 
-#: src/ui/ghb.ui:4076
+#: src/ui/ghb.ui:4065
 msgid "Reload all subtitle settings from defaults"
 msgstr "Ricaricà tutte e predefinizioni di e preferenze di sottutitulu"
 
-#: src/ui/ghb.ui:4105
+#: src/ui/ghb.ui:4094
 msgid "Remove the selected subtitle track"
 msgstr "Caccià a traccia di sottutitulu selezziunata"
 
-#: src/ui/ghb.ui:4128
+#: src/ui/ghb.ui:4117
 msgid "Remove all subtitle tracks"
 msgstr "Caccià tutte e traccie di sottutitulu"
 
-#: src/ui/ghb.ui:4178
+#: src/ui/ghb.ui:4167
 msgid "Chapters"
 msgstr "Capituli"
 
-#: src/ui/ghb.ui:4189 src/callbacks.c:2521 src/queuehandler.c:215
+#: src/ui/ghb.ui:4178 src/callbacks.c:2522 src/queuehandler.c:215
 msgid "Chapter Markers"
 msgstr "Marcatori di capitulu"
 
-#: src/ui/ghb.ui:4191
+#: src/ui/ghb.ui:4180
 msgid "Add chapter markers to output file."
 msgstr "Aghjunghje marcatori di capitulu à u schedariu d’esciuta."
 
-#: src/ui/ghb.ui:4198
+#: src/ui/ghb.ui:4187
 msgid "Import Chapters"
 msgstr "Impurtà i capituli"
 
-#: src/ui/ghb.ui:4200
+#: src/ui/ghb.ui:4189
 msgid "Import chapter list from an XML file"
 msgstr "Impurtà a lista di i capituli da un schedariu XML"
 
-#: src/ui/ghb.ui:4208
+#: src/ui/ghb.ui:4197
 msgid "Export Chapters"
 msgstr "Espurtà i capituli"
 
-#: src/ui/ghb.ui:4210
+#: src/ui/ghb.ui:4199
 msgid "Export chapter list as an XML file"
 msgstr "Espurtà a lista di i capituli in un schedariu XML"
 
-#: src/ui/ghb.ui:4226
+#: src/ui/ghb.ui:4215
 msgid "Index"
 msgstr "Indice"
 
-#: src/ui/ghb.ui:4240
+#: src/ui/ghb.ui:4229
 msgid "Duration"
 msgstr "Durata"
 
-#: src/ui/ghb.ui:4246
+#: src/ui/ghb.ui:4235
 msgid "Title"
 msgstr "Titulu"
 
-#: src/ui/ghb.ui:4272
+#: src/ui/ghb.ui:4261
 msgid "Tags"
 msgstr "Etichette"
 
-#: src/ui/ghb.ui:4310
+#: src/ui/ghb.ui:4299
 msgid "Actors:"
 msgstr "Attori :"
 
-#: src/ui/ghb.ui:4338
+#: src/ui/ghb.ui:4327
 msgid "Director:"
 msgstr "Direttore :"
 
-#: src/ui/ghb.ui:4366
+#: src/ui/ghb.ui:4355
 msgid "Release Date:"
 msgstr "Data d’esciuta :"
 
-#: src/ui/ghb.ui:4394
+#: src/ui/ghb.ui:4383
 msgid "Comment:"
 msgstr "Cummentu :"
 
-#: src/ui/ghb.ui:4422
+#: src/ui/ghb.ui:4411
 msgid "Genre:"
 msgstr "Generu :"
 
-#: src/ui/ghb.ui:4450 src/ui/ghb.ui:6250 src/ui/ghb.ui:6402
+#: src/ui/ghb.ui:4439 src/ui/ghb.ui:6254 src/ui/ghb.ui:6406
 msgid "Description:"
 msgstr "Discrizzione :"
 
-#: src/ui/ghb.ui:4478
+#: src/ui/ghb.ui:4467
 msgid "Plot:"
 msgstr "Scenariu :"
 
-#: src/ui/ghb.ui:4529
+#: src/ui/ghb.ui:4518
 msgid "<b>Save As:</b>"
 msgstr "<b>Arregistrà cum’è :</b>"
 
-#: src/ui/ghb.ui:4541
+#: src/ui/ghb.ui:4530
 msgid "Destination filename for your encode."
 msgstr "Nome di schedariu di destinazione per a vostra cudificazione."
 
-#: src/ui/ghb.ui:4555
+#: src/ui/ghb.ui:4544
 msgid "<b>To:</b>"
 msgstr "<b>In :</b>"
 
-#: src/ui/ghb.ui:4566
+#: src/ui/ghb.ui:4555
 msgid "Destination directory for your encode."
 msgstr "Cartulare di destinazione per a vostra cudificazione."
 
-#: src/ui/ghb.ui:4568 src/title-add.c:480
+#: src/ui/ghb.ui:4557 src/title-add.c:480
 msgid "Destination Directory"
 msgstr "Cartulare di destinazione"
 
-#: src/ui/ghb.ui:4647
+#: src/ui/ghb.ui:4636
 msgid "Subtitle Selection Behavior"
 msgstr "Cumpurtamentu di a selezzione di sottutitulu"
 
-#: src/ui/ghb.ui:4673 src/ui/ghb.ui:4955
+#: src/ui/ghb.ui:4662 src/ui/ghb.ui:4944
 msgid "Track Selection Behavior:"
 msgstr "Cumpurtamentu di a selezzione di traccia :"
 
-#: src/ui/ghb.ui:4684
+#: src/ui/ghb.ui:4673
 msgid "Choose which subtitle tracks of the source media are used."
 msgstr "Sciglite in u media di fonte chì traccie di sottutitulu à impiegà."
 
-#: src/ui/ghb.ui:4734
+#: src/ui/ghb.ui:4723
 msgid ""
 "Create a list of languages you would like to select subtitles for.\n"
 "  Tracks matching these languages will be selected using the chosen Selection Behavior.\n"
@@ -1629,27 +1629,27 @@ msgstr ""
 "  A prima lingua di sta lista hè a vostra lingua preferita è serà impiegata per deter-\n"
 "  minà e preferenze di selezzione di sottutitulu quandu ci hè audio in lingua straniera."
 
-#: src/ui/ghb.ui:4752 src/ui/ghb.ui:5028 src/ui/ghb.ui:5440
+#: src/ui/ghb.ui:4741 src/ui/ghb.ui:5017 src/ui/ghb.ui:5444
 msgid "Add"
 msgstr "Aghjunghje"
 
-#: src/ui/ghb.ui:4778 src/ui/ghb.ui:5054
+#: src/ui/ghb.ui:4767 src/ui/ghb.ui:5043
 msgid "Available Languages"
 msgstr "Lingue dispunibule"
 
-#: src/ui/ghb.ui:4787 src/ui/ghb.ui:5063
+#: src/ui/ghb.ui:4776 src/ui/ghb.ui:5052
 msgid "Selected Languages"
 msgstr "Lingue selezziunate"
 
-#: src/ui/ghb.ui:4797
+#: src/ui/ghb.ui:4786
 msgid "Preferred Language: None"
 msgstr "Lingua preferita : Nisuna"
 
-#: src/ui/ghb.ui:4814
+#: src/ui/ghb.ui:4803
 msgid "Add Foreign Audio Scan Pass"
 msgstr "Aghjunghje un passu d’analisa di traccia audio straniera"
 
-#: src/ui/ghb.ui:4816
+#: src/ui/ghb.ui:4805
 msgid ""
 "Add \"Foreign Audio Scan\" when the default audio track is your preferred language.\n"
 "  This search pass finds short sequences of foreign audio and provides subtitles for them.\n"
@@ -1661,13 +1661,13 @@ msgstr ""
 "\n"
 "  St’ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
 
-#: src/ui/ghb.ui:4827
+#: src/ui/ghb.ui:4816
 msgid "Add subtitle track if default audio is foreign"
 msgstr ""
 "Aghjunghje una traccia di sottutitulu s’è a lingua predefinita di l’audio hè"
 " straniera"
 
-#: src/ui/ghb.ui:4829
+#: src/ui/ghb.ui:4818
 msgid ""
 "When the default audio track is not your preferred language, add a subtitle track.\n"
 "\n"
@@ -1677,11 +1677,11 @@ msgstr ""
 "\n"
 "St’ozzione richiede chì una lingua sia definita in a lista di e lingue selezziunate."
 
-#: src/ui/ghb.ui:4839
+#: src/ui/ghb.ui:4828
 msgid "Add Closed Captions when available"
 msgstr "Aghjunghje e legende chjose (CC) s’elle sò dispunibule"
 
-#: src/ui/ghb.ui:4841
+#: src/ui/ghb.ui:4830
 msgid ""
 "Closed captions are text subtitles that can be added to any container as a "
 "soft subtitle track"
@@ -1689,19 +1689,19 @@ msgstr ""
 "E legende chjose sò sottutituli di testu chì ponu esse aghjunti à tuttu "
 "furmatu di cuntenidore tale una traccia di sottutituli incavalcati"
 
-#: src/ui/ghb.ui:4848 src/ui/ghb.ui:5298
+#: src/ui/ghb.ui:4837 src/ui/ghb.ui:5302
 msgid "Passthru track names"
 msgstr "Nome di a traccia di passeghju"
 
-#: src/ui/ghb.ui:4850
+#: src/ui/ghb.ui:4839
 msgid "Preserve the source track names"
 msgstr "Mantene i nomi di traccia di fonte"
 
-#: src/ui/ghb.ui:4861
+#: src/ui/ghb.ui:4850
 msgid "Burn-In Behavior*:"
 msgstr "Cumpurtamentu d’intarsiatura* :"
 
-#: src/ui/ghb.ui:4868
+#: src/ui/ghb.ui:4857
 msgid ""
 "Set the behavior of subtitle \"Burn-In\".\n"
 "\n"
@@ -1713,15 +1713,15 @@ msgstr ""
 "  I sottutituli intarsiati facenu parte di a video è ùn ponu micca esse disattivati durante a lettura.\n"
 "  Solu una traccia di sottutitulu pò esse intarsiata ! In casu di cunflittu, ghjè a prima scelta chì supraneghja."
 
-#: src/ui/ghb.ui:4883
+#: src/ui/ghb.ui:4872
 msgid "Burn-In for deficient players*:"
 msgstr "Intarsiatura per i lettori deficienti* :"
 
-#: src/ui/ghb.ui:4889
+#: src/ui/ghb.ui:4878
 msgid "DVD Subtitles"
 msgstr "Sottutituli DVD"
 
-#: src/ui/ghb.ui:4891
+#: src/ui/ghb.ui:4880
 msgid ""
 "Burn the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded.\n"
 "  Use this option if your player software or device does not support DVD subtitles.\n"
@@ -1733,11 +1733,11 @@ msgstr ""
 "\n"
 "  OSolu una traccia di sottutitulu pò esse intarsiata ! In casu di cunflittu, ghjè a prima scelta chì supraneghja."
 
-#: src/ui/ghb.ui:4901
+#: src/ui/ghb.ui:4890
 msgid "Blu-ray Subtitles"
 msgstr "Sottutituli Blu-ray"
 
-#: src/ui/ghb.ui:4903
+#: src/ui/ghb.ui:4892
 msgid ""
 "Burn the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded.\n"
 "  Use this option if your player software or device does not support Blu-ray subtitles.\n"
@@ -1749,7 +1749,7 @@ msgstr ""
 "\n"
 "  Solu una traccia di sottutitulu pò esse intarsiata ! In casu di cunflittu, ghjè a prima scelta chì supraneghja."
 
-#: src/ui/ghb.ui:4916
+#: src/ui/ghb.ui:4905
 msgid ""
 "<small>* Only one of the above subtitle burn options will be applied, "
 "starting with the top.</small>"
@@ -1757,7 +1757,7 @@ msgstr ""
 "<small>* Sola una di st’ozzioni d’intarsiatura di sottutitulu insù serà "
 "appiecata, principiendu da l’altu.</small>"
 
-#: src/ui/ghb.ui:4917
+#: src/ui/ghb.ui:4906
 msgid ""
 "Only one subtitle track can be burned! Since conflicts can occur, the first "
 "chosen wins."
@@ -1765,15 +1765,15 @@ msgstr ""
 "Solu una traccia di sottutitulu pò esse intarsiata ! In casu di cunflittu, "
 "ghjè a prima scelta chì supraneghja."
 
-#: src/ui/ghb.ui:4925
+#: src/ui/ghb.ui:4914
 msgid "Audio Selection Behavior"
 msgstr "Cumpurtamentu di a selezzione audio"
 
-#: src/ui/ghb.ui:4966
+#: src/ui/ghb.ui:4955
 msgid "Choose which audio tracks of the source media are used."
 msgstr "Sciglite in u media di fonte chì traccie audio à impiegà."
 
-#: src/ui/ghb.ui:5014
+#: src/ui/ghb.ui:5003
 msgid ""
 "Create a list of languages you would like to select audio for.\n"
 "Tracks matching these languages will be selected using the chosen Selection Behavior."
@@ -1781,15 +1781,15 @@ msgstr ""
 "Create une lista di e lingue per chì ci vole à selezziunà l’audio.\n"
 "E traccie currispundente à ste lingue seranu selezziunate secondu à u cumpurtamentu di selezzione."
 
-#: src/ui/ghb.ui:5087
+#: src/ui/ghb.ui:5076
 msgid "Auto Passthru:"
 msgstr "Ricopia autumatica :"
 
-#: src/ui/ghb.ui:5096
+#: src/ui/ghb.ui:5085
 msgid "MP2"
 msgstr "MP2"
 
-#: src/ui/ghb.ui:5098
+#: src/ui/ghb.ui:5087
 msgid ""
 "Enable this if your playback device supports MP2.\n"
 "This permits MP2 passthru to be selected when automatic passthru selection is enabled."
@@ -1797,11 +1797,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu MP2.\n"
 "Què permette di selezziunà a ricopia MP2 quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5111
+#: src/ui/ghb.ui:5100
 msgid "MP3"
 msgstr "MP3"
 
-#: src/ui/ghb.ui:5113
+#: src/ui/ghb.ui:5102
 msgid ""
 "Enable this if your playback device supports MP3.\n"
 "This permits MP3 passthru to be selected when automatic passthru selection is enabled."
@@ -1809,11 +1809,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu MP3.\n"
 "Què permette di selezziunà a ricopia MP3 quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5126
+#: src/ui/ghb.ui:5115
 msgid "AC-3"
 msgstr "AC-3"
 
-#: src/ui/ghb.ui:5128
+#: src/ui/ghb.ui:5117
 msgid ""
 "Enable this if your playback device supports AC-3.\n"
 "This permits AC-3 passthru to be selected when automatic passthru selection is enabled."
@@ -1821,11 +1821,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu AC-3.\n"
 "Què permette di selezziunà a ricopia AC-3 quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5141
+#: src/ui/ghb.ui:5130
 msgid "EAC-3"
 msgstr "EAC-3"
 
-#: src/ui/ghb.ui:5143
+#: src/ui/ghb.ui:5132
 msgid ""
 "Enable this if your playback device supports EAC-3.\n"
 "This permits EAC-3 passthru to be selected when automatic passthru selection is enabled."
@@ -1833,11 +1833,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu EAC-3.\n"
 "Què permette di selezziunà a ricopia EAC-3 quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5156
+#: src/ui/ghb.ui:5145
 msgid "DTS"
 msgstr "DTS"
 
-#: src/ui/ghb.ui:5158
+#: src/ui/ghb.ui:5147
 msgid ""
 "Enable this if your playback device supports DTS.\n"
 "This permits DTS passthru to be selected when automatic passthru selection is enabled."
@@ -1845,11 +1845,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu DTS.\n"
 "Què permette di selezziunà a ricopia DTS quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5171
+#: src/ui/ghb.ui:5160
 msgid "DTS-HD"
 msgstr "DTS-HD"
 
-#: src/ui/ghb.ui:5173
+#: src/ui/ghb.ui:5162
 msgid ""
 "Enable this if your playback device supports DTS-HD.\n"
 "This permits DTS-HD passthru to be selected when automatic passthru selection is enabled."
@@ -1857,11 +1857,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu DTS-HD.\n"
 "Què permette di selezziunà a ricopia DTS-HD quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5186
+#: src/ui/ghb.ui:5175
 msgid "TrueHD"
 msgstr "TrueHD"
 
-#: src/ui/ghb.ui:5188
+#: src/ui/ghb.ui:5177
 msgid ""
 "Enable this if your playback device supports TrueHD.\n"
 "This permits TrueHD passthru to be selected when automatic passthru selection is enabled."
@@ -1869,11 +1869,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu TrueHD.\n"
 "Què permette di selezziunà a ricopia TrueHD quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5201
+#: src/ui/ghb.ui:5190
 msgid "ALAC"
 msgstr "ALAC"
 
-#: src/ui/ghb.ui:5203
+#: src/ui/ghb.ui:5192
 msgid ""
 "Enable this if your playback device supports ALAC.\n"
 "This permits ALAC passthru to be selected when automatic passthru selection is enabled."
@@ -1881,11 +1881,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu ALAC.\n"
 "Què permette di selezziunà a ricopia ALAC quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5216
+#: src/ui/ghb.ui:5205
 msgid "FLAC"
 msgstr "FLAC"
 
-#: src/ui/ghb.ui:5218
+#: src/ui/ghb.ui:5207
 msgid ""
 "Enable this if your playback device supports FLAC.\n"
 "This permits FLAC passthru to be selected when automatic passthru selection is enabled."
@@ -1893,11 +1893,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu FLAC.\n"
 "Què permette di selezziunà a ricopia FLAC quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5231
+#: src/ui/ghb.ui:5220
 msgid "AAC"
 msgstr "AAC"
 
-#: src/ui/ghb.ui:5233
+#: src/ui/ghb.ui:5222
 msgid ""
 "Enable this if your playback device supports AAC.\n"
 "This permits AAC passthru to be selected when automatic passthru selection is enabled."
@@ -1905,11 +1905,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu AAC.\n"
 "Què permette di selezziunà a ricopia AAC quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5246
+#: src/ui/ghb.ui:5235
 msgid "Vorbis"
 msgstr "Vorbis"
 
-#: src/ui/ghb.ui:5248
+#: src/ui/ghb.ui:5237
 msgid ""
 "Enable this if your playback device supports Vorbis.\n"
 "This permits Vorbis passthru to be selected when automatic passthru selection is enabled."
@@ -1917,11 +1917,11 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu Vorbis.\n"
 "Què permette di selezziunà a ricopia Vorbis quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5261
+#: src/ui/ghb.ui:5250
 msgid "Opus"
 msgstr "Opus"
 
-#: src/ui/ghb.ui:5263
+#: src/ui/ghb.ui:5252
 msgid ""
 "Enable this if your playback device supports Opus.\n"
 "This permits Opus passthru to be selected when automatic passthru selection is enabled."
@@ -1929,11 +1929,24 @@ msgstr ""
 "Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu Opus.\n"
 "Què permette di selezziunà a ricopia Opus quandu l’ozzione di ricopia autumatica hè attivata."
 
-#: src/ui/ghb.ui:5284
+#: src/ui/ghb.ui:5265
+msgid "PCM"
+msgstr "PCM"
+
+#: src/ui/ghb.ui:5267
+msgid ""
+"Enable this if your playback device supports PCM.\n"
+"This permits PCM passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Attivà st’ozzione s’è u vostru apparechju di ripruduzzione accetta u furmatu"
+" PCM. Què permette di selezziunà a ricopia PCM quandu l’ozzione di ricopia "
+"autumatica hè attivata."
+
+#: src/ui/ghb.ui:5288
 msgid "Passthru Fallback:"
 msgstr "In casu di fiascu di a ricopia :"
 
-#: src/ui/ghb.ui:5290
+#: src/ui/ghb.ui:5294
 msgid ""
 "Set the audio codec to encode with when a suitable track can not be found "
 "for audio passthru."
@@ -1941,57 +1954,57 @@ msgstr ""
 "Definisce u cudecu audio à impiegà per a cudificazione quandu ùn si pò truvà"
 " una traccia cumpatibile per a ricopia audio."
 
-#: src/ui/ghb.ui:5300
+#: src/ui/ghb.ui:5304
 msgid "Preserve the source track names."
 msgstr "Mantene i nomi di traccia di fonte."
 
-#: src/ui/ghb.ui:5314
+#: src/ui/ghb.ui:5318
 msgid "Autonaming:"
 msgstr "Dinuminazione autumatica :"
 
-#: src/ui/ghb.ui:5320
+#: src/ui/ghb.ui:5324
 msgid "Set the automatic naming behaviour."
 msgstr "Definisce u cumpurtamentu di dinuminazione autumatica."
 
-#: src/ui/ghb.ui:5336
+#: src/ui/ghb.ui:5340
 msgid "Audio encoder settings for each selected track:"
 msgstr "Parametri di u cudificatore audio per ogni traccia selezziunata :"
 
-#: src/ui/ghb.ui:5337
+#: src/ui/ghb.ui:5341
 msgid "Each selected source track will be encoded with all selected encoders"
 msgstr ""
 "Ogni traccia di fonte selezziunata serà cudificata cù tutti i cudificatori "
 "selezziunati"
 
-#: src/ui/ghb.ui:5347 src/ui/ghb.ui:6984
+#: src/ui/ghb.ui:5351 src/ui/ghb.ui:6988
 msgid "Encoder"
 msgstr "Cudificatore"
 
-#: src/ui/ghb.ui:5353 src/ui/ghb.ui:6993
+#: src/ui/ghb.ui:5357 src/ui/ghb.ui:6997
 msgid "Bitrate/Quality"
 msgstr "Flussu binariu/Qualità"
 
-#: src/ui/ghb.ui:5359
+#: src/ui/ghb.ui:5363
 msgid "Mixdown"
 msgstr "Mischiera"
 
-#: src/ui/ghb.ui:5365
+#: src/ui/ghb.ui:5369
 msgid "Samplerate"
 msgstr "Frequenza di campiunariu"
 
-#: src/ui/ghb.ui:5371 src/ui/ghb.ui:7024 src/queuehandler.c:550
+#: src/ui/ghb.ui:5375 src/ui/ghb.ui:7028 src/queuehandler.c:550
 msgid "Gain"
 msgstr "Guadagnu"
 
-#: src/ui/ghb.ui:5377 src/ui/ghb.ui:7039
+#: src/ui/ghb.ui:5381 src/ui/ghb.ui:7043
 msgid "DRC"
 msgstr "DRC"
 
-#: src/ui/ghb.ui:5405
+#: src/ui/ghb.ui:5409
 msgid "Add Track"
 msgstr "Aghjunghje una traccia"
 
-#: src/ui/ghb.ui:5406
+#: src/ui/ghb.ui:5410
 msgid ""
 "Add an audio encoder.\n"
 "Each selected source track will be encoded with all selected encoders."
@@ -1999,11 +2012,11 @@ msgstr ""
 "Aghjunghje un cudificatore audio.\n"
 "Ogni traccia di fonte selezziunata serà cudificata cù tutti i cudificatori selezziunati."
 
-#: src/ui/ghb.ui:5413
+#: src/ui/ghb.ui:5417
 msgid "Use only first encoder for secondary audio"
 msgstr "Impiegà solu u primu cudificatore per a traccia audio secundaria"
 
-#: src/ui/ghb.ui:5415
+#: src/ui/ghb.ui:5419
 msgid ""
 "Only the primary audio track will be encoded with the full encoder list.\n"
 "  All other secondary audio output tracks will be encoded with first encoder only."
@@ -2011,66 +2024,66 @@ msgstr ""
 "Solu a traccia audio principale sera cudificata cù a lista sana di i cudificatori.\n"
 "  Tutte l’altre traccie audio secundarie d’esciuta seranu cudificate solu cù u primu cudificatore."
 
-#: src/ui/ghb.ui:5428
+#: src/ui/ghb.ui:5432
 msgid "Add Multiple Titles"
 msgstr "Aghjunghje parechji tituli"
 
-#: src/ui/ghb.ui:5434 src/ui/ghb.ui:6193 src/ui/ghb.ui:6283 src/ui/ghb.ui:6623
-#: src/ui/ghb.ui:6895 src/hb-backend.c:4590 src/hb-backend.c:4640
+#: src/ui/ghb.ui:5438 src/ui/ghb.ui:6197 src/ui/ghb.ui:6287 src/ui/ghb.ui:6627
+#: src/ui/ghb.ui:6899 src/hb-backend.c:4590 src/hb-backend.c:4640
 #: src/hb-backend.c:4657 src/hb-backend.c:4674 src/hb-backend.c:4731
-#: src/hb-backend.c:4784 src/presets.c:2161 src/presets.c:2543
-#: src/presets.c:2768 src/title-add.c:124 src/title-add.c:134
+#: src/hb-backend.c:4784 src/presets.c:2175 src/presets.c:2557
+#: src/presets.c:2782 src/title-add.c:124 src/title-add.c:134
 msgid "Cancel"
 msgstr "Abbandunà"
 
-#: src/ui/ghb.ui:5458
+#: src/ui/ghb.ui:5462
 msgid "Select All"
 msgstr "Tuttu selezziunà"
 
-#: src/ui/ghb.ui:5460
+#: src/ui/ghb.ui:5464
 msgid "Mark all titles for adding to the queue"
 msgstr "Marcà tutti i tituli per esse aghjunti à a fila d’attesa"
 
-#: src/ui/ghb.ui:5469
+#: src/ui/ghb.ui:5473
 msgid "Clear All"
 msgstr "Tuttu viutà"
 
-#: src/ui/ghb.ui:5471
+#: src/ui/ghb.ui:5475
 msgid "Unmark all titles"
 msgstr "Caccià e marche da tutti i tituli"
 
-#: src/ui/ghb.ui:5480
+#: src/ui/ghb.ui:5484
 msgid "Invert Selection"
 msgstr "Invertisce a selezzione"
 
-#: src/ui/ghb.ui:5513 src/title-add.c:357
+#: src/ui/ghb.ui:5517 src/title-add.c:357
 msgid "Destination files OK.  No duplicates detected."
 msgstr "I schedarii di destinazione sò valevule.  Nisunu duppione trovu."
 
-#: src/ui/ghb.ui:5525
+#: src/ui/ghb.ui:5529
 msgid "Preferences"
 msgstr "Preferenze"
 
-#: src/ui/ghb.ui:5570
+#: src/ui/ghb.ui:5574
 msgid "General"
 msgstr "Generale"
 
-#: src/ui/ghb.ui:5577
+#: src/ui/ghb.ui:5581
 msgid "Use automatic naming (uses modified source name)"
 msgstr ""
 "Impiegà a scelta autumatica di u nome (cù un nome di fonte mudificatu)"
 
-#: src/ui/ghb.ui:5579
+#: src/ui/ghb.ui:5583
 msgid "Create destination filename from source filename or volume label"
 msgstr ""
 "Creà u nome di u schedariu di destinazione da quellu di a fonte o da u nome "
 "di vulume"
 
-#: src/ui/ghb.ui:5594
+#: src/ui/ghb.ui:5598
 msgid "Auto-Name Template"
 msgstr "Mudellu di a scelta autumatica di u nome"
 
-#: src/ui/ghb.ui:5602
+#: src/ui/ghb.ui:5606
 msgid ""
 "Available Options: {source-path} {source} {title} {preset} {chapters} {date}"
 " {time} {creation-date} {creation-time} {modification-date} {modification-"
@@ -2080,33 +2093,33 @@ msgstr ""
 "{date} {time} {creation-date} {creation-time} {modification-date} "
 "{modification-time} {codec} {bit-depth} {quality} {bitrate} {width} {height}"
 
-#: src/ui/ghb.ui:5616
+#: src/ui/ghb.ui:5620
 msgid "Use iPod/iTunes friendly (.m4v) file extension for MP4"
 msgstr ""
 "Impiegà un’estensione di schedariu cumpatibile iPod/iTunes (.m4v) per i MP4"
 
-#: src/ui/ghb.ui:5627
+#: src/ui/ghb.ui:5631
 msgid "Number of previews"
 msgstr "Numeru di fighjulate"
 
-#: src/ui/ghb.ui:5650
+#: src/ui/ghb.ui:5654
 msgid "Minimum DVD/Blu-ray title duration (seconds)"
 msgstr "Durata minima di titulu DVD è Blu-ray (seconde)"
 
-#: src/ui/ghb.ui:5673
+#: src/ui/ghb.ui:5677
 msgid "Maximum DVD/Blu-ray title duration (seconds)"
 msgstr "Durata massima di titulu DVD è Blu-ray (seconde)"
 
-#: src/ui/ghb.ui:5693
+#: src/ui/ghb.ui:5697
 msgid "Keep duplicate titles"
 msgstr "Cunservà i tituli in duppione"
 
-#: src/ui/ghb.ui:5699
+#: src/ui/ghb.ui:5703
 msgid "Use the same settings for all titles in a batch"
 msgstr ""
 "Impiegà i listessi parametri per tutti i tituli in un trattamentu da lottu"
 
-#: src/ui/ghb.ui:5701
+#: src/ui/ghb.ui:5705
 msgid ""
 "When checked, every title will use the same settings when adding a\n"
 "batch of titles to the queue.\n"
@@ -2118,11 +2131,11 @@ msgstr ""
 "\n"
 "Disattivatela per permette u cambiamentu di i parametri d’ogni titulu indipendentemente."
 
-#: src/ui/ghb.ui:5711
+#: src/ui/ghb.ui:5715
 msgid "Show preview image in Summary tab"
 msgstr "Affissà e fighjulate nant’à l’unghjetta Riassuntu"
 
-#: src/ui/ghb.ui:5714
+#: src/ui/ghb.ui:5718
 msgid ""
 "Uncheck this if you want to hide the video preview image on the Summary tab "
 "for privacy reasons."
@@ -2130,11 +2143,11 @@ msgstr ""
 "Disattivate st’ozzione s’è vo vulete piattà e fighjulate di e video nant’à "
 "l’unghjetta Riassuntu per raghjoni di cunfidenzialità."
 
-#: src/ui/ghb.ui:5723
+#: src/ui/ghb.ui:5727
 msgid "Excluded File Extensions:"
 msgstr "Estensioni di schedariu escluse :"
 
-#: src/ui/ghb.ui:5732
+#: src/ui/ghb.ui:5736
 msgid ""
 "The following file extensions will be ignored when scanning a folder. The "
 "list is case insensitive."
@@ -2142,28 +2155,28 @@ msgstr ""
 "Quelle estensioni di schedariu seranu ignurate durante un’analisa di "
 "cartulare. A lista ùn sfarenzieghja micca maiuscule è minuscule."
 
-#: src/ui/ghb.ui:5742
+#: src/ui/ghb.ui:5746
 msgctxt "Queue tab in Preferences window"
 msgid "Queue"
 msgstr "Fila d’attesa"
 
-#: src/ui/ghb.ui:5755
+#: src/ui/ghb.ui:5759
 msgid "Pause queue if disk space is lower than:"
 msgstr "Interrompe a fila d’attesa s’è u spaziu di discu hè inferiore à :"
 
-#: src/ui/ghb.ui:5771
+#: src/ui/ghb.ui:5775
 msgid "Disk Free Space Limit"
 msgstr "Limitu di spaziu di discu liberu"
 
-#: src/ui/ghb.ui:5779 src/queuehandler.c:798 src/queuehandler.c:1288
+#: src/ui/ghb.ui:5783 src/queuehandler.c:798 src/queuehandler.c:1288
 msgid "GB"
 msgstr "Go"
 
-#: src/ui/ghb.ui:5789
+#: src/ui/ghb.ui:5793
 msgid "Clear completed jobs after an encode completes"
 msgstr "Squassà i travagli compii dopu à a fine di a cudificazione"
 
-#: src/ui/ghb.ui:5791
+#: src/ui/ghb.ui:5795
 msgid ""
 "By default, completed jobs remain in the queue and are marked as complete.\n"
 "  Check this if you want the queue to clean itself up by deleting completed jobs."
@@ -2171,17 +2184,17 @@ msgstr ""
 "Di regula, i travagli compii stanu in a fila d’attesa è sò marcati cum’è compii.\n"
 "  Attivà st’ozzione per chì a fila d’attesa si vioti autumaticamente cacciendu i travagli compii."
 
-#: src/ui/ghb.ui:5799
+#: src/ui/ghb.ui:5803
 msgid "Power Saving"
 msgstr "Ecunumia d’energia"
 
-#: src/ui/ghb.ui:5813
+#: src/ui/ghb.ui:5817
 msgid "Pause encoding when in Power Saver mode"
 msgstr ""
 "Interrompe a cudificazione quandu l’apparechju si trova in modu d’ecunumia "
 "d’energia"
 
-#: src/ui/ghb.ui:5817
+#: src/ui/ghb.ui:5821
 msgid ""
 "If checked, encoding will be paused when the device\n"
 "enters Power Saver mode. Encoding will resume when\n"
@@ -2191,12 +2204,12 @@ msgstr ""
 "quandu l’apparechju entre in modu d’ecunumia d’energia.\n"
 "A cudificazione ripiglia quandu stu modu hè disattivatu."
 
-#: src/ui/ghb.ui:5825
+#: src/ui/ghb.ui:5829
 msgid "Pause encoding when on battery power"
 msgstr ""
 "Interrompe a cudificazione quandu l’apparechju impiegheghja a so batteria"
 
-#: src/ui/ghb.ui:5829
+#: src/ui/ghb.ui:5833
 msgid ""
 "If checked, encoding will be paused when charger is\n"
 "unplugged. Encoding will resume when reconnected to\n"
@@ -2206,11 +2219,11 @@ msgstr ""
 "quandu l’apparechju impiegheghja a so batteria. A\n"
 "cudificazione ripiglia quand’ellu hè rimessu in carica."
 
-#: src/ui/ghb.ui:5837
+#: src/ui/ghb.ui:5841
 msgid "Pause encoding when battery is low"
 msgstr "Interrompe a cudificazione quandu u livellu di batteria hè debule"
 
-#: src/ui/ghb.ui:5841
+#: src/ui/ghb.ui:5845
 msgid ""
 "If checked, encoding will be paused when the battery\n"
 "level is low. Encoding will resume when the\n"
@@ -2220,45 +2233,45 @@ msgstr ""
 "quandu u livellu di batteria hè debule. A cudificazione\n"
 "ripiglia quandu a batteria hè caricata."
 
-#: src/ui/ghb.ui:5853
+#: src/ui/ghb.ui:5857
 msgid "When Done"
 msgstr "Quandu hè compiu"
 
-#: src/ui/ghb.ui:5865
+#: src/ui/ghb.ui:5869
 msgid "Default action when queue is completed:"
 msgstr "Azzione predefinita quandu a fila d’attesa hè compia :"
 
-#: src/ui/ghb.ui:5878
+#: src/ui/ghb.ui:5882
 msgid "Show notification when queue is completed"
 msgstr "Affissà una nutificazione quandu a fila d’attesa hè compia"
 
-#: src/ui/ghb.ui:5886
+#: src/ui/ghb.ui:5890
 msgid "Show notification when each item is completed"
 msgstr "Affissà una nutificazione quandu ogni elementu hè compiu"
 
-#: src/ui/ghb.ui:5897
+#: src/ui/ghb.ui:5901
 msgid "Send file to:"
 msgstr "Mandà u schedariu à :"
 
-#: src/ui/ghb.ui:5920
+#: src/ui/ghb.ui:5924
 msgid "Advanced"
 msgstr "Espertu"
 
-#: src/ui/ghb.ui:5933
+#: src/ui/ghb.ui:5937
 msgid "Select the language to use for the HandBrake user interface."
 msgstr ""
 "Selezziunà a lingua à impiegà per l’interfaccia utilizatore d’HandBrake."
 
-#: src/ui/ghb.ui:5936
+#: src/ui/ghb.ui:5940
 msgid "Display Language:"
 msgstr "Lingua d’affissera :"
 
-#: src/ui/ghb.ui:5956
+#: src/ui/ghb.ui:5960
 msgid "Set a custom directory for Handbrake temporary files"
 msgstr ""
 "Definisce un cartulare persunalizatu per i schedarii timpurarii d’HandBrake"
 
-#: src/ui/ghb.ui:5958 src/ui/ghb.ui:5974
+#: src/ui/ghb.ui:5962 src/ui/ghb.ui:5978
 msgid ""
 "Temporary files that HandBrake creates will be placed under this directory.\n"
 "\n"
@@ -2276,98 +2289,98 @@ msgstr ""
 "\n"
 "  L’utilizatori di Flatpak ponu avè bisognu à definisce què per chì certi flussi di trattamentu funziuneghjinu currettamente. A dimensione predefinita di u cartulare TEMP in un « sandbox » flatpak hè a metà di a memoria fisica, è què puderia esse troppu chjuca per certi schedarii cum’è quellu schedariu di statistiche d’una cudificazione à 2 passi."
 
-#: src/ui/ghb.ui:5983
+#: src/ui/ghb.ui:5987
 msgid "Temp Directory"
 msgstr "Cartulare timpurariu"
 
-#: src/ui/ghb.ui:6007
+#: src/ui/ghb.ui:6011
 msgid "Constant Quality fractional granularity"
 msgstr "Granularità frazziunale di qualità custente"
 
-#: src/ui/ghb.ui:6019
+#: src/ui/ghb.ui:6023
 msgid "Use dvdnav (instead of libdvdread)"
 msgstr "Impiegà dvdnav (piuttostu chì libdvdread)"
 
-#: src/ui/ghb.ui:6037
+#: src/ui/ghb.ui:6041
 msgid "Put individual encode logs in same location as movie"
 msgstr ""
 "Piazzà i ghjurnali di messaghji di cudificazione in u listessu locu chì u "
 "filmu"
 
-#: src/ui/ghb.ui:6057
+#: src/ui/ghb.ui:6061
 msgid "Activity Log Verbosity Level"
 msgstr "Livellu di verbusità di u ghjurnale d’attività"
 
-#: src/ui/ghb.ui:6076
+#: src/ui/ghb.ui:6080
 msgid "Activity Log Longevity"
 msgstr "Durata di vita di u ghjurnale d’attività"
 
-#: src/ui/ghb.ui:6089
+#: src/ui/ghb.ui:6093
 msgid "Scale down High Definition previews"
 msgstr "Riduce l’alta definizione di e fighjulate"
 
-#: src/ui/ghb.ui:6101
+#: src/ui/ghb.ui:6105
 msgid "Automatically Scan DVD when loaded"
 msgstr "Analizà autumaticamente u DVD à u so caricamentu"
 
-#: src/ui/ghb.ui:6103
+#: src/ui/ghb.ui:6107
 msgid "Scans the DVD whenever a new disc is loaded"
 msgstr "Analisa di u DVD quandu un discu hè caricatu"
 
-#: src/ui/ghb.ui:6130
+#: src/ui/ghb.ui:6134
 msgid "Activity Window Font Size"
 msgstr "Dimensione di a grafia di a finestra d’attività"
 
-#: src/ui/ghb.ui:6148
+#: src/ui/ghb.ui:6152
 msgid "Allow Tweaks"
 msgstr "Permette l’adattazioni"
 
-#: src/ui/ghb.ui:6161
+#: src/ui/ghb.ui:6165
 msgid "Allow HandBrake For Dummies"
 msgstr "Permette HandBrake per i principianti"
 
-#: src/ui/ghb.ui:6185
+#: src/ui/ghb.ui:6189
 msgid "Rename Preset"
 msgstr "Rinuminà a prerigatura"
 
-#: src/ui/ghb.ui:6229 src/ui/ghb.ui:6363
+#: src/ui/ghb.ui:6233 src/ui/ghb.ui:6367
 msgid "Preset Name:"
 msgstr "Nome di a prerigatura :"
 
-#: src/ui/ghb.ui:6275
+#: src/ui/ghb.ui:6279
 msgid "New Preset"
 msgstr "Prerigatura nova"
 
-#: src/ui/ghb.ui:6318
+#: src/ui/ghb.ui:6322
 msgid "Category:"
 msgstr "Categuria :"
 
-#: src/ui/ghb.ui:6328
+#: src/ui/ghb.ui:6332
 msgid "Set the category that this preset will be shown under."
 msgstr "Definisce a categuria sottu quella sta prerigatura serà affissata."
 
-#: src/ui/ghb.ui:6339
+#: src/ui/ghb.ui:6343
 msgid "Category Name:"
 msgstr "Nome di a categuria :"
 
-#: src/ui/ghb.ui:6388
+#: src/ui/ghb.ui:6392
 msgid "Default Preset"
 msgstr "Prerigatura predefinita"
 
-#: src/ui/ghb.ui:6390
+#: src/ui/ghb.ui:6394
 msgid "Make this the default Preset when HandBrake starts"
 msgstr ""
 "Definisce sta prerigatura cum’è predefinita quandu HandBrake si lancia"
 
-#: src/ui/ghb.ui:6429
+#: src/ui/ghb.ui:6433
 msgid "HandBrake Preview"
 msgstr "Fighjulata HandBrake"
 
-#: src/ui/ghb.ui:6499
+#: src/ui/ghb.ui:6503
 msgid "Select preview frames."
 msgstr "Selezziunà e sequenze di a fighjulata."
 
-#: src/ui/ghb.ui:6514 src/preview.c:167
+#: src/ui/ghb.ui:6518 src/preview.c:170
 msgid ""
 "Encode and play a short sequence of video starting from the current preview "
 "position."
@@ -2375,77 +2388,73 @@ msgstr ""
 "Cudificà è leghje una corta sequenza di video principiendu à a pusizione "
 "attuale di fighjulata."
 
-#: src/ui/ghb.ui:6527
+#: src/ui/ghb.ui:6531
 msgid "Preview Video Position"
 msgstr "Fighjulata di a pusizione di a video"
 
-#: src/ui/ghb.ui:6540
+#: src/ui/ghb.ui:6544
 msgid "Preview Encode Progress"
 msgstr "Fighjulata di a prugressione di a cudificazione"
 
-#: src/ui/ghb.ui:6549
+#: src/ui/ghb.ui:6553
 msgid "Click to toggle full screen mode"
 msgstr "Cliccu per attivà o disattivà u modu di screnu sanu"
 
-#: src/ui/ghb.ui:6564
-msgid "<b>Duration:</b>"
-msgstr "<b>Durata :</b>"
-
-#: src/ui/ghb.ui:6572
+#: src/ui/ghb.ui:6576
 msgid "Set the duration of the live preview in seconds."
 msgstr "Definisce a durata in seconde di a fighjulata diretta."
 
-#: src/ui/ghb.ui:6582
+#: src/ui/ghb.ui:6586
 msgid "Source Resolution"
 msgstr "Risuluzione di a fonte"
 
-#: src/ui/ghb.ui:6585
+#: src/ui/ghb.ui:6589
 msgid "Reset preview window to the source video's resolution"
 msgstr "Reinizià a finestra di fighjulata à a risuluzione di a video di fonte"
 
-#: src/ui/ghb.ui:6615 src/subtitlehandler.c:1811
+#: src/ui/ghb.ui:6619 src/subtitlehandler.c:1811
 msgid "Edit Subtitles"
 msgstr "Mudificà i sottutituli"
 
-#: src/ui/ghb.ui:6653
+#: src/ui/ghb.ui:6657
 msgid "Import SRT"
 msgstr "Impurtà SRT"
 
-#: src/ui/ghb.ui:6654
+#: src/ui/ghb.ui:6658
 msgid "Enable settings to import an SRT subtitle file"
 msgstr ""
 "Attivà e preferenze per l’impurtazione di schedarii di sottutitulu SRT"
 
-#: src/ui/ghb.ui:6661
+#: src/ui/ghb.ui:6665
 msgid "Import SSA"
 msgstr "Impurtà SSA"
 
-#: src/ui/ghb.ui:6662
+#: src/ui/ghb.ui:6666
 msgid "Enable settings to import an SSA subtitle file"
 msgstr ""
 "Attivà e preferenze per l’impurtazione di schedarii di sottutitulu SSA"
 
-#: src/ui/ghb.ui:6670
+#: src/ui/ghb.ui:6674
 msgid "Embedded Subtitle List"
 msgstr "Lista di i sottutituli incurpurati"
 
-#: src/ui/ghb.ui:6671
+#: src/ui/ghb.ui:6675
 msgid "Enable settings to select embedded subtitles"
 msgstr "Attivà e preferenze per selezziunà i sottutituli incurpurati"
 
-#: src/ui/ghb.ui:6686 src/ui/ghb.ui:6927
+#: src/ui/ghb.ui:6690 src/ui/ghb.ui:6931
 msgid "Source Track"
 msgstr "Traccia di fonte"
 
-#: src/ui/ghb.ui:6696
+#: src/ui/ghb.ui:6700
 msgid "List of subtitle tracks available from your source."
 msgstr "Lista di e traccie di sottutitulu dispunibule per a vostra fonte."
 
-#: src/ui/ghb.ui:6706 src/ui/ghb.ui:6948
+#: src/ui/ghb.ui:6710 src/ui/ghb.ui:6952
 msgid "Track Name:"
 msgstr "Nome di a traccia :"
 
-#: src/ui/ghb.ui:6718
+#: src/ui/ghb.ui:6722
 msgid ""
 "Set the subtitle track name.\n"
 "\n"
@@ -2455,23 +2464,23 @@ msgstr ""
 "\n"
 "I lettori ponu impiegallu in a lista di selezzione di sottutitulu."
 
-#: src/ui/ghb.ui:6740
+#: src/ui/ghb.ui:6744
 msgid "Language"
 msgstr "Lingua"
 
-#: src/ui/ghb.ui:6749
+#: src/ui/ghb.ui:6753
 msgid "Character Code"
 msgstr "Codice di caratteru"
 
-#: src/ui/ghb.ui:6758
+#: src/ui/ghb.ui:6762
 msgid "File:"
 msgstr "Schedariu :"
 
-#: src/ui/ghb.ui:6768
+#: src/ui/ghb.ui:6772
 msgid "Offset (ms)"
 msgstr "Staccamentu (ms)"
 
-#: src/ui/ghb.ui:6778
+#: src/ui/ghb.ui:6782
 msgid ""
 "Set the language of this subtitle.\n"
 "This value will be used by players in subtitle menus."
@@ -2479,7 +2488,7 @@ msgstr ""
 "Definisce a lingua di stu sottutitulu.\n"
 "Stu valore serà impiegatu da i lettori in u listinu di i sottutituli."
 
-#: src/ui/ghb.ui:6790
+#: src/ui/ghb.ui:6794
 msgid ""
 "Set the character code used by the SRT file you are importing.\n"
 "\n"
@@ -2493,28 +2502,28 @@ msgstr ""
 "Traducemu u codice di caratteru in UTF-8.\n"
 "Avemu bisognu di u codice di caratteru di a fonte per effettuà sta traduzzione."
 
-#: src/ui/ghb.ui:6811
+#: src/ui/ghb.ui:6815
 msgid "Select the SRT file to import."
 msgstr "Selezziunà u schedariu SRT à impurtà."
 
-#: src/ui/ghb.ui:6813
+#: src/ui/ghb.ui:6817
 msgid "Import File"
 msgstr "Impurtà u schedariu"
 
-#: src/ui/ghb.ui:6827
+#: src/ui/ghb.ui:6831
 msgid "Adjust the offset in milliseconds between video and SRT timestamps"
 msgstr ""
 "Adattà u staccamentu in milliseconde trà e stampiglie di video è di SRT"
 
-#: src/ui/ghb.ui:6844 src/subtitlehandler.c:116
+#: src/ui/ghb.ui:6848 src/subtitlehandler.c:116
 msgid "Forced Subtitles Only"
 msgstr "Solu sottutituli sfurzati"
 
-#: src/ui/ghb.ui:6858
+#: src/ui/ghb.ui:6862
 msgid "Burn into video"
 msgstr "Intarsià in a video"
 
-#: src/ui/ghb.ui:6860
+#: src/ui/ghb.ui:6864
 msgid ""
 "Render the subtitle over the video.\n"
 "The subtitle will be part of the video and can not be disabled."
@@ -2522,19 +2531,19 @@ msgstr ""
 "Affissà i sottutituli sopra a video.\n"
 "I sottutituli facenu parte di a video è ùn pudenu micca esse disattivati."
 
-#: src/ui/ghb.ui:6868
+#: src/ui/ghb.ui:6872
 msgid "Set Default Track"
 msgstr "Sceglie a traccia predefinita"
 
-#: src/ui/ghb.ui:6887 src/audiohandler.c:1508
+#: src/ui/ghb.ui:6891 src/audiohandler.c:1512
 msgid "Edit Audio Track"
 msgstr "Mudificà a traccia audio"
 
-#: src/ui/ghb.ui:6938
+#: src/ui/ghb.ui:6942
 msgid "List of audio tracks available from your source."
 msgstr "Lista di e traccie di sottutitulu dispunibule per a vostra fonte."
 
-#: src/ui/ghb.ui:6960
+#: src/ui/ghb.ui:6964
 msgid ""
 "Set the audio track name.\n"
 "\n"
@@ -2544,15 +2553,15 @@ msgstr ""
 "\n"
 "I lettori ponu impiegallu in a lista di selezzione audio."
 
-#: src/ui/ghb.ui:7004
+#: src/ui/ghb.ui:7008
 msgid "Mix"
 msgstr "Mischju"
 
-#: src/ui/ghb.ui:7013
+#: src/ui/ghb.ui:7017
 msgid "Sample Rate"
 msgstr "Frequenza di campiunariu"
 
-#: src/ui/ghb.ui:7035 src/ui/ghb.ui:7183 src/audiohandler.c:1922
+#: src/ui/ghb.ui:7039 src/ui/ghb.ui:7187 src/audiohandler.c:1926
 msgid ""
 "<b>Dynamic Range Compression:</b> Adjust the dynamic range of the output audio track.\n"
 "\n"
@@ -2564,27 +2573,27 @@ msgstr ""
 "Per a fonte audio chì hà un intervallu dinamicu largu (sequenze assai forte è assai debule), DRC\n"
 "vi permette di « cumprime » l’intervallu addulciscendu i soni forti è rinfurzendu i soni debule."
 
-#: src/ui/ghb.ui:7051 src/audiohandler.c:1773
+#: src/ui/ghb.ui:7055 src/audiohandler.c:1777
 msgid "Set the audio codec to encode this track with."
 msgstr "Definisce u cudecu audio per cudificà sta traccia."
 
-#: src/ui/ghb.ui:7066 src/audiohandler.c:1787
+#: src/ui/ghb.ui:7070 src/audiohandler.c:1791
 msgid "Bitrate"
 msgstr "Flussu binariu"
 
-#: src/ui/ghb.ui:7067
+#: src/ui/ghb.ui:7071
 msgid "Enable bitrate setting"
 msgstr "Attivà a preferenza di flussu binariu"
 
-#: src/ui/ghb.ui:7074
+#: src/ui/ghb.ui:7078
 msgid "Enable quality setting"
 msgstr "Attivà a preferenza di qualità"
 
-#: src/ui/ghb.ui:7085 src/audiohandler.c:1805
+#: src/ui/ghb.ui:7089 src/audiohandler.c:1809
 msgid "Set the bitrate to encode this track with."
 msgstr "Definisce u flussu binariu per cudificà sta traccia."
 
-#: src/ui/ghb.ui:7095
+#: src/ui/ghb.ui:7099
 msgid ""
 "<b>Quality:</b> For output codec's that support it, adjust the quality of "
 "the output."
@@ -2592,19 +2601,19 @@ msgstr ""
 "<b>Qualità :</b> Per i cudechi d’esciuta chì l’accettanu, què permette "
 "d’accumudà a qualità di l’esciuta."
 
-#: src/ui/ghb.ui:7112
+#: src/ui/ghb.ui:7116
 msgid "00.0"
 msgstr "00.0"
 
-#: src/ui/ghb.ui:7128 src/audiohandler.c:1857
+#: src/ui/ghb.ui:7132 src/audiohandler.c:1861
 msgid "Set the mixdown of the output audio track."
 msgstr "Definisce a mischiera di a traccia audio d’esciuta."
 
-#: src/ui/ghb.ui:7139 src/audiohandler.c:1870
+#: src/ui/ghb.ui:7143 src/audiohandler.c:1874
 msgid "Set the sample rate of the output audio track."
 msgstr "Definisce a frequenza di campiunariu di a traccia audio d’esciuta."
 
-#: src/ui/ghb.ui:7153 src/audiohandler.c:1891
+#: src/ui/ghb.ui:7157 src/audiohandler.c:1895
 msgid ""
 "<b>Audio Gain:</b> Adjust the amplification or attenuation of the output "
 "audio track."
@@ -2613,13 +2622,13 @@ msgstr ""
 "a traccia audio d’esciuta."
 
 #. Audio Gain Label
-#: src/ui/ghb.ui:7166 src/audiohandler.c:1902
+#: src/ui/ghb.ui:7170 src/audiohandler.c:1906
 msgid "0dB"
 msgstr "0 dB"
 
 #. Audio DRC Label
-#: src/ui/ghb.ui:7196 src/audiohandler.c:427 src/audiohandler.c:779
-#: src/audiohandler.c:1190 src/audiohandler.c:1936 src/callbacks.c:5687
+#: src/ui/ghb.ui:7200 src/audiohandler.c:431 src/audiohandler.c:783
+#: src/audiohandler.c:1194 src/audiohandler.c:1940 src/callbacks.c:5737
 #: src/hb-backend.c:192 src/hb-backend.c:205 src/hb-backend.c:217
 #: src/hb-backend.c:242 src/hb-backend.c:325 src/hb-backend.c:337
 #: src/hb-backend.c:349 src/hb-backend.c:410
@@ -2647,41 +2656,41 @@ msgstr "Squassà st’elementu"
 msgid "Encode Progress"
 msgstr "Prugressione di a cudificazione"
 
-#: src/audiohandler.c:439 src/audiohandler.c:775 src/audiohandler.c:1260
+#: src/audiohandler.c:443 src/audiohandler.c:779 src/audiohandler.c:1264
 #, c-format
 msgid "%ddB"
 msgstr "%d dB"
 
-#: src/audiohandler.c:751
+#: src/audiohandler.c:755
 msgid "Quality: "
 msgstr "Qualità : "
 
-#: src/audiohandler.c:758
+#: src/audiohandler.c:762
 #, c-format
 msgid "Bitrate: %dkbps\n"
 msgstr "Flussu binariu : %d kbps\n"
 
-#: src/audiohandler.c:770
+#: src/audiohandler.c:774
 #, c-format
 msgid "%.4gkHz"
 msgstr "%.4g kHz"
 
-#: src/audiohandler.c:785
+#: src/audiohandler.c:789
 #, c-format
 msgid "<small>%d - %s (%.4gkHz)</small>"
 msgstr "<small>%d - %s (%.4g kHz)</small>"
 
-#: src/audiohandler.c:790
+#: src/audiohandler.c:794
 #, c-format
 msgid "Bitrate: %.4gkbps"
 msgstr "Flussu binariu : %.4g kbps"
 
-#: src/audiohandler.c:796
+#: src/audiohandler.c:800
 #, c-format
 msgid "<small>Passthru</small>"
 msgstr "<small>Ricopia</small>"
 
-#: src/audiohandler.c:805
+#: src/audiohandler.c:809
 #, c-format
 msgid ""
 "%sGain: %s\n"
@@ -2692,7 +2701,7 @@ msgstr ""
 "DRC : %s\n"
 "Nome di a traccia : %s"
 
-#: src/audiohandler.c:810
+#: src/audiohandler.c:814
 #, c-format
 msgid ""
 "%sGain: %s\n"
@@ -2701,11 +2710,11 @@ msgstr ""
 "%sGuadagnu : %s\n"
 "DRC : %s"
 
-#: src/audiohandler.c:1416
+#: src/audiohandler.c:1420
 msgid "Add Audio Track"
 msgstr "Rinnuvadore d’HandBrake"
 
-#: src/audiohandler.c:1830
+#: src/audiohandler.c:1834
 msgid ""
 "<b>Audio Quality:</b>\n"
 "For encoders that support it, adjust the quality of the output."
@@ -2713,311 +2722,345 @@ msgstr ""
 "<b>Qualità audio :</b> Per i cudificatori chì l’accettanu, què permette "
 "d’accumudà a qualità di l’esciuta."
 
-#: src/audiohandler.c:1953
+#: src/audiohandler.c:1957
 msgid "Remove this audio encoder"
 msgstr "Caccià stu cudificatore audio"
 
-#: src/callbacks.c:279
+#: src/callbacks.c:282
 msgid "An encode is in progress."
 msgstr "Una cudificazione hè in corsu."
 
-#: src/callbacks.c:1107 src/callbacks.c:1118 src/callbacks.c:1774
+#: src/callbacks.c:1110 src/callbacks.c:1121 src/callbacks.c:1775
 msgid "Not Selected"
 msgstr "Micca selezziunatu"
 
-#: src/callbacks.c:1116
+#: src/callbacks.c:1119
 msgid "Detected DVD devices:"
 msgstr "Lettori DVD scuperti :"
 
 #. This needs to be in scanning and working since scanning
 #. happens fast enough that it can be missed
-#: src/callbacks.c:1443 src/callbacks.c:4687
+#: src/callbacks.c:1444 src/callbacks.c:4688
 msgid "Scanning ..."
 msgstr "Esplurazione…"
 
-#: src/callbacks.c:1475 src/callbacks.c:1476 src/callbacks.c:1498
-#: src/callbacks.c:1499
+#: src/callbacks.c:1476 src/callbacks.c:1477 src/callbacks.c:1499
+#: src/callbacks.c:1500
 msgid "Stop Scan"
 msgstr "Piantà l’esplurazione"
 
-#: src/callbacks.c:1855
+#: src/callbacks.c:1856
 msgid "Open Source Directory"
 msgstr "Apre u cartulare di fonte"
 
-#: src/callbacks.c:1858 src/chapters.c:483 src/ghb-file-button.c:222
-#: src/presets.c:2254 src/queuehandler.c:1469
+#: src/callbacks.c:1859 src/chapters.c:483 src/ghb-file-button.c:222
+#: src/presets.c:2268 src/queuehandler.c:1469
 msgid "_Open"
 msgstr "_Apre"
 
-#: src/callbacks.c:1859 src/callbacks.c:2124 src/chapters.c:456
-#: src/chapters.c:484 src/ghb-file-button.c:355 src/presets.c:2255
-#: src/presets.c:2370 src/queuehandler.c:1387 src/queuehandler.c:1470
+#: src/callbacks.c:1860 src/callbacks.c:2125 src/chapters.c:456
+#: src/chapters.c:484 src/ghb-file-button.c:355 src/presets.c:2269
+#: src/presets.c:2384 src/queuehandler.c:1387 src/queuehandler.c:1470
 msgid "_Cancel"
 msgstr "_Abbandunà"
 
-#: src/callbacks.c:1866
+#: src/callbacks.c:1867
 msgid "Recursively scan directories"
 msgstr "Analisa recursiva di i cartulari"
 
-#: src/callbacks.c:1878
+#: src/callbacks.c:1879
 msgid "Single Title"
 msgstr "Titulu unicu"
 
-#: src/callbacks.c:2235 src/callbacks.c:2379
+#: src/callbacks.c:2236 src/callbacks.c:2380
 msgid "FPS"
 msgstr "FPS"
 
-#: src/callbacks.c:2239
+#: src/callbacks.c:2240
 #, c-format
 msgid "Dolby Vision %d.%d"
 msgstr "Dolby Vision %d.%d"
 
-#: src/callbacks.c:2243 src/callbacks.c:2246
+#: src/callbacks.c:2244 src/callbacks.c:2247
 msgid "HDR10+"
 msgstr "HDR10+"
 
-#: src/callbacks.c:2248
+#: src/callbacks.c:2249
 msgid "HDR10"
 msgstr "HDR10"
 
-#: src/callbacks.c:2250
+#: src/callbacks.c:2251
 msgid "HDR"
 msgstr "HDR"
 
-#: src/callbacks.c:2252
+#: src/callbacks.c:2253
 msgid "SDR"
 msgstr "SDR"
 
 #. TRANSLATORS: This is the bit depth of the video
-#: src/callbacks.c:2260
+#: src/callbacks.c:2261
 #, c-format
 msgid "%d-bit"
 msgstr "%d-bit"
 
-#: src/callbacks.c:2282
+#: src/callbacks.c:2283
 msgid "Audio Track"
 msgid_plural "Audio Tracks"
 msgstr[0] "Traccia audio"
 msgstr[1] "Traccie audio"
 
-#: src/callbacks.c:2285
+#: src/callbacks.c:2286
 msgid "Subtitle Track"
 msgid_plural "Subtitle Tracks"
 msgstr[0] "Traccia di sottutitulu"
 msgstr[1] "Traccie di sottutitulu"
 
-#: src/callbacks.c:2383
+#: src/callbacks.c:2384
 msgid "CFR"
 msgstr "CFR"
 
-#: src/callbacks.c:2387
+#: src/callbacks.c:2388
 msgid "PFR"
 msgstr "PFR"
 
-#: src/callbacks.c:2391
+#: src/callbacks.c:2392
 msgid "VFR"
 msgstr "VFR"
 
-#: src/callbacks.c:2433
+#: src/callbacks.c:2434
 #, c-format
 msgid "+ %d more audio track"
 msgid_plural "+ %d more audio tracks"
 msgstr[0] "+ %d traccia audio di più"
 msgstr[1] "+ %d traccie audio di più"
 
-#: src/callbacks.c:2464 src/queuehandler.c:587 src/queuehandler.c:1022
+#: src/callbacks.c:2465 src/queuehandler.c:587 src/queuehandler.c:1022
 #: src/subtitlehandler.c:415 src/subtitlehandler.c:1297
 msgid "Foreign Audio Scan"
 msgstr "Analisa di traccia audio straniera"
 
-#: src/callbacks.c:2467 src/callbacks.c:2499 src/queuehandler.c:590
+#: src/callbacks.c:2468 src/callbacks.c:2500 src/queuehandler.c:590
 #: src/queuehandler.c:627
 #, c-format
 msgid ", Forced Only"
 msgstr ", sfurzatu solu"
 
-#: src/callbacks.c:2471 src/callbacks.c:2503 src/queuehandler.c:594
+#: src/callbacks.c:2472 src/callbacks.c:2504 src/queuehandler.c:594
 #: src/queuehandler.c:631
 #, c-format
 msgid ", Burned"
 msgstr ", Intarsiatu"
 
-#: src/callbacks.c:2475 src/callbacks.c:2507 src/queuehandler.c:598
+#: src/callbacks.c:2476 src/callbacks.c:2508 src/queuehandler.c:598
 #: src/queuehandler.c:635
 #, c-format
 msgid ", Default"
 msgstr ", predefinitu"
 
-#: src/callbacks.c:2513
+#: src/callbacks.c:2514
 #, c-format
 msgid "+ %d more subtitle track"
 msgid_plural "+ %d more subtitle tracks"
 msgstr[0] "+ %d traccia di sottutitulu di più"
 msgstr[1] "+ %d traccie di sottutitulu di più"
 
-#: src/callbacks.c:2668
+#: src/callbacks.c:2669
 msgid "storage"
 msgstr "allucamentu"
 
-#: src/callbacks.c:2669
+#: src/callbacks.c:2670
 msgid "display"
 msgstr "affissera"
 
-#: src/callbacks.c:2670
+#: src/callbacks.c:2671
 msgid "Pixel Aspect Ratio"
 msgstr "Prupurzioni di pixel"
 
-#: src/callbacks.c:2671
+#: src/callbacks.c:2672
 msgid "Display Aspect Ratio"
 msgstr "Prupurzioni d’affissera"
 
-#: src/callbacks.c:2806 src/hb-backend.c:2315 src/hb-backend.c:2436
+#: src/callbacks.c:2807 src/hb-backend.c:2315 src/hb-backend.c:2436
 #: src/hb-backend.c:2448
 msgid "No Title Found"
 msgstr "Nisunu titulu trovu"
 
-#: src/callbacks.c:2807
+#: src/callbacks.c:2808
 msgid "New Video"
 msgstr "Video nova"
 
-#: src/callbacks.c:3803
+#: src/callbacks.c:3804
 msgid "Settings Changed"
 msgstr "Parametri cambiati"
 
-#: src/callbacks.c:3804
+#: src/callbacks.c:3805
 msgid "You must restart HandBrake now."
 msgstr "Ci vole à rilancià HandBrake subitu."
 
-#: src/callbacks.c:3831 src/callbacks.c:3841 src/callbacks.c:3859
-#: src/callbacks.c:3908
+#: src/callbacks.c:3832 src/callbacks.c:3842 src/callbacks.c:3860
+#: src/callbacks.c:3909
 #, c-format
 msgid "%s in %d seconds…"
 msgstr "%s in %d seconde…"
 
-#: src/callbacks.c:4114
+#: src/callbacks.c:4115
 msgid "Stop Encoding?"
 msgstr "Piantà a cudificazione ?"
 
-#: src/callbacks.c:4115 src/callbacks.c:4140 src/queuehandler.c:1701
+#: src/callbacks.c:4116 src/callbacks.c:4141 src/queuehandler.c:1701
 msgid "Your movie will be lost if you don't continue encoding."
 msgstr "U vostru filmu serà persu s’è vo ùn cuntinuate micca a cudificazione."
 
-#: src/callbacks.c:4116 src/queuehandler.c:1626
+#: src/callbacks.c:4117 src/queuehandler.c:1626
 msgid "Cancel Current and Stop"
 msgstr "Abbandunà l’attuale è piantà"
 
-#: src/callbacks.c:4116
+#: src/callbacks.c:4117
 msgid "Cancel Current, Start Next"
 msgstr "Abbandunà l’attuale, principià u seguente"
 
-#: src/callbacks.c:4117
+#: src/callbacks.c:4118
 msgid "Finish Current and Stop"
 msgstr "Compie l’attuale è piantà"
 
-#: src/callbacks.c:4117 src/callbacks.c:4141 src/queuehandler.c:1702
+#: src/callbacks.c:4118 src/callbacks.c:4142 src/queuehandler.c:1702
 msgid "Continue Encoding"
 msgstr "Cuntinuà a cudificazione"
 
-#: src/callbacks.c:4139
+#: src/callbacks.c:4140
 msgid "Quit HandBrake?"
 msgstr "Piantà Handbrake ?"
 
-#: src/callbacks.c:4141
+#: src/callbacks.c:4142
 msgid "Cancel All and Quit"
 msgstr "Tuttu abbandunà è piantà"
 
-#: src/callbacks.c:4307
+#: src/callbacks.c:4308
 #, c-format
 msgid "%d encode pending"
 msgid_plural "%d encodes pending"
 msgstr[0] "%d cudificazione in attesa"
 msgstr[1] "%d cudificazioni in attesa"
 
-#: src/callbacks.c:4366 src/callbacks.c:4434
+#: src/callbacks.c:4367 src/callbacks.c:4435
 #, c-format
 msgid "job %d of %d, "
 msgstr "travagliu %d nant’à %d, "
 
-#: src/callbacks.c:4376
+#: src/callbacks.c:4377
 #, c-format
 msgid "pass %d (subtitle scan) of %d, "
 msgstr "passu %d (analisa di i sottutituli) nant’à %d, "
 
-#: src/callbacks.c:4381
+#: src/callbacks.c:4382
 #, c-format
 msgid "pass %d of %d, "
 msgstr "passu %d nant’à %d, "
 
-#: src/callbacks.c:4394
+#: src/callbacks.c:4395
 #, c-format
 msgid "Encoding: %s%s%.2f %% (%.2f fps, avg %.2f fps, ETA %02dh%02dm%02ds)"
 msgstr ""
 "Cudificazione : %s%s%.2f %% (%.2f fps, mez. %.2f fps, tras. %02dh%02dm%02ds)"
 
-#: src/callbacks.c:4404 src/callbacks.c:4444
+#: src/callbacks.c:4405 src/callbacks.c:4445
 #, c-format
 msgid "Encoding: %s%s%.2f %% (ETA %02dh%02dm%02ds)"
 msgstr "Cudificazione : %s%s%.2f %% (tras. %02dh%02dm%02ds)"
 
-#: src/callbacks.c:4414 src/callbacks.c:4453
+#: src/callbacks.c:4415 src/callbacks.c:4454
 #, c-format
 msgid "Encoding: %s%s%.2f %%"
 msgstr "Cudificazione : %s%s%.2f %%"
 
-#: src/callbacks.c:4440
+#: src/callbacks.c:4441
 #, c-format
 msgid "Searching for start time, "
 msgstr "Ricerca di l’ora di principiu, "
 
-#: src/callbacks.c:4607
+#: src/callbacks.c:4608
 #, c-format
 msgid "Scanning title %d of %d..."
 msgstr "Esplurazione di u titulu %d nant’à %d…"
 
-#: src/callbacks.c:4611
+#: src/callbacks.c:4612
 #, c-format
 msgid "Scanning title %d of %d preview %d..."
 msgstr "Esplurazione di u titulu %d nant’à %d fighjulata %d…"
 
-#: src/callbacks.c:4698
+#: src/callbacks.c:4699
 msgid "Paused"
 msgstr "In pausa"
 
-#: src/callbacks.c:4725
+#: src/callbacks.c:4726
 msgid "Encode Done!"
 msgstr "Cudificazione compia !"
 
-#: src/callbacks.c:4731
+#: src/callbacks.c:4732
 msgid "Encode Canceled."
 msgstr "Cudificazione abbandunata."
 
-#: src/callbacks.c:4736
+#: src/callbacks.c:4737
 msgid "Encode Failed."
 msgstr "Cudificazione fiascata."
 
-#: src/callbacks.c:4778
+#: src/callbacks.c:4784
 msgid "Muxing: This may take a while..."
 msgstr "Mischiu multiple : Què pò piglià qualchì tempu…"
 
-#: src/callbacks.c:5700 src/callbacks.c:5707 src/callbacks.c:5715
+#: src/callbacks.c:5319
+#, c-format
+msgid ""
+"“%s” is not a valid directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to use the default temporary directory on the next launch."
+msgstr ""
+"« %s » ùn hè micca un cartulare accettevule.\n"
+"\n"
+"« Apre e preferenze » per selezziunà un altru cartulare, o sceglie « Reinizià è esce » per impiegà u cartulare timpurariu predefinitu à u prossimu lanciu."
+
+#: src/callbacks.c:5325
+#, c-format
+msgid ""
+"“%s” is not a writable directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to use the default temporary directory on the next launch."
+msgstr ""
+"« %s » ùn hè micca un cartulare scrivibile.\n"
+"\n"
+"« Apre e preferenze » per selezziunà un altru cartulare, o sceglie « Reinizià è esce » per impiegà u cartulare timpurariu predefinitu à u prossimu lanciu."
+
+#: src/callbacks.c:5335
+msgid "_Open Preferences"
+msgstr "_Apre e preferenze"
+
+#: src/callbacks.c:5335
+msgid "_Reset and Quit"
+msgstr "_Reinizià è esce"
+
+#: src/callbacks.c:5336
+msgid "Custom Temporary Directory Unavailable"
+msgstr "U cartulare timpurariu persunalizatu hè indispunibule"
+
+#: src/callbacks.c:5750 src/callbacks.c:5757 src/callbacks.c:5765
 msgid "Your encode is complete."
 msgstr "A vostra cudificazione hè compia."
 
-#: src/callbacks.c:5701
+#: src/callbacks.c:5751
 msgid "Quitting HandBrake"
 msgstr "Esciuta d’Handbrake"
 
-#: src/callbacks.c:5708
+#: src/callbacks.c:5758
 msgid "Putting computer to sleep"
 msgstr "Messa in veghja di l’urdinatore"
 
-#: src/callbacks.c:5716
+#: src/callbacks.c:5766
 msgid "Shutting down the computer"
 msgstr "Piantata di l’urdinatore"
 
 #. Add filters
-#: src/callbacks.c:5830 src/chapters.c:458 src/chapters.c:486
-#: src/presets.c:2257 src/queuehandler.c:1473
+#: src/callbacks.c:5880 src/chapters.c:458 src/chapters.c:486
+#: src/presets.c:2271 src/queuehandler.c:1473
 msgid "All Files"
 msgstr "Tutti i schedarii"
 
@@ -3651,26 +3694,26 @@ msgstr "E mo prerigature"
 msgid "Preset Name"
 msgstr "Nome di a prerigatura"
 
-#: src/presets.c:1318
+#: src/presets.c:1315
 msgid "ghb_presets_menu_init: Failed to find presets folder."
 msgstr ""
 "ghb_presets_menu_init : Impussibule di truvà u cartulare di e prerigature."
 
-#: src/presets.c:1493
+#: src/presets.c:1491
 msgid "Failed to find parent folder when adding child."
 msgstr ""
 "Impussibule di truvà u cartulare « genitore » quandu s’aghjunghje un "
 "« zitellu »."
 
-#: src/presets.c:1980
+#: src/presets.c:1994
 msgid "Load backup presets"
 msgstr "Caricà e prerigature di salvaguardia"
 
-#: src/presets.c:1980
+#: src/presets.c:1994
 msgid "Get me out of here!"
 msgstr "Lasciatemi scappà !"
 
-#: src/presets.c:1981
+#: src/presets.c:1995
 msgid ""
 "Presets found are newer than what is supported by this version of HandBrake!\n"
 "\n"
@@ -3680,45 +3723,45 @@ msgstr ""
 "\n"
 "Vulete cuntinuà ?"
 
-#: src/presets.c:2161 src/presets.c:2543 src/title-add.c:124
+#: src/presets.c:2175 src/presets.c:2557 src/title-add.c:124
 #: src/title-add.c:134
 msgid "Overwrite"
 msgstr "Rimpiazzà"
 
-#: src/presets.c:2162 src/presets.c:2544
+#: src/presets.c:2176 src/presets.c:2558
 msgid "Overwrite Preset?"
 msgstr "Rimpiazzà a prerigatura ?"
 
-#: src/presets.c:2163 src/presets.c:2545
+#: src/presets.c:2177 src/presets.c:2559
 #, c-format
 msgid "The preset “%s” already exists. Do you want to overwrite it?"
 msgstr "A prerigatura « %s » esiste dighjà. Vulete rimpiazzalla ?"
 
-#: src/presets.c:2252
+#: src/presets.c:2266
 msgid "Import Preset"
 msgstr "Impurtà a prerigatura"
 
-#: src/presets.c:2258
+#: src/presets.c:2272
 msgid "Presets (*.json)"
 msgstr "Prerigature (*.json)"
 
-#: src/presets.c:2367
+#: src/presets.c:2381
 msgid "Export Preset"
 msgstr "Espurtà a prerigatura"
 
-#: src/presets.c:2768
+#: src/presets.c:2782
 msgid "_Delete"
 msgstr "_Squassà"
 
-#: src/presets.c:2769
+#: src/presets.c:2783
 msgid "Delete Folder?"
 msgstr "Squassà u cartulare ?"
 
-#: src/presets.c:2769
+#: src/presets.c:2783
 msgid "Delete Preset?"
 msgstr "Squassà a prerigatura ?"
 
-#: src/presets.c:2770
+#: src/presets.c:2784
 #, c-format
 msgid ""
 "Are you sure you want to delete “%s”?\n"
@@ -3727,23 +3770,23 @@ msgstr ""
 "Da veru, vulete squassà « %s » ?\n"
 "L’elementi squassati ùn ponu micca esse ricuperati."
 
-#: src/preview.c:154
+#: src/preview.c:157
 msgid "Pause Preview"
 msgstr "Interrompe a fighjulata"
 
-#: src/preview.c:158
+#: src/preview.c:161
 msgid "Stop Encoding Preview"
 msgstr "Piantà a cudificazione di a fighjulata"
 
-#: src/preview.c:162
+#: src/preview.c:165
 msgid "Play Preview"
 msgstr "Leghje a fighjulata"
 
-#: src/preview.c:288
+#: src/preview.c:291
 msgid "Playback Error"
 msgstr "Sbagliu di ripruduzzione"
 
-#: src/preview.c:291
+#: src/preview.c:294
 msgid "The video could not be played. For more details, see the Activity Log."
 msgstr ""
 "A video ùn pò micca esse letta. Per sapene di più, fighjate u ghjurnale "
@@ -4041,13 +4084,13 @@ msgstr "Destinazione inaccettevule"
 
 #: src/title-add.c:104
 #, c-format
-msgid "“%s” is is not a valid directory."
+msgid "“%s” is not a valid directory."
 msgstr "« %s » ùn hè micca un cartulare accettevule."
 
 #: src/title-add.c:113
 #, c-format
 msgid "“%s” is not a writable directory."
-msgstr "« %s » ùn hè micca un cartulare induve si pò scrive."
+msgstr "« %s » ùn hè micca un cartulare scrivibile."
 
 #: src/title-add.c:124 src/title-add.c:134
 msgid "Overwrite File?"
