@@ -1830,8 +1830,6 @@ static void ShowHelp(void)
 "                           the same time\n"
 "   --keep-metadata         Preserve the source's common metadata\n"
 "   --no-metadata           Disable preset 'keep-metadata'\n"
-"                           of streams so that all streams start at exactly\n"
-"                           the same time\n"
 "   --inline-parameter-sets Create adaptive streaming compatible output.\n"
 "                           Inserts parameter sets (SPS and PPS) inline\n"
 "                           in the video stream before each IDR.\n"
