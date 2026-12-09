@@ -2142,16 +2142,6 @@ static int hb_qsv_parse_options(hb_job_t *job)
                     hb_qsv_param_parse_dx_index(job, dx_index);
                 }
             }
-            else if (!strcasecmp(key, "async-depth"))
-            {
-                char *str = hb_value_get_string_xform(value);
-                int async_depth = hb_qsv_atoi(str, &err);
-                free(str);
-                if (!err)
-                {
-                    job->hw_device_async_depth = async_depth;
-                }
-            }
             else if (!strcasecmp(key, "memory-type"))
             {
                 hb_triplet_t *mode = NULL;
