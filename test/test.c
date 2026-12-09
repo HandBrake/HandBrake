@@ -239,7 +239,6 @@ static int      stop_at_frame = 0;
 static uint64_t min_title_duration = 10;
 static uint64_t max_title_duration = 0;
 #if HB_PROJECT_FEATURE_QSV
-static int      qsv_async_depth    = -1;
 static int      qsv_adapter        = -1;
 static int      qsv_decode         = -1;
 #endif
@@ -2539,12 +2538,6 @@ if (hb_qsv_available())
 "   --enable-qsv-decoding   Allow QSV hardware decoding of the video track\n"
 "   --disable-qsv-decoding  Disable QSV hardware decoding of the video track,\n"
 "                           forcing software decoding instead\n"
-"   --qsv-async-depth[=number]\n"
-"                           Set the number of asynchronous operations that\n"
-"                           should be performed before the result is\n"
-"                           explicitly synchronized.\n"
-"                           Omit 'number' for zero.\n"
-"                           (default: 4)\n"
 "   --qsv-adapter[=index]\n"
 "                           Set QSV hardware graphics adapter index\n"
 "                           (default: QSV hardware graphics adapter with highest hardware generation)\n"
@@ -2753,7 +2746,6 @@ static int ParseOptions( int argc, char ** argv )
     #define ENCODER_LEVEL_LIST   291
     #define NORMALIZE_MIX        293
     #define AUDIO_DITHER         294
-    #define QSV_ASYNC_DEPTH      296
     #define QSV_ADAPTER          297
     #define QSV_IMPLEMENTATION   298
     #define FILTER_NLMEANS       299
@@ -2822,7 +2814,6 @@ static int ParseOptions( int argc, char ** argv )
             { "no-dvdnav",   no_argument,       NULL,    DVDNAV },
 
 #if HB_PROJECT_FEATURE_QSV
-            { "qsv-async-depth",      required_argument, NULL,        QSV_ASYNC_DEPTH,    },
             { "qsv-adapter",          required_argument, NULL,        QSV_ADAPTER         },
             { "qsv-implementation",   required_argument, NULL,        QSV_IMPLEMENTATION, },
             { "disable-qsv-decoding", no_argument,       &qsv_decode, 0,                  },
@@ -3893,9 +3884,6 @@ static int ParseOptions( int argc, char ** argv )
                 }
                 break;
 #if HB_PROJECT_FEATURE_QSV
-            case QSV_ASYNC_DEPTH:
-                qsv_async_depth = atoi(optarg);
-                break;
             case QSV_ADAPTER:
                 qsv_adapter = atoi(optarg);
                 break;
@@ -5218,11 +5206,6 @@ static hb_dict_t * PreparePreset(const char *preset_name)
                     hb_value_int(color_matrix_code));
     }
 #if HB_PROJECT_FEATURE_QSV
-    if (qsv_async_depth >= 0)
-    {
-        hb_dict_set(preset, "VideoAsyncDepth",
-                        hb_value_int(qsv_async_depth));
-    }
     if (qsv_adapter >= 0)
     {
         hb_dict_set(preset, "VideoAdapterIndex",
