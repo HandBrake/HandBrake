@@ -82,7 +82,7 @@ class FlatpakManifest:
             self.manifest.setdefault("add-extensions", OrderedDict())["org.freedesktop.Platform.amd.amf"] = OrderedDict([
                ("directory", "lib/amf"),
                ("version", "26.08"),
-               ("add-ld-path", "."),
+               ("add-ld-path", "lib"),
                ("autodelete", False),
                ("no-autodownload", True),
                ("download-if", "have-kernel-module-amdgpu"),
