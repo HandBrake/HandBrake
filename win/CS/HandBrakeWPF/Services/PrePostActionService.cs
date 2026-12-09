@@ -12,7 +12,6 @@ namespace HandBrakeWPF.Services
     using System;
     using System.Diagnostics;
     using System.IO;
-    using System.Media;
 
     using HandBrakeWPF.EventArgs;
     using HandBrakeWPF.Helpers;
@@ -288,16 +287,8 @@ namespace HandBrakeWPF.Services
                 string filePath = this.userSettingService.GetUserSetting<string>(UserSettingConstants.WhenDoneAudioFile);
                 if (!string.IsNullOrEmpty(filePath) && File.Exists(filePath))
                 {
-                    try
-                    {
-                        this.ServiceLogMessage("Playing Sound: " + filePath);
-                        var player = new SoundPlayer(filePath);
-                        player.Play();
-                    }
-                    catch (Exception ex)
-                    {
-                        this.ServiceLogMessage(ex.ToString());
-                    }
+                    this.ServiceLogMessage("Playing Sound: " + filePath);
+                    AudioPlayer.Play(filePath, ex => this.ServiceLogMessage(ex.ToString()));
                 }
                 else
                 {

@@ -16,7 +16,6 @@ namespace HandBrakeWPF.ViewModels
     using System.Globalization;
     using System.IO;
     using System.Linq;
-    using System.Media;
     using System.Threading;
     using System.Windows;
     using System.Windows.Documents;
@@ -1476,15 +1475,9 @@ namespace HandBrakeWPF.ViewModels
         {
             if (!string.IsNullOrEmpty(this.WhenDoneAudioFileFullPath) && File.Exists(this.WhenDoneAudioFileFullPath))
             {
-                try
-                {
-                    var player = new SoundPlayer(this.WhenDoneAudioFileFullPath);
-                    player.Play();
-                }
-                catch (Exception exc)
-                {
-                    this.logService.LogMessage(string.Format("{1} # {0}{1}", exc, Environment.NewLine));
-                }
+                AudioPlayer.Play(
+                    this.WhenDoneAudioFileFullPath,
+                    exc => this.logService.LogMessage(string.Format("{1} # {0}{1}", exc, Environment.NewLine)));
             }
             else
             {
