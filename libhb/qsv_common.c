@@ -3348,6 +3348,10 @@ int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_inf
     else if (!strcasecmp(key, "async-depth"))
     {
         int async_depth = hb_qsv_atoi(value, &error);
+        if (!error && async_depth <= 0)
+        {
+            error = HB_QSV_PARAM_BAD_VALUE;
+        }
         if (!error)
         {
             av_dict_set_int(av_opts, "async_depth", async_depth, 0);
