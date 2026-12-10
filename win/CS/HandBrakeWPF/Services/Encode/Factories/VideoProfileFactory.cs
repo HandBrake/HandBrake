@@ -46,6 +46,54 @@ namespace HandBrakeWPF.Services.Encode.Factories
                     return "SNR Scalable";
                 case "simple":
                     return "Simple";
+                case "lb":
+                    return "Low Bitrate";
+                case "sq":
+                    return "Standard Quality";
+                case "hq":
+                    return "High Quality";
+                case "hqx":
+                    return "High Quality Extended";
+                case "proxy":
+                    return "Proxy";
+                case "lt":
+                    return "Lite";
+                case "standard":
+                    return "Standard";
+                case "4444xq":
+                    return "4444 Extra Quality";
+                case "high10":
+                    return "High 10";
+                case "high422":
+                    return "High 422";
+                case "high444":
+                    return "High 444";
+                 case "main444-intra":
+                    return "Main 444-Intra";
+                case "main444-8":
+                    return "Main 444-8";					
+                case "main10-intra":
+                    return "Main 10-Intra";
+                case "main422-10":
+                    return "Main 422-10";
+                case "main422-10-intra":
+                    return "Main 422-10-Intra";
+                case "main444-10":
+                    return "Main 444-10";
+                case "main444-10-intra":
+                    return "Main 444-10-Intra";
+                case "main12":
+                    return "Main 12";
+                case "main12-intra":
+                    return "Main 12-Intra";
+                case "main422-12":
+                    return "Main 422-12";
+                case "main422-12-intra":
+                    return "Main 422-12-Intra";
+                case "main444-12":
+                    return "Main 444-12";
+                case "main444-12-intra":
+                    return "Main 444-12-Intra";
             }
 
             return shortName;

@@ -53,9 +53,9 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "zerolatency":
                     return "Zero Latency";
                 case "hq":
-                    return "HQ";
+                    return "High Quality";
                 case "uhq":
-                    return "UHQ";
+                    return "Ultra High Quality";
                 case "ll":
                     return "Low Latency";
                 case "ull":
