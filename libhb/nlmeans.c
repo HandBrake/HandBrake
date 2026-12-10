@@ -134,7 +134,7 @@ struct hb_filter_private_s
     int max_value;
 
     double strength[3];    // averaging weight decay, larger produces smoother output
-    double origin_tune[3]; // weight tuning for origin patch, 0.00..1.00
+    double origin_tune[3]; // weight tuning for origin patch, 0.01..1.00
     int    patch_size[3];  // pixel context region width  (must be odd)
     int    range[3];       // spatial search window width (must be odd)
     int    nframes[3];     // temporal search depth in frames
