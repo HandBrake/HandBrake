@@ -22,6 +22,7 @@ Download available from Microsoft:
     - BM3D
 - Added Stereo 3D and spherical video mapping metadata passthru
 - Added H.264 10-bit (High10) encoder for Nvidia Blackwell GPUs 
+- Added Intel QSV VP9 (hardware) video encoder
 - Added AMD hardware decoding (experimental)
 - Improved Intel QSV video encoding/decoding support
 - Reworked the frame dropping filter to be more deterministic
@@ -53,6 +54,10 @@ Download available from Microsoft:
 - Improved the tx3g decoder
 - Fixed the SSA to tx3g conversion styles when subtitles lines overlap
 - Fixed overlapping subtitles when the output container is set to MOV
+
+#### Build system
+
+- Added a `--sanitize` configure option
 
 #### Command line interface
 
