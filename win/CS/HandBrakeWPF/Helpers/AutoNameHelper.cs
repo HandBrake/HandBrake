@@ -66,8 +66,9 @@ namespace HandBrakeWPF.Helpers
                 /*
                  * Generate the full path and filename
                  */
-                string destinationFilename = GenerateDestinationFileName(task, userSettingService, sourceName, dvdTitle, combinedChapterTag, presetName);
-                string autoNamePath = GetAutonamePath(userSettingService, task, sourceName);
+                DateTime namingTime = DateTime.Now;
+                string destinationFilename = GenerateDestinationFileName(task, userSettingService, sourceName, dvdTitle, combinedChapterTag, presetName, namingTime);
+                string autoNamePath = GetAutonamePath(userSettingService, task, sourceName, namingTime);
                 string finalPath = Path.Combine(autoNamePath, destinationFilename);
 
                 autoNamePath = CheckAndHandleFilenameCollisions(finalPath, destinationFilename, task, userSettingService);
@@ -124,7 +125,7 @@ namespace HandBrakeWPF.Helpers
             return sourceName;
         }
 
-        private static string GenerateDestinationFileName(EncodeTask task, IUserSettingService userSettingService, string sourceName, string dvdTitle, string combinedChapterTag, Preset presetName)
+        private static string GenerateDestinationFileName(EncodeTask task, IUserSettingService userSettingService, string sourceName, string dvdTitle, string combinedChapterTag, Preset presetName, DateTime namingTime)
         {
             string destinationFilename;
             if (userSettingService.GetUserSetting<string>(UserSettingConstants.AutoNameFormat) != string.Empty)
@@ -149,7 +150,7 @@ namespace HandBrakeWPF.Helpers
 
                 string angle = task.Angle.ToString();
                 
-                string date = userSettingService.GetUserSetting<bool>(UserSettingConstants.UseIsoDateFormat) ? DateTime.Now.Date.ToString("yyyy-MM-dd") : DateTime.Now.Date.ToShortDateString().Replace('/', '-');
+                string date = FormatNamingDate(namingTime, userSettingService.GetUserSetting<bool>(UserSettingConstants.UseIsoDateFormat));
 
                 destinationFilename = userSettingService.GetUserSetting<string>(UserSettingConstants.AutoNameFormat);
                 destinationFilename =
@@ -159,7 +160,7 @@ namespace HandBrakeWPF.Helpers
                         .Replace(Constants.Angle, angle)
                         .Replace(Constants.Chapters, combinedChapterTag)
                         .Replace(Constants.Date, date)
-                        .Replace(Constants.Time, DateTime.Now.ToString("HH-mm"))
+                        .Replace(Constants.Time, namingTime.ToString("HH-mm"))
                         .Replace(Constants.CreationDate, createDate)
                         .Replace(Constants.CreationTime, createTime)
                         .Replace(Constants.ModificationDate, modifyDate)
@@ -220,7 +221,13 @@ namespace HandBrakeWPF.Helpers
             return destinationFilename;
         }
 
-        private static string GetAutonamePath(IUserSettingService userSettingService, EncodeTask task, string sourceName)
+        private static string FormatNamingDate(DateTime namingTime, bool useIsoDateFormat)
+        {
+            string date = useIsoDateFormat ? namingTime.ToString("yyyy-MM-dd") : namingTime.ToShortDateString();
+            return Path.GetInvalidFileNameChars().Aggregate(date, (current, character) => current.Replace(character, '-'));
+        }
+
+        private static string GetAutonamePath(IUserSettingService userSettingService, EncodeTask task, string sourceName, DateTime namingTime)
         {
             string autoNamePath = userSettingService.GetUserSetting<string>(UserSettingConstants.AutoNamePath).Trim().Replace("/", "\\");
 
@@ -233,6 +240,11 @@ namespace HandBrakeWPF.Helpers
                     return path;
                 }
             }
+
+            // Expand date and time in the template before inserting any literal source path components.
+            autoNamePath = autoNamePath
+                .Replace(Constants.Date, FormatNamingDate(namingTime, userSettingService.GetUserSetting<bool>(UserSettingConstants.UseIsoDateFormat)))
+                .Replace(Constants.Time, namingTime.ToString("HH-mm"));
 
             // Handle {source_path} 
             if (autoNamePath.StartsWith(Constants.SourcePath) && !string.IsNullOrEmpty(task.Source))
