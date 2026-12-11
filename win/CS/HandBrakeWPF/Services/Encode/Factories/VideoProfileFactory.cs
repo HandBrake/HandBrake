@@ -41,27 +41,27 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "mainstillpicture":
                     return "Main Still Picture";
                 case "ss":
-                    return "Spatially Scalable";
+                    return "SS";
                 case "snr":
-                    return "SNR Scalable";
+                    return "SNR";
                 case "simple":
                     return "Simple";
                 case "lb":
-                    return "Low Bitrate";
+                    return "LB";
                 case "sq":
-                    return "Standard Quality";
+                    return "SQ";
                 case "hq":
-                    return "High Quality";
+                    return "HQ";
                 case "hqx":
-                    return "High Quality Extended";
+                    return "HQX";
                 case "proxy":
                     return "Proxy";
                 case "lt":
-                    return "Lite";
+                    return "LT";
                 case "standard":
                     return "Standard";
                 case "4444xq":
-                    return "4444 Extra Quality";
+                    return "4444XQ";
                 case "high10":
                     return "High 10";
                 case "high422":

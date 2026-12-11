@@ -39,13 +39,13 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "stillimage":
                     return "Still Image";
                 case "vq":
-                    return "Visual Quality";
+                    return "VQ";
                 case "psnr":
-                    return "Peak Signal-to-Noise Ratio";
+                    return "PSNR";
                 case "ssim":
-                    return "Structural Similarity Index";
+                    return "SSIM";
                 case "iq":
-                    return "Image Quality";
+                    return "IQ";
                 case "screen":
                     return "Screen";
                 case "fastdecode":
@@ -53,19 +53,19 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "zerolatency":
                     return "Zero Latency";
                 case "hq":
-                    return "High Quality";
+                    return "HQ";
                 case "uhq":
-                    return "Ultra High Quality";
+                    return "UHQ";
                 case "ll":
-                    return "Low Latency";
+                    return "LL";
                 case "ull":
-                    return "Ultra Low Latency";
+                    return "ULL";
                 case "lossless":
                     return "Lossless";
                 case "ms-ssim":
-                    return "Multi-Scale Structural Similarity Index";
+                    return "MS-SSIM";
                 case "vmaf":
-                    return "Video Multi-Method Assessment Fusion";
+                    return "VMAF";
             }
 
             return shortName;
