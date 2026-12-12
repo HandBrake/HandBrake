@@ -122,6 +122,8 @@ typedef struct
     taskset_thread_arg_t arg;
     hb_filter_private_t *pv;
     hb_buffer_t *out;
+    hb_mem_t pixelsum;
+    hb_mem_t integral;
 } nlmeans_thread_arg_t;
 
 struct hb_filter_private_s
@@ -169,7 +171,12 @@ struct hb_filter_private_s
                                     int r,
                               const float *exptable,
                               const float  weight_fact_table,
-                              const uint64_t diff_max);
+                              const uint64_t diff_max,
+                                    hb_mem_t *pixelsum,
+                                    hb_mem_t *integral);
+
+    hb_mem_t pixelsum;
+    hb_mem_t integral;
 
     Frame      *frame;
     int         frame_pool_size;   // total slots in the frame buffer pool
@@ -451,6 +458,17 @@ static void nlmeans_close(hb_filter_object_t *filter)
         return;
     }
 
+    for (int ii = 0; ii < pv->threads; ii++)
+    {
+        if (pv->thread_data[ii] != NULL)
+        {
+            hb_mem_free(&pv->thread_data[ii]->pixelsum);
+            hb_mem_free(&pv->thread_data[ii]->integral);
+        }
+    }
+    hb_mem_free(&pv->pixelsum);
+    hb_mem_free(&pv->integral);
+
     taskset_fini(&pv->taskset);
     for (int f = 0; f < pv->frame_pool_size; f++)
     {
@@ -540,7 +558,9 @@ static void nlmeans_filter_work(void *thread_args_v)
                           pv->range[c],
                           pv->exptable[c],
                           pv->weight_fact_table[c],
-                          pv->diff_max[c]);
+                          pv->diff_max[c],
+                          &thread_data->pixelsum,
+                          &thread_data->integral);
     }
     hb_buffer_copy_props(buf, pv->frame[slot].buf);
     hb_buffer_close(&pv->frame[slot].buf);
@@ -656,7 +676,9 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
                               pv->range[c],
                               pv->exptable[c],
                               pv->weight_fact_table[c],
-                              pv->diff_max[c]);
+                              pv->diff_max[c],
+                              &pv->pixelsum,
+                              &pv->integral);
         }
         hb_buffer_copy_props(buf, frame->buf);
         hb_buffer_close(&frame->buf);
