@@ -5915,6 +5915,29 @@ battery is charged.</property>
                             </child>
                           </object>
                         </child>
+                        <child>
+                          <object class="GtkBox">
+                            <property name="spacing">4</property>
+                            <child>
+                              <object class="GtkCheckButton" id="QueueDoneCommand">
+                                <property name="label" translatable="yes">Run program when queue completes:</property>
+                                <property name="tooltip-text" translatable="yes">Launch this program once after every job in the queue has finished.</property>
+                                <property name="halign">start</property>
+                                <signal name="toggled" handler="pref_changed_cb" />
+                              </object>
+                            </child>
+                            <child>
+                              <object class="GtkEntry" id="QueueDoneCommandTarget">
+                                <property name="width-chars">30</property>
+                                <property name="truncate-multiline">1</property>
+                                <signal name="changed" handler="pref_changed_cb" swapped="no"/>
+                                <accessibility>
+                                  <relation name="labelled-by">QueueDoneCommand</relation>
+                                </accessibility>
+                              </object>
+                            </child>
+                          </object>
+                        </child>
                       </object>
                     </property>
                   </object>
