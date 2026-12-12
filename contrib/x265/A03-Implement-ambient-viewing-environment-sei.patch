@@ -1,7 +1,7 @@
-From 28783cc7da29f273a929409fac3b574dbec7306b Mon Sep 17 00:00:00 2001
+From 8eec4720dfb394d6d1df68ca06680bcda8c711f5 Mon Sep 17 00:00:00 2001
 From: Damiano Galassi <damiog@gmail.com>
 Date: Fri, 22 Nov 2024 10:49:10 +0100
-Subject: [PATCH 3/7] Implement ambient viewing environment sei
+Subject: [PATCH 3/5] Implement ambient viewing environment sei
 
 Defined in ISO/IEC 23008-2:2017, D.2.39.
 ---
@@ -12,26 +12,26 @@ Defined in ISO/IEC 23008-2:2017, D.2.39.
  4 files changed, 43 insertions(+)
 
 diff --git a/source/common/param.cpp b/source/common/param.cpp
-index c09214d37..4756a5d9c 100755
+index b00df92a3..84e2403e8 100755
 --- a/source/common/param.cpp
 +++ b/source/common/param.cpp
-@@ -408,6 +408,7 @@ void x265_param_default(x265_param* param)
-     param->preferredTransferCharacteristics = -1;
+@@ -417,6 +417,7 @@ void x265_param_default(x265_param* param)
+     param->framePacking = -1;
      param->pictureStructure = -1;
      param->bEmitCLL = 1;
 +    param->bEmitAmbientViewingEnvironment = 0;
  
      param->bEnableFrameDuplication = 0;
      param->dupThreshold = 70;
-@@ -1980,6 +1981,7 @@ int x265_check_params(x265_param* param)
-                      || param->bEmitIDRRecoverySEI
-                    || !!param->interlaceMode
+@@ -2085,6 +2086,7 @@ int x265_check_params(x265_param* param)
+                      || param->pictureStructure >= 0
+                      || param->bEnableFrameDuplication
                       || param->preferredTransferCharacteristics > 1
 +                     || param->bEmitAmbientViewingEnvironment
+                      || param->framePacking > -1
                       || strlen(param->toneMapFile)
                       || strlen(param->naluFile));
- 
-@@ -2941,6 +2943,10 @@ void x265_copy_params(x265_param* dst, x265_param* src)
+@@ -3101,6 +3103,10 @@ void x265_copy_params(x265_param* dst, x265_param* src)
      dst->bEmitCLL = src->bEmitCLL;
      dst->maxCLL = src->maxCLL;
      dst->maxFALL = src->maxFALL;
@@ -43,10 +43,10 @@ index c09214d37..4756a5d9c 100755
      dst->bEmitVUIHRDInfo = src->bEmitVUIHRDInfo;
      dst->bEmitVUITimingInfo = src->bEmitVUITimingInfo;
 diff --git a/source/encoder/encoder.cpp b/source/encoder/encoder.cpp
-index b20a0b12a..39fda07f0 100644
+index fbe208389..1ee6a5acb 100644
 --- a/source/encoder/encoder.cpp
 +++ b/source/encoder/encoder.cpp
-@@ -3475,6 +3475,15 @@ void Encoder::getStreamHeaders(NALList& list, Entropy& sbacCoder, Bitstream& bs)
+@@ -3669,6 +3669,15 @@ void Encoder::getStreamHeaders(NALList& list, Entropy& sbacCoder, Bitstream& bs)
          }
      }
  
@@ -56,17 +56,17 @@ index b20a0b12a..39fda07f0 100644
 +        ambientsei.ambientIlluminance = m_param->ambientIlluminance;
 +        ambientsei.ambientLightX = m_param->ambientLightX;
 +        ambientsei.ambientLightY = m_param->ambientLightY;
-+        ambientsei.writeSEImessages(bs, m_sps, NAL_UNIT_PREFIX_SEI, list, m_param->bSingleSeiNal);
++        ambientsei.writeStreamHeaderSEI(bs, m_sps, list, m_param->bSingleSeiNal);
 +    }
 +
      if (m_param->bEmitInfoSEI)
      {
          char *opts = x265_param2string(m_param, m_sps.conformanceWindow.rightOffset, m_sps.conformanceWindow.bottomOffset);
 diff --git a/source/encoder/sei.h b/source/encoder/sei.h
-index b7aaaee20..ec1861647 100644
+index 3d96c18ef..81fd9dc11 100644
 --- a/source/encoder/sei.h
 +++ b/source/encoder/sei.h
-@@ -726,6 +726,25 @@ public:
+@@ -735,6 +735,25 @@ public:
      }
  };
  
@@ -93,10 +93,10 @@ index b7aaaee20..ec1861647 100644
  {
  public:
 diff --git a/source/x265.h b/source/x265.h
-index 3c5d3e3b6..60709e15a 100644
+index 55f930633..26e8da5c3 100644
 --- a/source/x265.h
 +++ b/source/x265.h
-@@ -378,6 +378,7 @@ typedef enum
+@@ -381,6 +381,7 @@ typedef enum
      MASTERING_DISPLAY_INFO               = 137,
      CONTENT_LIGHT_LEVEL_INFO             = 144,
      ALTERNATIVE_TRANSFER_CHARACTERISTICS = 147,
@@ -104,7 +104,7 @@ index 3c5d3e3b6..60709e15a 100644
      ALPHA_CHANNEL_INFO                   = 165,
      THREE_DIMENSIONAL_REFERENCE_DISPLAYS_INFO = 176,
      MULTIVIEW_SCENE_INFO                 = 178,
-@@ -1978,6 +1979,11 @@ typedef struct x265_param
+@@ -2013,6 +2014,11 @@ typedef struct x265_param
       * value to that value. */
      uint16_t maxLuma;
  
@@ -116,7 +116,7 @@ index 3c5d3e3b6..60709e15a 100644
      /* Maximum of the picture order count */
      int log2MaxPocLsb;
  
-@@ -2189,6 +2195,9 @@ typedef struct x265_param
+@@ -2229,6 +2235,9 @@ typedef struct x265_param
      /*Emit content light level info SEI*/
      int         bEmitCLL;
  
@@ -125,7 +125,7 @@ index 3c5d3e3b6..60709e15a 100644
 +
      /*
      * Signals picture structure SEI timing message for every frame
-     * picture structure 7 is signalled for frame doubling
+     * picture structure 7 is signalled for frame doubling (PIC_STRUCT_DOUBLING)
 -- 
-2.50.1 (Apple Git-155)
+2.54.0 (Apple Git-157)
 

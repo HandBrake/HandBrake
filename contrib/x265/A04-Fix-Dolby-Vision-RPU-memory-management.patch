@@ -1,7 +1,7 @@
-From a95e5691390fb33a3d38538c0cb1b901a8032757 Mon Sep 17 00:00:00 2001
+From 363188abdd41ef7157421cf6b898a5a2baa67382 Mon Sep 17 00:00:00 2001
 From: Damiano Galassi <damiog@gmail.com>
 Date: Fri, 22 Nov 2024 10:51:25 +0100
-Subject: [PATCH 4/7] Fix Dolby Vision RPU memory management
+Subject: [PATCH 4/5] Fix Dolby Vision RPU memory management
 
 ---
  source/common/frame.cpp    |  5 +++++
@@ -9,10 +9,10 @@ Subject: [PATCH 4/7] Fix Dolby Vision RPU memory management
  2 files changed, 16 insertions(+), 2 deletions(-)
 
 diff --git a/source/common/frame.cpp b/source/common/frame.cpp
-index ac54c3427..718944196 100644
+index 379a2dfe4..f780098cb 100644
 --- a/source/common/frame.cpp
 +++ b/source/common/frame.cpp
-@@ -378,6 +378,11 @@ void Frame::destroy()
+@@ -363,6 +363,11 @@ void Frame::destroy()
          delete[] m_userSEI.payloads;
      }
  
@@ -25,10 +25,10 @@ index ac54c3427..718944196 100644
      {
          uint32_t widthInCU = (m_param->sourceWidth + m_param->maxCUSize - 1) >> m_param->maxLog2CUSize;
 diff --git a/source/encoder/encoder.cpp b/source/encoder/encoder.cpp
-index 39fda07f0..c7537e039 100644
+index 1ee6a5acb..f07139893 100644
 --- a/source/encoder/encoder.cpp
 +++ b/source/encoder/encoder.cpp
-@@ -1768,11 +1768,20 @@ int Encoder::encode(const x265_picture* pic_in, x265_picture* pic_out)
+@@ -1904,11 +1904,20 @@ int Encoder::encode(const x265_picture* pic_in, x265_picture* pic_out)
          }
          copyUserSEIMessages(inFrame[0], inputPic[0]);
  
@@ -52,5 +52,5 @@ index 39fda07f0..c7537e039 100644
          }
  
 -- 
-2.50.1 (Apple Git-155)
+2.54.0 (Apple Git-157)
 
