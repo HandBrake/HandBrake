@@ -835,4 +835,16 @@ const char* hb_x265_encopt_name(const char *name)
     return name;
 }
 
+int hb_x265_is_encoder_available(int bit_depth)
+{
+    const x265_api *api;
+    api = x265_api_query(bit_depth, X265_BUILD, NULL);
+    return (api != NULL);
+}
+
+const char * const * hb_x265_preset_get_names(void)
+{
+    return x265_preset_names;
+}
+
 #endif
