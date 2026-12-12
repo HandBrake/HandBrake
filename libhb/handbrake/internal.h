@@ -42,6 +42,18 @@ void hb_list_empty( hb_list_t ** );
 hb_title_t * hb_title_init( char * dvd, int index );
 void         hb_title_close( hb_title_t ** );
 
+// Generic memory block
+struct hb_mem_s
+{
+    void   *base; // allocation start
+    void   *data; // data start, may be offset from base per alignment
+    size_t  size; // usable bytes at data; 0 when unallocated
+};
+
+int  hb_mem_alloc( hb_mem_t *m, size_t bytes, int zero );
+int  hb_mem_alloc_aligned( hb_mem_t *m, size_t bytes, int zero, int align );
+void hb_mem_free( hb_mem_t *m );
+
 /***********************************************************************
  * hb.c
  **********************************************************************/

@@ -4085,6 +4085,63 @@ void hb_limit_rational64( int64_t *x, int64_t *y, int64_t num, int64_t den, int6
 }
 
 /**********************************************************************
+ * hb_mem
+ **********************************************************************
+ * Generic memory block, growable, optionally zeroed on (re)alloc.
+ *********************************************************************/
+
+int hb_mem_alloc_aligned(hb_mem_t *m, size_t bytes, int zero, int align)
+{
+    // Alignment must be a power of two
+    if (align < 0 || (align & (align - 1)) != 0)
+    {
+        return 0;
+    }
+
+    // No-op where current memory block size is large enough
+    if (m->size < bytes)
+    {
+        // Allocate new memory block and free the old one if necessary
+        void *base = malloc(bytes + align);
+        if (base == NULL)
+        {
+            return 0;
+        }
+        free(m->base);
+        m->base = base;
+        m->data = base;
+        m->size = bytes;
+
+        // Optionally adjust the data pointer for alignment
+        if (align > 0)
+        {
+            size_t offset = (align - (uintptr_t)base % align) % align;
+            m->data = (uint8_t*)base + offset;
+        }
+
+        // Optionally zero the newly allocated memory block
+        if (zero != 0)
+        {
+            memset(m->data, 0, bytes);
+        }
+    }
+    return 1;
+}
+
+int hb_mem_alloc(hb_mem_t *m, size_t bytes, int zero)
+{
+    return hb_mem_alloc_aligned(m, bytes, zero, 0);
+}
+
+void hb_mem_free(hb_mem_t *m)
+{
+    free(m->base);
+    m->base = NULL;
+    m->data = NULL;
+    m->size = 0;
+}
+
+/**********************************************************************
  * hb_buffer_list implementation
  *********************************************************************/
 void hb_buffer_list_append(hb_buffer_list_t *list, hb_buffer_t *buf)
