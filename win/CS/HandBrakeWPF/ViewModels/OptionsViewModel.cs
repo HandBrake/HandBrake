@@ -713,7 +713,9 @@ namespace HandBrakeWPF.ViewModels
                        {
                            new PlaceHolderBucket { Name = Constants.SourcePath },
                            new PlaceHolderBucket { Name = Constants.SourceFolderName },
-                           new PlaceHolderBucket { Name = Constants.Source }
+                           new PlaceHolderBucket { Name = Constants.Source },
+                           new PlaceHolderBucket { Name = Constants.Date },
+                           new PlaceHolderBucket { Name = Constants.Time }
                        };
             }
         }
