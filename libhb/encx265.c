@@ -180,6 +180,12 @@ int encx265Init(hb_work_object_t *w, hb_job_t *job)
     }
 
     /*
+     * Disable MCSTF to mantain more sane preset defaults
+     */
+    param->bEnableTemporalFilter = 0;
+    param->bSelectiveMCSTF = 0;
+
+    /*
      * Some HandBrake-specific defaults; users can override them
      * using the encoder_options string.
      */
