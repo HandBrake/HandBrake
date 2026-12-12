@@ -601,7 +601,7 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
         while (slist)
         {
             filename = g_file_peek_path(slist->data);
-            if (ghb_file_is_subtitle(filename))
+            if (filename != NULL && ghb_file_is_subtitle(filename))
             {
                 g_debug("Subtitle file dropped on window: %s", filename);
                 g_list_store_append(subtitle_files, slist->data);
