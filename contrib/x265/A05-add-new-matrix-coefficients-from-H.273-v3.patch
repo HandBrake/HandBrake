@@ -1,7 +1,7 @@
-From de8dac07fffa22d531ece1a530ebe52080449031 Mon Sep 17 00:00:00 2001
+From c225282c3a76631f8d026f490d21e29ccdd4803b Mon Sep 17 00:00:00 2001
 From: Damiano Galassi <damiog@gmail.com>
 Date: Sat, 30 Nov 2024 08:59:51 +0100
-Subject: [PATCH 7/7] add new matrix coefficients from H.273 v3
+Subject: [PATCH 5/5] add new matrix coefficients from H.273 v3
 
 ---
  doc/reST/cli.rst        | 2 ++
@@ -11,10 +11,10 @@ Subject: [PATCH 7/7] add new matrix coefficients from H.273 v3
  4 files changed, 7 insertions(+), 5 deletions(-)
 
 diff --git a/doc/reST/cli.rst b/doc/reST/cli.rst
-index 31304fe90..934e7c049 100755
+index 2cb3a891a..47325d448 100755
 --- a/doc/reST/cli.rst
 +++ b/doc/reST/cli.rst
-@@ -2410,6 +2410,8 @@ VUI fields must be manually specified.
+@@ -2560,6 +2560,8 @@ VUI fields must be manually specified.
  	13. chroma-derived-c
  	14. ictcp
  	15. ipt-pq-c2
@@ -24,10 +24,10 @@ index 31304fe90..934e7c049 100755
  .. option:: --chromaloc <0..5>
  
 diff --git a/source/common/param.cpp b/source/common/param.cpp
-index 4756a5d9c..1a039b2bb 100755
+index 84e2403e8..c7d0420ad 100755
 --- a/source/common/param.cpp
 +++ b/source/common/param.cpp
-@@ -1816,10 +1816,10 @@ int x265_check_params(x265_param* param)
+@@ -1910,10 +1910,10 @@ int x265_check_params(x265_param* param)
            " smpte170m, smpte240m, linear, log100, log316, iec61966-2-4, bt1361e,"
            " iec61966-2-1, bt2020-10, bt2020-12, smpte-st-2084, smpte-st-428 or arib-std-b67");
      CHECK(param->vui.matrixCoeffs < 0
@@ -41,10 +41,10 @@ index 4756a5d9c..1a039b2bb 100755
            || param->vui.chromaSampleLocTypeTopField > 5,
            "Chroma Sample Location Type Top Field must be 0-5");
 diff --git a/source/x265.h b/source/x265.h
-index 60709e15a..202f2adb4 100644
+index 26e8da5c3..c353d06fa 100644
 --- a/source/x265.h
 +++ b/source/x265.h
-@@ -754,7 +754,7 @@ static const char * const x265_transfer_names[] = { "reserved", "bt709", "unknow
+@@ -775,7 +775,7 @@ static const char * const x265_transfer_names[] = { "reserved", "bt709", "unknow
                                                      "log316", "iec61966-2-4", "bt1361e", "iec61966-2-1", "bt2020-10", "bt2020-12",
                                                      "smpte2084", "smpte428", "arib-std-b67", 0 };
  static const char * const x265_colmatrix_names[] = { "gbr", "bt709", "unknown", "", "fcc", "bt470bg", "smpte170m", "smpte240m",
@@ -54,10 +54,10 @@ index 60709e15a..202f2adb4 100644
                                                 "32:11", "80:33", "18:11", "15:11", "64:33", "160:99", "4:3", "3:2", "2:1", 0 };
  static const char * const x265_interlace_names[] = { "prog", "tff", "bff", 0 };
 diff --git a/source/x265cli.cpp b/source/x265cli.cpp
-index 9ec74c83a..0a6af2745 100755
+index 775146a27..d3baab175 100755
 --- a/source/x265cli.cpp
 +++ b/source/x265cli.cpp
-@@ -328,7 +328,7 @@ namespace X265_NS {
+@@ -344,7 +344,7 @@ namespace X265_NS {
          H0("                                 smpte240m, linear, log100, log316, iec61966-2-4, bt1361e, iec61966-2-1,\n");
          H0("                                 bt2020-10, bt2020-12, smpte2084, smpte428, arib-std-b67. Default unknown\n");
          H1("   --colormatrix <string>        Specify color matrix setting from unknown, bt709, fcc, bt470bg, smpte170m,\n");
@@ -66,7 +66,7 @@ index 9ec74c83a..0a6af2745 100755
          H1("   --chromaloc <integer>         Specify chroma sample location (0 to 5). Default of %d\n", param->vui.chromaSampleLocTypeTopField);
          H0("   --master-display <string>     SMPTE ST 2086 master display color volume info SEI (HDR)\n");
          H0("                                    format: G(x,y)B(x,y)R(x,y)WP(x,y)L(max,min)\n");
-@@ -1508,4 +1508,4 @@ namespace X265_NS {
+@@ -1876,4 +1876,4 @@ namespace X265_NS {
  
  #ifdef __cplusplus
  }
@@ -74,5 +74,5 @@ index 9ec74c83a..0a6af2745 100755
 \ No newline at end of file
 +#endif
 -- 
-2.50.1 (Apple Git-155)
+2.54.0 (Apple Git-157)
 
