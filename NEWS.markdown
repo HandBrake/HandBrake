@@ -27,6 +27,7 @@ Download available from Microsoft:
 - Improved Intel QSV video encoding/decoding support
 - Reworked the frame dropping filter to be more deterministic
 - Fixed FFV1 SAR in bitstream
+- x265 MCSTF filter is disabled by default, it can be re-enabled with the mcstf=1 option
 
 #### Audio
 
@@ -86,7 +87,7 @@ Download available from Microsoft:
   - nv-codec-headers 13.1.15.0 (Nvidia NVENC encoding)
   - oneVPL 2.17.0 (Intel QSV video encoding/decoding)
   - SVT-AV1 4.3.1 (AV1 video encoding)
-  - x265 4.3 (H.265/HEVC video encoding)
+  - x265 4.4 (H.265/HEVC video encoding)
 
 ### Linux
 
