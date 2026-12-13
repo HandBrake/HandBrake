@@ -380,7 +380,7 @@ static int nlmeans_init(hb_filter_object_t *filter,
         float *weight_table_index_factor = &pv->weight_table_index_factor[c];
         uint64_t *weight_table_diff2_max = &pv->weight_table_diff2_max[c];
         const float exponent_scale       = 1.0/pv->patch_size[c]/pv->patch_size[c] / (pv->strength[c] * pv->strength[c]);
-        const float weight_table_scale   = NLMEANS_WEIGHT_TABLE_SIZE / (-log(NLMEANS_WEIGHT_TABLE_MIN));
+        const float weight_table_scale   = (NLMEANS_WEIGHT_TABLE_SIZE - 1) / (-log(NLMEANS_WEIGHT_TABLE_MIN));
         *(weight_table_index_factor)     = exponent_scale * weight_table_scale;
         const double diff2_max           = NLMEANS_WEIGHT_TABLE_SIZE / (double)(*weight_table_index_factor);
         *(weight_table_diff2_max)        = diff2_max >= (double)(UINT64_MAX) ? UINT64_MAX : (uint64_t)(diff2_max);
