@@ -29,7 +29,7 @@ struct hb_work_private_s
     uint8_t     nchannels;
     uint8_t     sample_size; /* bits per sample */
 
-    uint8_t     frame[HB_DVD_READ_BUFFER_SIZE*2];
+    uint8_t     frame[HB_DVD_READ_BUFFER_SIZE*64];
     uint8_t   * data;
     uint32_t    alloc_size;
 
