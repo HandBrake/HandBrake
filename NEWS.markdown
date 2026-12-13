@@ -22,10 +22,12 @@ Download available from Microsoft:
     - BM3D
 - Added Stereo 3D and spherical video mapping metadata passthru
 - Added H.264 10-bit (High10) encoder for Nvidia Blackwell GPUs 
+- Added Intel QSV VP9 (hardware) video encoder
 - Added AMD hardware decoding (experimental)
 - Improved Intel QSV video encoding/decoding support
 - Reworked the frame dropping filter to be more deterministic
 - Fixed FFV1 SAR in bitstream
+- x265 MCSTF filter is disabled by default, it can be re-enabled with the mcstf=1 option
 
 #### Audio
 
@@ -51,8 +53,12 @@ Download available from Microsoft:
 #### Subtitles
 
 - Improved the tx3g decoder
-- Fixed the SSA to tx3g conversion styles when subtitles lines overlaps
+- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
 - Fixed overlapping subtitles when the output container is set to MOV
+
+#### Build system
+
+- Added a `--sanitize` configure option
 
 #### Command line interface
 
@@ -67,9 +73,9 @@ Download available from Microsoft:
   - Fribidi 1.0.18 (subtitles)
   - HarfBuzz 15.0.0 (subtitles)
   - Jansson 2.15.1 (JSON architecture)
-  - LAME 4.0 (MP3 audio encoding)
+  - LAME 4.1 (MP3 audio encoding)
   - libass 0.17.5 (subtitles)
-  - libbluray 1.5.1 (Blu-ray decoding)
+  - libbluray 1.5.2 (Blu-ray decoding)
   - libdav1d 1.5.5 (AV1 decoding)
   - libdovi 3.4.0 (Dolby Vision dynamic metadata)
   - libdvdread 7.1.1 (DVD decoding)
@@ -81,7 +87,7 @@ Download available from Microsoft:
   - nv-codec-headers 13.1.15.0 (Nvidia NVENC encoding)
   - oneVPL 2.17.0 (Intel QSV video encoding/decoding)
   - SVT-AV1 4.3.1 (AV1 video encoding)
-  - x265 4.3 (H.265/HEVC video encoding)
+  - x265 4.4 (H.265/HEVC video encoding)
 
 ### Linux
 
@@ -97,7 +103,7 @@ Download available from Microsoft:
   - Redesigned Filters Tab to accommodate new and future filters
   - Enabled proper VideoToolbox VBV options on macOS 27 and later
   - Enabled a new VideoToolbox "Constant Quality Factor" rate control mode on macOS 27
-  - Enabled Core audio HE-AAC encoder quality based rate control
+  - Enabled Core Audio HE-AAC encoder quality based rate control
   - Minor miscellaneous fixes 
   - Updated existing and maintained locales
 

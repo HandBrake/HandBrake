@@ -16,7 +16,6 @@
 #include "handbrake/handbrake.h"
 #include "handbrake/hbffmpeg.h"
 #include "handbrake/extradata.h"
-#include "x264.h"
 #include "handbrake/lang.h"
 #include "handbrake/common.h"
 #include "handbrake/h264_common.h"
@@ -29,7 +28,7 @@
 #endif
 
 #if HB_PROJECT_FEATURE_X265
-#include "x265.h"
+#include "handbrake/encx265.h"
 #endif
 
 #ifdef SYS_MINGW
@@ -85,6 +84,7 @@ enum
     HB_GID_VCODEC_VP8_VAAPI,
     HB_GID_VCODEC_VP9,
     HB_GID_VCODEC_VP9_VAAPI,
+    HB_GID_VCODEC_VP9_QSV,
     HB_GID_VCODEC_AV1_SVT,
     HB_GID_VCODEC_AV1_QSV,
     HB_GID_VCODEC_AV1_NVENC,
@@ -343,6 +343,8 @@ hb_encoder_internal_t hb_video_encoders[]  =
     { { "VP9",                         "VP9",              "VP9 (libvpx)",                   HB_VCODEC_FFMPEG_VP9,                         HB_MUX_MASK_MP4|HB_MUX_MASK_WEBM|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_VP9,     },
     { { "VP9 (vaapi)",                 "vaapi_VP9",        "VP9 (vaapi)",                    HB_VCODEC_FFMPEG_VAAPI_VP9,                   HB_MUX_MASK_WEBM|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_VP9_VAAPI, },
     { { "VP9 10-bit",                  "VP9_10bit",        "VP9 10-bit (libvpx)",            HB_VCODEC_FFMPEG_VP9_10BIT,                   HB_MUX_MASK_MP4|HB_MUX_MASK_WEBM|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_VP9,     },
+    { { "VP9 (Intel QSV)",             "qsv_vp9",          "VP9 (Intel QSV)",                HB_VCODEC_FFMPEG_QSV_VP9,                     HB_MUX_MASK_MP4|HB_MUX_MASK_WEBM|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_VP9_QSV,   },
+    { { "VP9 10-bit (Intel QSV)",      "qsv_vp9_10bit",    "VP9 10-bit (Intel QSV)",         HB_VCODEC_FFMPEG_QSV_VP9_10BIT,               HB_MUX_MASK_MP4|HB_MUX_MASK_WEBM|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_VP9_QSV,   },
     { { "DNxHR",                       "dnxhr",            "DNxHR (libavcodec)",             HB_VCODEC_FFMPEG_DNXHR,                       HB_MUX_MASK_MOV|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_DNXHR,      },
     { { "DNxHR 10-bit",                "dnxhr_10bit",      "DNxHR 10-bit (libavcodec)",      HB_VCODEC_FFMPEG_DNXHR_10BIT,                 HB_MUX_MASK_MOV|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_DNXHR,      },
     { { "ProRes",                      "ff_prores",        "ProRes (libavcodec)",            HB_VCODEC_FFMPEG_PRORES,                      HB_MUX_MASK_MOV|HB_MUX_MASK_MKV, }, NULL, 0, 1, HB_GID_VCODEC_PRORES,     },
@@ -444,18 +446,14 @@ static int hb_video_encoder_is_enabled(int encoder, int disable_hardware)
         case HB_VCODEC_X265_12BIT:
         case HB_VCODEC_X265_16BIT:
         {
-            const x265_api *api;
-            api = x265_api_query(hb_video_encoder_get_depth(encoder), X265_BUILD, NULL);
-            return (api != NULL);
+            return hb_x265_is_encoder_available(hb_video_encoder_get_depth(encoder));
         };
 #endif
 
         case HB_VCODEC_X264_8BIT:
         case HB_VCODEC_X264_10BIT:
         {
-            const x264_api_t *api;
-            api = hb_x264_api_get(hb_video_encoder_get_depth(encoder));
-            return (api != NULL);
+            return hb_x264_is_encoder_available(hb_video_encoder_get_depth(encoder));
         }
 
         default:
@@ -1938,6 +1936,11 @@ float hb_video_quality_get_default(uint32_t codec)
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
             return 25.;
 
+        // CQP only, QP range is 0-255, roughly 4 x the libvpx CRF default of 31
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
+            return 124.;
+
         case HB_VCODEC_FFMPEG_VAAPI_VP8:
         case HB_VCODEC_FFMPEG_VAAPI_VP9:
         case HB_VCODEC_FFMPEG_VAAPI_H264:
@@ -2017,6 +2020,8 @@ int hb_video_multipass_is_supported(uint32_t codec, int constant_quality)
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+        case HB_VCODEC_FFMPEG_QSV_VP9:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
             return 0;
 
         case HB_VCODEC_FFMPEG_VP9:
@@ -2112,6 +2117,7 @@ int hb_video_encoder_get_depth(int encoder)
 #if HB_PROJECT_FEATURE_QSV
         case HB_VCODEC_FFMPEG_QSV_H265_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
+        case HB_VCODEC_FFMPEG_QSV_VP9_10BIT:
 #endif
 #ifdef __APPLE__
         case HB_VCODEC_VT_H265_10BIT:
@@ -2151,14 +2157,14 @@ const char* const* hb_video_encoder_get_presets(int encoder)
     {
         case HB_VCODEC_X264_8BIT:
         case HB_VCODEC_X264_10BIT:
-            return x264_preset_names;
+            return hb_x264_preset_get_names();
 
 #if HB_PROJECT_FEATURE_X265
         case HB_VCODEC_X265_8BIT:
         case HB_VCODEC_X265_10BIT:
         case HB_VCODEC_X265_12BIT:
         case HB_VCODEC_X265_16BIT:
-            return x265_preset_names;
+            return hb_x265_preset_get_names();
 #endif
 #ifdef __APPLE__
         case HB_VCODEC_VT_H264:
@@ -7664,14 +7670,20 @@ static int pix_fmt_is_supported(hb_job_t *job, int pix_fmt)
         return 0;
     }
 
-    // Allow biplanar formats only if hardware decoder is enabled
     const int planes_count = av_pix_fmt_count_planes(pix_fmt);
 
     if (planes_count == 2)
     {
+        // Allow biplanar formats only if the hardware decoder is enabled
         if (job->hw_accel == NULL)
         {
             return 0;
+        }
+        // Allow all filters if the full hardware pipeline is enabled
+        // because we already checked if they are supported
+        if (job->hw_pix_fmt != AV_PIX_FMT_NONE)
+        {
+            return 1;
         }
     }
 
@@ -7695,11 +7707,17 @@ static int pix_fmt_is_supported(hb_job_t *job, int pix_fmt)
             case HB_FILTER_LAPSHARP:
             case HB_FILTER_UNSHARP:
             case HB_FILTER_GRAYSCALE:
-               if (planes_count == 2 &&
-                   job->hw_pix_fmt != AV_PIX_FMT_VIDEOTOOLBOX)
-               {
-                   return 0;
-               }
+                if (planes_count == 2)
+                {
+                    return 0;
+                }
+                break;
+            case HB_FILTER_COMB_DETECT:
+                if (planes_count == 2 && pix_fmt != AV_PIX_FMT_NV12)
+                {
+                    return 0;
+                }
+                break;
         }
     }
 

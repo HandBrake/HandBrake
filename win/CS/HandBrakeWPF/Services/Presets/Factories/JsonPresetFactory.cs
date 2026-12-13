@@ -120,6 +120,17 @@ namespace HandBrakeWPF.Services.Presets.Factories
             }
 
 
+            if (!string.IsNullOrEmpty(importedPreset.PictureDebandPreset) && importedPreset.PictureDebandPreset != "off")
+            {
+                AudioVideoFilter filter = new AudioVideoFilter(
+                    (int)hb_filter_ids.HB_FILTER_DEBAND,
+                    new FilterPreset(HandBrakeFilterHelpers.GetFilterPresets((int)hb_filter_ids.HB_FILTER_DEBAND).FirstOrDefault(s => s.ShortName == importedPreset.PictureDebandPreset)),
+                    null,
+                    importedPreset.PictureDebandCustom);
+
+                preset.Task.VideoFilters.Add(filter);
+            }
+
             if (!string.IsNullOrEmpty(importedPreset.PictureDeblockPreset) && importedPreset.PictureDeblockPreset != "off")
             {
                 AudioVideoFilter filter = new AudioVideoFilter(
@@ -602,6 +613,13 @@ namespace HandBrakeWPF.Services.Presets.Factories
                 preset.PictureDeblockPreset = deblock.Preset?.Key;
                 preset.PictureDeblockTune = deblock.Tune?.Key;
                 preset.PictureDeblockCustom = deblock.CustomOptions;
+            }
+
+            AudioVideoFilter deband = export.Task.VideoFilters.FirstOrDefault(s => s.FilterId == (int)hb_filter_ids.HB_FILTER_DEBAND);
+            if (deband != null)
+            {
+                preset.PictureDebandPreset = deband.Preset?.Key;
+                preset.PictureDebandCustom = deband.CustomOptions;
             }
 
             AudioVideoFilter yadif = export.Task.VideoFilters.FirstOrDefault(s => s.FilterId == (int)hb_filter_ids.HB_FILTER_YADIF);

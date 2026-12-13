@@ -1,0 +1,4105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 HandBrake Team
+# This file is distributed under the same license as the ghb package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Mesut Akcan <makcan@gmail.com>, 2020
+# Osman Öz <osmanoz50@gmail.com>, 2021
+# Ali Toplu, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ghb 0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 10:13+0100\n"
+"PO-Revision-Date: 2018-10-10 18:14+0000\n"
+"Last-Translator: Ali Toplu, 2026\n"
+"Language-Team: Turkish (https://app.transifex.com/HandBrakeProject/teams/92423/tr/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/ui/menu.ui:6
+msgid "_File"
+msgstr "_Dosya"
+
+#: src/ui/menu.ui:10 src/ui/menu.ui:456
+msgid "_Open Source…"
+msgstr "Kaynağı _Aç…"
+
+#: src/ui/menu.ui:14 src/ui/menu.ui:460
+msgid "Open _Directory…"
+msgstr "_Dizini Aç…"
+
+#: src/ui/menu.ui:18 src/ui/menu.ui:176
+msgid "_Set Destination…"
+msgstr "Hedef _Belirle…"
+
+#: src/ui/menu.ui:26 src/ui/menu.ui:196
+msgid "_Preferences"
+msgstr "_Tercihler"
+
+#. Toss up a warning dialog
+#: src/ui/menu.ui:30 src/ui/menu.ui:210 src/callbacks.c:3803
+msgid "_Quit"
+msgstr "_Çık"
+
+#: src/ui/menu.ui:35 src/ui/menu.ui:80
+msgid "_Queue"
+msgstr "_Kuyruk"
+
+#: src/ui/menu.ui:39
+msgid "_Add"
+msgstr "_Ekle"
+
+#: src/ui/menu.ui:43 src/ui/menu.ui:443
+msgid "Add _Multiple…"
+msgstr "_Çoklu Ekle…"
+
+#: src/ui/menu.ui:47 src/ui/menu.ui:447
+msgid "Add A_ll"
+msgstr "T_ümünü Ekle"
+
+#: src/ui/menu.ui:53 src/queuehandler.c:1876
+msgid "_Start Encoding"
+msgstr "Kodlamayı _Başlat"
+
+#: src/ui/menu.ui:57 src/queuehandler.c:1919
+msgid "_Pause Encoding"
+msgstr "Kodlamayı _Duraklat"
+
+#: src/ui/menu.ui:63 src/ui/menu.ui:182 src/ui/menu.ui:334
+msgid "_Import Queue…"
+msgstr "Kuyruğu _İçe Aktar…"
+
+#: src/ui/menu.ui:67 src/ui/menu.ui:186 src/ui/menu.ui:338
+msgid "_Export Queue…"
+msgstr "Kuyruğu _Dışa Aktar…"
+
+#: src/ui/menu.ui:72
+msgid "_View"
+msgstr "_Görünüm"
+
+#: src/ui/menu.ui:76
+msgid "Presets _List"
+msgstr "Hazır Ayarlar _Listesi"
+
+#: src/ui/menu.ui:84
+msgid "_Preview"
+msgstr "_Önizleme"
+
+#: src/ui/menu.ui:88 src/ui/menu.ui:192
+msgid "_Activity Window"
+msgstr "_Aktivite Penceresi"
+
+#: src/ui/menu.ui:93
+msgid "_Presets"
+msgstr "_Hazır Ayarlar"
+
+#: src/ui/menu.ui:97 src/ui/menu.ui:219 src/ui/menu.ui:262
+msgid "Set De_fault"
+msgstr "_Varsayılan Olarak Ayarla"
+
+#: src/ui/menu.ui:103 src/ui/menu.ui:225
+msgid "_New Preset…"
+msgstr "_Yeni Hazır Ayar…"
+
+#: src/ui/menu.ui:107 src/ui/menu.ui:229 src/ui/menu.ui:268 src/ui/ghb.ui:6203
+#: src/ui/ghb.ui:6293 src/ui/ghb.ui:6633 src/ui/ghb.ui:6905
+#: src/callbacks.c:2124 src/chapters.c:455 src/ghb-file-button.c:219
+#: src/presets.c:2383 src/queuehandler.c:1386
+msgid "_Save"
+msgstr "_Kaydet"
+
+#: src/ui/menu.ui:111 src/ui/menu.ui:233 src/ui/menu.ui:272
+msgid "_Rename…"
+msgstr "_Yeniden Adlandır..."
+
+#: src/ui/menu.ui:115 src/ui/menu.ui:237 src/ui/menu.ui:276
+msgid "_Delete…"
+msgstr "_Sil…"
+
+#: src/ui/menu.ui:121 src/ui/menu.ui:243
+msgid "_Import Preset…"
+msgstr "_Hazır Ayarı İçe Aktar..."
+
+#: src/ui/menu.ui:125 src/ui/menu.ui:247 src/ui/menu.ui:282
+msgid "_Export Preset…"
+msgstr "_Hazır Ayarı Dışa aktar…"
+
+#: src/ui/menu.ui:131 src/ui/menu.ui:253
+msgid "Reset _Built-in Presets"
+msgstr "_Yerleşik Hazır Ayarları Sıfırla"
+
+#: src/ui/menu.ui:140 src/ui/menu.ui:200
+msgid "_Help"
+msgstr "_Yardım"
+
+#: src/ui/menu.ui:144
+msgid "_Online Documentation"
+msgstr "_Çevrimiçi Belgeler"
+
+#: src/ui/menu.ui:148
+msgid "_About"
+msgstr "_Hakkında"
+
+#: src/ui/menu.ui:158
+msgid "HandBrake For _Dummies"
+msgstr "Yeni _Başlayanlar için HandBrake"
+
+#: src/ui/menu.ui:204
+msgid "A_bout HandBrake"
+msgstr "HandBrake _Hakkında"
+
+#: src/ui/menu.ui:290 src/ui/menu.ui:369
+msgid "_Play File"
+msgstr "_Dosya Oynat"
+
+#: src/ui/menu.ui:294 src/ui/menu.ui:373
+msgid "Open _Source Directory"
+msgstr "_Kaynak Dizinini Aç"
+
+#: src/ui/menu.ui:298 src/ui/menu.ui:377
+msgid "Open _Destination Directory"
+msgstr "Hedef _Dizini Aç"
+
+#: src/ui/menu.ui:304 src/ui/menu.ui:382
+msgid "Open Encode _Log"
+msgstr "Kodlayıcı _Günlüğünü Aç"
+
+#: src/ui/menu.ui:308 src/ui/menu.ui:386
+msgid "Open _Encode Log Directory"
+msgstr "_Kodlayıcı Günlüğü Dizinini Aç"
+
+#: src/ui/menu.ui:316
+msgid "Reset _Failed Jobs"
+msgstr "_Başarısız İşleri Sıfırla"
+
+#: src/ui/menu.ui:320
+msgid "_Reset All Jobs"
+msgstr "Tüm İşleri _Sıfırla"
+
+#: src/ui/menu.ui:324
+msgid "_Clear Completed Jobs"
+msgstr "Tamamlanmış İşleri _Temizle"
+
+#: src/ui/menu.ui:328
+msgid "Clear _All Jobs"
+msgstr "_Tüm İşleri Temizle"
+
+#: src/ui/menu.ui:346
+msgid "_Add Track"
+msgstr "_Parça Ekle"
+
+#: src/ui/menu.ui:350 src/ui/menu.ui:419 src/ui/menu.ui:431
+msgid "Add A_ll Tracks"
+msgstr "_Tüm Parçaları Ekle"
+
+#: src/ui/menu.ui:354 src/ui/menu.ui:435
+msgid "Add _Foreign Audio Scan"
+msgstr "_Yabancı Ses Taraması Ekle"
+
+#: src/ui/menu.ui:360
+msgid "Add External Subtitle File"
+msgstr "Harici Alt Yazı Dosyası Ekle"
+
+#: src/ui/menu.ui:393
+msgid "Move to _Top"
+msgstr "En _Üste taşı"
+
+#: src/ui/menu.ui:397
+msgid "Move to _Bottom"
+msgstr "En _Alta Taşı"
+
+#: src/ui/menu.ui:403
+msgid "_Edit"
+msgstr "_Düzenle"
+
+#: src/ui/menu.ui:407
+msgid "_Reset"
+msgstr "_Sıfırla"
+
+#: src/ui/menu.ui:415 src/ui/menu.ui:427
+msgid "_Add New Track"
+msgstr "_Yeni Parça Ekle"
+
+#: src/ui/ghb.ui:93
+msgid ""
+"Render the subtitle over the video.\n"
+"\n"
+"The subtitle will be part of the video and can not be disabled."
+msgstr ""
+"Alt yazıyı videonun üzerine işle \n"
+"\n"
+"Alt yazı videonun bir parçası olacak ve devre dışı bırakılamayacaktır. "
+
+#: src/ui/ghb.ui:96
+msgid "<b>Burned In</b>"
+msgstr "<b>İşlenmiş</b>"
+
+#: src/ui/ghb.ui:100 src/ui/ghb.ui:6874
+msgid ""
+"Set the default output subtitle track.\n"
+"\n"
+"Most players will automatically display this\n"
+"subtitle track whenever the video is played.\n"
+"\n"
+"This is useful for creating a \"forced\" track\n"
+"in your output."
+msgstr ""
+"Varsayılan çıktı alt yazı parçasını ayarlayın. \n"
+"\n"
+"Çoğu oynatıcı, video her oynatıldığında bu alt yazı parçasını otomatik olarak görüntüler. \n"
+"\n"
+"Bu, çıktınızda \"zorunlu\" bir parça oluşturmak için yararlıdır."
+
+#: src/ui/ghb.ui:107
+msgid "<b>Default</b>"
+msgstr "<b>Varsayılan</b>"
+
+#: src/ui/ghb.ui:111 src/ui/ghb.ui:6850
+msgid ""
+"Use only subtitles that have been flagged\n"
+"as forced in the source subtitle track\n"
+"\n"
+"\"Forced\" subtitles are usually used to show\n"
+"subtitles during scenes where someone is speaking\n"
+"a foreign language."
+msgstr ""
+"Yalnızca kaynak alt yazı parçasında zorunlu olarak işaretlenmiş alt yazıları kullanın  \n"
+"\n"
+"\"Zorunlu\" alt yazılar genellikle, birinin yabancı bir dilde konuştuğu sahnelerde alt yazı göstermek için kullanılır."
+
+#: src/ui/ghb.ui:117
+msgid "<b>Forced Only</b>"
+msgstr "<b>Sadece Zorunlu</b>"
+
+#: src/ui/ghb.ui:121
+msgid ""
+"Add (or subtract) an offset (in milliseconds)\n"
+"to the start of the SRT subtitle track.\n"
+"\n"
+"Often, the start of an external SRT file\n"
+"does not coincide with the start of the video.\n"
+"This setting allows you to synchronize the files."
+msgstr ""
+"SRT alt yazı parçasının başlangıcına bir sapma değeri (milisaniye cinsinden) ekleyin (veya çıkarın). \n"
+"\n"
+"Çoğu zaman, harici bir SRT dosyasının başlangıcı videonun başlangıcıyla örtüşmez. \n"
+"Bu ayar, dosyaları senkronize etmenizi sağlar."
+
+#: src/ui/ghb.ui:127
+msgid "<b>SRT Offset</b>"
+msgstr "<b>SRT Kaydırması</b>"
+
+#: src/ui/ghb.ui:131
+msgid ""
+"The source subtitle track\n"
+"\n"
+"You can choose any of the subtitles\n"
+"recognized in your source file.\n"
+"\n"
+"In addition, there is a special track option\n"
+"\"Foreign Audio Scan\".  This option will add\n"
+"an extra pass to the encode that searches for\n"
+"subtitles that may correspond to a foreign\n"
+"language scene.  This option is best used in\n"
+"conjunction with the \"Forced\" option."
+msgstr ""
+"Kaynak alt yazı parçası \n"
+"\n"
+"Kaynak dosyanızda algılanan alt yazılardan dilediğinizi seçebilirsiniz.\n"
+"\n"
+"Ayrıca, \"Yabancı Ses Taraması\" adında özel bir parça seçeneği de mevcuttur. Bu seçenek, kodlama işlemine, yabancı dildeki sahnelerle ilişkili olabilecek alt yazıları tespit etmeye yönelik fazladan bir tarama aşaması ekler. Bu seçeneğin, \"Zorunlu\" seçeneğiyle birlikte kullanılması en iyi sonucu verir."
+
+#: src/ui/ghb.ui:142
+msgid "<b>Track</b>"
+msgstr "<b>Parça</b>"
+
+#: src/ui/ghb.ui:146 src/ui/ghb.ui:1440
+msgid "Presets"
+msgstr "Hazır Ayarlar"
+
+#: src/ui/ghb.ui:157
+msgid "Save as new preset"
+msgstr "Yeni hazır ayar olarak kaydet"
+
+#: src/ui/ghb.ui:166 src/ui/ghb.ui:430
+msgid "Actions"
+msgstr "Eylemler"
+
+#: src/ui/ghb.ui:205
+msgid "HandBrake Queue"
+msgstr "HandBrake Kuyruğu"
+
+#: src/ui/ghb.ui:212 src/ui/ghb.ui:1416 src/queuehandler.c:1849
+#: src/queuehandler.c:1862
+msgid "Start Encoding"
+msgstr "Kodlamayı Başlat"
+
+#: src/ui/ghb.ui:213 src/ui/ghb.ui:1417 src/ui/ghb.ui:4222
+#: src/queuehandler.c:1848 src/queuehandler.c:1861
+msgid "Start"
+msgstr "Başla"
+
+#: src/ui/ghb.ui:221 src/ui/ghb.ui:1424 src/queuehandler.c:1893
+#: src/queuehandler.c:1906
+msgid "Pause Encoding"
+msgstr "Kodlamayı Duraklat"
+
+#: src/ui/ghb.ui:222 src/ui/ghb.ui:1425 src/queuehandler.c:1892
+#: src/queuehandler.c:1905
+msgid "Pause"
+msgstr "Duraklat"
+
+#: src/ui/ghb.ui:235 src/ui/ghb.ui:1456
+msgid "Queue"
+msgstr "Kuyruk"
+
+#: src/ui/ghb.ui:241
+msgid "0 jobs pending"
+msgstr "0 bekleyen iş"
+
+#: src/ui/ghb.ui:251
+msgid "Options"
+msgstr "Seçenekler"
+
+#: src/ui/ghb.ui:322 src/ui/ghb.ui:4606
+msgid "When Done:"
+msgstr "Tamamlandığında:"
+
+#: src/ui/ghb.ui:335
+msgid "Show/hide the queue details panel"
+msgstr "Kuyruk detayları panelini göster/gizle"
+
+#: src/ui/ghb.ui:364 src/ui/ghb.ui:1751
+msgid "Summary"
+msgstr "Özet"
+
+#: src/ui/ghb.ui:382
+msgid ""
+"Mark selected queue entry as pending.\n"
+"Resets the queue job to pending and ready to run again."
+msgstr ""
+"Seçili kuyruk girişini beklemede olarak işaretle.\n"
+"Kuyruk işini beklemede durumuna ve yeniden çalıştırılmaya hazır hale getirir."
+
+#: src/ui/ghb.ui:397
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: src/ui/ghb.ui:419
+msgid "Edit"
+msgstr "Düzenle"
+
+#: src/ui/ghb.ui:456 src/ui/ghb.ui:2988 src/ui/ghb.ui:3112 src/ui/ghb.ui:3253
+#: src/ui/ghb.ui:3650 src/hb-backend.c:4418 src/hb-backend.c:4425
+#: src/hb-backend.c:4449 src/hb-backend.c:4457 src/hb-backend.c:4485
+#: src/hb-backend.c:4494 src/hb-backend.c:4521 src/hb-backend.c:4546
+msgid "Preset:"
+msgstr "Hazır Ayar:"
+
+#: src/ui/ghb.ui:483
+msgid "Source:"
+msgstr "Kaynak:"
+
+#: src/ui/ghb.ui:515 src/ui/ghb.ui:4271
+msgid "Title:"
+msgstr "Başlık:"
+
+#: src/ui/ghb.ui:546
+msgid "Destination:"
+msgstr "Hedef:"
+
+#: src/ui/ghb.ui:578
+msgid "Dimensions:"
+msgstr "Boyutlar:"
+
+#: src/ui/ghb.ui:605
+msgid "Video:"
+msgstr "Video:"
+
+#: src/ui/ghb.ui:632
+msgid "Audio:"
+msgstr "Ses:"
+
+#: src/ui/ghb.ui:659
+msgid "Subtitles:"
+msgstr "Alt yazı:"
+
+#: src/ui/ghb.ui:691
+msgid "Statistics"
+msgstr "İstatistikler"
+
+#: src/ui/ghb.ui:720
+msgid "Pass:"
+msgstr "Aşama:"
+
+#: src/ui/ghb.ui:748
+msgid "Start Time:"
+msgstr "Başlangıç Zamanı:"
+
+#: src/ui/ghb.ui:775
+msgid "End Time:"
+msgstr "Bitiş Zamanı:"
+
+#: src/ui/ghb.ui:806
+msgid "Paused Duration:"
+msgstr "Duraklatma Süresi:"
+
+#: src/ui/ghb.ui:837
+msgid "Encode Time:"
+msgstr "Kodlama Süresi:"
+
+#: src/ui/ghb.ui:864
+msgid "File Size:"
+msgstr "Dosya Boyutu:"
+
+#: src/ui/ghb.ui:891
+msgid "Status:"
+msgstr "Durum:"
+
+#: src/ui/ghb.ui:923 src/ui/ghb.ui:958 src/ui/ghb.ui:980 src/ui/ghb.ui:1008
+#: src/ui/ghb.ui:1040
+msgid "Activity Log"
+msgstr "Etkinlik Günlüğü"
+
+#: src/ui/ghb.ui:1300
+msgid "About HandBrake"
+msgstr "HandBrake Hakkında"
+
+#: src/ui/ghb.ui:1303
+msgid ""
+"Copyright © 2008-2026 John Stebbins\n"
+"Copyright © 2004-2026, HandBrake Devs"
+msgstr ""
+"Telif Hakkı © 2008-2026 John Stebbins\n"
+"Telif Hakkı © 2004-2026, HandBrake Geliştiricileri"
+
+#: src/ui/ghb.ui:1305
+msgid "Multithreaded video transcoder"
+msgstr "Çoklu iş parçacıklı video dönüştürücü"
+
+#: src/ui/ghb.ui:1334 data/fr.handbrake.ghb.desktop.in:2
+msgid "HandBrake"
+msgstr "HandBrake"
+
+#: src/ui/ghb.ui:1363 src/callbacks.c:4631
+msgid "Choose Video Source"
+msgstr "Video Kaynağı Seç"
+
+#: src/ui/ghb.ui:1364 src/callbacks.c:1856 src/callbacks.c:4630
+msgid "Open Source"
+msgstr "Kaynağı Aç"
+
+#: src/ui/ghb.ui:1391
+msgid "Add to Queue"
+msgstr "Kuyruğa Ekle"
+
+#: src/ui/ghb.ui:1392
+msgid "Add To Queue"
+msgstr "Kuyruğa Ekle"
+
+#: src/ui/ghb.ui:1439
+msgid "Show Presets Window"
+msgstr "Hazır Ayar Penceresini Göster"
+
+#: src/ui/ghb.ui:1447
+msgid "Show Preview Window"
+msgstr "Önizleme Penceresini Göster"
+
+#: src/ui/ghb.ui:1448
+msgid "Preview"
+msgstr "Önizleme"
+
+#: src/ui/ghb.ui:1455
+msgid "Show Queue"
+msgstr "Kuyruğu Göster"
+
+#: src/ui/ghb.ui:1463
+msgid "Show Activity Window"
+msgstr "Etkinlik Penceresini Göster"
+
+#: src/ui/ghb.ui:1464
+msgid "Activity"
+msgstr "Etkinlik"
+
+#: src/ui/ghb.ui:1482
+msgid "<b>Source:</b>"
+msgstr "<b>Kaynak:</b>"
+
+#: src/ui/ghb.ui:1498 src/hb-backend.c:54 src/hb-backend.c:66
+#: src/hb-backend.c:78 src/hb-backend.c:91 src/hb-backend.c:129
+#: src/hb-backend.c:229 src/hb-backend.c:274 src/hb-backend.c:285
+#: src/hb-backend.c:312 src/hb-backend.c:397 src/hb-backend.c:2863
+#: src/subtitlehandler.c:1439
+msgid "None"
+msgstr "Yok"
+
+#: src/ui/ghb.ui:1526 src/callbacks.c:4603
+msgid "Scanning..."
+msgstr "Taranıyor..."
+
+#: src/ui/ghb.ui:1546
+msgid "<b>Title:</b>"
+msgstr "<b>Başlık:</b>"
+
+#: src/ui/ghb.ui:1564
+msgid ""
+"Set the title to encode.\n"
+"By default the longest title is chosen.\n"
+"This is often the feature title of a DVD."
+msgstr ""
+"Kodlanacak başlığı belirleyin.\n"
+"Varsayılan olarak en uzun başlık kullanılacaktır.\n"
+"Bu genellikle DVD'nin başlığıdır."
+
+#: src/ui/ghb.ui:1580
+msgid "<b>Angle:</b>"
+msgstr "<b>Açı:</b>"
+
+#: src/ui/ghb.ui:1588
+msgid "For multi-angle DVD's, select the desired angle to encode."
+msgstr "Çoklu açıya sahip DVD'ler için, kodlanacak kamera açısını seçin."
+
+#: src/ui/ghb.ui:1599
+msgid "<b>Range:</b>"
+msgstr "<b>Aralık:</b>"
+
+#: src/ui/ghb.ui:1605
+msgid "Range of title to encode. Can be chapters, seconds, or frames."
+msgstr "Kodlanacak başlık aralığı. Bölümler, saniyeler veya kareler olabilir."
+
+#: src/ui/ghb.ui:1613
+msgid "Set the first chapter to encode."
+msgstr "Kodlanacak ilk bölümü belirle."
+
+#: src/ui/ghb.ui:1624
+msgid "-"
+msgstr "-"
+
+#: src/ui/ghb.ui:1631
+msgid "Set the last chapter to encode."
+msgstr "Kodlanacak son bölümü belirle."
+
+#: src/ui/ghb.ui:1646 src/ui/ghb.ui:6568
+msgid "<b>Duration:</b>"
+msgstr "<b>Süre:</b>"
+
+#: src/ui/ghb.ui:1655
+msgid "hh:mm:ss"
+msgstr "ss:dd:ss"
+
+#: src/ui/ghb.ui:1667
+msgid "<b>Preset:</b>"
+msgstr "<b>Hazır Ayar:</b>"
+
+#: src/ui/ghb.ui:1684
+msgid "Choose Preset"
+msgstr "Hazır Ayar Seç"
+
+#: src/ui/ghb.ui:1693
+msgid "<u><i>Modified</i></u>"
+msgstr "<u><i>Değiştirilmiş</i></u>"
+
+#: src/ui/ghb.ui:1699 src/ui/ghb.ui:3925 src/ui/ghb.ui:4079
+msgid "Reload"
+msgstr "Tekrar yükle"
+
+#: src/ui/ghb.ui:1702
+msgid ""
+"Reload the settings for the currently selected preset.\n"
+"Modifications will be discarded."
+msgstr ""
+"Şu anda seçili olan hazır ayarları yeniden yükleyin. \n"
+"Değişiklikler iptal edilecektir."
+
+#: src/ui/ghb.ui:1711
+msgid "Save New Preset"
+msgstr "Yeni Hazır Ayarı Kaydet"
+
+#: src/ui/ghb.ui:1714
+msgid "Save the current settings to a new Preset."
+msgstr "Mevcut ayarları yeni bir Hazır Ayar'a kaydedin."
+
+#: src/ui/ghb.ui:1764
+msgid "Format:"
+msgstr "Biçim:"
+
+#: src/ui/ghb.ui:1778
+msgid "Format to mux encoded tracks to."
+msgstr "Kodlanmış parçaların çoklanacağı biçim."
+
+#: src/ui/ghb.ui:1788 src/queuehandler.c:225
+msgid "Web Optimized"
+msgstr "Web'e Uygun"
+
+#: src/ui/ghb.ui:1790
+msgid ""
+"Optimize the layout of the MP4 file for progressive download.\n"
+"This allows a player to initiate playback before downloading the entire file."
+msgstr ""
+"MP4 dosyasının düzenini, aşamalı indirme için optimize edin. \n"
+"Bu, oynatıcının dosyanın tamamını indirmeden oynatmayı başlatmasını sağlar."
+
+#: src/ui/ghb.ui:1803
+msgid "Align A/V Start"
+msgstr "Ses/Video Başlangıcını Hizala"
+
+#: src/ui/ghb.ui:1805
+msgid ""
+"Aligns the initial timestamps of all audio and video streams by\n"
+"inserting blank frames or dropping frames. May improve audio/video\n"
+"sync for broken players that do not honor MP4 edit lists."
+msgstr ""
+"Boş kareler ekleyerek veya kareleri atarak tüm ses ve video akışlarının başlangıç ​​zaman damgalarını hizalar. \n"
+"MP4 düzenleme listelerini dikkate almayan hatalı oynatıcılarda ses/görüntü senkronizasyonunu iyileştirebilir."
+
+#: src/ui/ghb.ui:1819
+msgid "iPod 5G Support"
+msgstr "iPod 5G Desteği"
+
+#: src/ui/ghb.ui:1821
+msgid "Add iPod Atom needed by some older iPods."
+msgstr "Bazı eski iPod'lar için gerekli olan iPod Atom'u ekleyin."
+
+#: src/ui/ghb.ui:1833
+msgid "Passthru Common Metadata"
+msgstr "Ortak Üstverileri Aynen Aktar"
+
+#: src/ui/ghb.ui:1835
+msgid "Copy metadata from source to output."
+msgstr "Üstverileri kaynaktan çıktıya kopyala."
+
+#: src/ui/ghb.ui:1863
+msgid "Tracks:"
+msgstr "Parça:"
+
+#: src/ui/ghb.ui:1896
+msgid "Filters:"
+msgstr "Filtreler:"
+
+#: src/ui/ghb.ui:1929
+msgid "Size:"
+msgstr "Boyut:"
+
+#: src/ui/ghb.ui:1976 src/ui/ghb.ui:2007 src/ui/ghb.ui:6458
+msgid "Video Preview"
+msgstr "Video Ön İzlemesi"
+
+#: src/ui/ghb.ui:2065
+msgid "Dimensions"
+msgstr "Boyutlar"
+
+#: src/ui/ghb.ui:2079
+msgid "<b>Source Dimensions</b>"
+msgstr "<b>Kaynak Boyutu</b>"
+
+#: src/ui/ghb.ui:2094 src/ui/ghb.ui:2740
+msgid "Storage Size:"
+msgstr "Depolama Boyutu:"
+
+#: src/ui/ghb.ui:2117 src/ui/ghb.ui:2767
+msgid "Display Size:"
+msgstr "Görüntüleme Boyutu:"
+
+#: src/ui/ghb.ui:2140 src/ui/ghb.ui:2834
+msgid "Aspect Ratio:"
+msgstr "En-Boy Oranı:"
+
+#: src/ui/ghb.ui:2172
+msgid "<b>Orientation &amp; Cropping</b>"
+msgstr "<b>Yönlendirme &amp; Kırpma</b>"
+
+#: src/ui/ghb.ui:2191
+msgid "Flipping:"
+msgstr "Ters Çevirme:"
+
+#: src/ui/ghb.ui:2200
+msgid "Horizontal ⇌"
+msgstr "Yatay  "
+
+#: src/ui/ghb.ui:2202
+msgid "Flip video horizontally."
+msgstr "Videoyu yatay olarak çevir."
+
+#: src/ui/ghb.ui:2215
+msgid "Rotation:"
+msgstr "Döndürme:"
+
+#: src/ui/ghb.ui:2226
+msgid "Rotate the video clockwise in 90 degree increments."
+msgstr "Videoyu saat yönünde 90 derecelik artışla döndür."
+
+#: src/ui/ghb.ui:2238
+msgid "Cropping:"
+msgstr "Kırpma:"
+
+#: src/ui/ghb.ui:2249
+msgid "How to apply crop settings."
+msgstr "Kırpma ayarları nasıl uygulanır."
+
+#: src/ui/ghb.ui:2263
+msgid "Left Crop"
+msgstr "Soldan Kırpma"
+
+#: src/ui/ghb.ui:2277
+msgid "Top Crop"
+msgstr "Üstten Kırpma"
+
+#: src/ui/ghb.ui:2291
+msgid "Bottom Crop"
+msgstr "Alttan Kırpma"
+
+#: src/ui/ghb.ui:2305
+msgid "Right Crop"
+msgstr "Sağdan Kırpma"
+
+#: src/ui/ghb.ui:2336
+msgid "<b>Resolution &amp; Scaling</b>"
+msgstr "<b>Çözünürlük &amp; Ölçekleme</b>"
+
+#: src/ui/ghb.ui:2354
+msgid "Resolution Limit:"
+msgstr "Çözünürlük Sınırı:"
+
+#: src/ui/ghb.ui:2364
+msgid "Resolution limits for common video formats."
+msgstr "Yaygın video formatları için çözünürlük sınırları."
+
+#: src/ui/ghb.ui:2377
+msgid "Maximum Size:"
+msgstr "Maksimum Boyut:"
+
+#: src/ui/ghb.ui:2389
+msgid "This is the maximum width that the video will be stored at."
+msgstr "Bu, videonun saklanacağı maksimum genişliktir."
+
+#: src/ui/ghb.ui:2414
+msgid "This is the maximum height that the video will be stored at."
+msgstr "Bu, videonun saklanacağı maksimum yüksekliktir."
+
+#: src/ui/ghb.ui:2426
+msgid "Anamorphic:"
+msgstr "Anamorfik:"
+
+#: src/ui/ghb.ui:2436
+msgid ""
+"<b>Anamorphic Modes:</b><small><tt>\n"
+"    Automatic - Use a pixel aspect ratio that maximizes\n"
+"        storage resolution while preserving the original\n"
+"        display aspect ratio.\n"
+"    None      - Force pixel aspect ratio to 1:1.\n"
+"    Custom    - Enter a custom pixel aspect ratio.</tt></small>"
+msgstr ""
+"<b>Anamorfik Modlar:</b><small><tt> \n"
+"Otomatik - Orijinal görüntü en boy oranını korurken depolama çözünürlüğünü en üst düzeye çıkaran bir piksel en boy oranı kullanır. \n"
+"    Yok       - Piksel en boy oranını 1:1 olmaya zorlar. \n"
+"    Özel       - Özel bir piksel en boy oranı girin.</tt></small>"
+
+#: src/ui/ghb.ui:2453
+msgid "Pixel Aspect:"
+msgstr "Piksel En-Boy Oranı:"
+
+#: src/ui/ghb.ui:2464
+msgid ""
+"Pixel aspect defines the shape of the pixels.\n"
+"\n"
+"A 1:1 ratio defines a square pixel.  Other values define rectangular shapes.\n"
+"Players will scale the image in order to achieve the specified aspect."
+msgstr ""
+"Piksel en-boy oranı, piksellerin şeklini belirler. \n"
+"\n"
+"1:1 oranı kare bir pikseli tanımlar. Diğer değerler dikdörtgen şekilleri tanımlar. \n"
+"Oynatıcılar, belirtilen görünümü elde etmek için görüntüyü ölçeklendireceklerdir."
+
+#: src/ui/ghb.ui:2479
+msgid ":"
+msgstr ":"
+
+#: src/ui/ghb.ui:2490
+msgid ""
+"Pixel aspect defines the shape of the pixels.\n"
+"A 1:1 ratio defines a square pixel.  Other values define rectangular shapes.\n"
+"Players will scale the image in order to achieve the specified aspect."
+msgstr ""
+"Piksel en-boy oranı, piksellerin şeklini belirler. \n"
+"1:1 oranı kare bir pikseli tanımlar.  Diğer değerler dikdörtgen şekilleri tanımlar. \n"
+"Oynatıcılar, belirtilen görünümü elde etmek için görüntüyü ölçeklendireceklerdir."
+
+#: src/ui/ghb.ui:2504
+msgid "Scaled Size:"
+msgstr "Ölçeklendirilmiş Boyut:"
+
+#: src/ui/ghb.ui:2515
+msgid ""
+"This is the width that the video will be stored at.\n"
+"The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
+msgstr ""
+"Bu, videonun saklanacağı genişliktir. \n"
+"Piksel en-boy oranı 1:1 değilse, gerçek ekran boyutları farklılık gösterecektir."
+
+#: src/ui/ghb.ui:2528 src/ui/ghb.ui:2790
+msgid "×"
+msgstr "×"
+
+#: src/ui/ghb.ui:2539
+msgid ""
+"This is the height that the video will be stored at.\n"
+"The actual display dimensions will differ if the pixel aspect ratio is not 1:1."
+msgstr ""
+"Bu, videonun saklanacağı yüksekliktir. \n"
+"Piksel en-boy oranı 1:1 değilse, gerçek ekran boyutları farklılık gösterecektir."
+
+#: src/ui/ghb.ui:2551
+msgid "Optimal Size"
+msgstr "Optimal Boyut"
+
+#: src/ui/ghb.ui:2553
+msgid "Use highest resolution permitted by above settings."
+msgstr "Yukarıdaki ayarlarla izin verilen en yüksek çözünürlüğü kullanın."
+
+#: src/ui/ghb.ui:2565
+msgid "Allow Upscaling"
+msgstr "Ölçek büyütmeye izin ver"
+
+#: src/ui/ghb.ui:2567
+msgid ""
+"If not enabled, scaled dimensions will be limited to source dimensions."
+msgstr ""
+"Etkinleştirilmezse, ölçeklendirilmiş boyutlar kaynak boyutlarla "
+"sınırlandırılacaktır."
+
+#: src/ui/ghb.ui:2591
+msgid "<b>Borders</b>"
+msgstr "<b>Sınırlar</b>"
+
+#: src/ui/ghb.ui:2610
+msgid "Fill:"
+msgstr "Doldur:"
+
+#: src/ui/ghb.ui:2622
+msgid "Add a border around the video."
+msgstr "Videonun etrafına sınır ekle."
+
+#: src/ui/ghb.ui:2635
+msgid "Left Pad"
+msgstr "Soldan Dolgu"
+
+#: src/ui/ghb.ui:2649
+msgid "Top Pad"
+msgstr "Üstten Dolgu"
+
+#: src/ui/ghb.ui:2663
+msgid "Bottom Pad"
+msgstr "Alttan Dolgu"
+
+#: src/ui/ghb.ui:2677
+msgid "Right Pad"
+msgstr "Sağdan Dolgu"
+
+#: src/ui/ghb.ui:2690
+msgid "Color:"
+msgstr "Renk:"
+
+#: src/ui/ghb.ui:2702
+msgid "Color of border added around video."
+msgstr "Videonun etrafına eklenen sınırın rengi."
+
+#: src/ui/ghb.ui:2726
+msgid "<b>Final Dimensions</b>"
+msgstr "<b>Nihai Boyutlar</b>"
+
+#: src/ui/ghb.ui:2778 src/ui/ghb.ui:2801 src/ui/ghb.ui:2814
+msgid "Changing the display size will stretch the video."
+msgstr "Görüntü boyutunu değiştirmek videoyu esnetecektir. "
+
+#: src/ui/ghb.ui:2812 src/hb-backend.c:128 src/hb-backend.c:231
+#: src/hb-backend.c:315
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: src/ui/ghb.ui:2863
+msgid "Filters"
+msgstr "Filtreler"
+
+#: src/ui/ghb.ui:2873
+msgid "Detelecine:"
+msgstr "Telesine Giderme:"
+
+#: src/ui/ghb.ui:2884
+msgid ""
+"This filter removes 'combing' artifacts that are the result of telecining.\n"
+"\n"
+"Telecining is a process that adjusts film framerates that are 24fps to NTSC video frame rates which are 30fps."
+msgstr ""
+"Bu filtre, telecine işleminin bir sonucu olan 'tarama izi' bozulmalarını giderir. \n"
+"\n"
+"Telecine, saniyede 24fps olan film kare hızlarını, saniyede 30fps olan NTSC video kare hızlarına uyarlayan bir işlemdir."
+
+#: src/ui/ghb.ui:2900 src/ui/ghb.ui:3326
+msgid ""
+"Custom detelecine filter string format\n"
+"\n"
+"JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
+msgstr ""
+"Özel detelecine filtre dizgesi biçimi \n"
+"\n"
+"JunkLeft:JunkRight:JunkTop:JunkBottom:StrictBreaks:MetricPlane:Parity"
+
+#: src/ui/ghb.ui:2915
+msgid "Interlace Detection:"
+msgstr "Geçişme Algılama:"
+
+#: src/ui/ghb.ui:2926
+msgid ""
+"This filter detects interlaced frames.\n"
+"\n"
+"If a deinterlace filter is enabled, only frames that this filter finds\n"
+"to be interlaced will be deinterlaced."
+msgstr ""
+"Bu filtre, taramalı kareleri algılar. \n"
+"\n"
+"Eğer bir geçişme giderme filtresi etkinleştirilmişse, yalnızca bu filtrenin taramalı olduğunu tespit ettiği kareler işleme tabi tutulacaktır."
+
+#: src/ui/ghb.ui:2941
+msgid ""
+"Custom interlace detection filter string format\n"
+"\n"
+"Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode:\n"
+"Block Thresh: Block Width: Block Height"
+msgstr ""
+"Özel aralıklı tarama algılama filtresi dizge formatı \n"
+"\n"
+"Mode:Spatial Metric:Motion Thresh:Spatial Thresh:Mask Filter Mode: \n"
+"Block Thresh: Block Width: Block Height"
+
+#: src/ui/ghb.ui:2957
+msgid "Deinterlace:"
+msgstr "Geçişme Giderme:"
+
+#: src/ui/ghb.ui:2968
+msgid ""
+"Choose decomb or deinterlace filter.\n"
+"\n"
+"The decomb filter supports a variety of interpolation algorithms.\n"
+"The deinterlace filter is a classic YADIF deinterlacer.\n"
+msgstr ""
+"Decomb veya geçişme giderme filtresini seçin. \n"
+"\n"
+"Decomb filtresi, çeşitli enterpolasyon algoritmalarını destekler. \n"
+"Deinterlace filtresi, klasik bir YADIF deinterlacer'dır. \n"
+
+#: src/ui/ghb.ui:2995
+msgid ""
+"Choose decomb or deinterlace filter options.\n"
+"\n"
+"    The decomb filter supports a variety of interpolation algorithms.\n"
+"    The deinterlace filter is a classic YADIF deinterlacer.\n"
+"    "
+msgstr ""
+"Decomb veya geçişme giderme filtre seçeneklerini belirleyin. \n"
+"\n"
+"    Decomb filtresi, çeşitli enterpolasyon algoritmalarını destekler. \n"
+"    Geçişme giderme filtresi, klasik bir YADIF geçişme gidericidir. "
+
+#: src/ui/ghb.ui:3022
+msgid "Deblock Filter:"
+msgstr "Blok Giderme Filtresi:"
+
+#: src/ui/ghb.ui:3033
+msgid ""
+"The deblocking filter removes a common type of compression artifact.\n"
+"If your source exhibits 'blockiness', this filter may help clean it up."
+msgstr ""
+"Blok giderme filtresi, yaygın bir sıkıştırma bozulması türünü ortadan kaldırır. \n"
+"Kaynağınızda \"bloklanma\" varsa, bu filtre görüntüyü temizlemeye yardımcı olabilir."
+
+#: src/ui/ghb.ui:3050 src/ui/ghb.ui:3130 src/ui/ghb.ui:3192 src/ui/ghb.ui:3270
+#: src/ui/ghb.ui:3709 src/hb-backend.c:4522 src/hb-backend.c:4547
+msgid "Tune:"
+msgstr "İnce Ayar:"
+
+#: src/ui/ghb.ui:3057
+msgid ""
+"The deblocking filter removes a common type of compression artifact.\n"
+"    If your source exhibits 'blockiness', this filter may help clean it up."
+msgstr ""
+"Blok giderme filtresi, yaygın bir sıkıştırma bozulması türünü giderir. \n"
+"    Kaynağınızda 'bloklanma' görülüyorsa, bu filtre görüntüyü temizlemeye yardımcı olabilir."
+
+#: src/ui/ghb.ui:3066 src/ui/ghb.ui:3208
+msgid ""
+"Custom deblock filter string format\n"
+"\n"
+"    strength=weak|strong:thresh=0-100:blocksize=4-512"
+msgstr ""
+"Özel blok giderme filtresi dizge formatı \n"
+"\n"
+"    strength=weak|strong:thresh=0-100:blocksize=4-512"
+
+#: src/ui/ghb.ui:3083
+msgid "Denoise Filter:"
+msgstr "Gürültü Giderme Filtresi:"
+
+#: src/ui/ghb.ui:3094
+msgid ""
+"Denoise filtering reduces or removes the appearance of noise and grain.\n"
+"Film grain and other types of high frequency noise are difficult to compress.\n"
+"Using this filter on such sources can result in smaller file sizes."
+msgstr ""
+"Gürültü giderme filtresi, gürültü ve gren görünümünü azaltır veya ortadan kaldırır. \n"
+"Film greni ve diğer yüksek frekanslı gürültü türlerinin sıkıştırılması zordur. \n"
+"Bu tür kaynaklarda söz konusu filtrenin kullanılması, daha küçük dosya boyutları sağlayabilir."
+
+#: src/ui/ghb.ui:3119 src/ui/ghb.ui:3137
+msgid ""
+"Denoise filtering reduces or removes the appearance of noise and grain.\n"
+"    Film grain and other types of high frequency noise are difficult to compress.\n"
+"    Using this filter on such sources can result in smaller file sizes."
+msgstr ""
+"Gürültü giderme filtresi, gürültü ve gren görünümünü azaltır veya ortadan kaldırır. \n"
+"    Film greni ve diğer yüksek frekanslı gürültü türlerinin sıkıştırılması zordur. \n"
+"    Bu tür kaynaklarda bu filtrenin kullanılması, daha küçük dosya boyutları sağlayabilir."
+
+#: src/ui/ghb.ui:3147 src/ui/ghb.ui:3286
+msgid ""
+"Custom denoise filter string format\n"
+"\n"
+"    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
+msgstr ""
+"Özel gürültü giderme filtresi dizgi formatı \n"
+"\n"
+"    SpatialLuma:SpatialChroma:TemporalLuma:TemporalChroma"
+
+#: src/ui/ghb.ui:3164
+msgid "Chroma Smooth Filter:"
+msgstr "Kroma Pürüzsüzleştirme Filtresi:"
+
+#: src/ui/ghb.ui:3175
+msgid ""
+"The chroma smooth filter removes common color artifacts.\n"
+"Lower resolution analog source content may benefit from this filter."
+msgstr ""
+"Kroma Pürüzsüzleştirme Filtresi yaygın renk bozulmalarını giderir. \n"
+"Daha düşük çözünürlüklü analog kaynak içeriği, bu filtreden fayda görebilir."
+
+#: src/ui/ghb.ui:3199
+msgid ""
+"The chroma smooth filter removes common color artifacts.\n"
+"    Lower resolution analog source content may benefit from this filter."
+msgstr ""
+"Kroma Pürüzsüzleştirme Filtresi yaygın renk bozulmalarını giderir. \n"
+"    Daha düşük çözünürlüklü analog kaynak içeriği, bu filtreden fayda görebilir."
+
+#: src/ui/ghb.ui:3225
+msgid "Sharpen Filter:"
+msgstr "Keskinleştirme Filtresi:"
+
+#: src/ui/ghb.ui:3236
+msgid ""
+"Sharpen filtering enhances edges and other\n"
+"high frequency components in the video."
+msgstr ""
+"Keskinleştirme filtrelemesi, \n"
+"videodaki kenarları ve diğer yüksek frekanslı bileşenleri belirginleştirir."
+
+#: src/ui/ghb.ui:3260 src/ui/ghb.ui:3277
+msgid ""
+"Sharpen filtering enhances edges and other\n"
+"    high frequency components in the video."
+msgstr ""
+"Keskinleştirme filtrelemesi, \n"
+"    videodaki kenarları ve diğer yüksek frekanslı bileşenleri belirginleştirir."
+
+#: src/ui/ghb.ui:3303
+msgid "Colorspace:"
+msgstr "Renk Uzayı:"
+
+#: src/ui/ghb.ui:3314
+msgid "Translate the colorspace of the source."
+msgstr "Kaynağın renk uzayını dönüştürün. "
+
+#: src/ui/ghb.ui:3340 src/hb-backend.c:4991
+msgid "Grayscale"
+msgstr "Gri Tonlama"
+
+#: src/ui/ghb.ui:3342
+msgid "If enabled, filter colour components out of video."
+msgstr "Etkinleştirilirse, renk bileşenlerini videodan filtreler. "
+
+#: src/ui/ghb.ui:3359 src/callbacks.c:5881
+msgid "Video"
+msgstr "Video"
+
+#: src/ui/ghb.ui:3374
+msgid "Video Encoder:"
+msgstr "Video Kodlayıcısı:"
+
+#: src/ui/ghb.ui:3384
+msgid "Available video encoders."
+msgstr "Kullanılabilir video kodlayıcıları."
+
+#: src/ui/ghb.ui:3395
+msgid "Framerate:"
+msgstr "Kare Hızı:"
+
+#: src/ui/ghb.ui:3405
+msgid ""
+"Output framerate.\n"
+"\n"
+"'Same as source' is recommended. If your source video has\n"
+"a variable framerate, 'Same as source' will preserve it."
+msgstr ""
+"Çıkış kare hızı. \n"
+"\n"
+"\"Kaynakla aynı\" seçeneği önerilir. Kaynak videonuz değişken kare hızına sahipse, \"Kaynakla aynı\" seçeneği bu hızı koruyacaktır."
+
+#: src/ui/ghb.ui:3421
+msgid "Constant Framerate"
+msgstr "Sabit Kare Hızı"
+
+#: src/ui/ghb.ui:3422
+msgid "Enables constant framerate output."
+msgstr "Sabit kare hızı çıktısını etkinleştirir."
+
+#: src/ui/ghb.ui:3429
+msgid "Peak Framerate (VFR)"
+msgstr "En Yüksek Kare hızı (VFR)"
+
+#: src/ui/ghb.ui:3430
+msgid ""
+"Enables variable framerate output with a peak\n"
+"    rate determined by the framerate setting.\n"
+"\n"
+"    VFR is not compatible with some players."
+msgstr ""
+"Kare hızı ayarı tarafından belirlenen tepe hızıyla \n"
+"    değişken kare hızlı çıkış sağlar. \n"
+"\n"
+"VFR, bazı oynatıcılarla uyumlu değildir. "
+
+#: src/ui/ghb.ui:3441
+msgid "Variable Framerate"
+msgstr "Değişken Kare Hızı"
+
+#: src/ui/ghb.ui:3442
+msgid ""
+"Enables variable framerate output.\n"
+"\n"
+"    VFR is not compatible with some players."
+msgstr ""
+"Değişken kare hızı çıkışını mümkün kılar. \n"
+"\n"
+"VFR, bazı oynatıcılarda uyumlu değildir."
+
+#: src/ui/ghb.ui:3459
+msgid "Color Range:"
+msgstr "Renk Aralığı:"
+
+#: src/ui/ghb.ui:3470
+msgid ""
+"Color Range. Determines the values of the reference black and white. Set to "
+"limited to maximize compatibility."
+msgstr ""
+"Renk Aralığı. Referans siyah ve beyaz değerlerini belirler. Uyumluluğu en "
+"üst düzeye çıkarmak için sınırlı olarak ayarlayın."
+
+#: src/ui/ghb.ui:3490
+msgid "Constant Quality:"
+msgstr "Sabit kalite:"
+
+#: src/ui/ghb.ui:3491
+msgid ""
+"Set the desired quality factor.\n"
+"  The encoder targets a certain quality.\n"
+"  The scale used by each video encoder is different.\n"
+"\n"
+"  x264's scale is logarithmic and lower values correspond to higher quality.\n"
+"  So small decreases in value will result in progressively larger increases\n"
+"  in the resulting file size.  A value of 0 means lossless and will result\n"
+"  in a file size that is larger than the original source, unless the source\n"
+"  was also lossless.\n"
+"\n"
+"  FFMpeg's and Theora's scale is more linear.\n"
+"  These encoders do not have a lossless mode."
+msgstr ""
+"İstenen kalite faktörünü ayarlayın. Kodlayıcı belirli bir kaliteyi hedefler. Her video kodlayıcısının kullandığı ölçek farklıdır. \n"
+"\n"
+"x264'ün ölçeği logaritmiktir ve daha düşük değerler daha yüksek kaliteye karşılık gelir. Bu nedenle değerdeki küçük düşüşler, sonuçtaki dosya boyutunda kademeli olarak daha büyük artışlara yol açar. 0 değeri kayıpsız anlamına gelir ve kaynak da kayıpsız olmadığı sürece orijinal kaynaktan daha büyük bir dosya boyutuyla sonuçlanır. \n"
+"\n"
+"FFMpeg ve Theora'nın ölçeği daha doğrusaldır. Bu kodlayıcıların kayıpsız modu yoktur."
+
+#: src/ui/ghb.ui:3530
+msgid ""
+"Set the desired quality factor.\n"
+"The encoder targets a certain quality.\n"
+"The scale used by each video encoder is different.\n"
+"\n"
+"x264's scale is logarithmic and lower values correspond to higher quality.\n"
+"So small decreases in value will result in progressively larger increases\n"
+"in the resulting file size.  A value of 0 means lossless and will result\n"
+"in a file size that is larger than the original source, unless the source\n"
+"was also lossless.\n"
+"\n"
+"FFMpeg's and Theora's scale is more linear.\n"
+"These encoders do not have a lossless mode."
+msgstr ""
+"İstenen kalite faktörünü ayarlayın. Kodlayıcı belirli bir kaliteyi hedefler. Her video kodlayıcısının kullandığı ölçek farklıdır. \n"
+"\n"
+"x264'ün ölçeği logaritmiktir ve daha düşük değerler daha yüksek kaliteye karşılık gelir. Bu nedenle değerdeki küçük düşüşler, sonuçtaki dosya boyutunda kademeli olarak daha büyük artışlara yol açar. 0 değeri kayıpsız anlamına gelir ve kaynak da kayıpsız olmadığı sürece orijinal kaynaktan daha büyük bir dosya boyutuyla sonuçlanır. \n"
+"\n"
+"FFMpeg ve Theora'nın ölçeği daha doğrusaldır. Bu kodlayıcıların kayıpsız modu yoktur."
+
+#: src/ui/ghb.ui:3546 src/ui/ghb.ui:7077 src/audiohandler.c:1794
+msgid "Quality"
+msgstr "Kalite"
+
+#: src/ui/ghb.ui:3557
+msgid "Bitrate (kbps):    "
+msgstr "Bit Hızı (kbps):    "
+
+#: src/ui/ghb.ui:3558 src/ui/ghb.ui:3575
+msgid ""
+"Set the average bitrate.\n"
+"\n"
+"The instantaneous bitrate can be much higher or lower at any point in time.\n"
+"But the average over a long duration will be the value set here.  If you need\n"
+"to limit instantaneous bitrate, look into x264's vbv-bufsize and vbv-maxrate settings."
+msgstr ""
+"Ortalama bit hızını ayarla. \n"
+"Anlık bit hızı, herhangi bir anda çok daha yüksek veya düşük olabilir. Ancak uzun bir süre zarfındaki ortalama değer, burada ayarlanan değer olacaktır. Anlık bit hızını sınırlamanız gerekirse, x264'ün vbv-bufsize ve vbv-maxrate ayarlarına göz atın."
+
+#: src/ui/ghb.ui:3604
+msgid "Multi-Pass Encoding"
+msgstr "Çok Aşamalı Kodlama "
+
+#: src/ui/ghb.ui:3606
+msgid ""
+"Perform Multi Pass Encoding.\n"
+"\n"
+"The 'Bitrate' option is prerequisite. During the analysis passes, statistics about\n"
+"the video are collected.  Then in the final pass, those statistics are used\n"
+"to make bitrate allocation decisions."
+msgstr ""
+"Çok Aşamalı Kodlama gerçekleştirin. \n"
+"\n"
+"'Bit hızı' seçeneği bir ön koşuldur. Analiz aşamaları sırasında video ile ilgili istatistikler toplanır. Ardından, son aşamada bu istatistikler kullanılarak bit hızı tahsisine ilişkin kararlar verilir."
+
+#: src/ui/ghb.ui:3617
+msgid "Turbo Analysis Pass"
+msgstr "Turbo Analiz Aşaması"
+
+#: src/ui/ghb.ui:3619
+msgid ""
+"During the analysis pass of a multi pass encode, use settings that speed "
+"things along."
+msgstr ""
+"Çok aşamalı bir kodlama işleminin analiz aşamasında, süreci hızlandıran "
+"ayarlar kullanın."
+
+#: src/ui/ghb.ui:3664
+msgid ""
+"Adjusts encoder settings to trade off compression efficiency against encoding speed.\n"
+"\n"
+"This establishes your default encoder settings.\n"
+"Tunes, profiles, levels and extra options string will be applied to this.\n"
+"You should generally set this option to the slowest you can bear since slower\n"
+"settings will result in better quality or smaller files.\n"
+"\n"
+"Adjust the slider to the right to increase compression efficiency at the expense of encoding speed,\n"
+"or to the left to increase encoding speed at the expense of compression efficiency."
+msgstr ""
+"Kodlama hızına karşılık sıkıştırma verimliliğini dengelemek için kodlayıcı ayarlarını ayarlar. \n"
+"\n"
+"Bu, varsayılan kodlayıcı ayarlarınızı belirler. \n"
+"İnce ayarlar, profiller, seviyeler ve ekstra seçenekler dizgesi buna uygulanacaktır.\n"
+"Daha yavaş ayarlar daha iyi kalite veya daha küçük dosyalar sağlayacağından, genel olarak bu seçeneği katlanabileceğiniz en yavaş seviyeye ayarlamalısınız. \n"
+"\n"
+"Sıkıştırma verimliliğini kodlama hızı pahasına artırmak için kaydırıcıyı sağa, kodlama hızını sıkıştırma verimliliği pahasına artırmak için sola kaydırın."
+
+#: src/ui/ghb.ui:3682
+msgid "Encoder Preset"
+msgstr "Kodlayıcı Hazır Ayarı"
+
+#: src/ui/ghb.ui:3719
+msgid ""
+"Tune settings to optimize for common scenarios.\n"
+"\n"
+"This can improve efficiency for particular source characteristics or set\n"
+"characteristics of the output file.  Changes will be applied after the\n"
+"preset but before all other parameters."
+msgstr ""
+"Ayarları yaygın senaryolara göre optimize edin. \n"
+"\n"
+"Bu işlem, belirli kaynak özellikleri için verimliliği artırabilir veya çıktı dosyasının ayar özelliklerini belirleyebilir. Değişiklikler, hazır ayardan sonra ancak diğer tüm parametrelerden önce uygulanacaktır."
+
+#: src/ui/ghb.ui:3733
+msgid "Fast Decode"
+msgstr "Hızlı Kod Çözme"
+
+#: src/ui/ghb.ui:3735
+msgid ""
+"Reduce decoder CPU usage.\n"
+"\n"
+"Set this if your device is struggling to play the output (dropped frames)."
+msgstr ""
+"Kod çözücünün CPU kullanımını azaltın. \n"
+"Cihazınız çıkışı oynatmakta zorlanıyorsa (kare kaybı yaşanıyorsa) bu ayarı yapın. "
+
+#: src/ui/ghb.ui:3750
+msgid "Zero Latency"
+msgstr "Sıfır Gecikme"
+
+#: src/ui/ghb.ui:3752
+msgid ""
+"Minimize latency between input to encoder and output of decoder.\n"
+"\n"
+"This is useful for broadcast of live streams.\n"
+"\n"
+"Since HandBrake is not suitable for live stream broadcast purposes,\n"
+"this setting is of little value here."
+msgstr ""
+"Kodlayıcı girişi ile kod çözücü çıkışı arasındaki gecikmeyi en aza indirin. \n"
+"\n"
+"Bu, canlı yayınların iletilmesi için yararlıdır. \n"
+"\n"
+"HandBrake canlı yayın amaçlarına uygun olmadığından, bu ayarın burada pek değeri yoktur."
+
+#: src/ui/ghb.ui:3770
+msgid "Profile:"
+msgstr "Profil:"
+
+#: src/ui/ghb.ui:3780
+msgid ""
+"Sets and ensures compliance with the specified profile.\n"
+"\n"
+"Overrides all other settings."
+msgstr ""
+"Belirtilen profile uyulmasını sağlar.\n"
+"\n"
+"Diğer tüm ayarları geçersiz kılar."
+
+#: src/ui/ghb.ui:3793
+msgid "Level:"
+msgstr "Seviye:"
+
+#: src/ui/ghb.ui:3803
+msgid ""
+"Sets and ensures compliance with the specified level.\n"
+"\n"
+"Overrides all other settings."
+msgstr ""
+"Belirtilen seviyeye uygunluğu sağlar.\n"
+"\n"
+"Tüm diğer ayarları geçersiz kılar."
+
+#: src/ui/ghb.ui:3819
+msgid "Additional Options:"
+msgstr "Ek Seçenekler:"
+
+#: src/ui/ghb.ui:3859
+msgid "Audio"
+msgstr "Ses"
+
+#: src/ui/ghb.ui:3876
+msgid "Add audio tracks to the list"
+msgstr "Listeye ses parçaları ekle"
+
+#: src/ui/ghb.ui:3888
+msgid "Show audio default selection options"
+msgstr "Varsayılan ses seçim seçeneklerini göster"
+
+#: src/ui/ghb.ui:3902 src/ui/ghb.ui:4056
+msgid "Selection Behavior…"
+msgstr "Seçim Davranışı…"
+
+#: src/ui/ghb.ui:3911
+msgid "Reload all audio settings from defaults"
+msgstr "Tüm ses ayarlarını varsayılandan geri yükle"
+
+#: src/ui/ghb.ui:3940
+msgid "Remove the selected audio track"
+msgstr "Seçilmiş ses parçasını kaldır"
+
+#: src/ui/ghb.ui:3954 src/ui/ghb.ui:4108 src/ui/ghb.ui:4754 src/ui/ghb.ui:5030
+msgid "Remove"
+msgstr "Kaldır"
+
+#: src/ui/ghb.ui:3963
+msgid "Remove all audio tracks"
+msgstr "Tüm ses parçalarını kaldır"
+
+#: src/ui/ghb.ui:3977 src/ui/ghb.ui:4131
+msgid "Clear"
+msgstr "Temizle"
+
+#: src/ui/ghb.ui:4013
+msgid "Subtitles"
+msgstr "Alt yazı"
+
+#: src/ui/ghb.ui:4029
+msgid "Tracks"
+msgstr "Parçalar"
+
+#: src/ui/ghb.ui:4030
+msgid "Add subtitle tracks to the list"
+msgstr "Listeye alt yazı parçaları ekle"
+
+#: src/ui/ghb.ui:4042
+msgid "Show subtitle default selection options"
+msgstr "Varsayılan alt yazı seçim seçeneklerini göster"
+
+#: src/ui/ghb.ui:4065
+msgid "Reload all subtitle settings from defaults"
+msgstr "Tüm alt yazı ayarlarını varsayılandan geri yükle"
+
+#: src/ui/ghb.ui:4094
+msgid "Remove the selected subtitle track"
+msgstr "Seçili alt yazı parçasını kaldır"
+
+#: src/ui/ghb.ui:4117
+msgid "Remove all subtitle tracks"
+msgstr "Tüm alt yazı parçalarını kaldır"
+
+#: src/ui/ghb.ui:4167
+msgid "Chapters"
+msgstr "Bölümler"
+
+#: src/ui/ghb.ui:4178 src/callbacks.c:2522 src/queuehandler.c:215
+msgid "Chapter Markers"
+msgstr "Bölüm İmleçleri"
+
+#: src/ui/ghb.ui:4180
+msgid "Add chapter markers to output file."
+msgstr "Çıktı dosyasına bölüm imleçleri ekle."
+
+#: src/ui/ghb.ui:4187
+msgid "Import Chapters"
+msgstr "Bölümleri İçe Aktar"
+
+#: src/ui/ghb.ui:4189
+msgid "Import chapter list from an XML file"
+msgstr "Bölüm listesini XML dosyası olarak içe aktar"
+
+#: src/ui/ghb.ui:4197
+msgid "Export Chapters"
+msgstr "Bölümleri Dışa Aktar"
+
+#: src/ui/ghb.ui:4199
+msgid "Export chapter list as an XML file"
+msgstr "Bölüm listesini XML dosyası olarak dışa aktar"
+
+#: src/ui/ghb.ui:4215
+msgid "Index"
+msgstr "İndeks"
+
+#: src/ui/ghb.ui:4229
+msgid "Duration"
+msgstr "Süre"
+
+#: src/ui/ghb.ui:4235
+msgid "Title"
+msgstr "Başlık"
+
+#: src/ui/ghb.ui:4261
+msgid "Tags"
+msgstr "Etiketler"
+
+#: src/ui/ghb.ui:4299
+msgid "Actors:"
+msgstr "Oyuncular:"
+
+#: src/ui/ghb.ui:4327
+msgid "Director:"
+msgstr "Yönetmen:"
+
+#: src/ui/ghb.ui:4355
+msgid "Release Date:"
+msgstr "Yayın Tarihi:"
+
+#: src/ui/ghb.ui:4383
+msgid "Comment:"
+msgstr "Yorum:"
+
+#: src/ui/ghb.ui:4411
+msgid "Genre:"
+msgstr "Tür:"
+
+#: src/ui/ghb.ui:4439 src/ui/ghb.ui:6254 src/ui/ghb.ui:6406
+msgid "Description:"
+msgstr "Açıklama:"
+
+#: src/ui/ghb.ui:4467
+msgid "Plot:"
+msgstr "Konu:"
+
+#: src/ui/ghb.ui:4518
+msgid "<b>Save As:</b>"
+msgstr "<b>Farklı Kaydet:</b>"
+
+#: src/ui/ghb.ui:4530
+msgid "Destination filename for your encode."
+msgstr "Kodlama işlemi için hedef dosya adı."
+
+#: src/ui/ghb.ui:4544
+msgid "<b>To:</b>"
+msgstr "<b>Nereye:</b>"
+
+#: src/ui/ghb.ui:4555
+msgid "Destination directory for your encode."
+msgstr "Kodlama işlemi için hedef dizin."
+
+#: src/ui/ghb.ui:4557 src/title-add.c:480
+msgid "Destination Directory"
+msgstr "Hedef Dizin"
+
+#: src/ui/ghb.ui:4636
+msgid "Subtitle Selection Behavior"
+msgstr "Alt yazı Seçim Davranışı "
+
+#: src/ui/ghb.ui:4662 src/ui/ghb.ui:4944
+msgid "Track Selection Behavior:"
+msgstr "Parça Seçme Davranışı:"
+
+#: src/ui/ghb.ui:4673
+msgid "Choose which subtitle tracks of the source media are used."
+msgstr "Kaynak medyanın hangi alt yazı parçalarını kullanılacağını seçin."
+
+#: src/ui/ghb.ui:4723
+msgid ""
+"Create a list of languages you would like to select subtitles for.\n"
+"  Tracks matching these languages will be selected using the chosen Selection Behavior.\n"
+"\n"
+"  The first language in this list is your \"preferred\" language and will be used\n"
+"  for determining subtitle selection settings when there is foreign audio."
+msgstr ""
+"Alt yazılarını seçmek istediğiniz dillerin bir listesini oluşturun. \n"
+"  Bu dillerle eşleşen parçalar, seçilen Seçim Davranışı kullanılarak seçilecektir. \n"
+"\n"
+"  Bu listedeki ilk dil \"tercih edilen\" dilinizdir ve yabancı dilde seslendirme olduğunda alt yazı seçim           ayarlarını belirlemek için kullanılacaktır."
+
+#: src/ui/ghb.ui:4741 src/ui/ghb.ui:5017 src/ui/ghb.ui:5444
+msgid "Add"
+msgstr "Ekle"
+
+#: src/ui/ghb.ui:4767 src/ui/ghb.ui:5043
+msgid "Available Languages"
+msgstr "Kullanılabilir Diller"
+
+#: src/ui/ghb.ui:4776 src/ui/ghb.ui:5052
+msgid "Selected Languages"
+msgstr "Seçilen Diller"
+
+#: src/ui/ghb.ui:4786
+msgid "Preferred Language: None"
+msgstr "Tercih Edilen Dil: Yok"
+
+#: src/ui/ghb.ui:4803
+msgid "Add Foreign Audio Scan Pass"
+msgstr "Yabancı Ses Tarama Aşaması Ekle"
+
+#: src/ui/ghb.ui:4805
+msgid ""
+"Add \"Foreign Audio Scan\" when the default audio track is your preferred language.\n"
+"  This search pass finds short sequences of foreign audio and provides subtitles for them.\n"
+"\n"
+"  This option requires a language to be set in the Selected Languages list."
+msgstr ""
+"Varsayılan ses parçası tercih ettiğiniz dilde olduğunda \"Yabancı Ses Taraması\"nı ekleyin. \n"
+"  Bu arama aşaması, yabancı dildeki kısa ses bölümlerini tespit eder ve bunlar için alt yazı sağlar. \n"
+"\n"
+"Bu seçenek, Seçili Diller listesinde bir dilin ayarlanmasını gerektirir."
+
+#: src/ui/ghb.ui:4816
+msgid "Add subtitle track if default audio is foreign"
+msgstr "Varsayılan ses yabancı dildeyse alt yazı parçası ekle"
+
+#: src/ui/ghb.ui:4818
+msgid ""
+"When the default audio track is not your preferred language, add a subtitle track.\n"
+"\n"
+"  This option requires a language to be set in the Selected Languages list."
+msgstr ""
+"Varsayılan ses parçası tercih ettiğiniz dilde olmadığında, bir alt yazı parçası ekle. \n"
+"\n"
+"  Bu seçenek, Seçili Diller listesinde bir dilin ayarlanmasını gerektirir."
+
+#: src/ui/ghb.ui:4828
+msgid "Add Closed Captions when available"
+msgstr "Mevcut olduğunda kapalı alt yazılar ekle"
+
+#: src/ui/ghb.ui:4830
+msgid ""
+"Closed captions are text subtitles that can be added to any container as a "
+"soft subtitle track"
+msgstr ""
+"Kapalı alt yazılar, herhangi bir kapsayıcıya yazılımsal alt yazı izi olarak "
+"eklenebilen metin tabanlı alt yazılardır"
+
+#: src/ui/ghb.ui:4837 src/ui/ghb.ui:5302
+msgid "Passthru track names"
+msgstr "Aynen aktarılan parça adları"
+
+#: src/ui/ghb.ui:4839
+msgid "Preserve the source track names"
+msgstr "Kaynak parça adlarını koruyun"
+
+#: src/ui/ghb.ui:4850
+msgid "Burn-In Behavior*:"
+msgstr "Yazma Davranışı *:"
+
+#: src/ui/ghb.ui:4857
+msgid ""
+"Set the behavior of subtitle \"Burn-In\".\n"
+"\n"
+"  Burned-In subtitles are part of the video and can not be disabled during playback.\n"
+"  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
+msgstr ""
+"Alt yazı \"Gömme\" davranışını ayarlayın. \n"
+"\n"
+"Gömülü alt yazılar videonun bir parçasıdır ve oynatma sırasında kapatılamaz. \n"
+"Yalnızca tek bir altyazı izi gömülebilir! \n"
+"Çakışmalar yaşanabileceğinden, ilk seçilen geçerli olur."
+
+#: src/ui/ghb.ui:4872
+msgid "Burn-In for deficient players*:"
+msgstr "Yetersiz oynatıcılar için Gömme*: "
+
+#: src/ui/ghb.ui:4878
+msgid "DVD Subtitles"
+msgstr "DVD Alt Yazıları"
+
+#: src/ui/ghb.ui:4880
+msgid ""
+"Burn the first selected DVD subtitle track. All other DVD subtitle tracks will be discarded.\n"
+"  Use this option if your player software or device does not support DVD subtitles.\n"
+"\n"
+"  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
+msgstr ""
+"Seçilen ilk DVD alt yazı parçasını yazdırın. Diğer tüm DVD alt yazı parçaları atılacaktır. \n"
+"Oynatıcı yazılımınız veya cihazınız DVD alt yazılarını desteklemiyorsa bu seçeneği kullanın. \n"
+"\n"
+"Yalnızca tek bir alt yazı parçası kalıcı olarak eklenebilir! Çakışmalar yaşanabileceğinden, ilk seçilen tercih edilir."
+
+#: src/ui/ghb.ui:4890
+msgid "Blu-ray Subtitles"
+msgstr "Blu-ray Alt yazıları"
+
+#: src/ui/ghb.ui:4892
+msgid ""
+"Burn the first selected Blu-ray subtitle track. All other Blu-ray subtitle tracks will be discarded.\n"
+"  Use this option if your player software or device does not support Blu-ray subtitles.\n"
+"\n"
+"  Only one subtitle track can be burned! Since conflicts can occur, the first chosen wins."
+msgstr ""
+"Seçilen ilk Blu-ray alt yazı parçasını yazdırın. Diğer tüm Blu-ray alt yazı izleri atılacaktır. \n"
+"Oynatıcı yazılımınız veya cihazınız Blu-ray alt yazılarını desteklemiyorsa bu seçeneği kullanın. \n"
+"\n"
+"Yalnızca tek bir alt yazı parçası kalıcı olarak eklenebilir! Çakışmalar yaşanabileceğinden, ilk seçilen tercih edilir."
+
+#: src/ui/ghb.ui:4905
+msgid ""
+"<small>* Only one of the above subtitle burn options will be applied, "
+"starting with the top.</small>"
+msgstr ""
+"<small>* Yukarıdaki alt yazı gömme seçeneklerinden yalnızca biri, en "
+"üsttekinden başlanarak uygulanacaktır.</small>"
+
+#: src/ui/ghb.ui:4906
+msgid ""
+"Only one subtitle track can be burned! Since conflicts can occur, the first "
+"chosen wins."
+msgstr ""
+"Yalnızca tek bir alt yazı parçası kalıcı olarak eklenebilir! Çakışmalar "
+"yaşanabileceğinden, ilk seçilen tercih edilir."
+
+#: src/ui/ghb.ui:4914
+msgid "Audio Selection Behavior"
+msgstr "Ses Seçim Davranışı"
+
+#: src/ui/ghb.ui:4955
+msgid "Choose which audio tracks of the source media are used."
+msgstr "Kaynak medyanın hangi ses parçalarını kullanacağını seçin."
+
+#: src/ui/ghb.ui:5003
+msgid ""
+"Create a list of languages you would like to select audio for.\n"
+"Tracks matching these languages will be selected using the chosen Selection Behavior."
+msgstr ""
+"Sesini seçmek istediğiniz dillerin bir listesini oluşturun. \n"
+"Bu dillerle eşleşen parçalar, belirlenen seçim davranışı kullanılarak seçilecektir. "
+
+#: src/ui/ghb.ui:5076
+msgid "Auto Passthru:"
+msgstr "Otomatik Aynen Aktarma:"
+
+#: src/ui/ghb.ui:5085
+msgid "MP2"
+msgstr "MP2"
+
+#: src/ui/ghb.ui:5087
+msgid ""
+"Enable this if your playback device supports MP2.\n"
+"This permits MP2 passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız MP2 destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, MP2'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5100
+msgid "MP3"
+msgstr "MP3"
+
+#: src/ui/ghb.ui:5102
+msgid ""
+"Enable this if your playback device supports MP3.\n"
+"This permits MP3 passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız MP3'ü destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, MP3'ün aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5115
+msgid "AC-3"
+msgstr "AC-3"
+
+#: src/ui/ghb.ui:5117
+msgid ""
+"Enable this if your playback device supports AC-3.\n"
+"This permits AC-3 passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız AC-3'ü destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, AC-3'ün aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5130
+msgid "EAC-3"
+msgstr "EAC-3"
+
+#: src/ui/ghb.ui:5132
+msgid ""
+"Enable this if your playback device supports EAC-3.\n"
+"This permits EAC-3 passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız EAC-3'ü destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, EAC-3'ün aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5145
+msgid "DTS"
+msgstr "DTS"
+
+#: src/ui/ghb.ui:5147
+msgid ""
+"Enable this if your playback device supports DTS.\n"
+"This permits DTS passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız DTS'yi destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, DTS'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5160
+msgid "DTS-HD"
+msgstr "DTS-HD"
+
+#: src/ui/ghb.ui:5162
+msgid ""
+"Enable this if your playback device supports DTS-HD.\n"
+"This permits DTS-HD passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız DTS-HD'yi destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, DTS-HD'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5175
+msgid "TrueHD"
+msgstr "TrueHD"
+
+#: src/ui/ghb.ui:5177
+msgid ""
+"Enable this if your playback device supports TrueHD.\n"
+"This permits TrueHD passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız TrueHD'yi destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, TrueHD'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5190
+msgid "ALAC"
+msgstr "ALAC"
+
+#: src/ui/ghb.ui:5192
+msgid ""
+"Enable this if your playback device supports ALAC.\n"
+"This permits ALAC passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız ALAC'ı destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, ALAC'ın aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5205
+msgid "FLAC"
+msgstr "FLAC"
+
+#: src/ui/ghb.ui:5207
+msgid ""
+"Enable this if your playback device supports FLAC.\n"
+"This permits FLAC passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız FLAC'ı destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, FLAC'ın aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5220
+msgid "AAC"
+msgstr "AAC"
+
+#: src/ui/ghb.ui:5222
+msgid ""
+"Enable this if your playback device supports AAC.\n"
+"This permits AAC passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız AAC'yı destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, AAC'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5235
+msgid "Vorbis"
+msgstr "Vorbis"
+
+#: src/ui/ghb.ui:5237
+msgid ""
+"Enable this if your playback device supports Vorbis.\n"
+"This permits Vorbis passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız Vorbis'i destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, Vorbis'in aynen aktarılmasına izin verir. "
+
+#: src/ui/ghb.ui:5250
+msgid "Opus"
+msgstr "Opus"
+
+#: src/ui/ghb.ui:5252
+msgid ""
+"Enable this if your playback device supports Opus.\n"
+"This permits Opus passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız Opus'u destekliyorsa bunu etkinleştirin. \n"
+"Otomatik aynen aktarma seçildiğinde bu ayar, Opus'un aynen aktarılmasına izin verir. "
+
+#: src/ui/ghb.ui:5265
+msgid "PCM"
+msgstr "PCM"
+
+#: src/ui/ghb.ui:5267
+msgid ""
+"Enable this if your playback device supports PCM.\n"
+"This permits PCM passthru to be selected when automatic passthru selection is enabled."
+msgstr ""
+"Oynatma cihazınız PCM destekliyorsa bunu etkinleştirin.\n"
+"Otomatik aynen aynen aktarma seçildiğinde bu ayar, PCM'nin aynen aktarılmasına izin verir."
+
+#: src/ui/ghb.ui:5288
+msgid "Passthru Fallback:"
+msgstr "Aynen Aktarma Alternatifi:"
+
+#: src/ui/ghb.ui:5294
+msgid ""
+"Set the audio codec to encode with when a suitable track can not be found "
+"for audio passthru."
+msgstr ""
+"Ses aynen aktarma için uygun bir parça bulunamadığında kullanılacak ses "
+"codec bileşenini ayarlayın."
+
+#: src/ui/ghb.ui:5304
+msgid "Preserve the source track names."
+msgstr "Kaynak parça adlarını koruyun."
+
+#: src/ui/ghb.ui:5318
+msgid "Autonaming:"
+msgstr "Otomatik Adlandırma:"
+
+#: src/ui/ghb.ui:5324
+msgid "Set the automatic naming behaviour."
+msgstr "Otomatik adlandırma davranışını seçin."
+
+#: src/ui/ghb.ui:5340
+msgid "Audio encoder settings for each selected track:"
+msgstr "Seçilen her bir parça için ses kodlayıcı ayarları:"
+
+#: src/ui/ghb.ui:5341
+msgid "Each selected source track will be encoded with all selected encoders"
+msgstr "Seçilen her kaynak parçası, seçilen tüm kodlayıcılarla kodlanacaktır."
+
+#: src/ui/ghb.ui:5351 src/ui/ghb.ui:6988
+msgid "Encoder"
+msgstr "Kodlayıcı"
+
+#: src/ui/ghb.ui:5357 src/ui/ghb.ui:6997
+msgid "Bitrate/Quality"
+msgstr "Bit Hızı/Kalite"
+
+#: src/ui/ghb.ui:5363
+msgid "Mixdown"
+msgstr "Kanal Karışımı"
+
+#: src/ui/ghb.ui:5369
+msgid "Samplerate"
+msgstr "Örnek Hızı"
+
+#: src/ui/ghb.ui:5375 src/ui/ghb.ui:7028 src/queuehandler.c:550
+msgid "Gain"
+msgstr "Kazanç"
+
+#: src/ui/ghb.ui:5381 src/ui/ghb.ui:7043
+msgid "DRC"
+msgstr "DRC"
+
+#: src/ui/ghb.ui:5409
+msgid "Add Track"
+msgstr "Parça Ekle"
+
+#: src/ui/ghb.ui:5410
+msgid ""
+"Add an audio encoder.\n"
+"Each selected source track will be encoded with all selected encoders."
+msgstr ""
+"Bir ses kodlayıcı ekle.\n"
+"Seçilen her kaynak parça, seçilen tüm kodlayıcılarla kodlanacaktır."
+
+#: src/ui/ghb.ui:5417
+msgid "Use only first encoder for secondary audio"
+msgstr "İkincil ses için sadece ilk kodlayıcıyı kullanın"
+
+#: src/ui/ghb.ui:5419
+msgid ""
+"Only the primary audio track will be encoded with the full encoder list.\n"
+"  All other secondary audio output tracks will be encoded with first encoder only."
+msgstr ""
+"Yalnızca birincil ses parçası, tüm kodlayıcı listesi kullanılarak kodlanacaktır. \n"
+"  Diğer tüm ikincil ses çıkış kanalları ise yalnızca ilk kodlayıcı kullanılarak kodlanacaktır."
+
+#: src/ui/ghb.ui:5432
+msgid "Add Multiple Titles"
+msgstr "Birden Fazla Başlık Ekle"
+
+#: src/ui/ghb.ui:5438 src/ui/ghb.ui:6197 src/ui/ghb.ui:6287 src/ui/ghb.ui:6627
+#: src/ui/ghb.ui:6899 src/hb-backend.c:4590 src/hb-backend.c:4640
+#: src/hb-backend.c:4657 src/hb-backend.c:4674 src/hb-backend.c:4731
+#: src/hb-backend.c:4784 src/presets.c:2175 src/presets.c:2557
+#: src/presets.c:2782 src/title-add.c:124 src/title-add.c:134
+msgid "Cancel"
+msgstr "İptal"
+
+#: src/ui/ghb.ui:5462
+msgid "Select All"
+msgstr "Hepsini Seç"
+
+#: src/ui/ghb.ui:5464
+msgid "Mark all titles for adding to the queue"
+msgstr "Kuyruğa eklemek için tüm başlıkları işaretle"
+
+#: src/ui/ghb.ui:5473
+msgid "Clear All"
+msgstr "Hepsini Temizle"
+
+#: src/ui/ghb.ui:5475
+msgid "Unmark all titles"
+msgstr "Tüm başlıkların işaretlerini kaldır"
+
+#: src/ui/ghb.ui:5484
+msgid "Invert Selection"
+msgstr "Seçimi Tersine Çevir"
+
+#: src/ui/ghb.ui:5517 src/title-add.c:357
+msgid "Destination files OK.  No duplicates detected."
+msgstr "Hedef dosyalar SORUNSUZ. Yinelenen dosya tespit edilmedi."
+
+#: src/ui/ghb.ui:5529
+msgid "Preferences"
+msgstr "Tercihler"
+
+#: src/ui/ghb.ui:5574
+msgid "General"
+msgstr "Genel"
+
+#: src/ui/ghb.ui:5581
+msgid "Use automatic naming (uses modified source name)"
+msgstr "Otomatik adlandırma kullan (değiştirilmiş kaynak adı kullanır)"
+
+#: src/ui/ghb.ui:5583
+msgid "Create destination filename from source filename or volume label"
+msgstr "Kaynak dosya adından veya birim etiketinden hedef dosya adı oluştur"
+
+#: src/ui/ghb.ui:5598
+msgid "Auto-Name Template"
+msgstr "Otomatik Adlandırma Şablonu"
+
+#: src/ui/ghb.ui:5606
+msgid ""
+"Available Options: {source-path} {source} {title} {preset} {chapters} {date}"
+" {time} {creation-date} {creation-time} {modification-date} {modification-"
+"time} {codec} {bit-depth} {quality} {bitrate} {width} {height}"
+msgstr ""
+"Mevcut Seçenekler: {source-path} {source} {title} {preset} {chapters} {date}"
+" {time} {creation-date} {creation-time} {modification-date} {modification-"
+"time} {codec} {bit-depth} {quality} {bitrate} {width} {height}"
+
+#: src/ui/ghb.ui:5620
+msgid "Use iPod/iTunes friendly (.m4v) file extension for MP4"
+msgstr "MP4 için iPod/iTunes'la uyumlu (.m4v) dosya uzantısını kullan"
+
+#: src/ui/ghb.ui:5631
+msgid "Number of previews"
+msgstr "Önizleme sayısı"
+
+#: src/ui/ghb.ui:5654
+msgid "Minimum DVD/Blu-ray title duration (seconds)"
+msgstr "Minimum DVD/Blu-ray başlık süresi (saniye)"
+
+#: src/ui/ghb.ui:5677
+msgid "Maximum DVD/Blu-ray title duration (seconds)"
+msgstr "Maksimum DVD/Blu-ray başlık süresi (saniye)"
+
+#: src/ui/ghb.ui:5697
+msgid "Keep duplicate titles"
+msgstr "Yinelenen başlıkları koru"
+
+#: src/ui/ghb.ui:5703
+msgid "Use the same settings for all titles in a batch"
+msgstr "Bir toplu işteki tüm başlıklar için aynı ayarları kullanın"
+
+#: src/ui/ghb.ui:5705
+msgid ""
+"When checked, every title will use the same settings when adding a\n"
+"batch of titles to the queue.\n"
+"\n"
+"Uncheck this if you want to allow changing each title's settings independently."
+msgstr ""
+"Bu seçenek işaretlendiğinde, kuyruğa bir grup başlık eklenirken her bir başlık aynı ayarları kullanır. \n"
+"\n"
+"Her bir başlığın ayarlarının birbirinden bağımsız olarak değiştirilebilmesini istiyorsanız bu seçeneğin işaretini kaldırın."
+
+#: src/ui/ghb.ui:5715
+msgid "Show preview image in Summary tab"
+msgstr "Özet sekmesinde önizleme resmini göster"
+
+#: src/ui/ghb.ui:5718
+msgid ""
+"Uncheck this if you want to hide the video preview image on the Summary tab "
+"for privacy reasons."
+msgstr ""
+"Gizlilik nedenleriyle Özet sekmesindeki video önizleme görselini gizlemek "
+"istiyorsanız, bu seçeneğin işaretini kaldırın."
+
+#: src/ui/ghb.ui:5727
+msgid "Excluded File Extensions:"
+msgstr "Hariç Tutulan Dosya Uzantıları:"
+
+#: src/ui/ghb.ui:5736
+msgid ""
+"The following file extensions will be ignored when scanning a folder. The "
+"list is case insensitive."
+msgstr ""
+"Bir klasör taranırken aşağıdaki dosya uzantıları yok sayılacaktır. Liste "
+"büyük/küçük harf duyarlı değildir."
+
+#: src/ui/ghb.ui:5746
+msgctxt "Queue tab in Preferences window"
+msgid "Queue"
+msgstr "Kuyruk"
+
+#: src/ui/ghb.ui:5759
+msgid "Pause queue if disk space is lower than:"
+msgstr "Disk alanı şunun altındaysa kuyruğu duraklat:"
+
+#: src/ui/ghb.ui:5775
+msgid "Disk Free Space Limit"
+msgstr "Disk Boş Alan Sınırı"
+
+#: src/ui/ghb.ui:5783 src/queuehandler.c:798 src/queuehandler.c:1288
+msgid "GB"
+msgstr "GB"
+
+#: src/ui/ghb.ui:5793
+msgid "Clear completed jobs after an encode completes"
+msgstr "Kodlama işlemi tamamlandıktan sonra tamamlanmış işleri temizle"
+
+#: src/ui/ghb.ui:5795
+msgid ""
+"By default, completed jobs remain in the queue and are marked as complete.\n"
+"  Check this if you want the queue to clean itself up by deleting completed jobs."
+msgstr ""
+"Varsayılan olarak, tamamlanan işler kuyrukta kalır ve tamamlandı olarak işaretlenir. \n"
+"  Kuyruğun, tamamlanan işleri silerek kendini temizlemesini istiyorsanız bu seçeneği işaretleyin."
+
+#: src/ui/ghb.ui:5803
+msgid "Power Saving"
+msgstr "Güç Tasarrufu"
+
+#: src/ui/ghb.ui:5817
+msgid "Pause encoding when in Power Saver mode"
+msgstr "Güç Tasarrufu modundayken kodlamayı duraklat"
+
+#: src/ui/ghb.ui:5821
+msgid ""
+"If checked, encoding will be paused when the device\n"
+"enters Power Saver mode. Encoding will resume when\n"
+"Power Saver mode is disabled."
+msgstr ""
+"Bu seçenek işaretliyse, cihaz Güç Tasarrufu moduna girdiğinde kodlama duraklatılır. \n"
+"Güç Tasarrufu modu devre dışı bırakıldığında kodlama kaldığı yerden devam eder."
+
+#: src/ui/ghb.ui:5829
+msgid "Pause encoding when on battery power"
+msgstr "Pil gücüyle çalışırken kodlamayı duraklat"
+
+#: src/ui/ghb.ui:5833
+msgid ""
+"If checked, encoding will be paused when charger is\n"
+"unplugged. Encoding will resume when reconnected to\n"
+"a mains power source."
+msgstr ""
+"Bu seçenek işaretliyse, şarj cihazının fişi çekildiğinde kodlama işlemi duraklatılır. \n"
+"Şebeke elektriğine yeniden bağlandığında kodlama işlemi kaldığı yerden devam eder."
+
+#: src/ui/ghb.ui:5841
+msgid "Pause encoding when battery is low"
+msgstr "Pil seviyesi düşükken kodlamayı duraklat"
+
+#: src/ui/ghb.ui:5845
+msgid ""
+"If checked, encoding will be paused when the battery\n"
+"level is low. Encoding will resume when the\n"
+"battery is charged."
+msgstr ""
+"Bu seçenek işaretlenirse, pil seviyesi düşük olduğunda kodlama duraklatılır. \n"
+"Pil şarj edildiğinde kodlama kaldığı yerden devam eder."
+
+#: src/ui/ghb.ui:5857
+msgid "When Done"
+msgstr "Tamamlandığında"
+
+#: src/ui/ghb.ui:5869
+msgid "Default action when queue is completed:"
+msgstr "Kuyruk tamamlandığında varsayılan eylem:"
+
+#: src/ui/ghb.ui:5882
+msgid "Show notification when queue is completed"
+msgstr "Kuyruk tamamlandığında bildirim göster"
+
+#: src/ui/ghb.ui:5890
+msgid "Show notification when each item is completed"
+msgstr "Her bir öğe tamamlandığında bildirim göster"
+
+#: src/ui/ghb.ui:5901
+msgid "Send file to:"
+msgstr "Dosyayı şuraya gönder: "
+
+#: src/ui/ghb.ui:5924
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: src/ui/ghb.ui:5937
+msgid "Select the language to use for the HandBrake user interface."
+msgstr "HandBrake kullanıcı arayüzünde kullanılacak dili seçin."
+
+#: src/ui/ghb.ui:5940
+msgid "Display Language:"
+msgstr "Görüntüleme Dili:"
+
+#: src/ui/ghb.ui:5960
+msgid "Set a custom directory for Handbrake temporary files"
+msgstr "Handbrake geçici dosyaları için özel bir dizin belirleyin"
+
+#: src/ui/ghb.ui:5962 src/ui/ghb.ui:5978
+msgid ""
+"Temporary files that HandBrake creates will be placed under this directory.\n"
+"\n"
+"  Changing this setting will require restarting HandBrake.\n"
+"\n"
+"  This setting overrides the TEMP environment variable that is normally used to define this directory.\n"
+"\n"
+"  Flatpak users may need to set this for certain workflows to work properly. The default size of the TEMP directory in a flatpak sandbox is 1/2 physical memory size and may be too small for things like the 2-pass stats file."
+msgstr ""
+"HandBrake tarafından oluşturulan geçici dosyalar bu dizinde tutulacaktır. \n"
+"\n"
+"Bu ayarın değiştirilmesi, HandBrake'in yeniden başlatılmasını gerektirir. \n"
+"\n"
+"Bu ayar, normalde söz konusu dizini belirlemek için kullanılan TEMP ortam değişkenini geçersiz kılar. \n"
+"\n"
+"Belirli iş akışlarının düzgün çalışabilmesi için Flatpak kullanıcılarının bu ayarı yapması gerekebilir. Bir Flatpak korumalı alanındaki TEMP dizininin varsayılan boyutu fiziksel belleğin 1/2 kadardır bu boyut, örneğin iki aşamalı kodlama istatistik dosyası gibi öğeler için yetersiz kalabilir."
+
+#: src/ui/ghb.ui:5987
+msgid "Temp Directory"
+msgstr "Geçici Dizin"
+
+#: src/ui/ghb.ui:6011
+msgid "Constant Quality fractional granularity"
+msgstr "Sabit Kalite kesirli ayrıntı düzeyi"
+
+#: src/ui/ghb.ui:6023
+msgid "Use dvdnav (instead of libdvdread)"
+msgstr "Dvdnav kullan (libdvdread yerine)"
+
+#: src/ui/ghb.ui:6041
+msgid "Put individual encode logs in same location as movie"
+msgstr "Tek tek kodlama kayıtlarını filmin bulunduğu yere koyun"
+
+#: src/ui/ghb.ui:6061
+msgid "Activity Log Verbosity Level"
+msgstr "Etkinlik Günlüğü Ayrıntı Seviyesi"
+
+#: src/ui/ghb.ui:6080
+msgid "Activity Log Longevity"
+msgstr "Etkinlik Günlüğü Saklama Süresi"
+
+#: src/ui/ghb.ui:6093
+msgid "Scale down High Definition previews"
+msgstr "HD önizlemeleri küçült"
+
+#: src/ui/ghb.ui:6105
+msgid "Automatically Scan DVD when loaded"
+msgstr "DVD takıldığın otomatik olarak incele"
+
+#: src/ui/ghb.ui:6107
+msgid "Scans the DVD whenever a new disc is loaded"
+msgstr "Yeni bir disk takıldığında DVD'yi tarar"
+
+#: src/ui/ghb.ui:6134
+msgid "Activity Window Font Size"
+msgstr "Etkinlik Penceresi Yazı Tipi Boyutu"
+
+#: src/ui/ghb.ui:6152
+msgid "Allow Tweaks"
+msgstr "İnce ayarlara izin ver "
+
+#: src/ui/ghb.ui:6165
+msgid "Allow HandBrake For Dummies"
+msgstr "Yeni Başlayanlar için HandBrake'e İzin Ver"
+
+#: src/ui/ghb.ui:6189
+msgid "Rename Preset"
+msgstr "Hazır Ayarı Yeniden Adlandır"
+
+#: src/ui/ghb.ui:6233 src/ui/ghb.ui:6367
+msgid "Preset Name:"
+msgstr "Hazır Ayar Adı:"
+
+#: src/ui/ghb.ui:6279
+msgid "New Preset"
+msgstr "Yeni Hazır Ayar"
+
+#: src/ui/ghb.ui:6322
+msgid "Category:"
+msgstr "Kategori:"
+
+#: src/ui/ghb.ui:6332
+msgid "Set the category that this preset will be shown under."
+msgstr "Bu hazır ayarın altında görüntüleneceği kategoriyi ayarlayın."
+
+#: src/ui/ghb.ui:6343
+msgid "Category Name:"
+msgstr "Kategori Adı:"
+
+#: src/ui/ghb.ui:6392
+msgid "Default Preset"
+msgstr "Varsayılan Hazır Ayar"
+
+#: src/ui/ghb.ui:6394
+msgid "Make this the default Preset when HandBrake starts"
+msgstr "HandBrake başladığında bu hazır ayarı kullansın"
+
+#: src/ui/ghb.ui:6433
+msgid "HandBrake Preview"
+msgstr "HandBrake Önizlemesi"
+
+#: src/ui/ghb.ui:6503
+msgid "Select preview frames."
+msgstr "Önizleme karelerini seçin."
+
+#: src/ui/ghb.ui:6518 src/preview.c:170
+msgid ""
+"Encode and play a short sequence of video starting from the current preview "
+"position."
+msgstr ""
+"Mevcut önizleme konumundan başlayarak kısa bir video dizisi kodlayın ve "
+"oynatın."
+
+#: src/ui/ghb.ui:6531
+msgid "Preview Video Position"
+msgstr "Video Konumunu Önizle"
+
+#: src/ui/ghb.ui:6544
+msgid "Preview Encode Progress"
+msgstr "Kodlama İlerlemesini Önizle"
+
+#: src/ui/ghb.ui:6553
+msgid "Click to toggle full screen mode"
+msgstr "Tam ekran moduna geçmek için tıklayın"
+
+#: src/ui/ghb.ui:6576
+msgid "Set the duration of the live preview in seconds."
+msgstr "Canlı önizleme süresini saniye cinsinden ayarlayın."
+
+#: src/ui/ghb.ui:6586
+msgid "Source Resolution"
+msgstr "Kaynak Çözünürlüğü"
+
+#: src/ui/ghb.ui:6589
+msgid "Reset preview window to the source video's resolution"
+msgstr "Önizleme penceresini kaynak videonun çözünürlüğüne sıfırla"
+
+#: src/ui/ghb.ui:6619 src/subtitlehandler.c:1811
+msgid "Edit Subtitles"
+msgstr "Alt Yazıları Düzenle"
+
+#: src/ui/ghb.ui:6657
+msgid "Import SRT"
+msgstr "SRT'yi içe aktar"
+
+#: src/ui/ghb.ui:6658
+msgid "Enable settings to import an SRT subtitle file"
+msgstr "Bir SRT alt yazı dosyasını içe aktarma ayarlarını etkinleştirin"
+
+#: src/ui/ghb.ui:6665
+msgid "Import SSA"
+msgstr "SSA'yı içe aktar"
+
+#: src/ui/ghb.ui:6666
+msgid "Enable settings to import an SSA subtitle file"
+msgstr "Bir SSA alt yazı dosyasını içe aktarma ayarlarını etkinleştirin"
+
+#: src/ui/ghb.ui:6674
+msgid "Embedded Subtitle List"
+msgstr "Gömülü Alt Yazı Listesi"
+
+#: src/ui/ghb.ui:6675
+msgid "Enable settings to select embedded subtitles"
+msgstr "Gömülü alt yazıları seçmek için ayarları etkinleştir"
+
+#: src/ui/ghb.ui:6690 src/ui/ghb.ui:6931
+msgid "Source Track"
+msgstr "Kaynak Parça"
+
+#: src/ui/ghb.ui:6700
+msgid "List of subtitle tracks available from your source."
+msgstr "Kaynağınızdaki kullanılabilir alt yazıların listesi."
+
+#: src/ui/ghb.ui:6710 src/ui/ghb.ui:6952
+msgid "Track Name:"
+msgstr "Parça Adı:"
+
+#: src/ui/ghb.ui:6722
+msgid ""
+"Set the subtitle track name.\n"
+"\n"
+"Players may use this in the subtitle selection list."
+msgstr ""
+"Alt yazı parça adını ayarlayın. \n"
+"\n"
+"Oynatıcılar bunu alt yazı seçim listesinde kullanabilir."
+
+#: src/ui/ghb.ui:6744
+msgid "Language"
+msgstr "Dil"
+
+#: src/ui/ghb.ui:6753
+msgid "Character Code"
+msgstr "Karakter Kodu"
+
+#: src/ui/ghb.ui:6762
+msgid "File:"
+msgstr "Dosya:"
+
+#: src/ui/ghb.ui:6772
+msgid "Offset (ms)"
+msgstr "Kaydırma (ms)"
+
+#: src/ui/ghb.ui:6782
+msgid ""
+"Set the language of this subtitle.\n"
+"This value will be used by players in subtitle menus."
+msgstr ""
+"Bu alt yazının dilini ayarlayın. \n"
+"Bu değer, oynatıcılar tarafından alt yazı menülerinde kullanılacaktır."
+
+#: src/ui/ghb.ui:6794
+msgid ""
+"Set the character code used by the SRT file you are importing.\n"
+"\n"
+"SRTs come in all flavours of character sets.\n"
+"We translate the character set to UTF-8.\n"
+"The source's character code is needed in order to perform this translation."
+msgstr ""
+"İçe aktardığınız SRT dosyasının kullandığı karakter kodunu ayarlayın. \n"
+"\n"
+"SRT dosyaları çok çeşitli karakter kümelerine sahip olabilir. \n"
+"Karakter kümesini UTF-8'e dönüştürüyoruz. \n"
+"Bu dönüştürme işlemini gerçekleştirmek için kaynağın karakter kodu gereklidir."
+
+#: src/ui/ghb.ui:6815
+msgid "Select the SRT file to import."
+msgstr "İçe aktarılacak SRT dosyasını seçin."
+
+#: src/ui/ghb.ui:6817
+msgid "Import File"
+msgstr "Dosyayı İçe Aktar"
+
+#: src/ui/ghb.ui:6831
+msgid "Adjust the offset in milliseconds between video and SRT timestamps"
+msgstr ""
+"Video ve SRT zaman damgaları arasındaki sapmayı milisaniye cinsinden "
+"ayarlayın"
+
+#: src/ui/ghb.ui:6848 src/subtitlehandler.c:116
+msgid "Forced Subtitles Only"
+msgstr "Sadece Zorunlu Alt Yazılar"
+
+#: src/ui/ghb.ui:6862
+msgid "Burn into video"
+msgstr "Videoya yaz"
+
+#: src/ui/ghb.ui:6864
+msgid ""
+"Render the subtitle over the video.\n"
+"The subtitle will be part of the video and can not be disabled."
+msgstr ""
+"Alt yazıyı videonun üzerine işle. \n"
+"Alt yazı videonun bir parçası olacak ve devre dışı bırakılamayacaktır. "
+
+#: src/ui/ghb.ui:6872
+msgid "Set Default Track"
+msgstr "Varsayılan Parçayı Ayarla"
+
+#: src/ui/ghb.ui:6891 src/audiohandler.c:1512
+msgid "Edit Audio Track"
+msgstr "Ses Parçasını Düzenle"
+
+#: src/ui/ghb.ui:6942
+msgid "List of audio tracks available from your source."
+msgstr "Kaynağınızdaki kullanılabilir ses parçalarının listesi."
+
+#: src/ui/ghb.ui:6964
+msgid ""
+"Set the audio track name.\n"
+"\n"
+"Players may use this in the audio selection list."
+msgstr ""
+"Ses parça adını ayarlayın. \n"
+"\n"
+"Oynatıcılar bunu ses seçim listesinde kullanabilir."
+
+#: src/ui/ghb.ui:7008
+msgid "Mix"
+msgstr "Karıştır"
+
+#: src/ui/ghb.ui:7017
+msgid "Sample Rate"
+msgstr "Örnek Hızı"
+
+#: src/ui/ghb.ui:7039 src/ui/ghb.ui:7187 src/audiohandler.c:1926
+msgid ""
+"<b>Dynamic Range Compression:</b> Adjust the dynamic range of the output audio track.\n"
+"\n"
+"For source audio that has a wide dynamic range (very loud and very soft sequences),\n"
+"DRC allows you to 'compress' the range by making loud sounds softer and soft sounds louder."
+msgstr ""
+"<b>Dinamik Aralık Sıkıştırma:</b> Çıkış ses parçasının dinamik aralığını ayarlar. \n"
+"\n"
+"Geniş bir dinamik aralığa (çok yüksek ve çok düşük sesli bölümler) sahip kaynak sesler için. \n"
+"DRC yüksek sesleri kısarak ve düşük sesleri yükselterek bu aralığı 'sıkıştırmanızı' sağlar. "
+
+#: src/ui/ghb.ui:7055 src/audiohandler.c:1777
+msgid "Set the audio codec to encode this track with."
+msgstr "Bu parçayı kodlamak için ses kodekini ayarlayın."
+
+#: src/ui/ghb.ui:7070 src/audiohandler.c:1791
+msgid "Bitrate"
+msgstr "Bit Hızı"
+
+#: src/ui/ghb.ui:7071
+msgid "Enable bitrate setting"
+msgstr "Bit hızı ayarını etkinleştir"
+
+#: src/ui/ghb.ui:7078
+msgid "Enable quality setting"
+msgstr "Kalite ayarını etkinleştir"
+
+#: src/ui/ghb.ui:7089 src/audiohandler.c:1809
+msgid "Set the bitrate to encode this track with."
+msgstr "Bu parçayı kodlamak için bit hızı seçin."
+
+#: src/ui/ghb.ui:7099
+msgid ""
+"<b>Quality:</b> For output codec's that support it, adjust the quality of "
+"the output."
+msgstr ""
+"<b>Kalite:</b> Bunu destekleyen çıktı kodekleri için çıktı kalitesini "
+"ayarlayın."
+
+#: src/ui/ghb.ui:7116
+msgid "00.0"
+msgstr "00.0"
+
+#: src/ui/ghb.ui:7132 src/audiohandler.c:1861
+msgid "Set the mixdown of the output audio track."
+msgstr "Çıkış ses kanalının kanal karışımı ayarını yapın."
+
+#: src/ui/ghb.ui:7143 src/audiohandler.c:1874
+msgid "Set the sample rate of the output audio track."
+msgstr "Çıktılanacak ses parçasının örnek hızını ayarlayın."
+
+#: src/ui/ghb.ui:7157 src/audiohandler.c:1895
+msgid ""
+"<b>Audio Gain:</b> Adjust the amplification or attenuation of the output "
+"audio track."
+msgstr "<b>Ses Kazancı:</b> Çıktılanacak sesi yükseltin veya alçaltın."
+
+#. Audio Gain Label
+#: src/ui/ghb.ui:7170 src/audiohandler.c:1906
+msgid "0dB"
+msgstr "0dB"
+
+#. Audio DRC Label
+#: src/ui/ghb.ui:7200 src/audiohandler.c:431 src/audiohandler.c:783
+#: src/audiohandler.c:1194 src/audiohandler.c:1940 src/callbacks.c:5737
+#: src/hb-backend.c:192 src/hb-backend.c:205 src/hb-backend.c:217
+#: src/hb-backend.c:242 src/hb-backend.c:325 src/hb-backend.c:337
+#: src/hb-backend.c:349 src/hb-backend.c:410
+#, c-format
+msgid "Off"
+msgstr "Kapalı"
+
+#: src/ui/ghb-chapter-row.ui:38
+msgid "Chapter Title"
+msgstr "Bölüm Başlığı"
+
+#: src/ui/ghb-file-button.ui:23 src/ghb-file-button.c:293
+msgid "(None)"
+msgstr "(Yok)"
+
+#: src/ui/ghb-queue-row.ui:17 src/ghb-queue-row.c:272 src/ghb-queue-row.c:288
+msgid "Pending Queue Item"
+msgstr "Bekleyen Kuyruk Öğesi"
+
+#: src/ui/ghb-queue-row.ui:31
+msgid "Delete this item"
+msgstr "Bu öğeyi sil"
+
+#: src/ui/ghb-queue-row.ui:52
+msgid "Encode Progress"
+msgstr "Kodlama İlerlemesi"
+
+#: src/audiohandler.c:443 src/audiohandler.c:779 src/audiohandler.c:1264
+#, c-format
+msgid "%ddB"
+msgstr "%ddB"
+
+#: src/audiohandler.c:755
+msgid "Quality: "
+msgstr "Kalite: "
+
+#: src/audiohandler.c:762
+#, c-format
+msgid "Bitrate: %dkbps\n"
+msgstr "Bit hızı: %dkbps\n"
+
+#: src/audiohandler.c:774
+#, c-format
+msgid "%.4gkHz"
+msgstr "%.4gkHz"
+
+#: src/audiohandler.c:789
+#, c-format
+msgid "<small>%d - %s (%.4gkHz)</small>"
+msgstr "<small>%d - %s (%.4gkHz)</small>"
+
+#: src/audiohandler.c:794
+#, c-format
+msgid "Bitrate: %.4gkbps"
+msgstr "Bit hızı:%.4gkbps"
+
+#: src/audiohandler.c:800
+#, c-format
+msgid "<small>Passthru</small>"
+msgstr "<small>Aynen Aktarma</small>"
+
+#: src/audiohandler.c:809
+#, c-format
+msgid ""
+"%sGain: %s\n"
+"DRC: %s\n"
+"Track Name: %s"
+msgstr ""
+"%sKazanç: %s\n"
+"DRC: %s\n"
+"Parça Adı: %s"
+
+#: src/audiohandler.c:814
+#, c-format
+msgid ""
+"%sGain: %s\n"
+"DRC: %s"
+msgstr ""
+"%sKazanç: %s\n"
+"DRC: %s"
+
+#: src/audiohandler.c:1420
+msgid "Add Audio Track"
+msgstr "Ses Parçası Ekle"
+
+#: src/audiohandler.c:1834
+msgid ""
+"<b>Audio Quality:</b>\n"
+"For encoders that support it, adjust the quality of the output."
+msgstr ""
+"<b>Ses Kalitesi:</b>\n"
+"Bunu destekleyen kodlayıcılar için, çıktının kalitesini ayarlayın."
+
+#: src/audiohandler.c:1957
+msgid "Remove this audio encoder"
+msgstr "Bu ses kodlayıcıyı kaldır"
+
+#: src/callbacks.c:282
+msgid "An encode is in progress."
+msgstr "Kodlama işlemi devam ediyor."
+
+#: src/callbacks.c:1110 src/callbacks.c:1121 src/callbacks.c:1775
+msgid "Not Selected"
+msgstr "Seçili değil"
+
+#: src/callbacks.c:1119
+msgid "Detected DVD devices:"
+msgstr "Tespit edilen DVD cihazları:"
+
+#. This needs to be in scanning and working since scanning
+#. happens fast enough that it can be missed
+#: src/callbacks.c:1444 src/callbacks.c:4688
+msgid "Scanning ..."
+msgstr "Taranıyor ..."
+
+#: src/callbacks.c:1476 src/callbacks.c:1477 src/callbacks.c:1499
+#: src/callbacks.c:1500
+msgid "Stop Scan"
+msgstr "Taramayı Durdur"
+
+#: src/callbacks.c:1856
+msgid "Open Source Directory"
+msgstr "Kaynak Dizinini Aç"
+
+#: src/callbacks.c:1859 src/chapters.c:483 src/ghb-file-button.c:222
+#: src/presets.c:2268 src/queuehandler.c:1469
+msgid "_Open"
+msgstr "_Aç"
+
+#: src/callbacks.c:1860 src/callbacks.c:2125 src/chapters.c:456
+#: src/chapters.c:484 src/ghb-file-button.c:355 src/presets.c:2269
+#: src/presets.c:2384 src/queuehandler.c:1387 src/queuehandler.c:1470
+msgid "_Cancel"
+msgstr "_İptal"
+
+#: src/callbacks.c:1867
+msgid "Recursively scan directories"
+msgstr "Dizinleri özyinelemeli olarak tara"
+
+#: src/callbacks.c:1879
+msgid "Single Title"
+msgstr "Tek Başlık"
+
+#: src/callbacks.c:2236 src/callbacks.c:2380
+msgid "FPS"
+msgstr "FPS"
+
+#: src/callbacks.c:2240
+#, c-format
+msgid "Dolby Vision %d.%d"
+msgstr "Dolby Vision %d.%d"
+
+#: src/callbacks.c:2244 src/callbacks.c:2247
+msgid "HDR10+"
+msgstr "HDR10+"
+
+#: src/callbacks.c:2249
+msgid "HDR10"
+msgstr "HDR10"
+
+#: src/callbacks.c:2251
+msgid "HDR"
+msgstr "HDR"
+
+#: src/callbacks.c:2253
+msgid "SDR"
+msgstr "SDR"
+
+#. TRANSLATORS: This is the bit depth of the video
+#: src/callbacks.c:2261
+#, c-format
+msgid "%d-bit"
+msgstr "%d-bit"
+
+#: src/callbacks.c:2283
+msgid "Audio Track"
+msgid_plural "Audio Tracks"
+msgstr[0] "Ses Parçası"
+msgstr[1] "Ses Parçaları"
+
+#: src/callbacks.c:2286
+msgid "Subtitle Track"
+msgid_plural "Subtitle Tracks"
+msgstr[0] "Alt Yazı Parçası"
+msgstr[1] "Alt Yazı Parçaları"
+
+#: src/callbacks.c:2384
+msgid "CFR"
+msgstr "CFR"
+
+#: src/callbacks.c:2388
+msgid "PFR"
+msgstr "PFR"
+
+#: src/callbacks.c:2392
+msgid "VFR"
+msgstr "VFR"
+
+#: src/callbacks.c:2434
+#, c-format
+msgid "+ %d more audio track"
+msgid_plural "+ %d more audio tracks"
+msgstr[0] "+ %d daha fazla ses parçası"
+msgstr[1] "+ %d ses parçası daha"
+
+#: src/callbacks.c:2465 src/queuehandler.c:587 src/queuehandler.c:1022
+#: src/subtitlehandler.c:415 src/subtitlehandler.c:1297
+msgid "Foreign Audio Scan"
+msgstr "Yabancı Ses Taraması"
+
+#: src/callbacks.c:2468 src/callbacks.c:2500 src/queuehandler.c:590
+#: src/queuehandler.c:627
+#, c-format
+msgid ", Forced Only"
+msgstr ", Sadece Zorunlu"
+
+#: src/callbacks.c:2472 src/callbacks.c:2504 src/queuehandler.c:594
+#: src/queuehandler.c:631
+#, c-format
+msgid ", Burned"
+msgstr ", İşlenmiş"
+
+#: src/callbacks.c:2476 src/callbacks.c:2508 src/queuehandler.c:598
+#: src/queuehandler.c:635
+#, c-format
+msgid ", Default"
+msgstr ", Varsayılan"
+
+#: src/callbacks.c:2514
+#, c-format
+msgid "+ %d more subtitle track"
+msgid_plural "+ %d more subtitle tracks"
+msgstr[0] "+ %d daha fazla alt yazı parçası"
+msgstr[1] "+ %d alt yazı parçası daha"
+
+#: src/callbacks.c:2669
+msgid "storage"
+msgstr "depolama"
+
+#: src/callbacks.c:2670
+msgid "display"
+msgstr "ekran"
+
+#: src/callbacks.c:2671
+msgid "Pixel Aspect Ratio"
+msgstr "Piksel En-Boy Oranı"
+
+#: src/callbacks.c:2672
+msgid "Display Aspect Ratio"
+msgstr "Ekran En-Boy Oranı"
+
+#: src/callbacks.c:2807 src/hb-backend.c:2315 src/hb-backend.c:2436
+#: src/hb-backend.c:2448
+msgid "No Title Found"
+msgstr "Başlık Bulunamadı"
+
+#: src/callbacks.c:2808
+msgid "New Video"
+msgstr "Yeni Video"
+
+#: src/callbacks.c:3804
+msgid "Settings Changed"
+msgstr "Ayarlar Değiştirildi"
+
+#: src/callbacks.c:3805
+msgid "You must restart HandBrake now."
+msgstr "Şimdi HandBrake'i yeniden başlatmalısınız."
+
+#: src/callbacks.c:3832 src/callbacks.c:3842 src/callbacks.c:3860
+#: src/callbacks.c:3909
+#, c-format
+msgid "%s in %d seconds…"
+msgstr "%s%d saniye içinde..."
+
+#: src/callbacks.c:4115
+msgid "Stop Encoding?"
+msgstr "Kodlamayı Durdur?"
+
+#: src/callbacks.c:4116 src/callbacks.c:4141 src/queuehandler.c:1701
+msgid "Your movie will be lost if you don't continue encoding."
+msgstr "Kodlamaya devam etmezseniz filminiz kaybolacaktır."
+
+#: src/callbacks.c:4117 src/queuehandler.c:1626
+msgid "Cancel Current and Stop"
+msgstr "Şimdikini İptal Et ve Durdur"
+
+#: src/callbacks.c:4117
+msgid "Cancel Current, Start Next"
+msgstr "Şimdikini İptal Et, Sıradakini Başlat"
+
+#: src/callbacks.c:4118
+msgid "Finish Current and Stop"
+msgstr "Şimdikini Tamamla ve Durdur"
+
+#: src/callbacks.c:4118 src/callbacks.c:4142 src/queuehandler.c:1702
+msgid "Continue Encoding"
+msgstr "Kodlamaya Devam Et"
+
+#: src/callbacks.c:4140
+msgid "Quit HandBrake?"
+msgstr "HandBrake'ten Çıkılısın mı?"
+
+#: src/callbacks.c:4142
+msgid "Cancel All and Quit"
+msgstr "Hepsini İptal Et ve Çık"
+
+#: src/callbacks.c:4308
+#, c-format
+msgid "%d encode pending"
+msgid_plural "%d encodes pending"
+msgstr[0] "%d kodlama beklemede"
+msgstr[1] "%d kodlama beklemede"
+
+#: src/callbacks.c:4367 src/callbacks.c:4435
+#, c-format
+msgid "job %d of %d, "
+msgstr "görev %d / %d,"
+
+#: src/callbacks.c:4377
+#, c-format
+msgid "pass %d (subtitle scan) of %d, "
+msgstr "aşama %d (alt yazı taraması) / %d,"
+
+#: src/callbacks.c:4382
+#, c-format
+msgid "pass %d of %d, "
+msgstr "aşama %d / %d,"
+
+#: src/callbacks.c:4395
+#, c-format
+msgid "Encoding: %s%s%.2f %% (%.2f fps, avg %.2f fps, ETA %02dh%02dm%02ds)"
+msgstr "Kodlama: %s%s%.2f %% (%.2f fps, avg %.2f fps, ETA %02dsa%02ddk%02dsn)"
+
+#: src/callbacks.c:4405 src/callbacks.c:4445
+#, c-format
+msgid "Encoding: %s%s%.2f %% (ETA %02dh%02dm%02ds)"
+msgstr "Kodlama: %s%s%.2f %% (ETA %02dsa%02ddk%02dsn)"
+
+#: src/callbacks.c:4415 src/callbacks.c:4454
+#, c-format
+msgid "Encoding: %s%s%.2f %%"
+msgstr "Kodlama: %s%s%.2f %%"
+
+#: src/callbacks.c:4441
+#, c-format
+msgid "Searching for start time, "
+msgstr "Başlangıç zamanı araması, "
+
+#: src/callbacks.c:4608
+#, c-format
+msgid "Scanning title %d of %d..."
+msgstr "%2$d başlıktan %1$d tanesi incelendi ..."
+
+#: src/callbacks.c:4612
+#, c-format
+msgid "Scanning title %d of %d preview %d..."
+msgstr "%2$d başlıktan %1$d tanesi inclendi önizleme %3$d..."
+
+#: src/callbacks.c:4699
+msgid "Paused"
+msgstr "Durduruldu"
+
+#: src/callbacks.c:4726
+msgid "Encode Done!"
+msgstr "Kodlama Başarılı!"
+
+#: src/callbacks.c:4732
+msgid "Encode Canceled."
+msgstr "Kodlama İptal edildi."
+
+#: src/callbacks.c:4737
+msgid "Encode Failed."
+msgstr "Kodlama Başarısız."
+
+#: src/callbacks.c:4784
+msgid "Muxing: This may take a while..."
+msgstr "Birleştirme: Bu biraz zaman alabilir..."
+
+#: src/callbacks.c:5319
+#, c-format
+msgid ""
+"“%s” is not a valid directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to use the default temporary directory on the next launch."
+msgstr ""
+"“%s” geçerli bir dizin değil.\n"
+"\n"
+"Başka bir dizin seçmek için Tercihler’i açın ya da bir sonraki başlatmada varsayılan geçici dizini kullanmak için Sıfırla ve Çık seçeneğini belirleyin."
+
+#: src/callbacks.c:5325
+#, c-format
+msgid ""
+"“%s” is not a writable directory.\n"
+"\n"
+"Open Preferences to select another directory, or choose Reset and Quit to use the default temporary directory on the next launch."
+msgstr ""
+"“%s” yazılabilir bir dizin değildir. \n"
+"\n"
+"Başka bir dizin seçmek için Tercihler’i açın ya da bir sonraki başlatmada varsayılan geçici dizini kullanmak için Sıfırla ve Çık seçeneğini belirleyin."
+
+#: src/callbacks.c:5335
+msgid "_Open Preferences"
+msgstr "_Tercihleri ​​Aç"
+
+#: src/callbacks.c:5335
+msgid "_Reset and Quit"
+msgstr "_Sıfırla ve Çık"
+
+#: src/callbacks.c:5336
+msgid "Custom Temporary Directory Unavailable"
+msgstr "Özel Geçici Dizin Kullanılamıyor"
+
+#: src/callbacks.c:5750 src/callbacks.c:5757 src/callbacks.c:5765
+msgid "Your encode is complete."
+msgstr "Kodlamanız tamamlandı."
+
+#: src/callbacks.c:5751
+msgid "Quitting HandBrake"
+msgstr "HandBrake'ten Çıkılıyor"
+
+#: src/callbacks.c:5758
+msgid "Putting computer to sleep"
+msgstr "Bilgisayar uyku moduna alınıyor"
+
+#: src/callbacks.c:5766
+msgid "Shutting down the computer"
+msgstr "Bilgisayar kapatılıyor"
+
+#. Add filters
+#: src/callbacks.c:5880 src/chapters.c:458 src/chapters.c:486
+#: src/presets.c:2271 src/queuehandler.c:1473
+msgid "All Files"
+msgstr "Tüm Dosyalar"
+
+#: src/chapters.c:459 src/chapters.c:487
+msgid "Chapters (*.xml)"
+msgstr "Bölümler (*.xml)"
+
+#: src/ghb-file-button.c:72
+msgid "Select a File"
+msgstr "Dosya Seç"
+
+#: src/ghb-file-button.c:217
+msgid "_Select"
+msgstr "_Seç"
+
+#: src/ghb-queue-row.c:267
+msgid "Running Queue Item"
+msgstr "Çalışan Kuyruk Öğesi"
+
+#: src/ghb-queue-row.c:276
+msgid "Failed Queue Item"
+msgstr "Başarısız Kuyruk Öğesi"
+
+#: src/ghb-queue-row.c:280
+msgid "Cancelled Queue Item"
+msgstr "İptal Edilen Kuyruk Öğesi"
+
+#: src/ghb-queue-row.c:284
+msgid "Completed Queue Item"
+msgstr "Tamamlanmış Kuyruk Öğesi"
+
+#: src/hb-backend.c:55
+msgid "Unnamed"
+msgstr "İsimsiz"
+
+#: src/hb-backend.c:56 src/hb-backend.c:399
+msgid "All"
+msgstr "Tümü"
+
+#: src/hb-backend.c:67 src/hb-backend.c:92
+msgid "First Matching Selected Languages"
+msgstr "Seçilen Dillerle İlk Eşleşme"
+
+#: src/hb-backend.c:68 src/hb-backend.c:93
+msgid "All Matching Selected Languages"
+msgstr "Seçilen Dillerle Eşleşenlerin Tümü"
+
+#: src/hb-backend.c:79
+msgid "Foreign Audio Subtitle Track"
+msgstr "Yabancı Ses Alt Yazı Parçası"
+
+#: src/hb-backend.c:80
+msgid "First Selected Track"
+msgstr "İlk Seçilen Parça"
+
+#: src/hb-backend.c:81
+msgid "Foreign Audio, then First Selected Track"
+msgstr "Yabancı Ses, ardından İlk Seçili Parça"
+
+#: src/hb-backend.c:103 src/queuehandler.c:162
+msgid "Chapters:"
+msgstr "Bölümler:"
+
+#: src/hb-backend.c:104
+msgid "Seconds:"
+msgstr "Saniye:"
+
+#: src/hb-backend.c:105 src/queuehandler.c:183
+msgid "Frames:"
+msgstr "Çerçeveler:"
+
+#: src/hb-backend.c:115
+msgid "Do Nothing"
+msgstr "Hiçbir Şey Yapma"
+
+#: src/hb-backend.c:116
+msgid "Quit Handbrake"
+msgstr "HandBrake'ten Çık"
+
+#: src/hb-backend.c:117
+msgid "Put Computer To Sleep"
+msgstr "Bilgisayarı Uyku Moduna Geçir"
+
+#: src/hb-backend.c:118
+msgid "Shutdown Computer"
+msgstr "Bilgisayarı Kapat"
+
+#: src/hb-backend.c:130 src/hb-backend.c:232 src/hb-backend.c:275
+#: src/hb-backend.c:289 src/hb-backend.c:400
+msgid "Custom"
+msgstr "Özel"
+
+#: src/hb-backend.c:166
+msgid "Week"
+msgstr "Hafta"
+
+#: src/hb-backend.c:167
+msgid "Month"
+msgstr "Ay"
+
+#: src/hb-backend.c:168
+msgid "Year"
+msgstr "Yıl"
+
+#: src/hb-backend.c:169
+msgid "Immortal"
+msgstr "Ölümsüz"
+
+#: src/hb-backend.c:193 src/hb-backend.c:4975
+msgid "Decomb"
+msgstr "Decomb"
+
+#: src/hb-backend.c:194
+msgid "Yadif"
+msgstr "Yadif"
+
+#: src/hb-backend.c:195
+msgid "Bwdif"
+msgstr "Bwdif"
+
+#: src/hb-backend.c:206
+msgid "NLMeans"
+msgstr "NLMeans"
+
+#: src/hb-backend.c:207
+msgid "HQDN3D"
+msgstr "HQDN3D"
+
+#: src/hb-backend.c:218
+msgid "Unsharp"
+msgstr "Flu"
+
+#: src/hb-backend.c:219
+msgid "Lapsharp"
+msgstr "Lapsharp"
+
+#: src/hb-backend.c:230
+msgid "Conservative"
+msgstr "Tutucu"
+
+#: src/hb-backend.c:243
+msgid "90°"
+msgstr "90°"
+
+#: src/hb-backend.c:244
+msgid "180°"
+msgstr "180°"
+
+#: src/hb-backend.c:245
+msgid "270°"
+msgstr "270°"
+
+#: src/hb-backend.c:255 src/hb-backend.c:1575 src/hb-backend.c:1635
+#: src/hb-backend.c:1714
+msgid "Same as source"
+msgstr "Kaynakla aynı"
+
+#: src/hb-backend.c:256
+msgid "Limited"
+msgstr "Sınırlı"
+
+#: src/hb-backend.c:257
+msgid "Full"
+msgstr "Tam"
+
+#: src/hb-backend.c:267
+msgid "4320p 8K Ultra HD"
+msgstr "4320p 8K Ultra HD"
+
+#: src/hb-backend.c:268
+msgid "2160p 4K Ultra HD"
+msgstr "2160p 4K Ultra HD"
+
+#: src/hb-backend.c:269
+msgid "1440p 2.5K Quad HD"
+msgstr "1440p 2.5K Quad HD"
+
+#: src/hb-backend.c:270
+msgid "1080p Full HD"
+msgstr "1080p Full HD"
+
+#: src/hb-backend.c:271
+msgid "720p HD"
+msgstr "720p HD"
+
+#: src/hb-backend.c:272
+msgid "576p PAL"
+msgstr "576p PAL"
+
+#: src/hb-backend.c:273
+msgid "480p NTSC"
+msgstr "480p NTSC"
+
+#: src/hb-backend.c:286
+msgid "Height (Letterbox)"
+msgstr "Yükseklik (Letterbox)"
+
+#: src/hb-backend.c:287
+msgid "Width (Pillarbox)"
+msgstr "Genişlik (Pillarbox)"
+
+#: src/hb-backend.c:288
+msgid "Width &amp; Height"
+msgstr "Genişlik &amp; Yükseklik"
+
+#: src/hb-backend.c:299
+msgid "Black"
+msgstr "Siyah"
+
+#: src/hb-backend.c:300
+msgid "Dark Gray"
+msgstr "Koyu Gri"
+
+#: src/hb-backend.c:301
+msgid "Gray"
+msgstr "Gri"
+
+#: src/hb-backend.c:302
+msgid "White"
+msgstr "Beyaz"
+
+#: src/hb-backend.c:313
+msgid "Spatial"
+msgstr "Uzaysal"
+
+#: src/hb-backend.c:314
+msgid "Temporal"
+msgstr "Geçici"
+
+#: src/hb-backend.c:326
+msgid "Fast"
+msgstr "Hızlı"
+
+#: src/hb-backend.c:327
+msgid "Optimal"
+msgstr "En Uygun"
+
+#: src/hb-backend.c:338
+msgid "Strict"
+msgstr "Sıkı"
+
+#: src/hb-backend.c:339
+msgid "Normal"
+msgstr "Normal"
+
+#: src/hb-backend.c:350
+msgid "Simple"
+msgstr "Basit"
+
+#: src/hb-backend.c:351
+msgid "Smart"
+msgstr "Akıllı"
+
+#: src/hb-backend.c:361
+msgid "Diamond"
+msgstr "Elmas"
+
+#: src/hb-backend.c:362
+msgid "Hexagon"
+msgstr "Altıgen"
+
+#: src/hb-backend.c:363
+msgid "Uneven Multi-Hexagon"
+msgstr "Düzensiz Çoklu Altıgen"
+
+#: src/hb-backend.c:364
+msgid "Exhaustive"
+msgstr "Ayrıntılı"
+
+#: src/hb-backend.c:365
+msgid "Hadamard Exhaustive"
+msgstr "Hadamard Dönüşümü"
+
+#: src/hb-backend.c:375
+msgid "0: SAD, no subpel"
+msgstr "0: SAD, subpel yok"
+
+#: src/hb-backend.c:376
+msgid "1: SAD, qpel"
+msgstr "1: SAD, qpel"
+
+#: src/hb-backend.c:377
+msgid "2: SATD, qpel"
+msgstr "2: SATD, qpel"
+
+#: src/hb-backend.c:378
+msgid "3: SATD: multi-qpel"
+msgstr "3: SATD: çoklu qpel"
+
+#: src/hb-backend.c:379
+msgid "4: SATD, qpel on all"
+msgstr "4: SATD, hepsinde qpel"
+
+#: src/hb-backend.c:380
+msgid "5: SATD, multi-qpel on all"
+msgstr "5: SATD, hepsinde çoklu qpel"
+
+#: src/hb-backend.c:381
+msgid "6: RD in I/P-frames"
+msgstr "6: I/P çerçevelerinde RD"
+
+#: src/hb-backend.c:382
+msgid "7: RD in all frames"
+msgstr "7: Tüm çerçevelerde RD"
+
+#: src/hb-backend.c:383
+msgid "8: RD refine in I/P-frames"
+msgstr "8: I/P karelerinde RD iyileştirmesi"
+
+#: src/hb-backend.c:384
+msgid "9: RD refine in all frames"
+msgstr "9: Tüm karelerde RD iyileştirmesi"
+
+#: src/hb-backend.c:385
+msgid "10: QPRD in all frames"
+msgstr "10: tüm karelerde QPRD"
+
+#: src/hb-backend.c:386
+msgid "11: No early terminations in analysis"
+msgstr "11: Analizde erken sonlandırma yok"
+
+#: src/hb-backend.c:396
+msgid "Most"
+msgstr "Çoğu"
+
+#: src/hb-backend.c:398
+msgid "Some"
+msgstr "Bazı"
+
+#: src/hb-backend.c:411
+msgid "Encode only"
+msgstr "Yalnızca kodla"
+
+#: src/hb-backend.c:412
+msgid "Always"
+msgstr "Her Zaman"
+
+#: src/hb-backend.c:425
+msgid "Use System Language"
+msgstr "Sistem Dilini Kullan"
+
+#: src/hb-backend.c:1728
+msgid "(NTSC Film)"
+msgstr "(NTSC Film)"
+
+#: src/hb-backend.c:1732
+msgid "(PAL Film/Video)"
+msgstr "(PAL Film/Video)"
+
+#: src/hb-backend.c:1736
+msgid "(NTSC Video)"
+msgstr "(NTSC Videosu)"
+
+#: src/hb-backend.c:2304
+#, c-format
+msgid "%s - (%05d.MPLS)"
+msgstr "%s - (% 05d.MPLS)"
+
+#: src/hb-backend.c:2455
+#, c-format
+msgid "%3d - %02dh%02dm%02ds - %s"
+msgstr "%3d - %02ds%02ddk%02dsn - %s"
+
+#: src/hb-backend.c:2474
+#, c-format
+msgid "%3d - %02dh%02dm%02ds - (%05d.MPLS)"
+msgstr "%3d - %02ds%02ddk%02dsn - (%05d.MPLS)"
+
+#: src/hb-backend.c:2480
+#, c-format
+msgid "%3d - (%05d.MPLS)"
+msgstr "%3d - (%05d.MPLS)"
+
+#: src/hb-backend.c:2486
+#, c-format
+msgid "%3d - %02dh%02dm%02ds"
+msgstr "%3d - %02ds%02ddk%02dsn"
+
+#: src/hb-backend.c:2519
+msgid "No Titles"
+msgstr "Başlık Yok"
+
+#. No audio. set some default
+#: src/hb-backend.c:2791
+msgid "No Audio"
+msgstr "Ses yok"
+
+#: src/hb-backend.c:4416 src/hb-backend.c:4424
+msgid "Invalid Detelecine Settings"
+msgstr "Geçersiz Detelecine Ayarları"
+
+#: src/hb-backend.c:4419 src/hb-backend.c:4450 src/hb-backend.c:4486
+#: src/hb-backend.c:4523 src/hb-backend.c:4548
+msgid "Custom:"
+msgstr "Özel:"
+
+#: src/hb-backend.c:4447 src/hb-backend.c:4455
+msgid "Invalid Comb Detect Settings"
+msgstr "Geçersiz Taraklanma Algılama Ayarları"
+
+#: src/hb-backend.c:4482 src/hb-backend.c:4491
+msgid "Invalid Deinterlace Settings"
+msgstr "Geçersiz Geçişme Giderme Ayarları"
+
+#: src/hb-backend.c:4484 src/hb-backend.c:4493 src/hb-backend.c:4520
+#: src/hb-backend.c:4545
+msgid "Filter:"
+msgstr "Filtre:"
+
+#: src/hb-backend.c:4518
+msgid "Invalid Denoise Settings"
+msgstr "Geçersiz Gürültü Temizleme Ayarları"
+
+#: src/hb-backend.c:4543
+msgid "Invalid Sharpen Settings"
+msgstr "Geçersiz Sharpen Ayarları"
+
+#. mp4/theora combination is not supported.
+#: src/hb-backend.c:4572
+msgid ""
+"Theora is not supported in the MP4 container.\n"
+"\n"
+"You should choose a different video codec or container.\n"
+"If you continue, FFMPEG will be chosen for you."
+msgstr ""
+"Theora, MP4 kapsayıcısında desteklenmemektedir. \n"
+"\n"
+"Farklı bir video kodeği veya kapsayıcı seçmelisiniz. \n"
+"Devam ederseniz, sizin için FFMPEG seçilecektir."
+
+#. webm only supports vp8, vp9 and av1.
+#: src/hb-backend.c:4581
+msgid ""
+"Only VP8, VP9 and AV1 is supported in the WebM container.\n"
+"\n"
+"You should choose a different video codec or container.\n"
+"If you continue, one will be chosen for you."
+msgstr ""
+"WebM kapsayıcısında sadece VP8, VP9 ve AV1 desteklenmektedir. \n"
+"\n"
+"Farklı bir video kodeği veya kapsayıcı seçmelisiniz. \n"
+"Devam ederseniz, sizin için bir tane seçilecektir."
+
+#: src/hb-backend.c:4589 src/hb-backend.c:4640 src/hb-backend.c:4657
+#: src/hb-backend.c:4674 src/hb-backend.c:4731 src/hb-backend.c:4784
+msgid "Continue"
+msgstr "Devam Et"
+
+#: src/hb-backend.c:4590
+msgid "Invalid Video Codec"
+msgstr "Geçersiz Video Kodeki"
+
+#. No valid title, stop right there
+#: src/hb-backend.c:4613 src/hb-backend.c:4699
+msgid "No title found.\n"
+msgstr "Başlık bulunamadı.\n"
+
+#: src/hb-backend.c:4640 src/hb-backend.c:4657
+msgid "Invalid Subtitle Selection"
+msgstr "Geçersiz Alt Yazı Seçimi"
+
+#: src/hb-backend.c:4641
+msgid ""
+"Only one subtitle may be burned into the video.\n"
+"\n"
+"You should change your subtitle selections.\n"
+"If you continue, some subtitles will be lost."
+msgstr ""
+"Videoya yalnızca tek bir alt yazı işlenebilir. \n"
+"\n"
+"Alt yazı seçimlerinizi değiştirmelisiniz. \n"
+"Devam ederseniz, bazı alt yazılar kaybolacaktır."
+
+#: src/hb-backend.c:4658
+msgid ""
+"WebM in HandBrake only supports burned subtitles.\n"
+"\n"
+"You should change your subtitle selections.\n"
+"If you continue, some subtitles will be lost."
+msgstr ""
+"HandBrake'te WebM yalnızca işlenmiş alt yazıları destekler. \n"
+"\n"
+"Alt yazı seçimlerinizi değiştirmelisiniz. \n"
+"Devam ederseniz, bazı alt yazılar kaybolacaktır."
+
+#: src/hb-backend.c:4674
+msgid "Subtitle File Not Found"
+msgstr "Alt Yazı Dosyası Bulunamadı"
+
+#: src/hb-backend.c:4675
+msgid ""
+"SRT file does not exist or not a regular file.\n"
+"\n"
+"You should choose a valid file.\n"
+"If you continue, this subtitle will be ignored."
+msgstr ""
+"SRT dosyası mevcut değil veya standart bir dosya değil. \n"
+"\n"
+"Geçerli bir dosya seçmelisiniz. \n"
+"Devam ederseniz, bu alt yazı yok sayılacaktır."
+
+#: src/hb-backend.c:4731 src/hb-backend.c:4784
+msgid "Invalid Audio Selection"
+msgstr "Geçersiz Ses Seçimi"
+
+#: src/hb-backend.c:4732
+msgid ""
+"The source does not support Pass-Thru.\n"
+"\n"
+"You should choose a different audio codec.\n"
+"If you continue, one will be chosen for you."
+msgstr ""
+"Kaynak, Aynen Aktarma özelliğini desteklemiyor. \n"
+"\n"
+"Farklı bir ses kodeği seçmelisiniz. \n"
+"Devam ederseniz, sizin için bir tane seçilecektir."
+
+#: src/hb-backend.c:4785
+#, c-format
+msgid ""
+"%s is not supported in the %s container.\n"
+"\n"
+"You should choose a different audio codec.\n"
+"If you continue, one will be chosen for you."
+msgstr ""
+"%s kapsayıcısı %s türünü desteklemiyor. \n"
+"\n"
+"Farklı bir ses kodeği seçmelisiniz. \n"
+"Devam ederseniz, sizin için bir tane seçilecektir."
+
+#: src/hb-backend.c:4967
+msgid "Comb Detect"
+msgstr "Taraklanma Algılama"
+
+#: src/hb-backend.c:4969
+msgid "Detelecine"
+msgstr "Telesine Giderme"
+
+#: src/hb-backend.c:4971
+msgid "Deinterlace (Yadif)"
+msgstr "Geçişme Giderme (Yadif)"
+
+#: src/hb-backend.c:4973
+msgid "Deinterlace (Bwdif)"
+msgstr "Geçişme Giderme (Bwdif)"
+
+#: src/hb-backend.c:4977
+msgid "Deblock"
+msgstr "Blok Giderme"
+
+#: src/hb-backend.c:4979
+msgid "Denoise (NLMeans)"
+msgstr "Gürültü Giderme (NLMeans)"
+
+#: src/hb-backend.c:4981
+msgid "Denoise (HQDN3D)"
+msgstr "Gürültü Giderme (HQDN3D)"
+
+#: src/hb-backend.c:4983
+msgid "Chroma Smooth"
+msgstr "Kroma Pürüzsüzleştirme"
+
+#: src/hb-backend.c:4985
+msgid "Sharpen (Unsharp)"
+msgstr "Keskinleştirme (Unsharp) "
+
+#: src/hb-backend.c:4987
+msgid "Rotate"
+msgstr "Döndür"
+
+#: src/hb-backend.c:4989
+msgid "Sharpen (lapsharp)"
+msgstr "Keskinleştirme (lapsharp) "
+
+#: src/hb-backend.c:4993
+msgid "Colorspace"
+msgstr "Renk Uzayı"
+
+#: src/notifications.c:55
+#, c-format
+msgid "%d item complete, %d failed"
+msgid_plural "%d items complete, %d failed"
+msgstr[0] "%d öğe tamamlandı, %d başarısız"
+msgstr[1] "%d öğe tamamlandı, %d başarısız"
+
+#: src/notifications.c:61
+#, c-format
+msgid "%d item has finished encoding"
+msgid_plural "%d items have finished encoding"
+msgstr[0] "%d öğenin kodlaması tamamlandı"
+msgstr[1] "%d öğelerin kodlaması tamamlandı."
+
+#: src/notifications.c:107
+msgid "Put down that cocktail…"
+msgstr "O kokteyli bırak... "
+
+#: src/notifications.c:117
+msgid "Encode Complete"
+msgstr "Kodlama Tamam"
+
+#: src/notifications.c:117
+msgid "Encode Failed"
+msgstr "Kodlama Başarısız"
+
+#: src/notifications.c:140
+msgid "Battery level is low."
+msgstr "Pil seviyesi çok düşük."
+
+#: src/notifications.c:143
+msgid "Charger has been disconnected."
+msgstr "Şarj cihazının bağlantısı kesildi."
+
+#: src/notifications.c:146
+msgid "Power Saver mode has been activated."
+msgstr "Güç Tasarrufu modu etkinleştirildi."
+
+#: src/notifications.c:151
+#, c-format
+msgid "%s free space remaining."
+msgstr "%s boş alan kaldı."
+
+#: src/notifications.c:158 src/queuehandler.c:1171
+msgid "Encoding Paused"
+msgstr "Kodlama Duraklatıldı"
+
+#: src/presets.c:52
+msgid "My Presets"
+msgstr "Benim Hazır Ayarlarım"
+
+#: src/presets.c:87
+msgid "Preset Name"
+msgstr "Hazır Ayar Adı"
+
+#: src/presets.c:1315
+msgid "ghb_presets_menu_init: Failed to find presets folder."
+msgstr "ghb_presets_menu_init: Hazır ayar klasörü bulunamadı."
+
+#: src/presets.c:1491
+msgid "Failed to find parent folder when adding child."
+msgstr "Alt klasör eklenirken üst klasör bulunamadı."
+
+#: src/presets.c:1994
+msgid "Load backup presets"
+msgstr "Yedek hazır ayarları yükle"
+
+#: src/presets.c:1994
+msgid "Get me out of here!"
+msgstr "Beni buradan çıkar!"
+
+#: src/presets.c:1995
+msgid ""
+"Presets found are newer than what is supported by this version of HandBrake!\n"
+"\n"
+"Would you like to continue?"
+msgstr ""
+"Bulunan hazır ayarlar, bu HandBrake sürümü tarafından desteklenenlerden daha yeni!\n"
+"\n"
+"Devam etmek ister misiniz?"
+
+#: src/presets.c:2175 src/presets.c:2557 src/title-add.c:124
+#: src/title-add.c:134
+msgid "Overwrite"
+msgstr "Üzerine Yaz"
+
+#: src/presets.c:2176 src/presets.c:2558
+msgid "Overwrite Preset?"
+msgstr "Hazır ayarı üzerine yaz?"
+
+#: src/presets.c:2177 src/presets.c:2559
+#, c-format
+msgid "The preset “%s” already exists. Do you want to overwrite it?"
+msgstr "\"%s\" hazır ayarı zaten var. Üzerine yazmak istiyor musunuz?"
+
+#: src/presets.c:2266
+msgid "Import Preset"
+msgstr "Hazır Ayarı İçe Aktar"
+
+#: src/presets.c:2272
+msgid "Presets (*.json)"
+msgstr "Hazır Aylarlar (*.json)"
+
+#: src/presets.c:2381
+msgid "Export Preset"
+msgstr "Hazır Ayarı Dışa Aktar"
+
+#: src/presets.c:2782
+msgid "_Delete"
+msgstr "_Sil"
+
+#: src/presets.c:2783
+msgid "Delete Folder?"
+msgstr "Klasörü Sil?"
+
+#: src/presets.c:2783
+msgid "Delete Preset?"
+msgstr "Hazır Ayarı Sil?"
+
+#: src/presets.c:2784
+#, c-format
+msgid ""
+"Are you sure you want to delete “%s”?\n"
+"Deleted items cannot be recovered."
+msgstr ""
+"\"%s\" ögesini silmek istediğinizden emin misiniz? \n"
+"Silinen ögeler geri alınamaz."
+
+#: src/preview.c:157
+msgid "Pause Preview"
+msgstr "Ön İzlemeyi Duraklat"
+
+#: src/preview.c:161
+msgid "Stop Encoding Preview"
+msgstr "Kodlama Ön İzlemesini Durdur"
+
+#: src/preview.c:165
+msgid "Play Preview"
+msgstr "Ön İzlemeyi Oynat"
+
+#: src/preview.c:291
+msgid "Playback Error"
+msgstr "Oynatma Hatası"
+
+#: src/preview.c:294
+msgid "The video could not be played. For more details, see the Activity Log."
+msgstr "Video oynatılamadı. Daha fazla bilgi için Etkinlik Günlüğü'ne bakın."
+
+#: src/queuehandler.c:128
+#, c-format
+msgid "%s (Modified)"
+msgstr "%s (Değiştirilmiş)"
+
+#: src/queuehandler.c:176
+msgid "Time:"
+msgstr "Süre:"
+
+#: src/queuehandler.c:220
+msgid "Align A/V"
+msgstr "Ses/Video Hizalama"
+
+#: src/queuehandler.c:230
+msgid "iPod 5G"
+msgstr "iPod 5G"
+
+#: src/queuehandler.c:262
+#, c-format
+msgid ""
+"%d:%d:%d:%d Crop\n"
+"%dx%d storage, %dx%d display\n"
+"%d:%d Pixel Aspect Ratio\n"
+"%s Display Aspect Ratio"
+msgstr ""
+"%d:%d:%d:%d Kırpılmış \n"
+"%dx%d depolama, %dx%d görüntüleme \n"
+"%d:%d Piksel En Boy Oranı \n"
+"%s Görüntü En Boy Oranı"
+
+#: src/queuehandler.c:291
+#, c-format
+msgid "%s, Bitrate %dkbps"
+msgstr "%s, Bit hızı %dkbps"
+
+#: src/queuehandler.c:297
+#, c-format
+msgid "%s, Constant Quality %.4g(%s)"
+msgstr "%s, Sabit Kalite %.4g(%s)"
+
+#: src/queuehandler.c:304
+#, c-format
+msgid " (Multi Pass)"
+msgstr "(Çok Aşamalı)"
+
+#: src/queuehandler.c:336
+#, c-format
+msgid "%sPreset %s"
+msgstr "%sHazır Ayar %s"
+
+#: src/queuehandler.c:341
+#, c-format
+msgid "%sTune %s"
+msgstr "%sİnce Ayar %s"
+
+#: src/queuehandler.c:346
+#, c-format
+msgid "%sProfile %s"
+msgstr "%sProfil %s"
+
+#: src/queuehandler.c:351
+#, c-format
+msgid "%sLevel %s"
+msgstr "%sSeviye %s"
+
+#: src/queuehandler.c:368
+#, c-format
+msgid ""
+"\n"
+"Constant Framerate %s fps"
+msgstr ""
+"\n"
+"Sabit Kare Hızı %s fps"
+
+#: src/queuehandler.c:372
+#, c-format
+msgid ""
+"\n"
+"Peak Framerate %s fps (may be lower)"
+msgstr ""
+"\n"
+"En Yüksek Kare Hızı %s fps (daha düşük olabilir)"
+
+#: src/queuehandler.c:377
+#, c-format
+msgid ""
+"\n"
+"Variable Framerate %s fps"
+msgstr ""
+"\n"
+"Değişken Kare Hızı %s fps"
+
+#: src/queuehandler.c:545
+msgid "kbps"
+msgstr "kbps"
+
+#: src/queuehandler.c:679 src/queuehandler.c:704
+msgid "Pending"
+msgstr "Beklemede"
+
+#: src/queuehandler.c:691 src/queuehandler.c:1182
+msgid "Completed"
+msgstr "Tamamlanmış"
+
+#: src/queuehandler.c:695 src/queuehandler.c:1186
+msgid "Canceled"
+msgstr "İptal Edilmiş"
+
+#: src/queuehandler.c:699 src/queuehandler.c:1190
+msgid "Failed"
+msgstr "Başarısız"
+
+#: src/queuehandler.c:740 src/queuehandler.c:768 src/queuehandler.c:1230
+#: src/queuehandler.c:1258
+#, c-format
+msgid "%d Day %02d:%02d:%02d"
+msgstr "%d Gün %02d:%02d:%02d"
+
+#: src/queuehandler.c:743 src/queuehandler.c:771 src/queuehandler.c:1233
+#: src/queuehandler.c:1261
+#, c-format
+msgid "%d Days %02d:%02d:%02d"
+msgstr "%d Günler %02d:%02d:%02d"
+
+#: src/queuehandler.c:784 src/queuehandler.c:1274
+msgid "B"
+msgstr "B"
+
+#: src/queuehandler.c:788 src/queuehandler.c:1278
+msgid "KB"
+msgstr "KB"
+
+#: src/queuehandler.c:793 src/queuehandler.c:1283
+msgid "MB"
+msgstr "MB"
+
+#: src/queuehandler.c:809 src/queuehandler.c:1299
+msgid "Not Available"
+msgstr "Kullanılabilir Değil"
+
+#: src/queuehandler.c:1134
+msgid "Foreign Audio Search"
+msgstr "Yabancı Ses Arama"
+
+#: src/queuehandler.c:1138
+msgid "Encode"
+msgstr "Kodlama"
+
+#: src/queuehandler.c:1142
+msgid "Encode Analysis Pass"
+msgstr "Kodlama Analiz Aşaması"
+
+#: src/queuehandler.c:1146
+msgid "Encode Final Pass"
+msgstr "Kodlama Son Aşama"
+
+#. Should never happen
+#: src/queuehandler.c:1151
+msgid "Error"
+msgstr "Hata"
+
+#: src/queuehandler.c:1155
+#, c-format
+msgid ""
+"pass %d of %d\n"
+"%s"
+msgstr ""
+"aşama %d/ %d \n"
+" %s "
+
+#: src/queuehandler.c:1167
+msgid "Scanning Title"
+msgstr "Başlık Taranıyor"
+
+#: src/queuehandler.c:1175
+msgid "Encoding In Progress"
+msgstr "Kodlama Devam Ediyor"
+
+#. Should never happen
+#: src/queuehandler.c:1195
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+#: src/queuehandler.c:1383
+msgid "Export Queue"
+msgstr "Kuyruğu Dışa Aktar"
+
+#: src/queuehandler.c:1466
+msgid "Import Queue"
+msgstr "Kuyruğu İçe Aktar"
+
+#: src/queuehandler.c:1616
+msgid "Low Disk Space: Encoding Paused"
+msgstr "Düşük Disk Alanı: Kodlama Duraklatıldı"
+
+#: src/queuehandler.c:1619
+#, c-format
+msgid ""
+"The destination filesystem is almost full: %s free.\n"
+"Destination: %s\n"
+"Encode may be incomplete if you proceed."
+msgstr ""
+"Hedef dosya sistemi neredeyse dolu: %s boş. \n"
+"Hedef: %s \n"
+"Devam ederseniz kodlama yarım kalabilir."
+
+#: src/queuehandler.c:1624
+msgid "Resume, I've fixed the problem"
+msgstr "Devam et, sorunu çözdüm"
+
+#: src/queuehandler.c:1625
+msgid "Resume, Don't tell me again"
+msgstr "Devam et, bir daha söyleme"
+
+#: src/queuehandler.c:1700
+msgid "Remove Item in Progress?"
+msgstr "İşlemdeki öğe kaldırılsın mı?"
+
+#: src/queuehandler.c:1702
+msgid "Cancel and Remove"
+msgstr "İptal Et ve Kaldır"
+
+#: src/queuehandler.c:1842 src/queuehandler.c:1855
+msgid "Stop"
+msgstr "Durdur"
+
+#: src/queuehandler.c:1843 src/queuehandler.c:1856
+msgid "Stop Encoding"
+msgstr "Kodlamayı Durdur"
+
+#: src/queuehandler.c:1868
+msgid "S_top Encoding"
+msgstr "Kodlamayı D_urdur"
+
+#: src/queuehandler.c:1886 src/queuehandler.c:1899
+msgid "Resume"
+msgstr "Sürdür"
+
+#: src/queuehandler.c:1887 src/queuehandler.c:1900
+msgid "Resume Encoding"
+msgstr "Kodlamayı devam ettir"
+
+#: src/queuehandler.c:1911
+msgid "_Resume Encoding"
+msgstr "_Kodlamaya Devam Et"
+
+#: src/subtitlehandler.c:107
+#, c-format
+msgid "Offset: %dms"
+msgstr "Kaydırma: %dms"
+
+#: src/subtitlehandler.c:112
+msgid "Burned Into Video"
+msgstr "Videoya İşlenmiş"
+
+#: src/subtitlehandler.c:113
+msgid "Passthru"
+msgstr "Aynen Aktarma"
+
+#: src/subtitlehandler.c:120
+msgid "Default"
+msgstr "Varsayılan"
+
+#: src/subtitlehandler.c:1235
+msgid "Add Subtitles"
+msgstr "Alt Yazı Ekle"
+
+#: src/subtitlehandler.c:1453
+#, c-format
+msgid "Preferred Language: %s"
+msgstr "Tercih Edilen Dil: %s"
+
+#: src/subtitlehandler.c:1466
+#, c-format
+msgid "Add %s subtitle track if default audio is not %s"
+msgstr "Varsayılan ses %s değilse %s alt yazı parçasını ekle"
+
+#: src/subtitlehandler.c:1471
+#, c-format
+msgid "Add subtitle track if default audio is not your preferred language"
+msgstr "Eğer varsayılan ses tercih edilen dile ait değilse alt yazı ekle"
+
+#: src/title-add.c:103 src/title-add.c:112
+msgid "Invalid Destination"
+msgstr "Geçersiz Hedef"
+
+#: src/title-add.c:104
+#, c-format
+msgid "“%s” is not a valid directory."
+msgstr "“%s” geçerli bir dizin değil."
+
+#: src/title-add.c:113
+#, c-format
+msgid "“%s” is not a writable directory."
+msgstr "\"%s\" yazılabilir bir dizin değil."
+
+#: src/title-add.c:124 src/title-add.c:134
+msgid "Overwrite File?"
+msgstr "Dosya Üstüne Yazılsın?"
+
+#: src/title-add.c:125
+#, c-format
+msgid ""
+"The file “%s” already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"\"%s\" dosyası zaten var. \n"
+"Üzerine yazmak istiyor musunuz?"
+
+#: src/title-add.c:135
+#, c-format
+msgid ""
+"Destination: %s\n"
+"\n"
+"Another queued job has specified the same destination.\n"
+"Do you want to overwrite?"
+msgstr ""
+"Hedef: %s\n"
+"\n"
+"Diğer sıraya alınmış iş aynı hedefi belirledi.\n"
+"Üzerine yazmak istiyor musunuz?"
+
+#: src/title-add.c:352
+msgid ""
+"Duplicate destination files detected. Duplicates will not be added to the "
+"queue."
+msgstr ""
+"Yinelenen hedef dosyalar tespit edildi. Yinelenen dosyalar kuyruğa "
+"eklenmeyecek."
+
+#: src/title-add.c:445
+msgid "Select this title for adding to the queue.\n"
+msgstr "Kuyruğa eklemek için bu başlığı seçin.\n"
+
+#. Title label
+#: src/title-add.c:453
+msgid "No Title"
+msgstr "Başlık Yok"
+
+#: src/title-add.c:463
+msgid ""
+"There is another title with the same destination file name.\n"
+"This title will not be added to the queue unless you change\n"
+"the output file name.\n"
+msgstr ""
+"Aynı hedef dosya adına sahip başka bir başlık daha var. \n"
+"Çıktı dosyası adını değiştirmediğiniz sürece bu başlık kuyruğa eklenmeyecektir. \n"
+
+#: src/title-add.c:832
+msgid "OK"
+msgstr "Tamam"
+
+#: src/title-add.c:832
+msgid "Cannot Add Titles"
+msgstr "Başlık Eklenemiyor"
+
+#: src/title-add.c:833
+msgid ""
+"The filenames are not unique. Please choose\n"
+"a unique destination filename for each title."
+msgstr ""
+"Dosya adları özgün değil. \n"
+"Lütfen her başlık için benzersiz bir hedef dosya adı seçin."
+
+#: src/videohandler.c:154
+msgid "Additional advanced arguments that can be passed to the video encoder."
+msgstr "Video kodlayıcıya iletilebilecek ek gelişmiş argümanlar."
+
+#: src/videohandler.c:227
+msgid "The full list of encoder parameters:"
+msgstr "Kodlayıcı parametrelerinin tam listesi:"
+
+#: src/videohandler.c:345
+msgid "Warning: lossless"
+msgstr "Uyarı: kayıpsız"
+
+#: data/fr.handbrake.ghb.desktop.in:3
+msgid "Media Transcoder"
+msgstr "Medya Dönüştürücü"
+
+#: data/fr.handbrake.ghb.desktop.in:4
+msgid "Transcodes DVD, Blu-ray, and other media"
+msgstr "DVD, Blu-ray ve diğer medya türlerini yeniden kodlar"
+
+#: data/fr.handbrake.ghb.desktop.in:10
+msgid "Format Converter;Video Encoder;"
+msgstr "Format Dönüştürücü;Video Kodlayıcı;"

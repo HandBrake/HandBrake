@@ -22,6 +22,8 @@ namespace HandBrakeWPF.ViewModels.Interfaces
         /// </summary>
         AudioBehaviours AudioBehaviours { get; }
 
+        void SetAudioBehaviours(AudioBehaviours audioBehaviours);
+
         /// <summary>
         /// Trigger a Notify Property Changed on the Task to force various UI elements to update.
         /// </summary>

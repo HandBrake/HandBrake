@@ -1748,7 +1748,7 @@ void FUNC(eedi2_gaussian_blur_sqrt2)(const int *src, int *tmp, int *dst, const i
 }
 
 /**
- * Finds spatial derivatives for a a source field plane
+ * Finds spatial derivatives for a source field plane
  * @param srcp Pointer to the plane to derive
  * @param src_pitch Stride of srcp
  * @param height Height of the half-height field-sized frame

@@ -193,6 +193,7 @@ ifeq (1,$(FEATURE.qsv))
   FFMPEG.CONFIGURE.extra += --enable-encoder=hevc_qsv
   FFMPEG.CONFIGURE.extra += --enable-encoder=h264_qsv
   FFMPEG.CONFIGURE.extra += --enable-encoder=av1_qsv
+  FFMPEG.CONFIGURE.extra += --enable-encoder=vp9_qsv
 endif
 
 ifeq (1,$(FEATURE.vce))

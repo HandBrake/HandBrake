@@ -1084,10 +1084,20 @@ static int DecodePreviews( hb_scan_t * data, hb_title_t * title, int flush )
         remember_info( info_list, &vid_info );
 
         /* Convert to YUV420 */
-        reinit_video_filter(&filter, vid_info, prev_vid_info, title->rotation);
+        if (reinit_video_filter(&filter, vid_info, prev_vid_info, title->rotation))
+        {
+            hb_log("scan: failed to init filters");
+            hb_buffer_close(&vid_buf);
+            continue;
+        }
         prev_vid_info = vid_info;
 
         vid_buf = filter_buf(filter, vid_buf);
+        if (vid_buf == NULL)
+        {
+            hb_log("scan: failed to filter buf");
+            continue;
+        }
 
         /* Check preview for interlacing artifacts */
         if( hb_detect_comb( vid_buf, 10, 30, 9, 10, 30, 9 ) )

@@ -139,9 +139,9 @@ namespace HandBrakeWPF.ViewModels
             }
         }
 
-        public bool? IsQualitySupported => this.SelectedVideoEncoder?.SupportsQuality;
-        public bool? IsQualityAdjustmentSupported => this.SelectedVideoEncoder?.SupportsQualityAdjustment;
-        public bool? IsBitrateSupported => this.SelectedVideoEncoder?.SupportsBitrate;
+        public bool? IsQualitySupported { get; set; }
+        public bool? IsQualityAdjustmentSupported { get; set; }
+        public bool? IsBitrateSupported { get; set; }
         
         public bool IsPeakFramerate
         {
@@ -210,7 +210,7 @@ namespace HandBrakeWPF.ViewModels
             {
                 this.rf = value;
 
-                this.SetQualitySliderBounds();
+                this.SetQualitySliderBounds(this.SelectedVideoEncoder);
                 this.Task.Quality = CalculateQualityValue(value);
 
                 this.NotifyOfPropertyChange(() => this.RF);
@@ -406,7 +406,7 @@ namespace HandBrakeWPF.ViewModels
             }
         }
 
-        public bool DisplayMultiPass => this.SelectedVideoEncoder.SupportsMultiPass();
+        public bool DisplayMultiPass { get; set; }
 
         public bool DisplayTuneControls
         {
@@ -645,8 +645,8 @@ namespace HandBrakeWPF.ViewModels
             this.NotifyOfPropertyChange(() => this.Task);
 
             this.HandleEncoderChange(preset.Task.VideoEncoder);
-            this.SetQualitySliderBounds();
-            this.SetRF(preset.Task.Quality);
+            this.SetQualitySliderBounds(preset.Task.VideoEncoder);
+            this.SetRF(preset.Task.VideoEncoder, preset.Task.Quality);
 
             HBVideoEncoder encoder = preset.Task.VideoEncoder;
             if (encoder != null)
@@ -683,9 +683,12 @@ namespace HandBrakeWPF.ViewModels
 
         public void UpdateTask(EncodeTask task)
         {
+            this.Task.VideoEncoder = task.VideoEncoder;
+            this.HandleEncoderChange(task.VideoEncoder);
             this.Task = task;
-            this.SetQualitySliderBounds();
-            this.SetRF(task.Quality);
+            
+            this.SetQualitySliderBounds(task.VideoEncoder);
+            this.SetRF(task.VideoEncoder,task.Quality);
 
             this.ShowPeakFramerate = this.IsPeakFramerate;
 
@@ -703,6 +706,7 @@ namespace HandBrakeWPF.ViewModels
             this.NotifyOfPropertyChange(() => this.VideoBitrate);
             this.NotifyOfPropertyChange(() => this.Task.Quality);
             this.NotifyOfPropertyChange(() => this.Task.MultiPass);
+            this.NotifyOfPropertyChange(() => this.IsMultiPassEnabled);
             this.NotifyOfPropertyChange(() => this.Task.TurboAnalysisPass);
             this.NotifyOfPropertyChange(() => this.VideoTune);
             this.NotifyOfPropertyChange(() => this.VideoProfile);
@@ -788,9 +792,9 @@ namespace HandBrakeWPF.ViewModels
                         }
                     }
 
-                    foreach (VideoTune tune in preset.Task.VideoTunes)
+                    foreach (VideoTune tune in this.Task.VideoTunes)
                     {
-                        if (!this.Task.VideoTunes.Contains(tune))
+                        if (!preset.Task.VideoTunes.Contains(tune))
                         {
                             return false;
                         }
@@ -914,14 +918,14 @@ namespace HandBrakeWPF.ViewModels
             }
         }
 
-        private void SetRF(double? quality)
+        private void SetRF(HBVideoEncoder encoder, double? quality)
         {
             if (!quality.HasValue)
             {
                 return;
             }
 
-            VideoQualityLimits limits = HandBrakeEncoderHelpers.GetVideoQualityLimits(this.SelectedVideoEncoder?.ShortName);
+            VideoQualityLimits limits = HandBrakeEncoderHelpers.GetVideoQualityLimits(encoder);
             if (limits == null)
             {
                 return;
@@ -999,14 +1003,14 @@ namespace HandBrakeWPF.ViewModels
             }
         }
 
-        private void SetQualitySliderBounds()
+        private void SetQualitySliderBounds(HBVideoEncoder encoder)
         {
             if (this.SelectedVideoEncoder == null)
             {
                 return;
             }
 
-            VideoQualityLimits limits = HandBrakeEncoderHelpers.GetVideoQualityLimits(this.SelectedVideoEncoder.ShortName);
+            VideoQualityLimits limits = HandBrakeEncoderHelpers.GetVideoQualityLimits(encoder);
             if (limits == null)
             {
                 return;
@@ -1033,6 +1037,7 @@ namespace HandBrakeWPF.ViewModels
         private void HandleEncoderChange(HBVideoEncoder selectedEncoder)
         {
             HBVideoEncoder encoder = selectedEncoder;
+
             if (encoder != null)
             {
                 // Setup Profile
@@ -1061,7 +1066,7 @@ namespace HandBrakeWPF.ViewModels
                             this.VideoTunes.Add(VideoTune.None);
                         }
                         else if (item == VideoTune.FastDecode.ShortName &&
-                            (this.SelectedVideoEncoder.IsX264 || this.SelectedVideoEncoder.IsSVTAV1))
+                            (selectedEncoder.IsX264 || selectedEncoder.IsSVTAV1))
                         {
                             continue;
                         }
@@ -1116,18 +1121,20 @@ namespace HandBrakeWPF.ViewModels
             }
 
             // Update the Quality Slider. Make sure the bounds are up to date with the users settings.
-            this.SetQualitySliderBounds();
+            this.SetQualitySliderBounds(encoder);
 
             // Update control display
             this.DisplayOptimiseOptions = encoder?.Presets?.Count > 0;
 
-            this.DisplayTurboAnalysisPass = this.SelectedVideoEncoder.IsX264 || this.SelectedVideoEncoder.IsX265;
+            this.DisplayTurboAnalysisPass = encoder.IsX264 || encoder.IsX265;
 
             this.DisplayTuneControls = encoder?.Tunes?.Count > 0;
 
             this.DisplayLevelControl = encoder?.Levels?.Count > 0;
 
-            this.DisplayFastDecode = this.SelectedVideoEncoder.IsX264 || this.SelectedVideoEncoder.IsSVTAV1;
+            this.DisplayMultiPass = encoder.SupportsMultiPass();
+
+            this.DisplayFastDecode = encoder.IsX264 || encoder.IsSVTAV1;
             this.NotifyOfPropertyChange(() => this.DisplayFastDecode);
 
             if (!this.DisplayFastDecode)
@@ -1137,13 +1144,21 @@ namespace HandBrakeWPF.ViewModels
 
             this.DisplayProfileControl = encoder?.Profiles?.Count > 0;
 
+            this.IsQualitySupported = encoder.SupportsQuality;
+            this.IsQualityAdjustmentSupported = encoder.SupportsQualityAdjustment;
+            this.IsBitrateSupported = encoder.SupportsBitrate;
+
             // Refresh Display
             this.NotifyOfPropertyChange(() => this.Rfqp);
             this.NotifyOfPropertyChange(() => this.HighQualityLabel);
             this.NotifyOfPropertyChange(() => this.IsMultiPassEnabled);
             this.NotifyOfPropertyChange(() => this.DisplayMultiPass);
-
-            if (this.SelectedVideoEncoder != null && !this.SelectedVideoEncoder.SupportsMultiPass())
+            this.NotifyOfPropertyChange(() => this.IsQualitySupported);
+            this.NotifyOfPropertyChange(() => this.IsQualityAdjustmentSupported);
+            this.NotifyOfPropertyChange(() => this.IsBitrateSupported);
+            this.NotifyOfPropertyChange(() => this.SelectedVideoEncoder);
+            
+            if (encoder != null && !encoder.SupportsMultiPass())
             {
                 this.MultiPass = false;
                 this.TurboAnalysisPass = false;
@@ -1163,7 +1178,7 @@ namespace HandBrakeWPF.ViewModels
                 displayRF = this.qualityMax / 2;
             }
 
-            this.SetRF(displayRF);
+            this.SetRF(this.SelectedVideoEncoder, displayRF);
         }
 
         private int GetDefaultEncoderPreset(HBVideoEncoder selectedEncoder)

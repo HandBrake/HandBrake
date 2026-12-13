@@ -363,6 +363,13 @@ int hb_hwaccel_hwframes_ctx_init(AVCodecContext *ctx,
     {
         AVQSVFramesContext *frames_hwctx = frames_ctx->hwctx;
         frames_hwctx->frame_type = MFX_MEMTYPE_VIDEO_MEMORY_DECODER_TARGET;
+
+        // VP9 encode rejects the 32-aligned decoder surfaces otherwise
+        if (ctx->codec_id == AV_CODEC_ID_VP9)
+        {
+            frames_ctx->width  = FFALIGN(ctx->width,  32);
+            frames_ctx->height = FFALIGN(ctx->height, 32);
+        }
     }
 #endif
 #if HB_PROJECT_FEATURE_AMFDEC

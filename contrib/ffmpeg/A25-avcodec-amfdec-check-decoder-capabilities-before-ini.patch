@@ -1,0 +1,53 @@
+From 2e471e80dd85d77f819f20b54f6fb1607c3afe0e Mon Sep 17 00:00:00 2001
+From: Araz Iusubov <Primeadvice@gmail.com>
+Date: Thu, 3 Dec 2026 17:39:49 +0100
+Subject: [PATCH] avcodec/amfdec: check decoder capabilities before
+ initialization
+
+---
+ libavcodec/amfdec.c | 15 +++++++++++++++
+ 1 file changed, 15 insertions(+)
+
+diff --git a/libavcodec/amfdec.c b/libavcodec/amfdec.c
+index 498ddfd3c2..390a7c9bb5 100644
+--- a/libavcodec/amfdec.c
++++ b/libavcodec/amfdec.c
+@@ -75,6 +75,7 @@ static int amf_init_decoder(AVCodecContext *avctx)
+     AMFDecoderContext     *ctx = avctx->priv_data;
+     AVHWDeviceContext     *hw_device_ctx = (AVHWDeviceContext*)ctx->device_ctx_ref->data;
+     AVAMFDeviceContext    *amf_device_ctx = (AVAMFDeviceContext*)hw_device_ctx->hwctx;
++    AMFCaps                 *caps = NULL;
+     const wchar_t           *codec_id = NULL;
+     AMF_RESULT              res;
+     AMFBuffer               *buffer;
+@@ -83,6 +84,7 @@ static int amf_init_decoder(AVCodecContext *avctx)
+     // way-around for older drivers that don't support dynamic bitness detection -
+     // define HEVC and VP9 10-bit based on container info
+     int                     no_bitness_detect = amf_legacy_driver_no_bitness_detect(amf_device_ctx);
++    int                     unsupported = 0;
+ 
+     ctx->drain = 0;
+     ctx->resolution_changed = 0;
+@@ -116,6 +118,19 @@ static int amf_init_decoder(AVCodecContext *avctx)
+     res = amf_device_ctx->factory->pVtbl->CreateComponent(amf_device_ctx->factory, amf_device_ctx->context, codec_id, &ctx->decoder);
+     AMF_RETURN_IF_FALSE(ctx, res == AMF_OK, AVERROR_ENCODER_NOT_FOUND, "CreateComponent(%ls) failed with error %d\n", codec_id, res);
+ 
++    res = ctx->decoder->pVtbl->GetCaps(ctx->decoder, &caps);
++    if (res == AMF_OK && caps)
++        unsupported = caps->pVtbl->GetAccelerationType(caps) == AMF_ACCEL_NOT_SUPPORTED;
++    if (caps)
++        caps->pVtbl->Release(caps);
++
++    if (unsupported || res == AMF_FAIL) {
++        av_log(avctx, AV_LOG_ERROR, "AMF cannot use %s decoding\n", avctx->codec->name);
++        ctx->decoder->pVtbl->Release(ctx->decoder);
++        ctx->decoder = NULL;
++        return AVERROR(EINVAL);
++    }
++
+     // Color Metadata
+     /// Color Range (Support for older Drivers)
+     if (avctx->color_range == AVCOL_RANGE_JPEG) {
+-- 
+2.33.1.windows.1
+

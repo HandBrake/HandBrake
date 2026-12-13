@@ -136,6 +136,8 @@ namespace HandBrakeWPF.ViewModels
                 this.VideoFilters.Add(new AudioVideoFilter(filter, ChangeTrigger)); // Decouple Copy from preset.
             }
 
+            this.SortVideoFiltersByAvailableOrder();
+
             this.NotifyOfPropertyChange(() => this.VideoFilters);
         }
 

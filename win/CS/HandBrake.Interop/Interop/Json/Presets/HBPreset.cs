@@ -198,6 +198,10 @@ namespace HandBrake.Interop.Interop.Json.Presets
 
         public string PictureChromaSmoothCustom { get; set; }
 
+        public string PictureDebandPreset { get; set; }
+
+        public string PictureDebandCustom { get; set; }
+
         /// <summary>
         /// Gets or sets a value indicating whether picture itu par.
         /// </summary>

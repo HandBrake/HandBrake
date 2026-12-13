@@ -21,6 +21,8 @@ namespace HandBrakeWPF.ViewModels.Interfaces
         /// </summary>
         SubtitleBehaviours SubtitleBehaviours { get; }
 
+        void SetSubtitleBehaviours(SubtitleBehaviours subtitleBehaviours);
+
         /// <summary>
         /// Import Subtitle files. Used for Drag/drop support which is handled by the MainViewModel.
         /// </summary>
