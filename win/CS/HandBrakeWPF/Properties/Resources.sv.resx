@@ -2646,12 +2646,6 @@ Endast köfiler från den aktuella versionen stöds.</value>
   <data name="MainView_NightlyBuildsUpdate" xml:space="preserve">
     <value>Hämta utvecklingsversioner (online)</value>
   </data>
-  <data name="OptionsView_EnableQuicksyncHyperEncode" xml:space="preserve">
-    <value>Aktivera QuickSync Deep Link Hyper Encode</value>
-  </data>
-  <data name="OptionsView_HyperEncodeDescription" xml:space="preserve">
-    <value>Föredra användning av flera mediamotorer för att snabba upp en enskild kodning där det stöds. Inaktivera för att lastbalansera flera parallella kodningar mellan mediamotorer.</value>
-  </data>
   <data name="MainView_OpenHandBrake" xml:space="preserve">
     <value>Öppna HandBrake</value>
   </data>

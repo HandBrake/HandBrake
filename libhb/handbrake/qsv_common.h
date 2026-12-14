@@ -184,8 +184,7 @@ typedef struct hb_qsv_info_s
 #define HB_QSV_CAP_VPP_INTERPOLATION (1LL << 40)
     // mfxExtAV1BitstreamParam
 #define HB_QSV_CAP_AV1_BITSTREAM     (1LL << 41)
-    // mfxExtHyperModeParam
-#define HB_QSV_CAP_HYPERENCODE       (1LL << 42)
+    // (1LL << 42) was HB_QSV_CAP_HYPERENCODE, removed
     // mfxExtAV1ScreenContentTools
 #define HB_QSV_CAP_AV1_SCREENCONTENT (1LL << 43)
 
@@ -200,7 +199,6 @@ int            hb_qsv_adapter_video_encoder_is_available(int adapter_index, int 
 int            hb_qsv_info_init();
 void           hb_qsv_info_print();
 hb_list_t*     hb_qsv_adapters_list();
-int            hb_qsv_hyper_encode_available(int adapter_index);
 hb_qsv_info_t* hb_qsv_encoder_info_get(int adapter_index, int encoder);
 int            hb_qsv_hardware_generation(int cpu_platform);
 int            hb_qsv_get_platform(int adapter_index);
@@ -253,7 +251,6 @@ hb_triplet_t;
 typedef struct
 {
     mfxExtCodingOption2   codingOption2;
-    hb_triplet_t*         hyperEncodeParam;
     mfxExtAV1ScreenContentTools av1ScreenContentToolsParam;
 
     struct
