@@ -89,7 +89,7 @@ static void FUNC(nlmeans_deborder)(const BorderedPlane *src,
 
 }
 
-static void FUNC(nlmeans_alloc)(const void *in_src,
+static int  FUNC(nlmeans_alloc)(const void *in_src,
                                 const int src_w,
                                 const int src_s,
                                 const int src_h,
@@ -111,9 +111,16 @@ static void FUNC(nlmeans_alloc)(const void *in_src,
         {
             free(dst->mem_pre);
         }
+        dst->mem       = NULL;
+        dst->image     = NULL;
         dst->mem_pre   = NULL;
         dst->image_pre = NULL;
         mem = malloc(bw * bh * sizeof(pixel));
+        if (mem == NULL)
+        {
+            hb_error("nlmeans: malloc failed");
+            return 0;
+        }
     }
     pixel *image = mem + border + bw * border;
 
@@ -138,6 +145,7 @@ static void FUNC(nlmeans_alloc)(const void *in_src,
     }
     dst->prefiltered = 0;
 
+    return 1;
 }
 
 static void FUNC(nlmeans_filter_mean)(const pixel *src,
@@ -366,7 +374,7 @@ static void FUNC(nlmeans_filter_csm)(const pixel *src,
     }
 }
 
-static void FUNC(nlmeans_filter_edgeboost)(const pixel *src,
+static int  FUNC(nlmeans_filter_edgeboost)(const pixel *src,
                                                  pixel *dst,
                                            const int w,
                                            const int h,
@@ -388,6 +396,11 @@ static void FUNC(nlmeans_filter_edgeboost)(const pixel *src,
     pixel_2 pixel1;
     pixel_2 pixel2;
     pixel *mask_mem = calloc(bw * bh, sizeof(pixel));
+    if (mask_mem == NULL)
+    {
+        hb_error("nlmeans: calloc failed");
+        return 0;
+    }
     pixel *mask = mask_mem + border + bw * border;
     for (int y = 0; y < h; y++)
     {
@@ -467,16 +480,17 @@ static void FUNC(nlmeans_filter_edgeboost)(const pixel *src,
     }
 
     free(mask_mem);
+    return 1;
 }
 
-static void FUNC(nlmeans_prefilter)(BorderedPlane *src,
+static int  FUNC(nlmeans_prefilter)(BorderedPlane *src,
                                     const int filter_type)
 {
     hb_lock(src->mutex);
     if (src->prefiltered == 1)
     {
         hb_unlock(src->mutex);
-        return;
+        return 1;
     }
 
     if (filter_type & NLMEANS_PREFILTER_MODE_MEAN3X3   ||
@@ -502,6 +516,12 @@ static void FUNC(nlmeans_prefilter)(BorderedPlane *src,
         {
             // Replace source memory alias with a real allocation for the prefilter buffer
             mem_pre = malloc(bw * bh * sizeof(pixel));
+            if (mem_pre == NULL)
+            {
+                hb_error("nlmeans: malloc failed");
+                hb_unlock(src->mutex);
+                return 0;
+            }
         }
         pixel *image_pre = mem_pre + border + bw * border;
 
@@ -540,7 +560,12 @@ static void FUNC(nlmeans_prefilter)(BorderedPlane *src,
         // Restore edges
         if (filter_type & NLMEANS_PREFILTER_MODE_EDGEBOOST)
         {
-            FUNC(nlmeans_filter_edgeboost)(image, image_pre, w, h, border);
+            if (!FUNC(nlmeans_filter_edgeboost)(image, image_pre, w, h, border))
+            {
+                hb_error("nlmeans: edgeboost prefilter failed");
+                hb_unlock(src->mutex);
+                return 0;
+            }
         }
 
         // Blend source and destination main image pixels for lesser effect
@@ -602,6 +627,7 @@ static void FUNC(nlmeans_prefilter)(BorderedPlane *src,
     }
     src->prefiltered = 1;
     hb_unlock(src->mutex);
+    return 1;
 }
 
 static void FUNC(build_integral_scalar)(void *integral,
@@ -647,7 +673,7 @@ static void FUNC(build_integral_scalar)(void *integral,
     }
 }
 
-static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
+static int  FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                                 Frame *frame,
                                 int slot,
                                 int frame_pool_size,
@@ -681,7 +707,8 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
     const size_t pixelsum_size = (size_t)(dst_w) * dst_h * sizeof(struct PixelSum);
     if (!hb_mem_alloc(pixelsum, pixelsum_size, 0))
     {
-        return;
+        hb_error("nlmeans: pixelsum allocation failed");
+        return 0;
     }
     struct PixelSum *tmp_data = (struct PixelSum *)(pixelsum->data);
     memset(tmp_data, 0, pixelsum_size);
@@ -691,7 +718,8 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
     const size_t integral_size = (size_t)(integral_stride) * (dst_h + n + 1) * sizeof(integral_pixel);
     if (!hb_mem_alloc(integral, integral_size, 0))
     {
-        return;
+        hb_error("nlmeans: integral allocation failed");
+        return 0;
     }
     memset(integral->data, 0, integral_size);
     integral_pixel* const integral_data = (integral_pixel *)(integral->data) + integral_stride + 16;
@@ -701,7 +729,17 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
     {
         Frame *f_frame = &frame[(slot + f) % frame_pool_size];
 
-        FUNC(nlmeans_prefilter)(&f_frame->plane[plane], prefilter);
+        if (f_frame->plane[plane].image == NULL)
+        {
+            // Previous memory allocation failed for neighbor frame/plane; skip
+            continue;
+        }
+
+        if (!FUNC(nlmeans_prefilter)(&f_frame->plane[plane], prefilter))
+        {
+            hb_error("nlmeans: prefilter failed for neighbor frame");
+            return 0;
+        }
 
         // Compare image
         const pixel *compare     = f_frame->plane[plane].image;
@@ -793,6 +831,7 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
         }
     }
 
+    return 1;
 }
 
 #undef pixel_2
