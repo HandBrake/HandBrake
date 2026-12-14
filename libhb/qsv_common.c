@@ -191,14 +191,6 @@ static hb_triplet_t hb_qsv_memory_types[] =
     { NULL,                                                                      },
 };
 
-static hb_triplet_t hb_qsv_hyper_encode_modes[] =
-{
-    { "Hyper Encode off",      "off",           MFX_HYPERMODE_OFF,      },
-    { "Hyper Encode on",       "on",            MFX_HYPERMODE_ON,       },
-    { "Hyper Encode adaptive", "adaptive",      MFX_HYPERMODE_ADAPTIVE, },
-    { NULL,                                                             },
-};
-
 #define MFX_IMPL_VIA_MASK(impl) (0x0f00 & (impl))
 
 // check available Intel Media SDK version against a minimum
@@ -675,23 +667,6 @@ int hb_qsv_available()
     return qsv_init_result;
 }
 
-int hb_qsv_hyper_encode_available(int adapter_index)
-{
-    const hb_qsv_adapter_details_t *details = hb_qsv_get_adapters_details_by_index(adapter_index);
-
-    if (details)
-    {
-        return (details->hb_qsv_info_avc != NULL && details->hb_qsv_info_avc->capabilities & HB_QSV_CAP_HYPERENCODE) ||
-            (details->hb_qsv_info_hevc != NULL && details->hb_qsv_info_hevc->capabilities & HB_QSV_CAP_HYPERENCODE) ||
-            (details->hb_qsv_info_av1 != NULL && details->hb_qsv_info_av1->capabilities & HB_QSV_CAP_HYPERENCODE) ||
-            (details->hb_qsv_info_vp9 != NULL && details->hb_qsv_info_vp9->capabilities & HB_QSV_CAP_HYPERENCODE);
-    }
-    else
-    {
-        return 0;
-    }
-}
-
 
 int hb_qsv_is_ffmpeg_supported_codec(int vcodec)
 {
@@ -788,28 +763,6 @@ static void init_video_param(mfxVideoParam *videoParam)
     videoParam->IOPattern                   = MFX_IOPATTERN_IN_SYSTEM_MEMORY;
 }
 
-static void init_video_hyperencode_param(mfxVideoParam *videoParam, int codec_id)
-{
-    if (videoParam == NULL)
-    {
-        return;
-    }
-
-    // Both GPUs must support of the same encoder parameters
-    if (codec_id == MFX_CODEC_HEVC)
-    {
-        videoParam->mfx.IdrInterval = 1;
-    }
-    else if (codec_id == MFX_CODEC_AVC)
-    {
-        videoParam->mfx.IdrInterval = 0;
-        // Relax ARC Gfx encoding settings to align ADL Gfx capabilities
-        videoParam->mfx.GopRefDist = 1;
-    }
-    videoParam->mfx.GopPicSize = 60;
-    videoParam->AsyncDepth = 60;
-}
-
 static void init_ext_video_signal_info(mfxExtVideoSignalInfo *extVideoSignalInfo)
 {
     if (extVideoSignalInfo == NULL)
@@ -864,19 +817,6 @@ static void init_ext_content_light_level_info(mfxExtContentLightLevelInfo *extCo
     extContentLightLevelInfo->Header.BufferId     = MFX_EXTBUFF_CONTENT_LIGHT_LEVEL_INFO;
     extContentLightLevelInfo->Header.BufferSz     = sizeof(mfxExtContentLightLevelInfo);
     extContentLightLevelInfo->InsertPayloadToggle = MFX_PAYLOAD_OFF;
-}
-
-static void init_ext_hyperencode_option(mfxExtHyperModeParam *extHyperEncodemParam)
-{
-    if (extHyperEncodemParam == NULL)
-    {
-        return;
-    }
-
-    memset(extHyperEncodemParam, 0, sizeof(mfxExtHyperModeParam));
-    extHyperEncodemParam->Header.BufferId = MFX_EXTBUFF_HYPER_MODE_PARAM;
-    extHyperEncodemParam->Header.BufferSz = sizeof(mfxExtHyperModeParam);
-    extHyperEncodemParam->Mode = MFX_HYPERMODE_OFF;
 }
 
 static void init_ext_coding_option(mfxExtCodingOption *extCodingOption)
@@ -970,7 +910,6 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
     mfxExtContentLightLevelInfo         extContentLightLevelInfo;
     mfxExtAV1BitstreamParam extAV1BitstreamParam;
     mfxExtAV1ScreenContentTools extAV1ScreenContentToolsParam;
-    mfxExtHyperModeParam extHyperEncodeParam;
 
     /* Reset capabilities before querying */
     info->capabilities = 0;
@@ -1384,24 +1323,6 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
             if (hb_qsv_hardware_generation(hb_qsv_get_platform(index)) >= QSV_G7)
             {
                 info->capabilities |= HB_QSV_CAP_VPP_INTERPOLATION;
-            }
-        }
-        if (lowpower == MFX_CODINGOPTION_ON)
-        {
-            init_video_param(&videoParam);
-            videoParam.mfx.CodecId = info->codec_id;
-            init_video_hyperencode_param(&videoParam, info->codec_id);
-            videoParam.mfx.LowPower = lowpower;
-
-            init_ext_hyperencode_option(&extHyperEncodeParam);
-            videoParam.ExtParam    = videoExtParam;
-            videoParam.ExtParam[0] = (mfxExtBuffer*)&extHyperEncodeParam;
-            videoParam.NumExtParam = 1;
-
-            status = MFXVideoENCODE_Query(session, NULL, &videoParam);
-            if (status >= MFX_ERR_NONE && extHyperEncodeParam.Mode == MFX_HYPERMODE_ON)
-            {
-                info->capabilities |= HB_QSV_CAP_HYPERENCODE;
             }
         }
         if ((lowpower == MFX_CODINGOPTION_ON) && (info->codec_id == MFX_CODEC_AV1))
@@ -1898,10 +1819,6 @@ static void log_encoder_capabilities(const int log_level, const uint64_t caps, c
     if (caps & HB_QSV_CAP_AV1_SCREENCONTENT)
     {
         strcat(buffer, " av1screencontent");
-    }
-    if (caps & HB_QSV_CAP_HYPERENCODE)
-    {
-        strcat(buffer, " hyperencode");
     }
     if (caps & HB_QSV_CAP_AV1_BITSTREAM)
     {
@@ -2714,29 +2631,6 @@ int hb_qsv_select_ffmpeg_options(qsv_data_t * qsv_data, hb_job_t *job, AVDiction
     }
     param->videoParam->mfx.GopPicSize = param->gop.gop_pic_size;
 
-    // set the Hyper Encode structure
-    if (param->hyperEncodeParam->value != MFX_HYPERMODE_OFF)
-    {
-        if (param->videoParam->mfx.CodecId == MFX_CODEC_HEVC)
-        {
-            param->videoParam->mfx.IdrInterval = 1;
-        }
-        else if (param->videoParam->mfx.CodecId == MFX_CODEC_AVC)
-        {
-            param->videoParam->mfx.IdrInterval = 0;
-        }
-
-        MFX_STRUCT_TO_AV_OPTS(IdrInterval)
-        // sanitize some of the encoding parameters
-        param->videoParam->mfx.GopPicSize = (int)(FFMIN(param->gop.gop_pic_size, 60));
-        param->videoParam->AsyncDepth = (int)(FFMAX(param->videoParam->AsyncDepth, 60));
-        av_dict_set_int(av_opts, "async_depth", param->videoParam->AsyncDepth, 0);
-
-        char hyperencode[16];
-        snprintf(hyperencode, sizeof(hyperencode), "%s", qsv_data->param.hyperEncodeParam->key);
-        av_dict_set(av_opts, "dual_gfx", hyperencode, 0);
-        hb_log("encavcodec: Hyper Encoding mode: %s", hyperencode);
-    }
     MFX_STRUCT_TO_AV_OPTS(GopPicSize)
 
     // sanitize some settings that affect memory consumption
@@ -3414,26 +3308,6 @@ int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_inf
             return HB_QSV_PARAM_UNSUPPORTED;
         }
     }
-    else if (!strcasecmp(key, "hyperencode"))
-    {
-        hb_triplet_t *mode = NULL;
-        if (info->capabilities & HB_QSV_CAP_HYPERENCODE)
-        {
-            mode = hb_triplet4key(hb_qsv_hyper_encode_modes, value);
-            if (!mode)
-            {
-                error = HB_QSV_PARAM_BAD_VALUE;
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-        if (mode)
-        {
-            param->hyperEncodeParam = mode;
-        }
-    }
     else if (!strcasecmp(key, "palette"))
     {
         if (info->capabilities & HB_QSV_CAP_AV1_SCREENCONTENT)
@@ -3747,9 +3621,6 @@ int hb_qsv_param_default(hb_qsv_param_t *param, hb_qsv_info_t *info)
         param->codingOption2.AdaptiveB       = MFX_CODINGOPTION_OFF;
         param->codingOption2.LookAheadDS     = MFX_LOOKAHEAD_DS_OFF;
         param->codingOption2.NumMbPerSlice   = 0;
-        // introduced in API 2.5
-        param->hyperEncodeParam              = hb_triplet4key(hb_qsv_hyper_encode_modes, "off");
-
         // introduced in API 2.11
         memset(&param->av1ScreenContentToolsParam, 0, sizeof(mfxExtAV1ScreenContentTools));
         param->av1ScreenContentToolsParam.Header.BufferId = MFX_EXTBUFF_AV1_SCREEN_CONTENT_TOOLS;
