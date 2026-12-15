@@ -603,7 +603,6 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
             filename = g_file_peek_path(slist->data);
             if (filename != NULL)
             {
-
                 if (ghb_file_is_subtitle(filename))
                 {
                     g_debug("Subtitle file dropped on window: %s", filename);
@@ -624,9 +623,12 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
 
         if (g_list_model_get_n_items(G_LIST_MODEL(video_files)))
         {
-            ghb_dict_set_string(ud->prefs, "default_source", filename);
-            ghb_pref_save(ud->prefs, "default_source");
-            ghb_dvd_set_current(filename, ud);
+            if (filename != NULL)
+            {
+                ghb_dict_set_string(ud->prefs, "default_source", filename);
+                ghb_pref_save(ud->prefs, "default_source");
+                ghb_dvd_set_current(filename, ud);
+            }
             ghb_do_scan_list(ud, G_LIST_MODEL(video_files), 0, TRUE);
         }
         else if (subtitle_files)
