@@ -14,6 +14,8 @@
 
 #include <stdio.h>
 #include <string.h>
+#include <limits.h>
+#include <stddef.h>
 
 #include "vpl/mfxvideo.h"
 #include "vpl/mfxdispatcher.h"
@@ -2801,15 +2803,109 @@ int hb_qsv_apply_encoder_options(qsv_data_t * qsv_data, hb_job_t *job, AVDiction
     return 0;
 }
 
-int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_info_t *info, hb_job_t *job,
+/*
+ * Encoder options that are only parsed, clipped and then either passed to
+ * the FFmpeg QSV encoder as an AVOption or stored in an int of hb_qsv_param_t.
+ */
+typedef struct
+{
+    const char *keys[3];       // HandBrake -x names, NULL terminated
+    uint64_t    required_caps; // HB_QSV_CAP_* the encoder must have, 0 for none
+    int         is_bool;       // value is a boolean, else an integer
+    int         min, max;      // integers are clipped to [min, max]
+    const char *avoption;      // AVOption of the FFmpeg QSV encoders, or NULL
+    size_t      param_offset;  // int in hb_qsv_param_t, used if avoption is NULL
+} qsv_option_t;
+
+#define QSV_PARAM(field) NULL, offsetof(hb_qsv_param_t, field)
+
+static const qsv_option_t qsv_options[] =
+{
+    { { "num-ref-frame", "ref",     NULL }, 0,                            0, 0,         16,        "refs"                    },
+    { { "b-pyramid",                NULL }, HB_QSV_CAP_B_REF_PYRAMID,     0, -1,        1,         "b_strategy"              },
+    { { "adaptive-i",    "i-adapt", NULL }, HB_QSV_CAP_OPTION2_IB_ADAPT,  1, 0,         1,         "adaptive_i"              },
+    { { "adaptive-b",    "b-adapt", NULL }, HB_QSV_CAP_OPTION2_IB_ADAPT,  1, 0,         1,         "adaptive_b"              },
+    { { "mbbrc",                    NULL }, HB_QSV_CAP_OPTION2_MBBRC,     1, 0,         1,         "mbbrc"                   },
+    { { "extbrc",                   NULL }, HB_QSV_CAP_OPTION2_EXTBRC,    1, 0,         1,         "extbrc"                  },
+    { { "lookahead-ds",  "la-ds",   NULL }, HB_QSV_CAP_OPTION2_LA_DOWNS,  0, MFX_LOOKAHEAD_DS_UNKNOWN, MFX_LOOKAHEAD_DS_4x, "look_ahead_downsampling" },
+    { { "trellis",                  NULL }, HB_QSV_CAP_OPTION2_TRELLIS,   0, INT_MIN,   INT_MAX,   "trellis"                 },
+    { { "repeatpps",                NULL }, HB_QSV_CAP_OPTION2_REPEATPPS, 1, 0,         1,         "repeat_pps"              },
+    { { "gop-ref-dist",             NULL }, 0,                            0, -1,        32,        QSV_PARAM(gop.gop_ref_dist)    },
+    { { "gop-pic-size",  "keyint",  NULL }, 0,                            0, -1,        UINT16_MAX, QSV_PARAM(gop.gop_pic_size)   },
+    { { "cqp-offset-i",             NULL }, 0,                            0, INT16_MIN, INT16_MAX, QSV_PARAM(rc.cqp_offsets[0])   },
+    { { "cqp-offset-p",             NULL }, 0,                            0, INT16_MIN, INT16_MAX, QSV_PARAM(rc.cqp_offsets[1])   },
+    { { "cqp-offset-b",             NULL }, 0,                            0, INT16_MIN, INT16_MAX, QSV_PARAM(rc.cqp_offsets[2])   },
+    { { "vbv-bufsize",              NULL }, 0,                            0, 0,         INT32_MAX, QSV_PARAM(rc.vbv_buffer_size)  },
+    { { "vbv-maxrate",              NULL }, 0,                            0, 0,         INT32_MAX, QSV_PARAM(rc.vbv_max_bitrate)  },
+    { { "lookahead",     "la",      NULL }, HB_QSV_CAP_RATECONTROL_LA,    1, 0,         1,         QSV_PARAM(rc.lookahead)        },
+    { { "lowpower",                 NULL }, HB_QSV_CAP_LOWPOWER_ENCODE,   1, 0,         1,         QSV_PARAM(low_power)           },
+};
+
+/* VUI options, the value is an index into the H.264 or H.265 name table */
+static const struct
+{
+    const char         *key;
+    const char         *avoption;
+    const char * const *h264_names;
+    const char * const *h265_names;
+} qsv_vui_options[] =
+{
+    { "colorprim",   "color_primaries", hb_h264_colorprim_names, hb_h265_colorprim_names },
+    { "transfer",    "color_trc",       hb_h264_transfer_names,  hb_h265_transfer_names  },
+    { "colormatrix", "colorspace",      hb_h264_colmatrix_names, hb_h265_colmatrix_names },
+};
+
+/* FFmpeg "preset" for MFX TargetUsage 1 (best quality) to 7 (best speed) */
+static const char * const qsv_target_usage_presets[] =
+{
+    NULL, "veryslow", "slower", "slow", "medium", "fast", "faster", "veryfast",
+};
+
+static int qsv_key_is(const char *key, const char * const *names)
+{
+    for (int i = 0; names[i] != NULL; i++)
+    {
+        if (!strcasecmp(key, names[i]))
+        {
+            return 1;
+        }
+    }
+    return 0;
+}
+
+static int qsv_key_is_one_of(const char *key, const char *name1, const char *name2)
+{
+    const char * const names[] = { name1, name2, NULL };
+    return qsv_key_is(key, names);
+}
+
+/* Integer value clipped to [min, max]; sets *error if value is not an integer */
+static int qsv_atoi_clipped(const char *value, int min, int max, int *error)
+{
+    int ivalue = hb_qsv_atoi(value, error);
+    return HB_QSV_CLIP3(min, max, ivalue);
+}
+
+/*
+ * Parses one -x key=value encoder option. Options that FFmpeg understands
+ * are added to av_opts; options that HandBrake needs to combine with the
+ * job settings are stored in param.
+ * Returns HB_QSV_PARAM_OK, or why the option was not applied.
+ */
+int hb_qsv_param_parse(AVDictionary **av_opts, hb_qsv_param_t *param, hb_qsv_info_t *info, hb_job_t *job,
                        const char *key, const char *value)
 {
-    float fvalue;
-    int ivalue, error = 0;
+    int error = 0;
     if (param == NULL || info == NULL)
     {
         return HB_QSV_PARAM_ERROR;
     }
+    if (key == NULL || key[0] == '\0')
+    {
+        return HB_QSV_PARAM_BAD_NAME;
+    }
+
+    // "key" alone means key=true, "no-key" means key=false
     if (value == NULL || value[0] == '\0')
     {
         value = "true";
@@ -2818,11 +2914,7 @@ int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_inf
     {
         value++;
     }
-    if (key == NULL || key[0] == '\0')
-    {
-        return HB_QSV_PARAM_BAD_NAME;
-    }
-    else if (!strncasecmp(key, "no-", 3))
+    if (!strncasecmp(key, "no-", 3))
     {
         key  += 3;
         value = hb_qsv_atobool(value, &error) ? "false" : "true";
@@ -2831,446 +2923,151 @@ int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_inf
             return HB_QSV_PARAM_BAD_VALUE;
         }
     }
-    if (!strcasecmp(key, "target-usage") ||
-        !strcasecmp(key, "tu"))
+
+    const uint64_t caps     = info->capabilities;
+    const mfxU32   codec_id = info->codec_id;
+
+    // Options that are only parsed and clipped
+    for (size_t i = 0; i < sizeof(qsv_options) / sizeof(qsv_options[0]); i++)
     {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
+        const qsv_option_t *option = &qsv_options[i];
+        if (!qsv_key_is(key, option->keys))
         {
-            int target_usage = HB_QSV_CLIP3(MFX_TARGETUSAGE_1, MFX_TARGETUSAGE_7, ivalue);
-            switch (target_usage)
-            {
-                case MFX_TARGETUSAGE_1:
-                    av_dict_set(av_opts, "preset", "veryslow", 0);
-                    break;
-                case MFX_TARGETUSAGE_2:
-                    av_dict_set(av_opts, "preset", "slower", 0);
-                    break;
-                case MFX_TARGETUSAGE_3:
-                    av_dict_set(av_opts, "preset", "slow", 0);
-                    break;
-                case MFX_TARGETUSAGE_4:
-                    av_dict_set(av_opts, "preset", "medium", 0);
-                    break;
-                case MFX_TARGETUSAGE_5:
-                    av_dict_set(av_opts, "preset", "fast", 0);
-                    break;
-                case MFX_TARGETUSAGE_6:
-                    av_dict_set(av_opts, "preset", "faster", 0);
-                    break;
-                case MFX_TARGETUSAGE_7:
-                    av_dict_set(av_opts, "preset", "veryfast", 0);
-                    break;
-                default:
-                    break;
-            }
+            continue;
         }
-    }
-    else if (!strcasecmp(key, "num-ref-frame") ||
-             !strcasecmp(key, "ref"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
+        if ((caps & option->required_caps) != option->required_caps)
         {
-            av_dict_set_int(av_opts, "refs", HB_QSV_CLIP3(0, 16, ivalue), 0);
+            return HB_QSV_PARAM_UNSUPPORTED;
         }
-    }
-    else if (!strcasecmp(key, "gop-ref-dist"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
+        const int ivalue = option->is_bool ? hb_qsv_atobool(value, &error) :
+                                             qsv_atoi_clipped(value, option->min, option->max, &error);
+        if (error)
         {
-            param->gop.gop_ref_dist = HB_QSV_CLIP3(-1, 32, ivalue);
+            return HB_QSV_PARAM_BAD_VALUE;
         }
-    }
-    else if (!strcasecmp(key, "gop-pic-size") ||
-             !strcasecmp(key, "keyint"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
+        if (option->avoption != NULL)
         {
-            param->gop.gop_pic_size = HB_QSV_CLIP3(-1, UINT16_MAX, ivalue);
-        }
-    }
-    else if (!strcasecmp(key, "b-pyramid"))
-    {
-        if (info->capabilities & HB_QSV_CAP_B_REF_PYRAMID)
-        {
-            ivalue = hb_qsv_atoi(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "b_strategy", HB_QSV_CLIP3(-1, 1, ivalue), 0);
-            }
+            av_dict_set_int(av_opts, option->avoption, ivalue, 0);
         }
         else
         {
+            *(int *)((char *)param + option->param_offset) = ivalue;
+        }
+        return HB_QSV_PARAM_OK;
+    }
+
+    for (size_t i = 0; i < sizeof(qsv_vui_options) / sizeof(qsv_vui_options[0]); i++)
+    {
+        if (strcasecmp(key, qsv_vui_options[i].key))
+        {
+            continue;
+        }
+        const char * const *names = codec_id == MFX_CODEC_AVC  ? qsv_vui_options[i].h264_names :
+                                    codec_id == MFX_CODEC_HEVC ? qsv_vui_options[i].h265_names : NULL;
+        if (!(caps & HB_QSV_CAP_VUI_VSINFO) || names == NULL)
+        {
             return HB_QSV_PARAM_UNSUPPORTED;
+        }
+        const int index = hb_qsv_atoindex(names, value, &error);
+        if (error)
+        {
+            return HB_QSV_PARAM_BAD_VALUE;
+        }
+        av_dict_set_int(av_opts, qsv_vui_options[i].avoption, index, 0);
+        return HB_QSV_PARAM_OK;
+    }
+
+    // Options that need a conversion or that HandBrake uses itself
+    if (qsv_key_is_one_of(key, "target-usage", "tu"))
+    {
+        const int target_usage = qsv_atoi_clipped(value, MFX_TARGETUSAGE_1, MFX_TARGETUSAGE_7, &error);
+        if (!error)
+        {
+            av_dict_set(av_opts, "preset", qsv_target_usage_presets[target_usage], 0);
         }
     }
     else if (!strcasecmp(key, "scenecut"))
     {
-        ivalue = hb_qsv_atobool(value, &error);
+        const int scenecut = hb_qsv_atobool(value, &error);
         if (!error)
         {
-            if (!ivalue)
-            {
-                param->videoParam->mfx.GopOptFlag |= MFX_GOP_STRICT;
-            }
-            else
+            if (scenecut)
             {
                 param->videoParam->mfx.GopOptFlag &= ~MFX_GOP_STRICT;
             }
-        }
-    }
-    else if (!strcasecmp(key, "adaptive-i") ||
-             !strcasecmp(key, "i-adapt"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_IB_ADAPT)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
+            else
             {
-                av_dict_set_int(av_opts, "adaptive_i", ivalue, 0);
+                param->videoParam->mfx.GopOptFlag |= MFX_GOP_STRICT;
             }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "adaptive-b") ||
-             !strcasecmp(key, "b-adapt"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_IB_ADAPT)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "adaptive_b", ivalue, 0);
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
         }
     }
     else if (!strcasecmp(key, "force-cqp"))
     {
-        ivalue = hb_qsv_atobool(value, &error);
+        const int force_cqp = hb_qsv_atobool(value, &error);
         if (!error)
         {
-            param->rc.icq = !ivalue;
-        }
-    }
-    else if (!strcasecmp(key, "cqp-offset-i"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
-        {
-            param->rc.cqp_offsets[0] = HB_QSV_CLIP3(INT16_MIN, INT16_MAX, ivalue);
-        }
-    }
-    else if (!strcasecmp(key, "cqp-offset-p"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
-        {
-            param->rc.cqp_offsets[1] = HB_QSV_CLIP3(INT16_MIN, INT16_MAX, ivalue);
-        }
-    }
-    else if (!strcasecmp(key, "cqp-offset-b"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
-        {
-            param->rc.cqp_offsets[2] = HB_QSV_CLIP3(INT16_MIN, INT16_MAX, ivalue);
+            param->rc.icq = !force_cqp;
         }
     }
     else if (!strcasecmp(key, "vbv-init"))
     {
-        fvalue = hb_qsv_atof(value, &error);
+        const float vbv_buffer_init = hb_qsv_atof(value, &error);
         if (!error)
         {
-            param->rc.vbv_buffer_init = HB_QSV_CLIP3(0, (float)INT32_MAX, fvalue);
+            param->rc.vbv_buffer_init = HB_QSV_CLIP3(0, (float)INT32_MAX, vbv_buffer_init);
         }
     }
-    else if (!strcasecmp(key, "vbv-bufsize"))
+    else if (qsv_key_is_one_of(key, "cavlc", "cabac"))
     {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
-        {
-            param->rc.vbv_buffer_size = HB_QSV_CLIP3(0, INT32_MAX, ivalue);
-        }
-    }
-    else if (!strcasecmp(key, "vbv-maxrate"))
-    {
-        ivalue = hb_qsv_atoi(value, &error);
-        if (!error)
-        {
-            param->rc.vbv_max_bitrate = HB_QSV_CLIP3(0, INT32_MAX, ivalue);
-        }
-    }
-    else if (!strcasecmp(key, "cavlc") || !strcasecmp(key, "cabac"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION1)
-        {
-            switch (info->codec_id)
-            {
-                case MFX_CODEC_AVC:
-                    ivalue = hb_qsv_atobool(value, &error);
-                    break;
-                default:
-                    return HB_QSV_PARAM_UNSUPPORTED;
-            }
-        }
-        else
+        if (!(caps & HB_QSV_CAP_OPTION1) || codec_id != MFX_CODEC_AVC)
         {
             return HB_QSV_PARAM_UNSUPPORTED;
         }
+        int cavlc = hb_qsv_atobool(value, &error);
         if (!error)
         {
             if (!strcasecmp(key, "cabac"))
             {
-                ivalue = !ivalue;
+                cavlc = !cavlc;
             }
-            av_dict_set_int(av_opts, "cavlc", ivalue, 0);
+            av_dict_set_int(av_opts, "cavlc", cavlc, 0);
         }
     }
-    else if (!strcasecmp(key, "colorprim"))
+    else if (qsv_key_is_one_of(key, "tff", "interlaced"))
     {
-        if (info->capabilities & HB_QSV_CAP_VUI_VSINFO)
-        {
-            switch (info->codec_id)
-            {
-                case MFX_CODEC_AVC:
-                    ivalue = hb_qsv_atoindex(hb_h264_colorprim_names, value, &error);
-                    break;
-                case MFX_CODEC_HEVC:
-                    ivalue = hb_qsv_atoindex(hb_h265_colorprim_names, value, &error);
-                    break;
-                default:
-                    return HB_QSV_PARAM_UNSUPPORTED;
-            }
-        }
-        else
+        if (codec_id != MFX_CODEC_AVC)
         {
             return HB_QSV_PARAM_UNSUPPORTED;
         }
-        if (!error)
+        const int interlaced = hb_qsv_atobool(value, &error);
+        if (!error && interlaced)
         {
-            av_dict_set_int(av_opts, "color_primaries", ivalue, 0);
-        }
-    }
-    else if (!strcasecmp(key, "transfer"))
-    {
-        if (info->capabilities & HB_QSV_CAP_VUI_VSINFO)
-        {
-            switch (info->codec_id)
-            {
-                case MFX_CODEC_AVC:
-                    ivalue = hb_qsv_atoindex(hb_h264_transfer_names, value, &error);
-                    break;
-                case MFX_CODEC_HEVC:
-                    ivalue = hb_qsv_atoindex(hb_h265_transfer_names, value, &error);
-                    break;
-                default:
-                    return HB_QSV_PARAM_UNSUPPORTED;
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-        if (!error)
-        {
-            av_dict_set_int(av_opts, "color_trc", ivalue, 0);
-        }
-    }
-    else if (!strcasecmp(key, "colormatrix"))
-    {
-        if (info->capabilities & HB_QSV_CAP_VUI_VSINFO)
-        {
-            switch (info->codec_id)
-            {
-                case MFX_CODEC_AVC:
-                    ivalue = hb_qsv_atoindex(hb_h264_colmatrix_names, value, &error);
-                    break;
-                case MFX_CODEC_HEVC:
-                    ivalue = hb_qsv_atoindex(hb_h265_colmatrix_names, value, &error);
-                    break;
-                default:
-                    return HB_QSV_PARAM_UNSUPPORTED;
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-        if (!error)
-        {
-            av_dict_set_int(av_opts, "colorspace", ivalue, 0);
-        }
-    }
-    else if (!strcasecmp(key, "tff") ||
-             !strcasecmp(key, "interlaced"))
-    {
-        switch (info->codec_id)
-        {
-            case MFX_CODEC_AVC:
-                ivalue = hb_qsv_atobool(value, &error);
-                break;
-            default:
-                return HB_QSV_PARAM_UNSUPPORTED;
-        }
-        if (!error)
-        {
-            if (ivalue)
-            {
-                av_dict_set(av_opts, "flags", "+ildct", AV_DICT_APPEND);
-            }
+            av_dict_set(av_opts, "flags", "+ildct", AV_DICT_APPEND);
         }
     }
     else if (!strcasecmp(key, "bff"))
     {
-        switch (info->codec_id)
+        if (codec_id != MFX_CODEC_AVC)
         {
-            case MFX_CODEC_AVC:
-                ivalue = hb_qsv_atobool(value, &error);
-                break;
-            default:
-                return HB_QSV_PARAM_UNSUPPORTED;
+            return HB_QSV_PARAM_UNSUPPORTED;
         }
-        if (!error)
+        const int bottom_field_first = hb_qsv_atobool(value, &error);
+        if (!error && bottom_field_first)
         {
             // qsvenc only supports top field first
-            if (ivalue)
-            {
-                return HB_QSV_PARAM_UNSUPPORTED;
-            }
-        }
-    }
-    else if (!strcasecmp(key, "mbbrc"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_MBBRC)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "mbbrc", ivalue, 0);
-            }
-        }
-        else
-        {
             return HB_QSV_PARAM_UNSUPPORTED;
         }
     }
-    else if (!strcasecmp(key, "extbrc"))
+    else if (qsv_key_is_one_of(key, "lookahead-depth", "la-depth"))
     {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_EXTBRC)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "extbrc", ivalue, 0);
-            }
-        }
-        else
+        if (!(caps & HB_QSV_CAP_RATECONTROL_LA))
         {
             return HB_QSV_PARAM_UNSUPPORTED;
         }
-    }
-    else if (!strcasecmp(key, "lookahead") ||
-             !strcasecmp(key, "la"))
-    {
-        if (info->capabilities & HB_QSV_CAP_RATECONTROL_LA)
+        const int lookahead_depth = qsv_atoi_clipped(value, 10, 100, &error);
+        if (!error)
         {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                param->rc.lookahead = ivalue;
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "lookahead-depth") ||
-             !strcasecmp(key, "la-depth"))
-    {
-        if (info->capabilities & HB_QSV_CAP_RATECONTROL_LA)
-        {
-            ivalue = hb_qsv_atoi(value, &error);
-            if (!error)
-            {
-                param->codingOption2.LookAheadDepth = HB_QSV_CLIP3(10, 100, ivalue);
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "lookahead-ds") ||
-             !strcasecmp(key, "la-ds"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_LA_DOWNS)
-        {
-            ivalue = hb_qsv_atoi(value, &error);
-            if (!error)
-            {
-                ivalue = HB_QSV_CLIP3(MFX_LOOKAHEAD_DS_UNKNOWN, MFX_LOOKAHEAD_DS_4x, ivalue);
-                av_dict_set_int(av_opts, "look_ahead_downsampling", ivalue, 0);
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "trellis"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_TRELLIS)
-        {
-            ivalue = hb_qsv_atoi(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "trellis", ivalue, 0);
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "repeatpps"))
-    {
-        if (info->capabilities & HB_QSV_CAP_OPTION2_REPEATPPS)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                av_dict_set_int(av_opts, "repeat_pps", ivalue, 0);
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
-        }
-    }
-    else if (!strcasecmp(key, "lowpower"))
-    {
-        if (info->capabilities & HB_QSV_CAP_LOWPOWER_ENCODE)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                param->low_power = ivalue;
-            }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
+            param->codingOption2.LookAheadDepth = lookahead_depth;
         }
     }
     else if (!strcasecmp(key, "gpu"))
@@ -3280,70 +3077,56 @@ int hb_qsv_param_parse(AVDictionary** av_opts, hb_qsv_param_t *param, hb_qsv_inf
     else if (!strcasecmp(key, "memory-type"))
     {
         // Check if was parsed already in decoder initialization
-        if (job->qsv_ctx && !job->qsv_ctx->memory_type)
+        if (job->qsv_ctx != NULL && !job->qsv_ctx->memory_type)
         {
-            hb_triplet_t* mode = NULL;
-            mode = hb_triplet4key(hb_qsv_memory_types, value);
-            if (!mode)
-                error = HB_QSV_PARAM_BAD_VALUE;
+            const hb_triplet_t *mode = hb_triplet4key(hb_qsv_memory_types, value);
+            if (mode == NULL)
+            {
+                error = 1;
+            }
             else
+            {
                 job->qsv_ctx->memory_type = mode->value;
+            }
         }
     }
-    else if (!strcasecmp(key, "scalingmode") ||
-             !strcasecmp(key, "vpp-sm"))
+    else if (qsv_key_is_one_of(key, "scalingmode", "vpp-sm"))
     {
         // Already parsed it in decoder but need to check support
-        if (info->capabilities & HB_QSV_CAP_VPP_SCALING)
-        {
-            hb_triplet_t *mode = NULL;
-            mode = hb_triplet4key(hb_qsv_vpp_scale_modes, value);
-            if (!mode)
-            {
-                error = HB_QSV_PARAM_BAD_VALUE;
-            }
-        }
-        else
+        if (!(caps & HB_QSV_CAP_VPP_SCALING))
         {
             return HB_QSV_PARAM_UNSUPPORTED;
+        }
+        if (hb_triplet4key(hb_qsv_vpp_scale_modes, value) == NULL)
+        {
+            error = 1;
         }
     }
-    else if (!strcasecmp(key, "palette"))
+    else if (!strcasecmp(key, "palette") || !strcasecmp(key, "intrabc"))
     {
-        if (info->capabilities & HB_QSV_CAP_AV1_SCREENCONTENT)
-        {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
-            {
-                param->av1ScreenContentToolsParam.Palette = ivalue;
-            }
-        }
-        else
+        if (!(caps & HB_QSV_CAP_AV1_SCREENCONTENT))
         {
             return HB_QSV_PARAM_UNSUPPORTED;
         }
-    }
-    else if (!strcasecmp(key, "intrabc"))
-    {
-        if (info->capabilities & HB_QSV_CAP_AV1_SCREENCONTENT)
+        const int enable = hb_qsv_atobool(value, &error);
+        if (!error)
         {
-            ivalue = hb_qsv_atobool(value, &error);
-            if (!error)
+            if (!strcasecmp(key, "palette"))
             {
-                param->av1ScreenContentToolsParam.IntraBlockCopy = ivalue;
+                param->av1ScreenContentToolsParam.Palette = enable;
             }
-        }
-        else
-        {
-            return HB_QSV_PARAM_UNSUPPORTED;
+            else
+            {
+                param->av1ScreenContentToolsParam.IntraBlockCopy = enable;
+            }
         }
     }
     else if (!strcasecmp(key, "async-depth"))
     {
-        int async_depth = hb_qsv_atoi(value, &error);
+        const int async_depth = hb_qsv_atoi(value, &error);
         if (!error && async_depth <= 0)
         {
-            error = HB_QSV_PARAM_BAD_VALUE;
+            error = 1;
         }
         if (!error)
         {
