@@ -631,9 +631,15 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
             }
             ghb_do_scan_list(ud, G_LIST_MODEL(video_files), 0, TRUE);
         }
-        else if (subtitle_files)
+        else if (g_list_model_get_n_items(G_LIST_MODEL(subtitle_files)))
         {
             ghb_add_subtitle_files(G_LIST_MODEL(subtitle_files), ud);
+        }
+        else
+        {
+            ghb_alert_dialog_show(GTK_MESSAGE_ERROR, _("Unsupported File Location"),
+                                  _("Network locations can't be opened by drag and drop. "
+                                    "Please use Open Source or mount the share locally."));
         }
         return TRUE;
     }
