@@ -394,19 +394,65 @@ static int nlmeans_init(hb_filter_object_t *filter,
     }
 
     // Threads
-    if (pv->threads < 1) {
-        pv->threads = hb_get_cpu_count();
+    if (pv->threads < 1)
+    {
+        // User did not specify the number of threads; decide based on input
+        // characteristics and available system resources
 
-        // Reduce internal thread count where we have many logical cores
-        // Too many threads increases CPU cache pressure, reducing performance
-        if (pv->threads >= 32) {
-            pv->threads = pv->threads / 2;
+        // Determine initial thread count based on number of CPU cores
+        int cpu_count = MAX(hb_get_cpu_count(), 1);
+
+        // Too many threads increases CPU cache pressure, reducing performance,
+        // and can leave too few threads for other processes such as encoders.
+        // Apply a tapering factor for moderate core counts and set to 50% of
+        // available CPU cores at higher core counts.
+        int threads_cpu = MIN((int)(3.0 * sqrt((double)(cpu_count))),
+                              (int)((double)(cpu_count) * 4.0 / 5.0));
+        threads_cpu = MAX(threads_cpu, cpu_count / 2);
+        threads_cpu = MAX(threads_cpu, 1);
+
+        // Estimate peak memory usage and limit thread count according to
+        // a reasonable memory budget based on CPU core count
+        int64_t budget_bytes = (int64_t)(cpu_count) * 1024 * 1024 * 1024; // 1 GiB per core
+        const int64_t width  = MAX(init->geometry.width, 1);
+        const int64_t height = MAX(init->geometry.height, 1);
+
+        // Estimate memory for a single frame buffer slot, including one extra
+        // plane copy per plane to be prefiltered; overhead covers borders, etc.
+        int64_t slot_bytes = 0;
+        for (int c = 0; c < 3; c++)
+        {
+            const int ws = c ? desc->log2_chroma_w : 0;
+            const int hs = c ? desc->log2_chroma_h : 0;
+            const int64_t pw = (width + ((int64_t)(1) << ws) - 1) >> ws;
+            const int64_t ph = (height + ((int64_t)(1) << hs) - 1) >> hs;
+            slot_bytes += pw * ph * pv->bps * (pv->prefilter[c] > 0 ? 2 : 1);
         }
-        else if (pv->threads >= 16) {
-            pv->threads = (pv->threads / 4) * 3;
-        }
+        slot_bytes += slot_bytes / 8; // +12.5% overhead
+
+        // Subtract memory for all frame buffer slots from the budget
+        budget_bytes -= slot_bytes * max_frames;
+
+        // Estimate memory for temporary buffers used by each thread (pixel sums
+        // and integral image, luma-sized); overhead covers margins, etc.
+        const int64_t pixelsum_bytes = width * height * sizeof(struct PixelSum);
+        const int64_t integral_bytes = width * height * (pv->depth > 8 ? 8 : 4);
+        int64_t tmp_bytes = pixelsum_bytes + integral_bytes;
+        tmp_bytes += tmp_bytes / 8; // +12.5% overhead
+
+        // Divide the remainder of the budget by the memory required per thread
+        const int64_t threads_mem = MAX(budget_bytes / (slot_bytes + tmp_bytes), 1);
+
+        // Limit thread count based on CPU core count or memory budget,
+        // whichever is more conservative
+        pv->threads = MIN(threads_cpu, threads_mem);
+        hb_log("NLMeans using %i threads (auto)", pv->threads);
     }
-    hb_log("NLMeans using %i threads", pv->threads);
+    else
+    {
+        // User manually specified the number of threads
+        hb_log("NLMeans using %i threads", pv->threads);
+    }
 
     pv->frame_pool_size = pv->threads + max_frames;
     pv->frame = calloc(pv->frame_pool_size, sizeof(Frame));
