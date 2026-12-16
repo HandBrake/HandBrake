@@ -208,63 +208,85 @@ static void make_empty_pgs( hb_buffer_t * buf )
             int len;
             int segment_len_pos;
 
-            type = b->data[ii++];
+            type = b->data[ii];
+            ii += 1;
             segment_len_pos = ii;
             len = ((int)b->data[ii] << 8) + b->data[ii+1];
             ii += 2;
 
             if (type == 0x16 && ii + len <= b->size)
             {
-                int obj_count;
-                int kk, jj = ii;
-                int obj_start;
+                int obj_count = 0;
+                int jj = ii;
 
                 // Skip
                 // video descriptor 5 bytes
                 // composition descriptor 3 bytes
                 // palette update flg 1 byte
                 // palette id ref 1 byte
-                jj += 10;
-
-                // Set number of composition objects to 0
-                obj_count = b->data[jj];
-                b->data[jj] = 0;
-                jj++;
-                obj_start = jj;
-
-                // And remove all the composition objects
-                for (kk = 0; kk < obj_count; kk++)
+                if (jj + 11 <= b->size)
                 {
-                    uint8_t crop;
+                    jj += 10;
 
-                    crop = b->data[jj + 3];
-                    // skip
-                    // object id - 2 bytes
-                    // window id - 1 byte
-                    // object/forced flag - 1 byte
-                    // x pos - 2 bytes
-                    // y pos - 2 bytes
-                    jj += 8;
-                    if (crop & 0x80)
+                    // Set number of composition objects to 0
+                    obj_count = b->data[jj];
+                    b->data[jj] = 0;
+                    jj += 1;
+
+                    if (jj + 1 <= b->size)
                     {
-                        // skip
-                        // crop x - 2 bytes
-                        // crop y - 2 bytes
-                        // crop w - 2 bytes
-                        // crop h - 2 bytes
-                        jj += 8;
+                        int obj_start = jj;
+
+                        // And remove all the composition objects
+                        for (int kk = 0; kk < obj_count; kk++)
+                        {
+                            uint8_t crop;
+
+                            if (jj + 3 >= b->size)
+                            {
+                                jj = b->size;
+                                break;
+                            }
+                            crop = b->data[jj + 3];
+                            // skip
+                            // object id - 2 bytes
+                            // window id - 1 byte
+                            // object/forced flag - 1 byte
+                            // x pos - 2 bytes
+                            // y pos - 2 bytes
+                            if (jj + 8 >= b->size)
+                            {
+                                jj = b->size;
+                                break;
+                            }
+                            jj += 8;
+                            if (crop & 0x80)
+                            {
+                                // skip
+                                // crop x - 2 bytes
+                                // crop y - 2 bytes
+                                // crop w - 2 bytes
+                                // crop h - 2 bytes
+                                if (jj + 8 >= b->size)
+                                {
+                                    jj = b->size;
+                                    break;
+                                }
+                                jj += 8;
+                            }
+                        }
+                        if (jj < b->size)
+                        {
+                            memmove(b->data + obj_start, b->data + jj, b->size - jj);
+                        }
+                        b->size = obj_start + ( b->size - jj );
+                        done = 1;
+                        len = obj_start - (segment_len_pos + 2);
+                        b->data[segment_len_pos] = len >> 8;
+                        b->data[segment_len_pos+1] = len & 0xff;
                     }
+                    break;
                 }
-                if (jj < b->size)
-                {
-                    memmove(b->data + obj_start, b->data + jj, b->size - jj);
-                }
-                b->size = obj_start + ( b->size - jj );
-                done = 1;
-                len = obj_start - (segment_len_pos + 2);
-                b->data[segment_len_pos] = len >> 8;
-                b->data[segment_len_pos+1] = len & 0xff;
-                break;
             }
             ii += len;
         }
