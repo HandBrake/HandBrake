@@ -88,6 +88,7 @@
 #define NLMEANS_PATCH_SIZE_MAX 15
 #define NLMEANS_RANGE_MAX 63
 #define NLMEANS_FRAMES_MAX 16
+#define NLMEANS_THREADS_MAX 384
 
 #define NLMEANS_WEIGHT_TABLE_SIZE 4096
 #define NLMEANS_WEIGHT_TABLE_MIN  0.0005
@@ -446,11 +447,15 @@ static int nlmeans_init(hb_filter_object_t *filter,
         // Limit thread count based on CPU core count or memory budget,
         // whichever is more conservative
         pv->threads = MIN(threads_cpu, threads_mem);
+
+        pv->threads = MIN(pv->threads, NLMEANS_THREADS_MAX);
         hb_log("NLMeans using %i threads (auto)", pv->threads);
     }
     else
     {
         // User manually specified the number of threads
+
+        pv->threads = MIN(pv->threads, NLMEANS_THREADS_MAX);
         hb_log("NLMeans using %i threads", pv->threads);
     }
 
