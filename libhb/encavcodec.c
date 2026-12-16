@@ -703,9 +703,8 @@ int encavcodecInit( hb_work_object_t * w, hb_job_t * job )
 
             if (job->vbitrate == pv->qsv_data.param.rc.vbv_max_bitrate)
             {
-                char maxrate[7];
-                snprintf(maxrate, 7, "%d", (int)context->bit_rate);
-                av_dict_set( &av_opts, "maxrate", maxrate, 0 );
+                // maxrate == bitrate makes libavcodec pick CBR
+                av_dict_set_int( &av_opts, "maxrate", context->bit_rate, 0 );
             }
         }
 #endif
