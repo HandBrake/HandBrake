@@ -970,11 +970,22 @@ int encavcodecInit( hb_work_object_t * w, hb_job_t * job )
     else
     {
 #if HB_PROJECT_FEATURE_QSV
-        if (hb_qsv_is_ffmpeg_supported_codec(job->vcodec) && !job->hw_device_ctx)
+        if (hb_qsv_is_ffmpeg_supported_codec(job->vcodec))
         {
-            hb_hwaccel_hw_device_ctx_init(AV_HWDEVICE_TYPE_QSV,
-                                          job->hw_device_index,
-                                          (void **)&context->hw_device_ctx);
+            AVBufferRef *job_device_ref = job->hw_device_ctx;
+            if (job_device_ref &&
+                ((AVHWDeviceContext *)job_device_ref->data)->type == AV_HWDEVICE_TYPE_QSV)
+            {
+                // Use the device of the decoder, it is already
+                // opened on the selected adapter
+                context->hw_device_ctx = av_buffer_ref(job_device_ref);
+            }
+            else
+            {
+                hb_hwaccel_hw_device_ctx_init(AV_HWDEVICE_TYPE_QSV,
+                                              job->hw_device_index,
+                                              (void **)&context->hw_device_ctx);
+            }
 
             if (context->hw_device_ctx == NULL)
             {
