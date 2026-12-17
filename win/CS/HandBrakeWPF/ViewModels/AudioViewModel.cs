@@ -249,9 +249,9 @@ namespace HandBrakeWPF.ViewModels
         {
             this.Task = task;
 
-            // Audio Behaviours
+            // Audio Behaviours. Take them from the defaults view model, which replaces encoders the container doesn't support.
             this.AudioDefaultsViewModel.Setup(preset.AudioTrackBehaviours, preset.Task.OutputFormat);
-            this.AudioBehaviours = new AudioBehaviours(preset.AudioTrackBehaviours);
+            this.AudioBehaviours = new AudioBehaviours(this.AudioDefaultsViewModel.AudioBehaviours);
             this.Task.AudioPassthruOptions = this.AudioBehaviours.AllowedPassthruOptions;
             this.Task.AudioFallbackEncoder = this.AudioBehaviours.AudioFallbackEncoder;
 
