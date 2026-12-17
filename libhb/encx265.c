@@ -180,6 +180,12 @@ int encx265Init(hb_work_object_t *w, hb_job_t *job)
     }
 
     /*
+     * Disable MCSTF to mantain more sane preset defaults
+     */
+    param->bEnableTemporalFilter = 0;
+    param->bSelectiveMCSTF = 0;
+
+    /*
      * Some HandBrake-specific defaults; users can override them
      * using the encoder_options string.
      */
@@ -833,6 +839,18 @@ const char* hb_x265_encopt_name(const char *name)
         if (!strcmp(name, hb_x265_encopt_synonyms[i][1]))
             return hb_x265_encopt_synonyms[i][0];
     return name;
+}
+
+int hb_x265_is_encoder_available(int bit_depth)
+{
+    const x265_api *api;
+    api = x265_api_query(bit_depth, X265_BUILD, NULL);
+    return (api != NULL);
+}
+
+const char * const * hb_x265_preset_get_names(void)
+{
+    return x265_preset_names;
 }
 
 #endif

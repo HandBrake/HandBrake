@@ -13,6 +13,27 @@
 #include "handbrake/hb_dict.h"
 #include "handbrake/encx264.h"
 #include "handbrake/extradata.h"
+#include "x264.h"
+
+typedef struct x264_api_s
+{
+    int     bit_depth;
+    void    (*param_default)(x264_param_t*);
+    int     (*param_default_preset)(x264_param_t*, const char*, const char*);
+    int     (*param_apply_profile)(x264_param_t*, const char*);
+    void    (*param_apply_fastfirstpass)(x264_param_t*);
+    int     (*param_parse)(x264_param_t*, const char*, const char*);
+    x264_t* (*encoder_open)(x264_param_t*);
+    int     (*encoder_headers)(x264_t*, x264_nal_t**, int*);
+    int     (*encoder_encode)(x264_t*, x264_nal_t**, int*,
+                              x264_picture_t*, x264_picture_t*);
+    int     (*encoder_delayed_frames)(x264_t*);
+    void    (*encoder_close)(x264_t*);
+    void    (*picture_init)(x264_picture_t*);
+} x264_api_t;
+
+void               hb_x264_global_init(void);
+const x264_api_t * hb_x264_api_get(int bit_depth);
 
 int  encx264Init( hb_work_object_t *, hb_job_t * );
 int  encx264Work( hb_work_object_t *, hb_buffer_t **, hb_buffer_t ** );
@@ -265,6 +286,18 @@ const x264_api_t * hb_x264_api_get(int bit_depth)
         }
     }
     return NULL;
+}
+
+int hb_x264_is_encoder_available(int bit_depth)
+{
+    const x264_api_t *api;
+    api = hb_x264_api_get(bit_depth);
+    return (api != NULL);
+}
+
+const char * const * hb_x264_preset_get_names(void)
+{
+    return x264_preset_names;
 }
 
 #if 0

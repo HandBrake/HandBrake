@@ -86,8 +86,11 @@
 
 #define NLMEANS_STRENGTH_MAX 63
 #define NLMEANS_PATCH_SIZE_MAX 15
-#define NLMEANS_FRAMES_MAX  32
-#define NLMEANS_EXPSIZE     128
+#define NLMEANS_RANGE_MAX 63
+#define NLMEANS_FRAMES_MAX 16
+
+#define NLMEANS_WEIGHT_TABLE_SIZE 4096
+#define NLMEANS_WEIGHT_TABLE_MIN  0.0005
 
 typedef struct
 {
@@ -122,6 +125,8 @@ typedef struct
     taskset_thread_arg_t arg;
     hb_filter_private_t *pv;
     hb_buffer_t *out;
+    hb_mem_t pixelsum;
+    hb_mem_t integral;
 } nlmeans_thread_arg_t;
 
 struct hb_filter_private_s
@@ -131,16 +136,16 @@ struct hb_filter_private_s
     int max_value;
 
     double strength[3];    // averaging weight decay, larger produces smoother output
-    double origin_tune[3]; // weight tuning for origin patch, 0.00..1.00
+    double origin_tune[3]; // weight tuning for origin patch, 0.01..1.00
     int    patch_size[3];  // pixel context region width  (must be odd)
     int    range[3];       // spatial search window width (must be odd)
     int    nframes[3];     // temporal search depth in frames
     int    prefilter[3];   // prefilter mode, can improve weight analysis
     int    threads;        // number of frame threads to use, 0 == auto
 
-    float  exptable[3][NLMEANS_EXPSIZE];
-    float  weight_fact_table[3];
-    uint64_t diff_max[3];
+    float  weight_table[3][NLMEANS_WEIGHT_TABLE_SIZE];
+    float  weight_table_index_factor[3];
+    uint64_t weight_table_diff2_max[3];
 
     NLMeansFunctions functions;
 
@@ -167,9 +172,14 @@ struct hb_filter_private_s
                                     double origin_tune,
                                     int n,
                                     int r,
-                              const float *exptable,
-                              const float  weight_fact_table,
-                              const uint64_t diff_max);
+                              const float *weight_table,
+                              const float  weight_table_index_factor,
+                              const uint64_t weight_table_diff2_max,
+                                    hb_mem_t *pixelsum,
+                                    hb_mem_t *integral);
+
+    hb_mem_t pixelsum;
+    hb_mem_t integral;
 
     Frame      *frame;
     int         frame_pool_size;   // total slots in the frame buffer pool
@@ -354,6 +364,7 @@ static int nlmeans_init(hb_filter_object_t *filter,
         if (pv->patch_size[c] > NLMEANS_PATCH_SIZE_MAX) { pv->patch_size[c] = NLMEANS_PATCH_SIZE_MAX; }
         if (pv->range[c] % 2 == 0)      { pv->range[c]--; }
         if (pv->range[c] < 1)           { pv->range[c] = 1; }
+        if (pv->range[c] > NLMEANS_RANGE_MAX) { pv->range[c] = NLMEANS_RANGE_MAX; }
         if (pv->nframes[c] < 1)         { pv->nframes[c] = 1; }
         if (pv->nframes[c] > NLMEANS_FRAMES_MAX) { pv->nframes[c] = NLMEANS_FRAMES_MAX; }
         if (pv->prefilter[c] < 0)       { pv->prefilter[c] = 0; }
@@ -364,21 +375,22 @@ static int nlmeans_init(hb_filter_object_t *filter,
         // Scale strength with bit depth
         pv->strength[c] *= pv->depth > 8 ? 1 << (pv->depth - 8) : 1;
 
-        // Precompute exponential table
-        float *exptable = &pv->exptable[c][0];
-        float *weight_fact_table = &pv->weight_fact_table[c];
-        uint64_t *diff_max = &pv->diff_max[c];
-        const float weight_factor        = 1.0/pv->patch_size[c]/pv->patch_size[c] / (pv->strength[c] * pv->strength[c]);
-        const float min_weight_in_table  = 0.0005;
-        const float stretch              = NLMEANS_EXPSIZE / (-log(min_weight_in_table));
-        *(weight_fact_table)             = weight_factor * stretch;
-        const double diff_max_d          = NLMEANS_EXPSIZE / (double)(*weight_fact_table);
-        *(diff_max)                      = diff_max_d >= (double)(UINT64_MAX) ? UINT64_MAX : (uint64_t)(diff_max_d);
-        for (int i = 0; i < NLMEANS_EXPSIZE; i++)
+        // Precompute weight table
+        float *weight_table              = &pv->weight_table[c][0];
+        float *weight_table_index_factor = &pv->weight_table_index_factor[c];
+        uint64_t *weight_table_diff2_max = &pv->weight_table_diff2_max[c];
+        const double strength2           = pv->strength[c] * pv->strength[c];
+        const int patch_size2            = pv->patch_size[c] * pv->patch_size[c];
+        const float exponent_scale       = 1.0 / (strength2 * patch_size2);
+        const float weight_table_scale   = (NLMEANS_WEIGHT_TABLE_SIZE - 1) / (-log(NLMEANS_WEIGHT_TABLE_MIN));
+        *(weight_table_index_factor)     = exponent_scale * weight_table_scale;
+        const double diff2_max           = NLMEANS_WEIGHT_TABLE_SIZE / (double)(*weight_table_index_factor);
+        *(weight_table_diff2_max)        = diff2_max >= (double)(UINT64_MAX) ? UINT64_MAX : (uint64_t)(diff2_max);
+        for (int i = 0; i < NLMEANS_WEIGHT_TABLE_SIZE; i++)
         {
-            exptable[i] = exp(-i/stretch);
+            weight_table[i] = exp(-i/weight_table_scale);
         }
-        exptable[NLMEANS_EXPSIZE-1] = 0;
+        weight_table[NLMEANS_WEIGHT_TABLE_SIZE-1] = 0;
     }
 
     // Threads
@@ -450,6 +462,17 @@ static void nlmeans_close(hb_filter_object_t *filter)
     {
         return;
     }
+
+    for (int ii = 0; ii < pv->threads; ii++)
+    {
+        if (pv->thread_data[ii] != NULL)
+        {
+            hb_mem_free(&pv->thread_data[ii]->pixelsum);
+            hb_mem_free(&pv->thread_data[ii]->integral);
+        }
+    }
+    hb_mem_free(&pv->pixelsum);
+    hb_mem_free(&pv->integral);
 
     taskset_fini(&pv->taskset);
     for (int f = 0; f < pv->frame_pool_size; f++)
@@ -538,9 +561,11 @@ static void nlmeans_filter_work(void *thread_args_v)
                           pv->origin_tune[c],
                           pv->patch_size[c],
                           pv->range[c],
-                          pv->exptable[c],
-                          pv->weight_fact_table[c],
-                          pv->diff_max[c]);
+                          pv->weight_table[c],
+                          pv->weight_table_index_factor[c],
+                          pv->weight_table_diff2_max[c],
+                          &thread_data->pixelsum,
+                          &thread_data->integral);
     }
     hb_buffer_copy_props(buf, pv->frame[slot].buf);
     hb_buffer_close(&pv->frame[slot].buf);
@@ -654,9 +679,11 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
                               pv->origin_tune[c],
                               pv->patch_size[c],
                               pv->range[c],
-                              pv->exptable[c],
-                              pv->weight_fact_table[c],
-                              pv->diff_max[c]);
+                              pv->weight_table[c],
+                              pv->weight_table_index_factor[c],
+                              pv->weight_table_diff2_max[c],
+                              &pv->pixelsum,
+                              &pv->integral);
         }
         hb_buffer_copy_props(buf, frame->buf);
         hb_buffer_close(&frame->buf);

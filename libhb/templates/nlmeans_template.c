@@ -661,9 +661,11 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                                 double origin_tune,
                                 int n,
                                 int r,
-                          const float *exptable,
-                          const float  weight_fact_table,
-                          const uint64_t diff_max)
+                          const float *weight_table,
+                          const float  weight_table_index_factor,
+                          const uint64_t weight_table_diff2_max,
+                                hb_mem_t *pixelsum,
+                                hb_mem_t *integral)
 {
     pixel *dst = in_dst;
     const int r_half = (r-1) /2;
@@ -676,12 +678,23 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
     const int bw     = w + 2 * border;
 
     // Allocate temporary pixel sums
-    struct PixelSum *tmp_data = calloc(dst_w * dst_h, sizeof(struct PixelSum));
+    const size_t pixelsum_size = (size_t)(dst_w) * dst_h * sizeof(struct PixelSum);
+    if (!hb_mem_alloc(pixelsum, pixelsum_size, 0))
+    {
+        return;
+    }
+    struct PixelSum *tmp_data = (struct PixelSum *)(pixelsum->data);
+    memset(tmp_data, 0, pixelsum_size);
 
     // Allocate integral image
-    const int integral_stride    = ((dst_w + n + 15) / 16 * 16) + 2 * 16;
-    integral_pixel* const integral_mem = calloc(integral_stride * (dst_h + n + 1), sizeof(integral_pixel));
-    integral_pixel* const integral     = integral_mem + integral_stride + 16;
+    const int integral_stride = ((dst_w + n + 15) / 16 * 16) + 2 * 16;
+    const size_t integral_size = (size_t)(integral_stride) * (dst_h + n + 1) * sizeof(integral_pixel);
+    if (!hb_mem_alloc(integral, integral_size, 0))
+    {
+        return;
+    }
+    memset(integral->data, 0, integral_size);
+    integral_pixel* const integral_data = (integral_pixel *)(integral->data) + integral_stride + 16;
 
     // Iterate through available frames; temporal neighbors wrap around the buffer pool
     for (int f = 0; f < nframes; f++)
@@ -721,7 +734,7 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                 }
 
                 // Build integral
-                functions->build_integral(integral,
+                functions->build_integral(integral_data,
                                           integral_stride,
                                           src,
                                           src_pre,
@@ -738,24 +751,23 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
                 // Average displacement
                 for (int y = 0; y < dst_h; y++)
                 {
-                    const integral_pixel *integral_ptr1 = integral + (y  -1)*integral_stride - 1;
-                    const integral_pixel *integral_ptr2 = integral + (y+n-1)*integral_stride - 1;
+                    const integral_pixel *integral_ptr1 = integral_data + (y  -1)*integral_stride - 1;
+                    const integral_pixel *integral_ptr2 = integral_data + (y+n-1)*integral_stride - 1;
 
                     for (int x = 0; x < dst_w; x++)
                     {
 
-                        // Difference between patches
-                        const integral_pixel diff = (integral_pixel)(integral_ptr2[n] - integral_ptr2[0] - integral_ptr1[n] + integral_ptr1[0]);
+                        // Squared difference between patches
+                        const integral_pixel diff2 = (integral_pixel)(integral_ptr2[n] - integral_ptr2[0] - integral_ptr1[n] + integral_ptr1[0]);
 
                         // Sum pixel with weight
-                        if (diff < diff_max)
+                        if (diff2 < weight_table_diff2_max)
                         {
-                            const int diffidx = (int)(diff * weight_fact_table);
+                            const int diff2_index = (int)(diff2 * weight_table_index_factor);
 
-                            if (diffidx < NLMEANS_EXPSIZE)
+                            if (diff2_index < NLMEANS_WEIGHT_TABLE_SIZE)
                             {
-                                //float weight = exp(-diff*weightFact);
-                                const float weight = exptable[diffidx];
+                                const float weight = weight_table[diff2_index];
 
                                 tmp_data[y*dst_w + x].weight_sum += weight;
                                 tmp_data[y*dst_w + x].pixel_sum  += weight * compare[(y+dy)*bw + x + dx];
@@ -781,8 +793,6 @@ static void FUNC(nlmeans_plane)(NLMeansFunctions *functions,
         }
     }
 
-    free(tmp_data);
-    free(integral_mem);
 }
 
 #undef pixel_2

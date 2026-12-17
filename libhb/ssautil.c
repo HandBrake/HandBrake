@@ -782,6 +782,11 @@ hb_tx3g_style_init(int height, const uint8_t * ssa_buf, int size)
 {
     hb_tx3g_style_context_t * ctx;
 
+    if (ssa_buf == NULL)
+    {
+        return NULL;
+    }
+
     ctx = calloc(1, sizeof(*ctx));
     if (ctx == NULL)
     {

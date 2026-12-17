@@ -1,17 +1,17 @@
-From 76d38ec6613413c594ac48d3343a363edfe400f8 Mon Sep 17 00:00:00 2001
+From 870c6413ef3c50b9778e0ecad593dfc50ab34f47 Mon Sep 17 00:00:00 2001
 From: Damiano Galassi <damiog@gmail.com>
 Date: Fri, 13 Sep 2024 16:08:25 +0200
-Subject: [PATCH 2/7] Apple Silicon tuning
+Subject: [PATCH 2/5] Apple Silicon tuning
 
 ---
  source/common/threadpool.cpp | 8 +++++++-
  1 file changed, 7 insertions(+), 1 deletion(-)
 
 diff --git a/source/common/threadpool.cpp b/source/common/threadpool.cpp
-index 140445119..8ba7556ed 100644
+index ffc47bfa6..ba665d0fe 100644
 --- a/source/common/threadpool.cpp
 +++ b/source/common/threadpool.cpp
-@@ -829,10 +829,16 @@ int ThreadPool::getFrameThreadsCount(x265_param* p, int cpuCount)
+@@ -859,10 +859,16 @@ int ThreadPool::getFrameThreadsCount(x265_param* p, int cpuCount)
      else if (cpuCount >= 32)
          return (p->sourceHeight > 2000) ? 6 : 5; 
      else if (cpuCount >= 16)
@@ -30,5 +30,5 @@ index 140445119..8ba7556ed 100644
          return 3;
  #endif
 -- 
-2.50.1 (Apple Git-155)
+2.54.0 (Apple Git-157)
 

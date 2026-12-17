@@ -818,7 +818,10 @@ static void ssa_work_init(hb_filter_private_t *pv, const hb_data_t *sub_data)
     // get initialized until the decoder is initialized.  Since
     // decoder initialization happens after filter initialization,
     // we need to postpone this.
-    ass_process_codec_private(pv->ssa_track, (const char *)sub_data->bytes, sub_data->size);
+    if (sub_data && sub_data->size)
+    {
+        ass_process_codec_private(pv->ssa_track, (const char *)sub_data->bytes, sub_data->size);
+    }
 
     switch(pv->ssa_track->YCbCrMatrix)
     {

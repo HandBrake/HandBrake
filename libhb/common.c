@@ -16,7 +16,6 @@
 #include "handbrake/handbrake.h"
 #include "handbrake/hbffmpeg.h"
 #include "handbrake/extradata.h"
-#include "x264.h"
 #include "handbrake/lang.h"
 #include "handbrake/common.h"
 #include "handbrake/h264_common.h"
@@ -29,7 +28,7 @@
 #endif
 
 #if HB_PROJECT_FEATURE_X265
-#include "x265.h"
+#include "handbrake/encx265.h"
 #endif
 
 #ifdef SYS_MINGW
@@ -447,18 +446,14 @@ static int hb_video_encoder_is_enabled(int encoder, int disable_hardware)
         case HB_VCODEC_X265_12BIT:
         case HB_VCODEC_X265_16BIT:
         {
-            const x265_api *api;
-            api = x265_api_query(hb_video_encoder_get_depth(encoder), X265_BUILD, NULL);
-            return (api != NULL);
+            return hb_x265_is_encoder_available(hb_video_encoder_get_depth(encoder));
         };
 #endif
 
         case HB_VCODEC_X264_8BIT:
         case HB_VCODEC_X264_10BIT:
         {
-            const x264_api_t *api;
-            api = hb_x264_api_get(hb_video_encoder_get_depth(encoder));
-            return (api != NULL);
+            return hb_x264_is_encoder_available(hb_video_encoder_get_depth(encoder));
         }
 
         default:
@@ -2162,14 +2157,14 @@ const char* const* hb_video_encoder_get_presets(int encoder)
     {
         case HB_VCODEC_X264_8BIT:
         case HB_VCODEC_X264_10BIT:
-            return x264_preset_names;
+            return hb_x264_preset_get_names();
 
 #if HB_PROJECT_FEATURE_X265
         case HB_VCODEC_X265_8BIT:
         case HB_VCODEC_X265_10BIT:
         case HB_VCODEC_X265_12BIT:
         case HB_VCODEC_X265_16BIT:
-            return x265_preset_names;
+            return hb_x265_preset_get_names();
 #endif
 #ifdef __APPLE__
         case HB_VCODEC_VT_H264:
@@ -4087,6 +4082,63 @@ void hb_limit_rational64( int64_t *x, int64_t *y, int64_t num, int64_t den, int6
     }
     *x = num;
     *y = den;
+}
+
+/**********************************************************************
+ * hb_mem
+ **********************************************************************
+ * Generic memory block, growable, optionally zeroed on (re)alloc.
+ *********************************************************************/
+
+int hb_mem_alloc_aligned(hb_mem_t *m, size_t bytes, int zero, int align)
+{
+    // Alignment must be a power of two
+    if (align < 0 || (align & (align - 1)) != 0)
+    {
+        return 0;
+    }
+
+    // No-op where current memory block size is large enough
+    if (m->size < bytes)
+    {
+        // Allocate new memory block and free the old one if necessary
+        void *base = malloc(bytes + align);
+        if (base == NULL)
+        {
+            return 0;
+        }
+        free(m->base);
+        m->base = base;
+        m->data = base;
+        m->size = bytes;
+
+        // Optionally adjust the data pointer for alignment
+        if (align > 0)
+        {
+            size_t offset = (align - (uintptr_t)base % align) % align;
+            m->data = (uint8_t*)base + offset;
+        }
+
+        // Optionally zero the newly allocated memory block
+        if (zero != 0)
+        {
+            memset(m->data, 0, bytes);
+        }
+    }
+    return 1;
+}
+
+int hb_mem_alloc(hb_mem_t *m, size_t bytes, int zero)
+{
+    return hb_mem_alloc_aligned(m, bytes, zero, 0);
+}
+
+void hb_mem_free(hb_mem_t *m)
+{
+    free(m->base);
+    m->base = NULL;
+    m->data = NULL;
+    m->size = 0;
 }
 
 /**********************************************************************

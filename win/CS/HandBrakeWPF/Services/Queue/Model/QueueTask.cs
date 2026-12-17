@@ -12,6 +12,8 @@ namespace HandBrakeWPF.Services.Queue.Model
     using System;
     using System.Text.Json.Serialization;
 
+    using HandBrakeWPF.Model.Audio;
+    using HandBrakeWPF.Model.Subtitles;
     using HandBrakeWPF.Services.Presets.Model;
     using HandBrakeWPF.Services.Scan.Model;
     using HandBrakeWPF.Utilities;
@@ -43,13 +45,15 @@ namespace HandBrakeWPF.Services.Queue.Model
             this.Id = string.Format("{0}.{1}", GeneralUtilities.ProcessId, id);
         }
 
-        public QueueTask(EncodeTask task, string scannedSourcePath, Preset currentPreset, bool isPresetModified, Title selectedTitle)
+        public QueueTask(EncodeTask task, string scannedSourcePath, Preset currentPreset, bool isPresetModified, Title selectedTitle, AudioBehaviours audioBehaviours, SubtitleBehaviours subtitleBehaviours)
         {
             this.SourceTitleInfo = selectedTitle;
             this.Task = task;
             this.Task.KeepDuplicateTitles = selectedTitle.KeepDuplicateTitles;
             this.Status = QueueItemStatus.Waiting;
             this.ScannedSourcePath = scannedSourcePath;
+            this.AudioBehaviours = audioBehaviours;
+            this.SubtitleBehaviours = subtitleBehaviours;
             if (currentPreset != null)
             {
                 this.presetKey = currentPreset.Name;
@@ -113,6 +117,10 @@ namespace HandBrakeWPF.Services.Queue.Model
         }
 
         public EncodeTask Task { get; set; }
+
+        public AudioBehaviours AudioBehaviours { get; set; }
+
+        public SubtitleBehaviours SubtitleBehaviours { get; set; }
 
         public QueueStats Statistics { get; set; }
 

@@ -177,5 +177,35 @@ namespace HandBrake.Interop.Interop.Interfaces.Model.Encoders
         public bool IsVP9 => this.ShortName.Contains("VP9", StringComparison.InvariantCultureIgnoreCase);
         public bool IsHardwareEncoder => this.IsNVEnc || this.IsMediaFoundation || this.IsVCN || this.IsQuickSync;
         public bool IsFFV1 => this.ShortName.Contains("ffv1", StringComparison.InvariantCultureIgnoreCase);
+
+        protected bool Equals(HBVideoEncoder other)
+        {
+            return this.Id == other.Id && this.ShortName == other.ShortName;
+        }
+
+        public override bool Equals(object obj)
+        {
+            if (obj is null)
+            {
+                return false;
+            }
+
+            if (ReferenceEquals(this, obj))
+            {
+                return true;
+            }
+
+            if (obj.GetType() != this.GetType())
+            {
+                return false;
+            }
+
+            return this.Equals((HBVideoEncoder)obj);
+        }
+
+        public override int GetHashCode()
+        {
+            return HashCode.Combine(this.Id, this.ShortName);
+        }
     }
 }

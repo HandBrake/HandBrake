@@ -10,7 +10,6 @@
 #ifndef HANDBRAKE_ENCX264_H
 #define HANDBRAKE_ENCX264_H
 
-#include "x264.h"
 #include "handbrake/h264_common.h"
 
 /* x264 preferred option names (left) and synonyms (right).
@@ -42,24 +41,8 @@ static const char * const hb_x264_encopt_synonyms[][2] =
     { NULL,             NULL,              },
 };
 
-typedef struct x264_api_s
-{
-    int     bit_depth;
-    void    (*param_default)(x264_param_t*);
-    int     (*param_default_preset)(x264_param_t*, const char*, const char*);
-    int     (*param_apply_profile)(x264_param_t*, const char*);
-    void    (*param_apply_fastfirstpass)(x264_param_t*);
-    int     (*param_parse)(x264_param_t*, const char*, const char*);
-    x264_t* (*encoder_open)(x264_param_t*);
-    int     (*encoder_headers)(x264_t*, x264_nal_t**, int*);
-    int     (*encoder_encode)(x264_t*, x264_nal_t**, int*,
-                              x264_picture_t*, x264_picture_t*);
-    int     (*encoder_delayed_frames)(x264_t*);
-    void    (*encoder_close)(x264_t*);
-    void    (*picture_init)(x264_picture_t*);
-} x264_api_t;
-
-void               hb_x264_global_init(void);
-const x264_api_t * hb_x264_api_get(int bit_depth);
+void hb_x264_global_init(void);
+int hb_x264_is_encoder_available(int bit_depth);
+const char * const * hb_x264_preset_get_names(void);
 
 #endif // HANDBRAKE_ENCX264_H

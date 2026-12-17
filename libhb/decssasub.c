@@ -60,6 +60,11 @@ static int extradataInit( hb_work_private_t * pv )
     {
         hb_set_extradata(&pv->subtitle->extradata, st->codecpar->extradata, st->codecpar->extradata_size);
     }
+    else
+    {
+        hb_error("SSA demux found emtpy extradata");
+        return 1;
+    }
     return 0;
 }
 

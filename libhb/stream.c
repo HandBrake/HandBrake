@@ -5930,6 +5930,12 @@ static void add_ffmpeg_subtitle( hb_title_t *title, hb_stream_t *stream, int id 
             subtitle->config.dest = PASSTHRUSUB;
             subtitle->codec       = WORK_DECAVSUB;
             subtitle->codec_param = codecpar->codec_id;
+            if (codecpar->extradata == NULL)
+            {
+                hb_log("add_ffmpeg_subtitle: invalid SSASUB extradata");
+                free(subtitle);
+                return;
+            }
             break;
         case AV_CODEC_ID_HDMV_PGS_SUBTITLE:
             subtitle->format      = PICTURESUB;
