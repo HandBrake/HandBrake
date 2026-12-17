@@ -181,6 +181,12 @@ CFStringRef hb_cv_colr_pri_xlat(int color_prim)
             return kCMFormatDescriptionColorPrimaries_EBU_3213;
         case HB_COLR_PRI_SMPTEC:
             return kCMFormatDescriptionColorPrimaries_SMPTE_C;
+        case HB_COLR_PRI_SMPTE431:
+            return kCMFormatDescriptionColorPrimaries_DCI_P3;
+        case HB_COLR_PRI_SMPTE432:
+            return kCMFormatDescriptionColorPrimaries_P3_D65;
+        case HB_COLR_PRI_JEDEC_P22:
+            return kCMFormatDescriptionColorPrimaries_P22;
         default:
             return NULL;
     }

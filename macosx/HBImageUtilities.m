@@ -128,6 +128,18 @@ CGColorSpaceRef copyColorSpace(int primaries, int transfer, int matrix)
             primariesValue = kCVImageBufferColorPrimaries_ITU_R_2020;
             break;
 
+        case HB_COLR_PRI_SMPTE431:
+            primariesValue = kCVImageBufferColorPrimaries_DCI_P3;
+            break;
+
+        case HB_COLR_PRI_SMPTE432:
+            primariesValue = kCVImageBufferColorPrimaries_P3_D65;
+            break;
+
+        case HB_COLR_PRI_JEDEC_P22:
+            primariesValue = kCVImageBufferColorPrimaries_P22;
+            break;
+
         case HB_COLR_PRI_BT709:
         default:
             primariesValue = kCVImageBufferColorPrimaries_ITU_R_709_2;
