@@ -44,6 +44,8 @@ namespace HandBrakeWPF.Model.Audio
         private IEnumerable<HBMixdown> mixdowns;
         private HBAudioEncoder fallbackEncoder;
 
+        public AudioBehaviourTrack() : this(HandBrakeEncoderHelpers.GetAudioEncoder(HBAudioEncoder.AvAac)) { }
+
         /// <summary>
         /// Initializes a new instance of the <see cref="AudioBehaviourTrack"/> class. 
         /// </summary>
