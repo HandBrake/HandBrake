@@ -568,7 +568,9 @@ namespace HandBrakeWPF.Properties {
         ///
         ///{source_path} - In the same folder as the source path (if possible)
         ///{source_folder_name} – The name of the directory that the source file is in, without the full path.
-        ///{source} - The name of the source file..
+        ///{source} - The name of the source file.
+        ///{date} - The current date, using the selected date format.
+        ///{time} - The current time (HH-mm)..
         /// </summary>
         public static string OptionsView_DestinationReplacementOptions {
             get {
