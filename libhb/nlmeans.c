@@ -127,6 +127,7 @@ typedef struct
     hb_buffer_t *out;
     hb_mem_t pixelsum;
     hb_mem_t integral;
+    int error;
 } nlmeans_thread_arg_t;
 
 struct hb_filter_private_s
@@ -149,16 +150,16 @@ struct hb_filter_private_s
 
     NLMeansFunctions functions;
 
-    void (*nlmeans_alloc)(const void *src,
+    int  (*nlmeans_alloc)(const void *src,
                           const int src_w,
                           const int src_s,
                           const int src_h,
                           BorderedPlane *dst,
                           const int border);
-    void (*nlmeans_prefilter)(BorderedPlane *src, const int filter_type);
+    int  (*nlmeans_prefilter)(BorderedPlane *src, const int filter_type);
     void (*nlmeans_deborder)(const BorderedPlane *src, void *in_dst,
                                 const int w, const int s, const int h);
-    void (*nlmeans_plane)(NLMeansFunctions *functions,
+    int  (*nlmeans_plane)(NLMeansFunctions *functions,
                                     Frame *frame,
                                     int slot,
                                     int frame_pool_size,
@@ -186,6 +187,8 @@ struct hb_filter_private_s
     int         frame_pool_head;   // slot index of the oldest buffered frame
     int         frame_pool_count;  // number of frames currently buffered
 
+    int error;
+
     taskset_t   taskset;
     nlmeans_thread_arg_t ** thread_data;
 
@@ -200,6 +203,19 @@ static int nlmeans_work(hb_filter_object_t *filter,
 static void nlmeans_close(hb_filter_object_t *filter);
 
 static void nlmeans_filter_work(void *thread_args_v);
+
+static inline void nlmeans_fail_job(hb_filter_private_t *pv)
+{
+    hb_job_t *job = pv->input.job;
+    if (job != NULL && job->done_error != NULL)
+    {
+        *job->done_error = HB_ERROR_UNKNOWN;
+    }
+    if (job != NULL && job->die != NULL)
+    {
+        *job->die = 1;
+    }
+}
 
 static const char nlmeans_template[] =
     "y-strength=^"HB_FLOAT_REG"$:y-origin-tune=^"HB_FLOAT_REG"$:"
@@ -424,6 +440,11 @@ static int nlmeans_init(hb_filter_object_t *filter,
     }
 
     pv->thread_data = malloc(pv->threads * sizeof(nlmeans_thread_arg_t*));
+    if (pv->thread_data == NULL)
+    {
+        hb_error("nlmeans: malloc failed");
+        goto fail;
+    }
     if (taskset_init(&pv->taskset, "nlmeans_filter", pv->threads,
                      sizeof(nlmeans_thread_arg_t), nlmeans_filter_work) == 0)
     {
@@ -448,6 +469,17 @@ static int nlmeans_init(hb_filter_object_t *filter,
     return 0;
 
 fail:
+    if (pv->frame != NULL)
+    {
+        for (int ii = 0; ii < pv->frame_pool_size; ii++)
+        {
+            for (int c = 0; c < 3; c++)
+            {
+                hb_lock_close(&pv->frame[ii].plane[c].mutex);
+            }
+        }
+        free(pv->frame);
+    }
     taskset_fini(&pv->taskset);
     free(pv->thread_data);
     free(pv);
@@ -515,24 +547,39 @@ static void nlmeans_filter_work(void *thread_args_v)
     int segment = thread_data->arg.segment;
     const int slot = (pv->frame_pool_head + segment) % pv->frame_pool_size;
     Frame *frame = &pv->frame[slot];
+    thread_data->out = NULL;
 
     hb_buffer_t *buf;
     buf = hb_frame_buffer_init(pv->output.pix_fmt,
                                frame->width, frame->height);
+    if (buf == NULL)
+    {
+        hb_error("nlmeans: hb_frame_buffer_init failed");
+        thread_data->error = 1;
+        return;
+    }
     buf->f.color_prim      = pv->output.color_prim;
     buf->f.color_transfer  = pv->output.color_transfer;
     buf->f.color_matrix    = pv->output.color_matrix;
     buf->f.color_range     = pv->output.color_range ;
     buf->f.chroma_location = pv->output.chroma_location;
 
-
     NLMeansFunctions *functions = &pv->functions;
 
     for (int c = 0; c < 3; c++)
     {
+        if (frame->plane[c].image == NULL)
+        {
+            // Previous memory allocation failed; skip plane
+            continue;
+        }
         if (pv->prefilter[c] & NLMEANS_PREFILTER_MODE_PASSTHRU)
         {
-            pv->nlmeans_prefilter(&frame->plane[c], pv->prefilter[c]);
+            if (!pv->nlmeans_prefilter(&frame->plane[c], pv->prefilter[c]))
+            {
+                thread_data->error = 1;
+                break;
+            }
             pv->nlmeans_deborder(&frame->plane[c], buf->plane[c].data,
                                  buf->plane[c].width, buf->plane[c].stride / pv->bps,
                                  buf->plane[c].height);
@@ -547,7 +594,7 @@ static void nlmeans_filter_work(void *thread_args_v)
         }
 
         // Process current plane
-        pv->nlmeans_plane(functions,
+        if (!pv->nlmeans_plane(functions,
                           pv->frame,
                           slot,
                           pv->frame_pool_size,
@@ -565,14 +612,25 @@ static void nlmeans_filter_work(void *thread_args_v)
                           pv->weight_table_index_factor[c],
                           pv->weight_table_diff2_max[c],
                           &thread_data->pixelsum,
-                          &thread_data->integral);
+                          &thread_data->integral))
+        {
+            thread_data->error = 1;
+            break;
+        }
     }
-    hb_buffer_copy_props(buf, pv->frame[slot].buf);
-    hb_buffer_close(&pv->frame[slot].buf);
-    thread_data->out = buf;
+    if (thread_data->error)
+    {
+        hb_buffer_close(&buf);
+    }
+    else
+    {
+        hb_buffer_copy_props(buf, pv->frame[slot].buf);
+        hb_buffer_close(&pv->frame[slot].buf);
+        thread_data->out = buf;
+    }
 }
 
-static void nlmeans_add_frame(hb_filter_private_t *pv, hb_buffer_t *buf)
+static int nlmeans_add_frame(hb_filter_private_t *pv, hb_buffer_t *buf)
 {
     const int slot = (pv->frame_pool_head + pv->frame_pool_count) % pv->frame_pool_size;
 
@@ -580,20 +638,34 @@ static void nlmeans_add_frame(hb_filter_private_t *pv, hb_buffer_t *buf)
     {
         // Extend copy of plane with extra border and place in buffer
         const int border = ((pv->patch_size[c] + 2) / 2 + 15) / 16 * 16;
-        pv->nlmeans_alloc(buf->plane[c].data,
-                          buf->plane[c].width,
-                          buf->plane[c].stride / pv->bps,
-                          buf->plane[c].height,
-                          &pv->frame[slot].plane[c],
-                          border);
+        if (!pv->nlmeans_alloc(buf->plane[c].data,
+                               buf->plane[c].width,
+                               buf->plane[c].stride / pv->bps,
+                               buf->plane[c].height,
+                               &pv->frame[slot].plane[c],
+                               border))
+        {
+            hb_error("nlmeans: memory allocation failed for plane %d", c);
+            return 0;
+        }
     }
+
+    // Release any props buffer left pending on a reused slot
+    hb_buffer_close(&pv->frame[slot].buf);
+
     pv->frame[slot].width = buf->f.width;
     pv->frame[slot].height = buf->f.height;
     pv->frame[slot].fmt = buf->f.fmt;
     pv->frame[slot].buf = hb_buffer_init(0);
+    if (pv->frame[slot].buf == NULL)
+    {
+        hb_error("nlmeans: hb_buffer_init failed");
+        return 0;
+    }
     hb_buffer_copy_props(pv->frame[slot].buf, buf);
 
     pv->frame_pool_count++;
+    return 1;
 }
 
 static hb_buffer_t * nlmeans_filter(hb_filter_private_t *pv)
@@ -616,6 +688,11 @@ static hb_buffer_t * nlmeans_filter(hb_filter_private_t *pv)
     hb_buffer_list_clear(&list);
     for (int t = 0; t < pv->threads; t++)
     {
+        if (pv->thread_data[t]->error)
+        {
+            hb_error("nlmeans: taskset worker error for thread %d", t);
+            pv->error = 1;
+        }
         hb_buffer_list_append(&list, pv->thread_data[t]->out);
     }
     return hb_buffer_list_clear(&list);
@@ -626,13 +703,19 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
     hb_buffer_list_t list;
 
     hb_buffer_list_clear(&list);
-    for (int f = 0; f < pv->frame_pool_count; f++)
+    for (int f = 0; f < pv->frame_pool_count && !pv->error; f++)
     {
         const int slot = (pv->frame_pool_head + f) % pv->frame_pool_size;
         Frame *frame = &pv->frame[slot];
         hb_buffer_t *buf;
         buf = hb_frame_buffer_init(pv->output.pix_fmt,
                                    frame->width, frame->height);
+        if (buf == NULL)
+        {
+            hb_error("nlmeans: hb_frame_buffer_init failed");
+            pv->error = 1;
+            break;
+        }
         buf->f.color_prim      = pv->output.color_prim;
         buf->f.color_transfer  = pv->output.color_transfer;
         buf->f.color_matrix    = pv->output.color_matrix;
@@ -643,9 +726,19 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
 
         for (int c = 0; c < 3; c++)
         {
+            if (frame->plane[c].image == NULL)
+            {
+                // Previous memory allocation failed; skip plane
+                continue;
+            }
             if (pv->prefilter[c] & NLMEANS_PREFILTER_MODE_PASSTHRU)
             {
-                pv->nlmeans_prefilter(&frame->plane[c], pv->prefilter[c]);
+                if (!pv->nlmeans_prefilter(&frame->plane[c], pv->prefilter[c]))
+                {
+                    hb_error("nlmeans: prefilter failed for plane %d", c);
+                    pv->error = 1;
+                    break;
+                }
                 pv->nlmeans_deborder(&frame->plane[c], buf->plane[c].data,
                                        buf->plane[c].width, buf->plane[c].stride / pv->bps,
                                        buf->plane[c].height);
@@ -665,7 +758,7 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
                 nframes = pv->nframes[c];
             }
             // Process current plane
-            pv->nlmeans_plane(functions,
+            if (!pv->nlmeans_plane(functions,
                               pv->frame,
                               slot,
                               pv->frame_pool_size,
@@ -683,7 +776,17 @@ static hb_buffer_t * nlmeans_filter_flush(hb_filter_private_t *pv)
                               pv->weight_table_index_factor[c],
                               pv->weight_table_diff2_max[c],
                               &pv->pixelsum,
-                              &pv->integral);
+                              &pv->integral))
+            {
+                hb_error("nlmeans: processing failed for plane %d", c);
+                pv->error = 1;
+                break;
+            }
+        }
+        if (pv->error)
+        {
+            hb_buffer_close(&buf);
+            break;
         }
         hb_buffer_copy_props(buf, frame->buf);
         hb_buffer_close(&frame->buf);
@@ -699,6 +802,12 @@ static int nlmeans_work(hb_filter_object_t *filter,
     hb_filter_private_t *pv = filter->private_data;
     hb_buffer_t *in = *buf_in;
 
+    if (pv->error)
+    {
+        nlmeans_fail_job(pv);
+        return HB_FILTER_FAILED;
+    }
+
     if (in->s.flags & HB_BUF_FLAG_EOF)
     {
         hb_buffer_list_t list;
@@ -706,6 +815,12 @@ static int nlmeans_work(hb_filter_object_t *filter,
 
         // Flush buffered frames
         buf = nlmeans_filter_flush(pv);
+        if (pv->error)
+        {
+            hb_buffer_close(&buf);
+            nlmeans_fail_job(pv);
+            return HB_FILTER_FAILED;
+        }
         hb_buffer_list_set(&list, buf);
 
         // And terminate the buffer list with a EOF buffer
@@ -716,8 +831,19 @@ static int nlmeans_work(hb_filter_object_t *filter,
         return HB_FILTER_DONE;
     }
 
-    nlmeans_add_frame(pv, in);
+    if (!nlmeans_add_frame(pv, in))
+    {
+        pv->error = 1;
+        nlmeans_fail_job(pv);
+        return HB_FILTER_FAILED;
+    }
     *buf_out = nlmeans_filter(pv);
+    if (pv->error)
+    {
+        hb_buffer_close(buf_out);
+        nlmeans_fail_job(pv);
+        return HB_FILTER_FAILED;
+    }
 
     return HB_FILTER_OK;
 }
