@@ -1,54 +1,85 @@
-__deps__ := X265_8 X265_10 X265_12
-$(eval $(call import.MODULE.defs,X265,x265,$(__deps__)))
+$(eval $(call import.MODULE.defs,X265,x265))
 $(eval $(call import.CONTRIB.defs,X265))
 
 X265.FETCH.url     = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/x265_4.4.tar.gz
 X265.FETCH.url    += https://github.com/Multicorewareinc/x265/releases/download/4.4/x265_4.4.tar.gz
 X265.FETCH.sha256  = b33b181351b004994cc02a92b4d24f389c2d666caf5edb8a96a43422e0989aee
 
-# Silence "warning: overriding recipe for target" messages
-X265.FETCH.target =
+X265.BUILD8.dir  = $(X265.EXTRACT.dir/)build/8bit
+X265.BUILD10.dir = $(X265.EXTRACT.dir/)build/10bit
+X265.BUILD12.dir = $(X265.EXTRACT.dir/)build/12bit
+X265.COMBINED.dir = $(X265.EXTRACT.dir/)combined
+X265.COMBINED.lib = $(X265.COMBINED.dir)/libx265merged.a
 
-X265.INSTALL.args.dir = -j 1 -C $(X265.BUILD.dir)/8bit install;
-X265.INSTALL.extra = $(CP.exe) $(X265.BUILD.dir)/libx265.a $(CONTRIB.build/)lib
-X265.INSTALL.args = !make @dir !extra
+X265.CMAKE.common = \
+    -DCMAKE_INSTALL_PREFIX=$(call fn.ABSOLUTE,$(CONTRIB.build/)) \
+    -DENABLE_SHARED=OFF \
+    -DCMAKE_HOST_SYSTEM="$(X265.CONFIGURE.build)"
 
-X265.UNINSTALL.dir = $(X265.BUILD.dir)/8bit
-
-X265.CLEAN.make = $(RM.exe) -rf
-X265.CLEAN.args.dir = cd $(1);
-X265.CLEAN.extra = libx265.a
-X265.CLEAN.args = @dir !make !extra
-
-## find CMakeLists.txt
-X265.CONFIGURE.extra += "$(call fn.ABSOLUTE,$(X265.EXTRACT.dir/)source/)"
-
-## optional static libs need to be marked
-X265.OSL.libs  = x265
-X265.OSL.files = $(foreach i,$(X265.OSL.libs),$(call fn.ABSOLUTE,$(CONTRIB.build/)lib/lib$(i).a))
-
-# Override operations that are not needed
-X265.FETCH =
-X265.VERIFY = $(TOUCH.exe) $@
-X265.EXTRACT = $(TOUCH.exe) $@
-X265.PATCH = $(TOUCH.exe) $@
-X265.CONFIGURE = $(TOUCH.exe) $@
-X265.BUILD = $(TOUCH.exe) $@
-
-X265.SOURCE.libs = \
-	$(X265.BUILD.dir)/8bit/libx265_main.a \
-	$(X265.BUILD.dir)/10bit/libx265_main10.a \
-	$(X265.BUILD.dir)/12bit/libx265_main12.a
-
-ifeq (1-mingw,$(HOST.cross)-$(HOST.system))
-    X265.O.ext = .obj
-else
-    X265.O.ext = .o
+ifneq (1,$(FEATURE.numa))
+    X265.CMAKE.common += -DENABLE_LIBNUMA=OFF
 endif
 
-define X265.LINK
-    for a in $(X265.SOURCE.libs); do \
-        ($(RM.exe) -rf "$$a"_o && $(MKDIR.exe) -p "$$a"_o && $(AR.exe) x "$$a" && $(MV.exe) *$(X265.O.ext) "$$a"_o && $(AR.exe) cq $@ "$$a"_o/*$(X265.O.ext)); \
-    done
-    $(RANLIB.exe) $@
-endef
+ifeq (size-aggressive,$(GCC.O))
+    X265.CMAKE.common += -DCMAKE_CXX_FLAGS_MINSIZEREL="-Oz -DNDEBUG" -DCMAKE_C_FLAGS_MINSIZEREL="-Oz -DNDEBUG"
+endif
+
+ifeq (darwin,$(HOST.system))
+    X265.CMAKE.common += -DCMAKE_OSX_ARCHITECTURES=$(HOST.machine)
+endif
+
+ifeq ($(GCC.O),$(filter $(GCC.O),size size-aggressive))
+    X265.CMAKE.common += -DCMAKE_BUILD_TYPE=MinSizeRel
+else
+    ifneq (none,$(X265.GCC.g))
+        X265.CMAKE.common += -DCMAKE_BUILD_TYPE=Debug
+    else
+        X265.CMAKE.common += -DCMAKE_BUILD_TYPE=Release
+    endif
+endif
+
+ifeq (on,$(GCC.lto))
+    X265.CMAKE.common += -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=TRUE
+else ifeq (thin,$(GCC.lto))
+    X265.CMAKE.common += -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=TRUE -DCMAKE_LTO_THIN=TRUE
+else ifeq (off,$(GCC.lto))
+    X265.CMAKE.common += -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=FALSE
+endif
+
+X265.CMAKE.common  += -DCMAKE_HOST_SYSTEM="$(X265.CONFIGURE.host)"
+ifeq (1,$(HOST.cross))
+    ifeq (mingw,$(HOST.system))
+        X265.CMAKE.common += -DWIN32=ON
+        X265.CMAKE.common += -DCMAKE_SYSTEM_NAME=Windows
+        X265.CMAKE.common += -DCMAKE_C_COMPILER=$(X265.GCC.gcc)
+        X265.CMAKE.common += -DCMAKE_CXX_COMPILER=$(X265.GCC.gxx)
+        X265.CMAKE.common += -DCMAKE_RC_COMPILER=$(HOST.cross.prefix)windres
+        X265.CMAKE.common += -DCMAKE_HOST_SYSTEM="$(X265.CONFIGURE.host)"
+    endif
+    X265.CMAKE.common += -DCMAKE_SYSTEM_PROCESSOR=$(HOST.machine)
+endif
+
+## find CMakeLists.txt
+X265.CMAKE.common += "$(X265.EXTRACT.dir/)source/"
+
+X265.CMAKE.10bit = $(X265.CMAKE.common) \
+                   -DENABLE_CLI=OFF \
+                   -DHIGH_BIT_DEPTH=ON \
+                   -DEXPORT_C_API=OFF \
+                   -DCMAKE_ASM_NASM_FLAGS=-w-macro-params-legacy
+
+X265.CMAKE.12bit = $(X265.CMAKE.common) \
+                   -DENABLE_CLI=OFF \
+                   -DHIGH_BIT_DEPTH=ON \
+                   -DEXPORT_C_API=OFF \
+                   -DMAIN12=ON \
+                   -DCMAKE_ASM_NASM_FLAGS=-w-macro-params-legacy
+
+X265.CMAKE.8bit = $(X265.CMAKE.common) \
+                   -DENABLE_CLI=OFF \
+                   -DHIGH_BIT_DEPTH=OFF \
+                   -DEXTRA_LIB="$(X265.BUILD.dir)/10bit/libx265.a;$(X265.BUILD.dir)/12bit/libx265.a" \
+				   -DEXTRA_LINK_FLAGS=-L. \
+                   -DLINKED_10BIT=ON \
+                   -DLINKED_12BIT=ON \
+                   -DCMAKE_ASM_NASM_FLAGS=-w-macro-params-legacy
