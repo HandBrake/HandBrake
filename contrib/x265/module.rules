@@ -1,7 +1,50 @@
 $(eval $(call import.MODULE.rules,X265))
 $(eval $(call import.CONTRIB.rules,X265))
 
-$(X265.BUILD.dir)/libx265.a: $(X265.deps) $(X265.BUILD.target)
-	$(X265.LINK)
+$(X265.CONFIGURE.target): | $(dir $(X265.CONFIGURE.target))
+	$(RM.exe) -rf $(X265.BUILD10.dir) $(X265.BUILD12.dir) $(X265.BUILD8.dir)
+	$(MKDIR.exe) -p $(X265.BUILD10.dir) $(X265.BUILD12.dir) $(X265.BUILD8.dir)
+	$(X265.CONFIGURE.env) $(CMAKE.exe) \
+		-S "$(call fn.ABSOLUTE,$(X265.EXTRACT.dir/)source/)" \
+		-B $(X265.BUILD10.dir) \
+		$(X265.CMAKE.10bit)
+	$(X265.CONFIGURE.env) $(CMAKE.exe) \
+		-S "$(call fn.ABSOLUTE,$(X265.EXTRACT.dir/)source/)" \
+		-B $(X265.BUILD12.dir) \
+		$(X265.CMAKE.12bit)
+	$(X265.CONFIGURE.env) $(CMAKE.exe) \
+		-S "$(call fn.ABSOLUTE,$(X265.EXTRACT.dir/)source/)" \
+		-B $(X265.BUILD8.dir) \
+		$(X265.CMAKE.8bit)
+	$(TOUCH.exe) $@
 
-$(X265.INSTALL.target): $(X265.BUILD.dir)/libx265.a
+$(X265.BUILD.target): $(X265.CONFIGURE.target)
+	$(CMAKE.exe) --build $(X265.BUILD10.dir) -j1
+	$(CMAKE.exe) --build $(X265.BUILD12.dir) -j1
+	$(CMAKE.exe) --build $(X265.BUILD8.dir) -j1
+	$(TOUCH.exe) $@
+
+$(X265.INSTALL.target): $(X265.BUILD.target)
+	$(CMAKE.exe) --install $(X265.BUILD10.dir)
+	$(CMAKE.exe) --install $(X265.BUILD12.dir)
+	$(CMAKE.exe) --install $(X265.BUILD8.dir)
+	$(TOUCH.exe) $@
+
+$(X265.COMBINED.lib): $(X265.BUILD.target)
+	$(RM.exe) -rf $(X265.COMBINED.dir)
+	$(MKDIR.exe) -p $(X265.COMBINED.dir)/p1 $(X265.COMBINED.dir)/p2 $(X265.COMBINED.dir)/p3
+	cd $(X265.COMBINED.dir)/p1 && $(AR.exe) -x "$(call fn.ABSOLUTE,$(X265.BUILD8.dir)/libx265.a)"
+	cd $(X265.COMBINED.dir)/p2 && $(AR.exe) -x "$(call fn.ABSOLUTE,$(X265.BUILD10.dir)/libx265.a)"
+	cd $(X265.COMBINED.dir)/p3 && $(AR.exe) -x "$(call fn.ABSOLUTE,$(X265.BUILD12.dir)/libx265.a)"
+ifeq (1-mingw,$(HOST.cross)-$(HOST.system))
+	$(AR.exe) cq $@ $(X265.COMBINED.dir)/p1/*.obj $(X265.COMBINED.dir)/p2/*.obj $(X265.COMBINED.dir)/p3/*.obj
+else
+	$(AR.exe) cq $@ $(X265.COMBINED.dir)/p1/*.o $(X265.COMBINED.dir)/p2/*.o $(X265.COMBINED.dir)/p3/*.o
+endif
+
+$(X265.INSTALL.target): $(X265.BUILD.target) $(X265.COMBINED.lib)
+	$(CMAKE.exe) --install $(X265.BUILD10.dir)
+	$(CMAKE.exe) --install $(X265.BUILD12.dir)
+	$(CMAKE.exe) --install $(X265.BUILD8.dir)
+	$(CP.exe) $(X265.COMBINED.lib) $(CONTRIB.build/)lib/libx265.a
+	$(TOUCH.exe) $@
