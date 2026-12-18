@@ -395,7 +395,8 @@ static const int vce_encoders[] =
     HB_VCODEC_FFMPEG_VCE_H264,
     HB_VCODEC_FFMPEG_VCE_H265,
     HB_VCODEC_FFMPEG_VCE_H265_10BIT,
-    HB_VCODEC_FFMPEG_VCE_AV1
+    HB_VCODEC_FFMPEG_VCE_AV1,
+    HB_VCODEC_INVALID
 };
 
 hb_hwaccel_t hb_hwaccel_amfdec =

@@ -555,7 +555,7 @@
             NSDictionary *newTrack = @{@"AudioEncoder": @(encoderShortName),
                                        @"AudioMixdown": @(mixdownShortName),
                                        @"AudioSamplerate": sampleRate,
-                                       @"AudioTrackQualityEnable": @(track.mode == HBAudioPresetEncoderModeQuality),
+                                       @"AudioTrackQualityEnable": @((BOOL)(track.mode == HBAudioPresetEncoderModeQuality)),
                                        @"AudioTrackQuality": @(track.quality),
                                        @"AudioBitrate": @(track.bitRate),
                                        @"AudioTrackDRCSlider": @(track.drc),
