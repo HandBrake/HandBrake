@@ -601,29 +601,45 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
         while (slist)
         {
             filename = g_file_peek_path(slist->data);
-            if (ghb_file_is_subtitle(filename))
+            if (filename != NULL)
             {
-                g_debug("Subtitle file dropped on window: %s", filename);
-                g_list_store_append(subtitle_files, slist->data);
+                if (ghb_file_is_subtitle(filename))
+                {
+                    g_debug("Subtitle file dropped on window: %s", filename);
+                    g_list_store_append(subtitle_files, slist->data);
+                }
+                else
+                {
+                    g_debug("Video file dropped on window: %s", filename);
+                    g_list_store_append(video_files, slist->data);
+                }
             }
             else
             {
-                g_debug("Video file dropped on window: %s", filename);
-                g_list_store_append(video_files, slist->data);
+                g_warning("Filename is NULL");
             }
             slist = slist->next;
         }
 
         if (g_list_model_get_n_items(G_LIST_MODEL(video_files)))
         {
-            ghb_dict_set_string(ud->prefs, "default_source", filename);
-            ghb_pref_save(ud->prefs, "default_source");
-            ghb_dvd_set_current(filename, ud);
+            if (filename != NULL)
+            {
+                ghb_dict_set_string(ud->prefs, "default_source", filename);
+                ghb_pref_save(ud->prefs, "default_source");
+                ghb_dvd_set_current(filename, ud);
+            }
             ghb_do_scan_list(ud, G_LIST_MODEL(video_files), 0, TRUE);
         }
-        else if (subtitle_files)
+        else if (g_list_model_get_n_items(G_LIST_MODEL(subtitle_files)))
         {
             ghb_add_subtitle_files(G_LIST_MODEL(subtitle_files), ud);
+        }
+        else
+        {
+            ghb_alert_dialog_show(GTK_MESSAGE_ERROR, _("Unsupported File Location"),
+                                  _("Network locations can't be opened by drag and drop. "
+                                    "Please use Open Source or mount the share locally."));
         }
         return TRUE;
     }
