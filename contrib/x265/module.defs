@@ -78,6 +78,7 @@ X265.CMAKE.12bit = $(X265.CMAKE.common) \
 X265.CMAKE.8bit = $(X265.CMAKE.common) \
                    -DENABLE_CLI=OFF \
                    -DHIGH_BIT_DEPTH=OFF \
+                   -DEXPORT_C_API=OFF \
                    -DEXTRA_LIB="$(X265.BUILD.dir)/10bit/libx265.a;$(X265.BUILD.dir)/12bit/libx265.a" \
 				   -DEXTRA_LINK_FLAGS=-L. \
                    -DLINKED_10BIT=ON \

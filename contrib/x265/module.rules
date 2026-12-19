@@ -19,9 +19,9 @@ $(X265.CONFIGURE.target): | $(dir $(X265.CONFIGURE.target))
 	$(TOUCH.exe) $@
 
 $(X265.BUILD.target): $(X265.CONFIGURE.target)
-	$(CMAKE.exe) --build $(X265.BUILD10.dir) -j1
-	$(CMAKE.exe) --build $(X265.BUILD12.dir) -j1
-	$(CMAKE.exe) --build $(X265.BUILD8.dir) -j1
+	$(CMAKE.exe) --build $(X265.BUILD10.dir)
+	$(CMAKE.exe) --build $(X265.BUILD12.dir)
+	$(CMAKE.exe) --build $(X265.BUILD8.dir)
 	$(TOUCH.exe) $@
 
 $(X265.INSTALL.target): $(X265.BUILD.target)
@@ -46,5 +46,6 @@ $(X265.INSTALL.target): $(X265.BUILD.target) $(X265.COMBINED.lib)
 	$(CMAKE.exe) --install $(X265.BUILD10.dir)
 	$(CMAKE.exe) --install $(X265.BUILD12.dir)
 	$(CMAKE.exe) --install $(X265.BUILD8.dir)
-	$(CP.exe) $(X265.COMBINED.lib) $(CONTRIB.build/)lib/libx265.a
+	$(CP.exe) $(X265.COMBINED.dir)/libx265merged.a $(CONTRIB.build/)lib/libx265.a
+	$(RANLIB.exe) $(CONTRIB.build/)lib/libx265.a
 	$(TOUCH.exe) $@
