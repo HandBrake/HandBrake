@@ -17,52 +17,58 @@ Download available from Microsoft:
 
 #### Video
 
-- Added video filters:
-    - Deband
-    - BM3D
-- Added Stereo 3D and spherical video mapping metadata passthru
-- Added H.264 10-bit (High10) encoder for Nvidia Blackwell GPUs 
-- Added Intel QSV VP9 (hardware) video encoder
-- Added AMD hardware decoding (experimental)
+- Fixed setting FFV1 sample aspect ratio (SAR) in bitstream
+- Fixed potential overflows and out-of-bounds reads for high bit depths in NLMeans video filter
+- Improved memory management and certain calculations in NLMeans video filter
+- Improved frame rate adjustment dropping algorithm to be more deterministic
 - Improved Intel QSV video encoding/decoding support
-- Reworked the frame dropping filter to be more deterministic
-- Fixed FFV1 SAR in bitstream
-- x265 MCSTF filter is disabled by default, it can be re-enabled with the mcstf=1 option
+- Disabled x265 MCSTF filter by default, can be re-enabled with the mcstf=1 option
+- Added Nvidia NVENC H.264 10-bit (High10) hardware accelerated encoder (Blackwell GPUs)
+- Added AV1 NVENC 2160p 4K preset
+- Added Intel QSV VP9 hardware accelerated video encoder
+- Added VP9 QSV 1080p30 preset
+- Added AMD VCN hardware decoding (experimental)
+- Added stereo 3D and spherical video mapping metadata passthru
+- Added additional x86 SSE optimizations to NLMeans video filter
+- Added video filters:
+  - BM3D denoiser
+  - Deband
 
 #### Audio
 
-- Added audio filters:
-    - Declick
-    - Declip
-    - FFT Denoiser
-    - NLMeans Denoiser
-    - Noise Gate
-    - Compressor
-    - Limiter
-    - Dialogue Enhance
-    - Headphone Crossfeed
-    - Stereo Widening
-    - Loudness Normalization
-- Added 3.0, 4.0, and quadrophonic mixdowns
-- Renamed "7.1 (5F/2R/LFE)" mixdown to "7.1 (SDDS)" (speaker layout used by Sony Dynamic Digital Sound)
-- Enabled 6.1/7.1 mixdowns for FFmpeg AAC audio encoder and 6.1 for fdk-aac
 - Fixed an issue when converting audio with channels set to "Unused"
 - Fixed audio trailing frames not being encoded
-- Fixed various sync issues
+- Fixed various audio sync issues
+- Renamed "7.1 (5F/2R/LFE)" mixdown to "7.1 (SDDS)" (speaker layout used by Sony Dynamic Digital Sound)
+- Enabled 6.1 and 7.1 mixdowns for FFmpeg AAC audio encoder
+- Enabled 6.1 mixdown for FDK AAC audio encoder
+- Added 3.0, 4.0, and quadrophonic mixdowns
+- Added audio filters:
+  - Declick
+  - Declip
+  - FFT Denoiser
+  - NLMeans Denoiser
+  - Noise Gate
+  - Compressor
+  - Limiter
+  - Dialogue Enhance
+  - Headphone Crossfeed
+  - Stereo Widening
+  - Loudness Normalization
 
 #### Subtitles
 
-- Improved the tx3g decoder
-- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
 - Fixed overlapping subtitles when the output container is set to MOV
-
-#### Build system
-
-- Added a `--sanitize` configure option
+- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
+- Improved tx3g decoder
 
 #### Command line interface
 
-- Added a `--no-stdin` option
+- Added `--no-stdin` option
+
+#### Build system
+
+- Added `--sanitize` configure option
 
 #### Third-party libraries
 
@@ -80,7 +86,7 @@ Download available from Microsoft:
   - libdovi 3.4.0 (Dolby Vision dynamic metadata)
   - libdvdread 7.1.1 (DVD decoding)
   - libiconv 1.19 (character encoding support)
-  - liblzma (xz) 5.8.4 (LZMA video decoding, e.g. TIFF)
+  - liblzma (xz) 5.8.5 (LZMA video decoding, e.g. TIFF)
   - libjpeg-turbo 3.2.1 (preview image compression)
   - libudfread 1.2.0 (Blu-ray UDF file system reading)
   - libvpx 1.17.0 (VP8/VP9 video encoding)
@@ -91,34 +97,35 @@ Download available from Microsoft:
 
 ### Linux
 
-  - Added a warning when the selected custom temporary directory is not available
-  - Enabled the advanced options UI for all encoders
-  - Fixed duration in summary section not being updated
-  - Minor miscellaneous fixes
-  - Updated existing and maintained locales
+- Fixed duration in summary section not being updated
+- Enabled the advanced options UI for all encoders
+- Added a warning when the selected custom temporary directory is not available
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
 
 ### Mac
 
-  - Added audio encoder quality base rate control UI
-  - Added a preference to set the default range selection in the UI
-  - Added a way to manually add a "Stop" action to the queue
-  - Added support for selecting audio filters per track
-  - Redesigned Filters Tab to accommodate new and future filters
-  - Enabled proper VideoToolbox VBV options on macOS 27 and later
-  - Enabled a new VideoToolbox "Constant Quality Factor" rate control mode on macOS 27
-  - Enabled Core Audio HE-AAC encoder quality based rate control
-  - Minor miscellaneous fixes 
-  - Updated existing and maintained locales
+- Enabled VideoToolbox "Constant Quality Factor" rate control mode on macOS 27 and later
+- Enabled proper VideoToolbox VBV options on macOS 27 and later
+- Enabled Core Audio HE-AAC encoder quality-based rate control
+- Added audio encoder quality-based rate control UI
+- Added a preference to set the default range selection
+- Added support for selecting audio filters per track
+- Added a way to manually add a "Stop" action to the queue
+- Redesigned Filters tab to accommodate new and future filters
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
 
 ### Windows
 
-  - Minor UI visual refresh including usability and accessibility changes throughout the entire UI
-  - Redesigned Filters Tab to accommodate new and future filters
-  - Added option for showing crop boundaries on the Preview Window
-  - Added support for NVEnc and NVDEC on Nvidia ARM devices
-  - Added support for selecting audio filters per track
-  - Minor miscellaneous fixes
-  - Updated existing and maintained locales
+- Minor visual refresh including usability and accessibility changes throughout the entire UI
+- Added option for showing crop boundaries on the Preview window
+- Added support for NVENC and NVDEC on Nvidia ARM devices
+- Added support for selecting audio filters per track
+- Redesigned Filters tab to accommodate new and future filters
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
+
 
 ## HandBrake 1.11.2
 
