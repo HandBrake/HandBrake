@@ -638,8 +638,7 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
         else
         {
             ghb_alert_dialog_show(GTK_MESSAGE_ERROR, _("Unsupported File Location"),
-                                  _("Network locations can't be opened by drag and drop. "
-                                    "Please use Open Source or mount the share locally."));
+                                  _("Only files on a local or mounted drive can be opened."));
         }
         return TRUE;
     }
