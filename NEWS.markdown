@@ -17,52 +17,58 @@ Download available from Microsoft:
 
 #### Video
 
-- Added video filters:
-    - Deband
-    - BM3D
-- Added Stereo 3D and spherical video mapping metadata passthru
-- Added H.264 10-bit (High10) encoder for Nvidia Blackwell GPUs 
-- Added Intel QSV VP9 (hardware) video encoder
-- Added AMD hardware decoding (experimental)
+- Fixed setting FFV1 sample aspect ratio (SAR) in bitstream
+- Fixed potential overflows and out-of-bounds reads for high bit depths in NLMeans video filter
+- Improved memory management and certain calculations in NLMeans video filter
+- Improved frame rate adjustment dropping algorithm to be more deterministic
 - Improved Intel QSV video encoding/decoding support
-- Reworked the frame dropping filter to be more deterministic
-- Fixed FFV1 SAR in bitstream
-- x265 MCSTF filter is disabled by default, it can be re-enabled with the mcstf=1 option
+- Disabled x265 MCSTF filter by default, can be re-enabled with the mcstf=1 option
+- Added Nvidia NVENC H.264 10-bit (High10) hardware accelerated encoder (Blackwell GPUs)
+- Added AV1 NVENC 2160p 4K preset
+- Added Intel QSV VP9 hardware accelerated video encoder
+- Added VP9 QSV 1080p30 preset
+- Added AMD VCN hardware decoding (experimental)
+- Added stereo 3D and spherical video mapping metadata passthru
+- Added additional x86 SSE optimizations to NLMeans video filter
+- Added video filters:
+  - BM3D denoiser
+  - Deband
 
 #### Audio
 
-- Added audio filters:
-    - Declick
-    - Declip
-    - FFT Denoiser
-    - NLMeans Denoiser
-    - Noise Gate
-    - Compressor
-    - Limiter
-    - Dialogue Enhance
-    - Headphone Crossfeed
-    - Stereo Widening
-    - Loudness Normalization
-- Added 3.0, 4.0, and quadrophonic mixdowns
-- Renamed "7.1 (5F/2R/LFE)" mixdown to "7.1 (SDDS)" (speaker layout used by Sony Dynamic Digital Sound)
-- Enabled 6.1/7.1 mixdowns for FFmpeg AAC audio encoder and 6.1 for fdk-aac
 - Fixed an issue when converting audio with channels set to "Unused"
 - Fixed audio trailing frames not being encoded
-- Fixed various sync issues
+- Fixed various audio sync issues
+- Renamed "7.1 (5F/2R/LFE)" mixdown to "7.1 (SDDS)" (speaker layout used by Sony Dynamic Digital Sound)
+- Enabled 6.1 and 7.1 mixdowns for FFmpeg AAC audio encoder
+- Enabled 6.1 mixdown for FDK AAC audio encoder
+- Added 3.0, 4.0, and quadrophonic mixdowns
+- Added audio filters:
+  - Declick
+  - Declip
+  - FFT Denoiser
+  - NLMeans Denoiser
+  - Noise Gate
+  - Compressor
+  - Limiter
+  - Dialogue Enhance
+  - Headphone Crossfeed
+  - Stereo Widening
+  - Loudness Normalization
 
 #### Subtitles
 
-- Improved the tx3g decoder
-- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
 - Fixed overlapping subtitles when the output container is set to MOV
-
-#### Build system
-
-- Added a `--sanitize` configure option
+- Fixed the SSA to tx3g conversion styles when subtitles lines overlap
+- Improved tx3g decoder
 
 #### Command line interface
 
-- Added a `--no-stdin` option
+- Added `--no-stdin` option
+
+#### Build system
+
+- Added `--sanitize` configure option
 
 #### Third-party libraries
 
@@ -80,7 +86,7 @@ Download available from Microsoft:
   - libdovi 3.4.0 (Dolby Vision dynamic metadata)
   - libdvdread 7.1.1 (DVD decoding)
   - libiconv 1.19 (character encoding support)
-  - liblzma (xz) 5.8.4 (LZMA video decoding, e.g. TIFF)
+  - liblzma (xz) 5.8.5 (LZMA video decoding, e.g. TIFF)
   - libjpeg-turbo 3.2.1 (preview image compression)
   - libudfread 1.2.0 (Blu-ray UDF file system reading)
   - libvpx 1.17.0 (VP8/VP9 video encoding)
@@ -91,31 +97,35 @@ Download available from Microsoft:
 
 ### Linux
 
-  - Minor miscellaneous fixes
-  - Updated existing and maintained locales
+- Fixed duration in summary section not being updated
+- Enabled the advanced options UI for all encoders
+- Added a warning when the selected custom temporary directory is not available
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
 
 ### Mac
 
-  - Added audio encoder quality base rate control UI
-  - Added a preference to set the default range selection in the UI
-  - Added a way to manually add a "Stop" action to the queue
-  - Added support for selecting audio filters per track
-  - Redesigned Filters Tab to accommodate new and future filters
-  - Enabled proper VideoToolbox VBV options on macOS 27 and later
-  - Enabled a new VideoToolbox "Constant Quality Factor" rate control mode on macOS 27
-  - Enabled Core Audio HE-AAC encoder quality based rate control
-  - Minor miscellaneous fixes 
-  - Updated existing and maintained locales
+- Enabled VideoToolbox "Constant Quality Factor" rate control mode on macOS 27 and later
+- Enabled proper VideoToolbox VBV options on macOS 27 and later
+- Enabled Core Audio HE-AAC encoder quality-based rate control
+- Added audio encoder quality-based rate control UI
+- Added a preference to set the default range selection
+- Added support for selecting audio filters per track
+- Added a way to manually add a "Stop" action to the queue
+- Redesigned Filters tab to accommodate new and future filters
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
 
 ### Windows
 
-  - Minor UI visual refresh including usability and accessibility changes throughout the entire UI
-  - Redesigned Filters Tab to accommodate new and future filters
-  - Added option for showing crop boundaries on the Preview Window
-  - Added support for NVEnc and NVDEC on Nvidia ARM devices
-  - Added support for selecting audio filters per track
-  - Minor miscellaneous fixes
-  - Updated existing and maintained locales
+- Minor visual refresh including usability and accessibility changes throughout the entire UI
+- Added option for showing crop boundaries on the Preview window
+- Added support for NVENC and NVDEC on Nvidia ARM devices
+- Added support for selecting audio filters per track
+- Redesigned Filters tab to accommodate new and future filters
+- Updated existing and maintained locales
+- Miscellaneous bug fixes and improvements
+
 
 ## HandBrake 1.11.2
 
@@ -168,7 +178,7 @@ Download available from Microsoft:
 
 #### Audio
 
-- Fixed a crash that could happen when scanning a PCM track in a DVD-Video or Blu-ray 
+- Fixed a crash that could happen when scanning a PCM track in a DVD-Video or Blu-ray
 
 #### Third-party libraries
 
@@ -466,7 +476,7 @@ Download available from Microsoft:
   - libdav1d 1.5.1 (AV1 video decoding)
   - HarfBuzz 10.2.0 (subtitles)
   - libjpeg-turbo 3.1.0 (preview image compression)
-  
+
 ### Windows
 
 - Fix an issue with the autoname function not updating when title is the only option (#6517)
@@ -675,14 +685,14 @@ Download available from Microsoft:
   - zlib 1.3.1 (general)
 - Removed libraries
   - libxml2
-  
+
 ### Linux
 
 - Migrated the UI to GTK 4
 - Added support for resursive file scan
 - Added support for drag/drop/multi-file scanning. (Including subtitle files)
 - Added --clear-queue and --auto-start-queue flags to the linux ui app.
-- Update the "Open Source" button to make the folder/batch mode more discoverable. 
+- Update the "Open Source" button to make the folder/batch mode more discoverable.
 - Refreshed app icons
 - Miscellaneous bug fixes and improvements
 - Updated existing translations
@@ -1237,7 +1247,7 @@ Download available from Microsoft:
 - Fixed a slight subtitle colour shift issue when using libass
 
 ### Mac
-- Fixed a build system errors that could cause failures linking libbluray 
+- Fixed a build system errors that could cause failures linking libbluray
 - Fixed incorrect documentation URL
 - Fixed a possible crash that can occur when applying a malformed preset.
 
@@ -1280,17 +1290,17 @@ Download available from Microsoft:
 
 ### Mac
 - Fix an issue where the Quality Slider was being ignored when using the VideoToolbox encoder. (#3751)
-- Fixed an issue where incompatible hardware presets could be selected. 
+- Fixed an issue where incompatible hardware presets could be selected.
 
 ### Windows
-- Windows UI builds are now available for ARM64 devices. 
+- Windows UI builds are now available for ARM64 devices.
 - Added upgrade notices to the installer welcome page advising of .NET Desktop Runtime 5 requirements and to complete existing queue. (#3693)
 - Added support for software rendering which can be enabled to workaround issues with Variable Refresh Rate and 3rd party software causing rendering corruption (#3755)
 - Added a new preference to define how the preset toolbar button renders the preset list. (#3697)
-- Fixed a crash which would prevent all user settings from loading in some circumstances. 
+- Fixed a crash which would prevent all user settings from loading in some circumstances.
 - Fixed "Reset Settings" button in preferences. Certain settings were not reset correctly. (#3726)
 - Fixed issues with the built-in updater that may cause it to fail to run the installer if the app was not running as admin.
-- Fixed an issue that required and app restart to apply changes to the max simultaneous encodes setting. 
+- Fixed an issue that required and app restart to apply changes to the max simultaneous encodes setting.
 - Fixed an issue with Audio Defaults fallback encoder quality/bitrate/mixdown settings would not display correct values (#3739)
 - Fixed an with QSV multi-instance support where multiple Intel GPU's are used.
 
@@ -1301,24 +1311,24 @@ Download available from Microsoft:
 
 #### General
 - The HandBrake engine is now 10 and 12bit capable. Please note that not all filters support 10 and 12 bits. Using an 8bit filter will cause the pipeline to run at 8bit. Please see the documentation for more information.
-- HDR10 metadata will be passed through from the source file if present. 
+- HDR10 metadata will be passed through from the source file if present.
 - Static Previews that are generated during file scans are now stored in compressed jpeg format (previously stored as YUV420).  Temporary disk space usage and disk writes are massively reduced. This uses libjpeg-turbo
 
 #### Filters
 - New Filter: Chroma Smooth
-- New Filter: Colourspace Selection. 
+- New Filter: Colourspace Selection.
 - New Filter: Support for QuickSync hardware accelerated Crop/Scale when using full path.
 
 #### Hardware Encoding
 
 - New Encoder: Media Foundation
-  - For Windows based ARM64 devices powered by Qualcomm Chipsets. 
+  - For Windows based ARM64 devices powered by Qualcomm Chipsets.
 - Updates to the AMD VCN encoder:
   - Quality tuning for VCN's constrained vbr rate control mode. Results are the same or better than cqp mode, and bit rate is much more predictable.
   - Included optimised H265 presets for 1080p and 4K content.
 - Updates to the Intel QuickSync encoder:
-  - Minor performance improvement by skipping VFR and Crop/Scale filters when they are not required. 
-  - Overhauled memory management including improved zero-copy support where software filters are not used which should also improve performance. 
+  - Minor performance improvement by skipping VFR and Crop/Scale filters when they are not required.
+  - Overhauled memory management including improved zero-copy support where software filters are not used which should also improve performance.
 
 #### Audio
 - MP2 Audio Passthru support.
@@ -1349,10 +1359,10 @@ Download available from Microsoft:
   - libvpx 1.10.0
   - x264 161 r3043
   - x265 3.5
-  - zimg and libjpeg-turbo are new dependencies. 
+  - zimg and libjpeg-turbo are new dependencies.
 
 ### General UI Updates (Applies to Windows, macOS and Linux)
-- The "Dimensions" tab has been redesigned. 
+- The "Dimensions" tab has been redesigned.
   - The Rotate and Flip filter has been moved from the filters tab.
   - Added support for padding
   - Added support to control the resolution limit.
@@ -1375,7 +1385,7 @@ Download available from Microsoft:
   - Added two menu items to quickly switch between titles
   - Improved undo/redo support
   - Drag & drop import/export support in the presets popover
-- Preference Updates: 
+- Preference Updates:
   - Added a preference to control whether the current edited preset should be re-applied when changing title
 - Improved Security Scoped Bookmarks management
 - Minor improvements and fixes for macOS 11
@@ -1388,24 +1398,24 @@ Download available from Microsoft:
 - Please note, the Windows UI now requires  "Microsoft .NET 5 Desktop Runtime"
 - Windows 10 is now the minimum version supported. The app will still run on Windows 7 and 8.1 however you will receive a message noting that it is not supported (twice) after which it will continue to run. Please note some functionality may not work correctly on these older operating systems and no support will be provided.
 - Process Isolation
-  - When enabled, any encodes that are started are run under a separate "handbrake.worker.exe" process. 
+  - When enabled, any encodes that are started are run under a separate "handbrake.worker.exe" process.
   - This protects the main UI from any crashes that could occur whilst processing a file and allows the queue to continue.
   - Multiple jobs can be run simultaneously to improve CPU utilisation on high core count systems.
 - Audio Tab
-  - Minor improvement to the usability of auto-passthru. To prevent confusion, the "auto-passhtru" audio "encoder" option is now only available on the defaults screen and not the main audio tab. 
+  - Minor improvement to the usability of auto-passthru. To prevent confusion, the "auto-passhtru" audio "encoder" option is now only available on the defaults screen and not the main audio tab.
 - Queue Improvements
-  - Restored lost "Stop" functionality in the new queue design that landed in 1.3. 
+  - Restored lost "Stop" functionality in the new queue design that landed in 1.3.
 - Presets
   - The legacy preset side panel has been removed. The presets button on the toolbar will now offer a "preset manager" and list the available for selection.
-  - The inline-preset view from 1.3 is now permanent. 
+  - The inline-preset view from 1.3 is now permanent.
 - Installer Improvements
-  - Existing NSIS installer: Option to create a shortcut for "all users" as the last step. 
+  - Existing NSIS installer: Option to create a shortcut for "all users" as the last step.
   - An MSI based installed (mostly for system-admins) is now available to allow for easier deployments. Feedback welcome.
-- Preference Updates: 
+- Preference Updates:
   - New Auto Name option: Always use the default path for each new source / title selected
-  - "Send File To" Arguments now supports "{source}" and "{destination}" replacement placeholders. 
-  - Added a preference to configure the "Pause on Low Battery" feature. 
-  - Check for Updates is now "opt-in" for new installs. 
+  - "Send File To" Arguments now supports "{source}" and "{destination}" replacement placeholders.
+  - Added a preference to configure the "Pause on Low Battery" feature.
+  - Check for Updates is now "opt-in" for new installs.
 - UI Performance: Optimisations to allow better performance when handling large sets of files (1000+)
 - Added new translations (levels of completeness vary):
   - Brazilian Portuguese
@@ -1855,7 +1865,7 @@ Download available from Microsoft:
 - Fixed Flatpak icon validation by reducing resolution to pass new restrictions
 - Fixed Flatpak accessing gvfs mounted filesystems by adding an additional access permission
 - Fixed display of special characters in preset names
-- Fixed exporting presets to sanitize system reserved characters 
+- Fixed exporting presets to sanitize system reserved characters
 - Miscellaneous bug fixes and improvements
 
 ### Mac
