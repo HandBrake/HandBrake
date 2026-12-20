@@ -91,6 +91,9 @@ Download available from Microsoft:
 
 ### Linux
 
+  - Added a warning when the selected custom temporary directory is not available
+  - Enabled the advanced options UI for all encoders
+  - Fixed duration in summary section not being updated
   - Minor miscellaneous fixes
   - Updated existing and maintained locales
 
