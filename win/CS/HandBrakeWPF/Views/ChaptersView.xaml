@@ -40,7 +40,7 @@
                         <Setter.Value>
                             <ControlTemplate TargetType="{x:Type GridViewColumnHeader}">
                                 <Border BorderBrush="{StaticResource Ui.ContrastLight}" BorderThickness="0,0,0,1" Margin="0,0,0,5">
-                                    <TextBlock Text="{TemplateBinding Content}" TextAlignment="Left" Margin="0,2,0,3" Style="{StaticResource sectionHeader}"
+                                    <TextBlock Text="{TemplateBinding Content}" TextAlignment="Left" Margin="10,2,0,3" Style="{StaticResource sectionHeader}"
                                                TextTrimming="CharacterEllipsis"/>
                                 </Border>
                             </ControlTemplate>
@@ -54,7 +54,7 @@
                     <GridViewColumn Header="" Width="10" />
                     <GridViewColumn Header="{x:Static Properties:Resources.ChaptersView_ChapterNumber}" Width="75" />
                     <GridViewColumn Header="{x:Static Properties:Resources.ChaptersView_Duration}" Width="83" />
-                    <GridViewColumn Header="{x:Static Properties:Resources.ChaptersView_ChapterName}" Width="Auto" />
+                    <GridViewColumn Header="{x:Static Properties:Resources.ChaptersView_ChapterName}" Width="120" />
                 </GridView>
             </ListView.View>
 
@@ -85,7 +85,7 @@
                             <ColumnDefinition Width="10" />
                             <ColumnDefinition Width="72" />
                             <ColumnDefinition Width="80" />
-                            <ColumnDefinition Width="166" />
+                            <ColumnDefinition Width="300" />
                         </Grid.ColumnDefinitions>
 
                         <TextBlock Grid.Column="1" Text="{Binding ChapterNumber}" HorizontalAlignment="Left" Margin="15,0,0,0" />
