@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25408" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="25509" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
     <dependencies>
         <deployment identifier="macosx"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25408"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="25509"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -60,7 +60,7 @@
                                 <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
                                 <color key="gridColor" name="gridColor" catalog="System" colorSpace="catalog"/>
                                 <tableColumns>
-                                    <tableColumn identifier="AutomaticTableColumnIdentifier.0" width="836" minWidth="40" maxWidth="1000" id="rXD-cf-j7A">
+                                    <tableColumn identifier="AutomaticTableColumnIdentifier.0" width="836" minWidth="40" maxWidth="3000" id="rXD-cf-j7A">
                                         <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border">
                                             <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="headerColor" catalog="System" colorSpace="catalog"/>
@@ -76,7 +76,7 @@
                                                 <rect key="frame" x="8" y="0.0" width="831" height="97"/>
                                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                 <subviews>
-                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="xUL-FP-bVw">
+                                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" translatesAutoresizingMaskIntoConstraints="NO" id="xUL-FP-bVw">
                                                         <rect key="frame" x="0.0" y="65" width="34" height="14"/>
                                                         <textFieldCell key="cell" controlSize="small" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="Filter" id="98d-bL-h2s">
                                                             <font key="font" metaFont="smallSystemBold"/>
@@ -107,7 +107,7 @@
                                                             <stackView distribution="fill" orientation="horizontal" alignment="firstBaseline" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="750" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="0or-yo-xZy">
                                                                 <rect key="frame" x="0.0" y="29" width="357" height="20"/>
                                                                 <subviews>
-                                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="KN9-FT-Wga">
+                                                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="KN9-FT-Wga">
                                                                         <rect key="frame" x="-2" y="0.0" width="48" height="17"/>
                                                                         <textFieldCell key="cell" controlSize="small" lineBreakMode="clipping" alignment="right" title="Preset:" id="oqp-RT-tNE">
                                                                             <font key="font" metaFont="smallSystem"/>
@@ -129,7 +129,7 @@
                                                                             <binding destination="uzw-TG-ibY" name="content" keyPath="objectValue.presets" id="nmA-Wb-0WG"/>
                                                                         </connections>
                                                                     </popUpButton>
-                                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="a8o-62-dtb">
+                                                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="a8o-62-dtb">
                                                                         <rect key="frame" x="188" y="0.0" width="33" height="17"/>
                                                                         <textFieldCell key="cell" controlSize="small" lineBreakMode="clipping" alignment="right" title="Tune:" id="uij-Ls-rkw">
                                                                             <font key="font" metaFont="smallSystem"/>
@@ -185,7 +185,7 @@
                                                             <stackView distribution="fill" orientation="horizontal" alignment="firstBaseline" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="750" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ktF-CP-dox">
                                                                 <rect key="frame" x="0.0" y="0.0" width="802" height="22"/>
                                                                 <subviews>
-                                                                    <textField focusRingType="none" horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="01E-ih-jT9">
+                                                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="749" translatesAutoresizingMaskIntoConstraints="NO" id="01E-ih-jT9">
                                                                         <rect key="frame" x="-2" y="0.0" width="48" height="18"/>
                                                                         <textFieldCell key="cell" controlSize="small" lineBreakMode="clipping" alignment="right" title="Custom:" id="AMN-8J-YgC">
                                                                             <font key="font" metaFont="smallSystem"/>
@@ -193,7 +193,7 @@
                                                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                                                         </textFieldCell>
                                                                     </textField>
-                                                                    <textField focusRingType="none" horizontalHuggingPriority="249" verticalHuggingPriority="749" verticalCompressionResistancePriority="1000" allowsExpansionToolTips="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tr2-0E-JAO">
+                                                                    <textField horizontalHuggingPriority="249" verticalHuggingPriority="749" verticalCompressionResistancePriority="1000" allowsExpansionToolTips="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tr2-0E-JAO">
                                                                         <rect key="frame" x="52" y="0.0" width="750" height="22"/>
                                                                         <constraints>
                                                                             <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="300" id="Wi6-6I-80a"/>

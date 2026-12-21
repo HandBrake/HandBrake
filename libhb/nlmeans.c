@@ -578,8 +578,10 @@ static void nlmeans_add_frame(hb_filter_private_t *pv, hb_buffer_t *buf)
 
     for (int c = 0; c < 3; c++)
     {
-        // Extend copy of plane with extra border and place in buffer
-        const int border = ((pv->patch_size[c] + 2) / 2 + 15) / 16 * 16;
+        // Extend copy of plane with extra border and place in buffer.
+        // Displaced patches reach half the patch plus half the search range
+        // past the edge, plus one row for the 16-pixel reads of build_integral.
+        const int border = ((pv->patch_size[c] + pv->range[c]) / 2 + 1 + 15) / 16 * 16;
         pv->nlmeans_alloc(buf->plane[c].data,
                           buf->plane[c].width,
                           buf->plane[c].stride / pv->bps,

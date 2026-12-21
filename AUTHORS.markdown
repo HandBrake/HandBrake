@@ -179,3 +179,8 @@ Artem Galin (agalin89)
 
 - Hardware acceleration and presets / Intel QSV
 - Miscellaneous fixes and enhancements
+
+Anton Kesy (antonkesy)
+
+- Hardware acceleration and presets / Intel QSV
+- Miscellaneous fixes and enhancements
