@@ -29,9 +29,9 @@ $(X265.COMBINED.lib): $(X265.BUILD.target)
 	cd $(X265.COMBINED.dir)/p2 && $(AR.exe) -x "$(call fn.ABSOLUTE,$(X265.BUILD10.dir)/libx265.a)"
 	cd $(X265.COMBINED.dir)/p3 && $(AR.exe) -x "$(call fn.ABSOLUTE,$(X265.BUILD12.dir)/libx265.a)"
 ifeq (1-mingw,$(HOST.cross)-$(HOST.system))
-	$(AR.exe) rcs $@ $(X265.COMBINED.dir)/p1/*.obj $(X265.COMBINED.dir)/p2/*.obj $(X265.COMBINED.dir)/p3/*.obj
+	$(AR.exe) cq $@ $(X265.COMBINED.dir)/p1/*.obj $(X265.COMBINED.dir)/p2/*.obj $(X265.COMBINED.dir)/p3/*.obj
 else
-	$(AR.exe) rcs $@ $(X265.COMBINED.dir)/p1/*.o $(X265.COMBINED.dir)/p2/*.o $(X265.COMBINED.dir)/p3/*.o
+	$(AR.exe) cq $@ $(X265.COMBINED.dir)/p1/*.o $(X265.COMBINED.dir)/p2/*.o $(X265.COMBINED.dir)/p3/*.o
 endif
 	$(RANLIB.exe) $@
 
