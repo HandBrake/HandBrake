@@ -16,7 +16,7 @@ diff --git a/src/spng/zlib/zconf.h b/src/spng/zlib/zconf.h
 index 4ad69032c..41ec144b7 100644
 --- a/src/spng/zlib/zconf.h
 +++ b/src/spng/zlib/zconf.h
-@@ -145,6 +145,7 @@
+@@ -150,6 +150,7 @@
  #    define uncompress_z          z_uncompress_z
  #    define uncompress2_z         z_uncompress2_z
  #  endif

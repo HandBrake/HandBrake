@@ -111,6 +111,18 @@
     <release version="@RELEASE_TAG@" date="@RELEASE_DATE@">
       <description>
         <ul>
+          <li>Added a warning when the selected custom temporary directory is not available.</li>
+          <li>Enabled the advanced options UI for all encoders.</li>
+        </ul>
+        <p>Fixed issues:</p>
+        <ul>
+          <li>Fixed duration in summary section not being updated.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="1.11.1" date="2026-03-08">
+      <description>
+        <ul>
           <li>Uses GtkFileLauncher to open files in sandboxed apps.</li>
           <li>Added buttons to cycle through previews on summary page.</li>
           <li>Added an option to change the UI display language.</li>
