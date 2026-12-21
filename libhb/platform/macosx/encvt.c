@@ -654,14 +654,10 @@ static int hb_vt_settings_xlat(hb_work_private_t *pv, hb_job_t *job)
         if (__builtin_available(macOS 27, *))
         {
             pv->settings.rateControl = HB_VT_CONSTANT_QUALITY_FACTOR;
-            hb_log("encvt_Init: encoding with constant quality factor %f",
-                   pv->settings.quality * 100);
         }
         else
         {
             pv->settings.rateControl = HB_VT_QUALITY;
-            hb_log("encvt_Init: encoding with quality %f",
-                   pv->settings.quality * 100);
         }
     }
     else if (job->vbitrate > 0)
@@ -670,14 +666,10 @@ static int hb_vt_settings_xlat(hb_work_private_t *pv, hb_job_t *job)
         if (__builtin_available(macOS 26, *))
         {
             pv->settings.rateControl = HB_VT_VARIABLE_BITRATE;
-            hb_log("encvt_Init: encoding with variable bitrate %d Kbps",
-                   pv->settings.averageBitRate / 1000);
         }
         else
         {
             pv->settings.rateControl = HB_VT_AVERAGE_BITRATE;
-            hb_log("encvt_Init: encoding with average bitrate %d Kbps",
-                   pv->settings.averageBitRate / 1000);
         }
     }
     else
@@ -840,6 +832,21 @@ static int hb_vt_parse_options(hb_work_private_t *pv, hb_job_t *job)
         {
             int disabled = hb_value_get_bool(value);
             pv->settings.disableSpatialAdaptiveQP = disabled ? kCFBooleanTrue : kCFBooleanFalse;
+        }
+        else if (!strcmp(key, "classic-rc"))
+        {
+            int classicRc = hb_value_get_bool(value);
+            if (classicRc)
+            {
+                if (pv->settings.rateControl == HB_VT_CONSTANT_QUALITY_FACTOR)
+                {
+                    pv->settings.rateControl = HB_VT_QUALITY;
+                }
+                else if (pv->settings.rateControl == HB_VT_VARIABLE_BITRATE)
+                {
+                    pv->settings.rateControl = HB_VT_AVERAGE_BITRATE;
+                }
+            }
         }
         else
         {
@@ -1625,6 +1632,29 @@ static OSStatus hb_vt_init_session(hb_work_object_t *w, hb_job_t *job, hb_work_p
         }
         hb_vt_set_property(pv->session, key, cfValue);
         CFRelease(cfValue);
+    }
+
+    if (cookieOnly == 0)
+    {
+        switch (pv->settings.rateControl)
+        {
+            case HB_VT_AVERAGE_BITRATE:
+                hb_log("encvt_Init: encoding with average bitrate %d Kbps",
+                       pv->settings.averageBitRate / 1000);
+                break;
+            case HB_VT_VARIABLE_BITRATE:
+                hb_log("encvt_Init: encoding with variable bitrate %d Kbps",
+                       pv->settings.averageBitRate / 1000);
+                break;
+            case HB_VT_QUALITY:
+                hb_log("encvt_Init: encoding with quality %f",
+                       pv->settings.quality * 100);
+                break;
+            case HB_VT_CONSTANT_QUALITY_FACTOR:
+                hb_log("encvt_Init: encoding with constant quality factor %f",
+                       pv->settings.quality * 100);
+                break;
+        }
     }
 
     if (pv->settings.profileLevel != NULL)
