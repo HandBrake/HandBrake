@@ -84,3 +84,7 @@ X265.CMAKE.8bit = $(X265.CMAKE.common) \
                    -DLINKED_10BIT=ON \
                    -DLINKED_12BIT=ON \
                    -DCMAKE_ASM_NASM_FLAGS=-w-macro-params-legacy
+
+## optional static libs need to be marked
+X265.OSL.libs  = x265
+X265.OSL.files = $(foreach i,$(X265.OSL.libs),$(call fn.ABSOLUTE,$(CONTRIB.build/)lib/lib$(i).a))
