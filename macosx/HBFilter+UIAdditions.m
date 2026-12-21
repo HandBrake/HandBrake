@@ -80,39 +80,57 @@ static NSDictionary * filterParamsToNamesDict(hb_filter_param_t * (f)(int), int 
     switch (filterID)
     {
         case HB_FILTER_DETELECINE:
-            return HBKitLocalizedString(@"Detelecine", @"Detelecine filter");
+            return HBKitLocalizedString(@"Detelecine", @"Filter name");
         case HB_FILTER_COMB_DETECT:
-            return HBKitLocalizedString(@"Comb Detect", @"Detelecine filter");
+            return HBKitLocalizedString(@"Comb Detect", @"Filter name");
         case HB_FILTER_DECOMB:
-            return HBKitLocalizedString(@"Decomb", @"Detelecine filter");
+            return HBKitLocalizedString(@"Decomb", @"Filter name");
         case HB_FILTER_YADIF:
-            return HBKitLocalizedString(@"Yadif", @"Detelecine filter");
+            return HBKitLocalizedString(@"Yadif", @"Filter name");
         case HB_FILTER_BWDIF:
-            return HBKitLocalizedString(@"Bwdif", @"Detelecine filter");
+            return HBKitLocalizedString(@"Bwdif", @"Filter name");
         case HB_FILTER_DEBLOCK:
-            return HBKitLocalizedString(@"Deblock", @"Detelecine filter");
+            return HBKitLocalizedString(@"Deblock", @"Filter name");
         case HB_FILTER_DEBAND:
-            return HBKitLocalizedString(@"Deband", @"Detelecine filter");
+            return HBKitLocalizedString(@"Deband", @"Filter name");
         case HB_FILTER_DENOISE:
-            return HBKitLocalizedString(@"HQDN3D", @"HQDN3D filter");
+            return HBKitLocalizedString(@"HQDN3D", @"Filter name");
         case HB_FILTER_BM3D:
-            return HBKitLocalizedString(@"BM3D", @"Detelecine filter");
+            return HBKitLocalizedString(@"BM3D", @"Filter name");
         case HB_FILTER_NLMEANS:
-            return HBKitLocalizedString(@"NLMeans", @"Detelecine filter");
+            return HBKitLocalizedString(@"NLMeans", @"Filter name");
         case HB_FILTER_CHROMA_SMOOTH:
-            return HBKitLocalizedString(@"Chroma Smooth", @"Detelecine filter");
+            return HBKitLocalizedString(@"Chroma Smooth", @"Filter name");
         case HB_FILTER_LAPSHARP:
-            return HBKitLocalizedString(@"Lapsharp", @"Detelecine filter");
+            return HBKitLocalizedString(@"Lapsharp", @"Filter name");
         case HB_FILTER_UNSHARP:
-            return HBKitLocalizedString(@"Unsharp", @"Detelecine filter");
+            return HBKitLocalizedString(@"Unsharp", @"Filter name");
         case HB_FILTER_GRAYSCALE:
-            return HBKitLocalizedString(@"Grayscale", @"Detelecine filter");
+            return HBKitLocalizedString(@"Grayscale", @"Filter name");
         case HB_FILTER_COLORSPACE:
-            return HBKitLocalizedString(@"Colorspace", @"Detelecine filter");
-        case HB_AUDIO_FILTER_ACOMPRESSOR:
-            return HBKitLocalizedString(@"Compressor", @"Compressor filter");
+            return HBKitLocalizedString(@"Colorspace", @"Filter name");
+        case HB_AUDIO_FILTER_ADECLICK:
+            return HBKitLocalizedString(@"Declick", @"Filter name");
+        case HB_AUDIO_FILTER_ADECLIP:
+            return HBKitLocalizedString(@"Declip", @"Filter name");
+        case HB_AUDIO_FILTER_AFFTDN:
+            return HBKitLocalizedString(@"FFT Denoiser", @"Filter name");
+        case HB_AUDIO_FILTER_ANLMDN:
+            return HBKitLocalizedString(@"NLMeans Denoise", @"Filter name");
         case HB_AUDIO_FILTER_AGATE:
-            return HBKitLocalizedString(@"Noise Gate", @"Gate filter");
+            return HBKitLocalizedString(@"Noise Gate", @"Filter name");
+        case HB_AUDIO_FILTER_ACOMPRESSOR:
+            return HBKitLocalizedString(@"Compressor", @"Filter name");
+        case HB_AUDIO_FILTER_ALIMITER:
+            return HBKitLocalizedString(@"Limiter", @"Filter name");
+        case HB_AUDIO_FILTER_DIALOGUENHANCE:
+            return HBKitLocalizedString(@"Dialogue Enhance", @"Filter name");
+        case HB_AUDIO_FILTER_CROSSFEED:
+            return HBKitLocalizedString(@"Headphone Crossfeed", @"Filter name");
+        case HB_AUDIO_FILTER_STEREOWIDEN:
+            return HBKitLocalizedString(@"Stereo Widening", @"Filter name");
+        case HB_AUDIO_FILTER_LOUDNORM:
+            return HBKitLocalizedString(@"Loudness Normalization", @"Filter name");
         case HB_FILTER_INVALID:
         default:
             return @(hb_filter_get_name(filterID));
