@@ -829,7 +829,7 @@ static int hb_vt_parse_options(hb_work_private_t *pv, hb_job_t *job)
         else if (!strcmp(key, "look-ahead-frame-count"))
         {
             int lookaheadframe = hb_value_get_int(value);
-            if (lookaheadframe >= 0)
+            if (lookaheadframe >= -1)
             {
                 pv->settings.lookAheadFrameCount = lookaheadframe;
             }
