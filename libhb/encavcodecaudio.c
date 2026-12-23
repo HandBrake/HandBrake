@@ -453,9 +453,11 @@ static void get_packets( hb_work_object_t * w, hb_buffer_list_t * list )
             // back to our timebase.
             out->s.start = av_rescale_q(pv->pkt->pts, pv->context->time_base,
                                         (AVRational){1, 90000});
-            out->s.duration  = av_rescale_q(pv->pkt->duration,
-                                            pv->context->time_base,
-                                            (AVRational){1, 90000});
+            out->s.duration  = (double)90000 * pv->samples_per_frame /
+                                               pv->context->sample_rate;
+            //out->s.duration  = av_rescale_q(pv->pkt->duration,
+            //                                pv->context->time_base,
+            //                                (AVRational){1, 90000});
             out->s.stop      = out->s.start + out->s.duration;
             out->s.type      = AUDIO_BUF;
             out->s.frametype = HB_FRAME_AUDIO;

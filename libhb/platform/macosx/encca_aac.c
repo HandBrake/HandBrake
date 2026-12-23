@@ -566,7 +566,7 @@ static void Flush(hb_work_private_t *pv, hb_buffer_list_t * list)
     {
         if (trailingFrames < buf->s.duration)
         {
-            buf->s.duration -= trailingFrames;
+//            buf->s.duration -= trailingFrames;
             break;
         }
         else
