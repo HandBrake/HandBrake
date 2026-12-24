@@ -13,15 +13,15 @@
         <converters:BooleanToVisibilityConverter x:Key="boolToVisConverter" />
     </UserControl.Resources>
 
-    <ScrollViewer VerticalAlignment="Stretch" HorizontalAlignment="Stretch" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-        <Grid Margin="10,5,0,5">
+    <ScrollViewer x:Name="summaryScrollViewer" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+        <Grid Margin="10,0,0,0" MinHeight="{Binding ViewportHeight, ElementName=summaryScrollViewer}">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
 
-            <!-- Column 1 -->
-            <Grid Grid.Column="0" MinWidth="325" MaxWidth="400" >
+            <!-- Column 1 - Summary -->
+            <Grid Grid.Column="0" MinWidth="325" MaxWidth="400" Margin="0,5,0,5" >
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="80" />
                     <ColumnDefinition Width="*" />
@@ -104,9 +104,9 @@
                 <TextBlock Text="{Binding AspectInfo}" HorizontalAlignment="Left" VerticalAlignment="Center"  Grid.Row="13" Grid.Column="1" Margin="5,0,0,0" Visibility="Collapsed" />
             </Grid>
 
-            <!-- Column 2 -->
+            <!-- Column 2 - Preview -->
             <Grid Grid.Column="1"
-              Margin="10,0,0,5"
+              MaxHeight="{Binding ViewportHeight, ElementName=summaryScrollViewer}"
               Visibility="{Binding ShowPreview, Converter={StaticResource boolToVisConverter}}">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto" />
@@ -116,7 +116,7 @@
                     <RowDefinition Height="*" />
                 </Grid.RowDefinitions>
 
-                <Grid Grid.Row="0" Grid.ColumnSpan="2" HorizontalAlignment="Left" VerticalAlignment="Top" Background="Transparent" MaxHeight="340">
+                <Grid Grid.Row="0" Grid.ColumnSpan="2" Margin="10,5,0,10" HorizontalAlignment="Left" VerticalAlignment="Top" Background="Transparent">
 
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
@@ -131,8 +131,8 @@
 
                     <TextBlock Text="{x:Static Properties:Resources.SummaryView_SourcePreview}" Style="{StaticResource sectionHeader}" Grid.Row="0" Grid.ColumnSpan="2" VerticalAlignment="Center" />
 
-                    <Image Source="{Binding PreviewImage}" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Margin="0,5,10,0" x:Name="previewImage" Grid.Row="1" Panel.ZIndex="0" Grid.ColumnSpan="2"
-                       MaxWidth="{Binding MaxWidth}" MaxHeight="{Binding MaxHeight}" MouseWheel="PreviewImage_OnMouseWheel" />
+                    <Image Source="{Binding PreviewImage}" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="0,5,10,0" x:Name="previewImage" Grid.Row="1" Panel.ZIndex="0" Grid.ColumnSpan="2"
+                       MouseWheel="PreviewImage_OnMouseWheel" />
 
                     <Border Grid.Row="1" Grid.ColumnSpan="2" VerticalAlignment="Bottom" HorizontalAlignment="Center" Background="Black" BorderBrush="White"  CornerRadius="5" BorderThickness="1" Opacity="0.75" Margin="0,5,0,5">
                         <TextBlock Text="{Binding PreviewInfo}" Foreground="White" Padding="12,6" TextAlignment="Center" Visibility="{Binding IsPreviewInfoVisible, Converter={StaticResource boolToVisConverter}}" />
