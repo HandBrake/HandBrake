@@ -3872,7 +3872,7 @@ Overrides all other settings.</property>
                                 <property name="can-focus">0</property>
                                 <child>
                                   <object class="GtkMenuButton">
-                                    <property name="label">Tracks</property>
+                                    <property name="label" translatable="yes">Tracks</property>
                                     <property name="tooltip-text" translatable="1">Add audio tracks to the list</property>
                                     <property name="popover">
                                       <object class="GtkPopoverMenu">
