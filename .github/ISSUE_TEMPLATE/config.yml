@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question or get help
+    url: https://github.com/HandBrake/HandBrake/discussions
+    about: GitHub issues are for bugs and feature requests. For questions and help with HandBrake, use GitHub Discussions.
+  - name: Read the documentation
+    url: https://handbrake.fr/docs/
+    about: Guides, troubleshooting and the command line reference.
+  - name: Problem with the documentation
+    url: https://github.com/HandBrake/HandBrake-docs/issues
+    about: Report errors or missing information in the HandBrake documentation.
+  - name: Report a security vulnerability
+    url: https://github.com/HandBrake/HandBrake/security/policy
+    about: Report security issues privately. Do not open a public issue.
