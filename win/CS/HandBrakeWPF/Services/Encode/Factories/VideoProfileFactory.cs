@@ -37,15 +37,63 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "baseline":
                     return "Baseline";
                 case "main10":
-                    return "Main 10";
+                    return "Main 10bit";
                 case "mainstillpicture":
                     return "Main Still Picture";
                 case "ss":
-                    return "Spatially Scalable";
+                    return "SS";
                 case "snr":
-                    return "SNR Scalable";
+                    return "SNR";
                 case "simple":
                     return "Simple";
+                case "lb":
+                    return "LB";
+                case "sq":
+                    return "SQ";
+                case "hq":
+                    return "HQ";
+                case "hqx":
+                    return "HQX";
+                case "proxy":
+                    return "Proxy";
+                case "lt":
+                    return "LT";
+                case "standard":
+                    return "Standard";
+                case "4444xq":
+                    return "4444XQ";
+                case "high10":
+                    return "High 10bit";
+                case "high422":
+                    return "High 4:2:2";
+                case "high444":
+                    return "High 4:4:4";
+                 case "main444-intra":
+                    return "Main 4:4:4 Intra";
+                case "main444-8":
+                    return "Main 4:4:4 8bit";					
+                case "main10-intra":
+                    return "Main 10bit Intra";
+                case "main422-10":
+                    return "Main 4:2:2 10bit";
+                case "main422-10-intra":
+                    return "Main 4:2:2 10bit Intra";
+                case "main444-10":
+                    return "Main 4:4:4 10bit";
+                case "main444-10-intra":
+                    return "Main 4:4:4 10bit Intra";
+                case "main12":
+                    return "Main 12bit";
+                case "main12-intra":
+                    return "Main 12bit Intra";
+                case "main422-12":
+                    return "Main 4:2:2 12bit";
+                case "main422-12-intra":
+                    return "Main 422 12bit Intra";
+                case "main444-12":
+                    return "Main 4:4:4 12bit";
+                case "main444-12-intra":
+                    return "Main 4:4:4 12bit Intra";
             }
 
             return shortName;
