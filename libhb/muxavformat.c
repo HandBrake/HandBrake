@@ -322,6 +322,9 @@ static int avformatInit( hb_mux_object_t * m )
 
             av_dict_set(&av_opts, "brand", "mp42", 0);
             av_dict_set(&av_opts, "strict", "experimental", 0);
+            // FFmpeg 9 derives a large movie timescale (e.g. 720000)
+            // that some readers can't handle, keep 1000 as before
+            av_dict_set(&av_opts, "movie_timescale", "1000", 0);
             if (job->optimize)
                 av_dict_set(&av_opts, "movflags", "faststart+disable_chpl+write_colr", 0);
             else
@@ -335,6 +338,7 @@ static int avformatInit( hb_mux_object_t * m )
             meta_mux = META_MUX_MOV;
 
             av_dict_set(&av_opts, "strict", "experimental", 0);
+            av_dict_set(&av_opts, "movie_timescale", "1000", 0);
             if (job->optimize)
                 av_dict_set(&av_opts, "movflags", "faststart+disable_chpl+write_colr+negative_cts_offsets", 0);
             else
