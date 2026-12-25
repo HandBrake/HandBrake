@@ -2,17 +2,17 @@ $(eval $(call import.MODULE.defs,LIBDOVI,libdovi))
 $(eval $(call import.CONTRIB.defs,LIBDOVI))
 
 ifeq (1,$(FEATURE.flatpak))
-    LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.4.0_vendor.tar.gz
-    LIBDOVI.FETCH.sha256   = d3fcafc092c65609bc358f0e763063f4861d2daa7576d3406747a31c46ce729c
-    LIBDOVI.FETCH.basename = dovi_tool-libdovi-3.4.0_vendor.tar.gz
+    LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.5.0_vendor.tar.gz
+    LIBDOVI.FETCH.sha256   = e3ab35f1d32966fed033ac9e04286e62ebbb8d3350ed67810bc6efae47243512
+    LIBDOVI.FETCH.basename = dovi_tool-libdovi-3.5.0_vendor.tar.gz
 else
-    LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.4.0.tar.gz
-    LIBDOVI.FETCH.url     += https://github.com/quietvoid/dovi_tool/archive/refs/tags/libdovi-3.4.0.tar.gz
-    LIBDOVI.FETCH.sha256   = 8eac4d1c3134f53e8eb216db6450307a737425844113e480d1e9713c142a9fa2
-    LIBDOVI.FETCH.basename = dovi_tool-libdovi-3.4.0.tar.gz
+    LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.5.0.tar.gz
+    LIBDOVI.FETCH.url     += https://github.com/quietvoid/dovi_tool/archive/refs/tags/libdovi-3.5.0.tar.gz
+    LIBDOVI.FETCH.sha256   = 5bf61b3da2fe1a185d87bc35e4e75e6f87236bf52ab282503376df911cb19207
+    LIBDOVI.FETCH.basename = dovi_tool-libdovi-3.5.0.tar.gz
 endif
 
-LIBDOVI.EXTRACT.tarbase    = dovi_tool-libdovi-3.4.0
+LIBDOVI.EXTRACT.tarbase    = dovi_tool-libdovi-3.5.0
 LIBDOVI.CARGO.env          = CARGO_MAKEFLAGS= MAKEFLAGS= MFLAGS=
 
 define LIBDOVI.CONFIGURE
