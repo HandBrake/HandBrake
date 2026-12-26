@@ -91,6 +91,7 @@ Download available from Microsoft:
   - libudfread 1.2.0 (Blu-ray UDF file system reading)
   - libvpx 1.17.0 (VP8/VP9 video encoding)
   - nv-codec-headers 13.1.15.0 (Nvidia NVENC encoding)
+    - Requires Nvidia Driver 610.00 or later to use NVEnc and NVDec
   - oneVPL 2.17.0 (Intel QSV video encoding/decoding)
   - SVT-AV1 4.3.1 (AV1 video encoding)
   - x265 4.4 (H.265/HEVC video encoding)
