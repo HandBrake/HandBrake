@@ -3,7 +3,7 @@ $(eval $(call import.CONTRIB.defs,LIBDOVI))
 
 ifeq (1,$(FEATURE.flatpak))
     LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.5.0_vendor.tar.gz
-    LIBDOVI.FETCH.sha256   = e3ab35f1d32966fed033ac9e04286e62ebbb8d3350ed67810bc6efae47243512
+    LIBDOVI.FETCH.sha256   = 8679ce21282c184cd057dc6c754f89591b9dac3851ac0e652164e35541f4d49c
     LIBDOVI.FETCH.basename = dovi_tool-libdovi-3.5.0_vendor.tar.gz
 else
     LIBDOVI.FETCH.url      = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/dovi_tool-libdovi-3.5.0.tar.gz
