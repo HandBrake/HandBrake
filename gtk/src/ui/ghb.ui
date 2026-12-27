@@ -6582,6 +6582,15 @@ app-notification</property>
                       </object>
                     </child>
                     <child>
+                      <object class="GtkCheckButton" id="preview_show_crop">
+                        <property name="label" translatable="yes">Show Crop Boundaries</property>
+                        <property name="focusable">1</property>
+                        <property name="tooltip-text" translatable="yes">Show Cropped area of the preview</property>
+                        <property name="halign">start</property>
+                        <signal name="toggled" handler="show_crop_changed_cb" swapped="no"/>
+                      </object>
+                    </child>
+                    <child>
                       <object class="GtkButton" id="preview_reset">
                         <property name="label" translatable="yes">Source Resolution</property>
                         <property name="visible">0</property>
