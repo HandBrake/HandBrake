@@ -13,7 +13,9 @@ namespace HandBrake.Worker
     using System;
     using System.Collections.Generic;
     using System.Diagnostics;
+    using System.IO;
     using System.Net;
+    using System.Reflection;
     using System.Text;
 
     using HandBrake.Worker.Logging;
@@ -178,6 +180,21 @@ namespace HandBrake.Worker
             }
         }
 
+        private string GetWorkerPage(string statusJson)
+        {
+            Assembly assembly = Assembly.GetExecutingAssembly();
+            using (Stream pageStream = assembly.GetManifestResourceStream("HandBrake.Worker.Resources.WorkerPage.html"))
+            using (StreamReader pageReader = new StreamReader(pageStream, Encoding.UTF8))
+            using (Stream logoStream = assembly.GetManifestResourceStream("HandBrake.Worker.Resources.logo64.png"))
+            using (MemoryStream logoBuffer = new MemoryStream())
+            {
+                string page = pageReader.ReadToEnd();
+                logoStream.CopyTo(logoBuffer);
+                string logo = Convert.ToBase64String(logoBuffer.ToArray());
+                return page.Replace("{{STATUS_JSON}}", statusJson).Replace("{{LOGO}}", logo);
+            }
+        }
+
         private void HandleRequest(HttpListenerContext context)
         {
             try
@@ -194,14 +211,27 @@ namespace HandBrake.Worker
 
                 if (path == string.Empty)
                 {
-                    string rstr = string.Format("HandBrake Worker {0}{0}"
-                                                + "This worker runs on localhost loopback only and is not accessible to the wider network.{0}"
-                                                + "\r\nThis feature allows processing of HandBrake jobs on a background process.{0}"
-                                                + "\r\nThis can be enabled and disabled in \"Tools Menu -> Preferences -> Advanced -> Process Isolation\".{0}",
-                        Environment.NewLine);
+                    string statusJson = this.apiHandlers.TryGetValue("Status", out Func<HttpListenerRequest, string> statusHandler)
+                        ? statusHandler(context.Request)
+                        : "{\"Status\":\"Idle\"}";
+                    string page = this.GetWorkerPage(statusJson);
+                    byte[] buf = Encoding.UTF8.GetBytes(page);
+                    context.Response.ContentType = "text/html; charset=utf-8";
+                    context.Response.StatusCode = (int)HttpStatusCode.OK;
+                    context.Response.ContentLength64 = buf.Length;
+                    context.Response.OutputStream.Write(buf, 0, buf.Length);
 
-                    byte[] buf = Encoding.UTF8.GetBytes(rstr);
-                    context.Response.StatusCode = (int)HttpStatusCode.Unauthorized;
+                    watch.Stop();
+                    Debug.WriteLine(string.Format(" - Processed call to: '/{0}', Took {1}ms", path, watch.ElapsedMilliseconds), ConsoleColor.White, true);
+                    return;
+                }
+
+                if (path.Equals("Status"))
+                {
+                    string status = this.apiHandlers["Status"](context.Request);
+                    byte[] buf = Encoding.UTF8.GetBytes(status);
+                    context.Response.ContentType = "application/json; charset=utf-8";
+                    context.Response.StatusCode = (int)HttpStatusCode.OK;
                     context.Response.ContentLength64 = buf.Length;
                     context.Response.OutputStream.Write(buf, 0, buf.Length);
 

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HandBrake Worker</title>
+	<style>
+		:root {
+			color-scheme: light dark;
+			--background: #ffffff;
+			--surface: #f3f3f3;
+			--border: #d0d0d0;
+			--text: #252525;
+			--muted: #444444;
+			--accent: #0067c0;
+			--status: #0067c0;
+		}
+
+		@media (prefers-color-scheme: dark) {
+			:root {
+				--background: #2b2d30;
+				--surface: #3d4146;
+				--border: #4a4f55;
+				--text: #e6e8eb;
+				--muted: #c0c0c0;
+				--accent: #60cdff;
+				--status: #60cdff;
+			}
+		}
+
+		* { box-sizing: border-box; }
+
+		body {
+			align-items: center;
+			background: var(--background);
+			color: var(--text);
+			display: flex;
+			font-family: "Segoe UI", Arial, sans-serif;
+			justify-content: center;
+			margin: 0;
+			min-height: 100vh;
+			padding: 24px;
+		}
+
+		.card {
+			background: var(--surface);
+			border: 1px solid var(--border);
+			border-radius: 14px;
+			box-shadow: 0 8px 30px rgba(0, 0, 0, .16);
+			max-width: 620px;
+			padding: 40px;
+			width: 100%;
+		}
+
+		.brand {
+			align-items: center;
+			display: flex;
+			gap: 18px;
+			margin-bottom: 28px;
+		}
+
+		.logo {
+			height: 64px;
+			width: 64px;
+		}
+
+		h1 { font-size: 30px; margin: 0; }
+		.subtitle { color: var(--muted); margin: 5px 0 0; }
+
+		.status {
+			align-items: center;
+			border: 1px solid var(--border);
+			border-radius: 10px;
+			display: flex;
+			gap: 12px;
+			margin-bottom: 26px;
+			padding: 15px 18px;
+		}
+
+		.status-dot {
+			background: var(--status);
+			border-radius: 50%;
+			height: 12px;
+			width: 12px;
+		}
+
+		.status-label { color: var(--muted); font-size: 13px; }
+		.status-value { color: var(--status); font-size: 18px; font-weight: 600; }
+		p { line-height: 1.65; margin: 0 0 12px; }
+		p:last-child { margin-bottom: 0; }
+	</style>
+</head>
+<body>
+	<main class="card">
+		<header class="brand">
+			<img class="logo" src="data:image/png;base64,{{LOGO}}" alt="HandBrake logo">
+			<div>
+				<h1>HandBrake Worker</h1>
+				<p class="subtitle">Background processing service</p>
+			</div>
+		</header>
+
+		<section class="status" aria-live="polite">
+			<span class="status-dot" aria-hidden="true"></span>
+			<div>
+				<div class="status-label">Current status</div>
+				<div class="status-value" id="status">Loading...</div>
+			</div>
+		</section>
+
+		<section>
+			<p>This worker runs on localhost loopback only and is not accessible to the wider network.</p>
+			<p>This feature allows processing of HandBrake jobs on a background process.</p>
+			<p>This can be enabled and disabled in &quot;Tools Menu -&gt; Preferences -&gt; Advanced -&gt; Process Isolation&quot;.</p>
+		</section>
+	</main>
+	<script>
+		const statusElement = document.getElementById('status');
+		const initialStatus = {{STATUS_JSON}};
+		const pollTimer = setInterval(updateStatus, 2000);
+
+		function renderStatus(result) {
+			let text = result.Status;
+			if (result.Status === 'Encoding' && typeof result.Progress === 'number') {
+				text += ` - ${result.Progress.toFixed(1)}% complete`;
+			}
+
+			statusElement.textContent = text;
+		}
+
+		async function updateStatus() {
+			try {
+				const response = await fetch('/Status', { cache: 'no-store' });
+				if (!response.ok) {
+					throw new Error(`Worker status request failed with ${response.status}`);
+				}
+
+				renderStatus(await response.json());
+			} catch (error) {
+				statusElement.textContent = 'Process Terminated';
+				clearInterval(pollTimer);
+			}
+		}
+
+		renderStatus(initialStatus);
+	</script>
+</body>
+</html>

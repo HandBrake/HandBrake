@@ -29,4 +29,9 @@
     <ProjectReference Include="..\HandBrake.Interop\HandBrake.Interop.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\WorkerPage.html" />
+    <EmbeddedResource Include="..\HandBrakeWPF\Views\Images\logo64.png" Link="Resources\logo64.png" />
+  </ItemGroup>
+
 </Project>
