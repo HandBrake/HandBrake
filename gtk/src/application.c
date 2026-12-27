@@ -637,8 +637,8 @@ video_file_drop_received (GtkDropTarget* self, const GValue* value,
         }
         else
         {
-            ghb_alert_dialog_show(GTK_MESSAGE_ERROR, _("Unsupported File Location"),
-                                  _("Only files on a local or mounted drive can be opened."));
+            ghb_alert_dialog_show(GTK_MESSAGE_ERROR, _("Unable to open flie"),
+                                  _("The dropped file can not be opened."));
         }
         return TRUE;
     }
