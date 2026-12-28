@@ -170,9 +170,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Page Update="Themes\Controls\ContextMenuLight.xaml">
-      <XamlRuntime>$(DefaultXamlRuntime)</XamlRuntime>
-    </Page>
     <Page Update="Themes\Controls\ToolbarLight.xaml">
       <XamlRuntime>$(DefaultXamlRuntime)</XamlRuntime>
       <SubType>Designer</SubType>

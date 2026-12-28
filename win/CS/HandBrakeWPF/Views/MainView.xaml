@@ -74,10 +74,11 @@
             <!--  Main Menu  -->
             <Menu MinHeight="23" x:Name="mainAppMenu" Visibility="{Binding IsLegacyMenuShown, Converter={StaticResource boolToVisConverter}}"
                   HorizontalAlignment="Stretch"
-                  VerticalAlignment="Top">
+                  VerticalAlignment="Top"
+                  Padding="4,2,4,0">
                 <Menu.Resources>
                     <Style TargetType="MenuItem" BasedOn="{StaticResource {x:Type MenuItem}}">
-                        <Setter Property="MinHeight" Value="23" />
+                        <Setter Property="MinHeight" Value="28" />
                     </Style>
                 </Menu.Resources>
                 <MenuItem Header="{x:Static Properties:Resources.MainView_FileMenu}">
