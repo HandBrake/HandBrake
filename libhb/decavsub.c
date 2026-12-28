@@ -608,28 +608,28 @@ int decavsubWork( hb_decavsub_context_t * ctx,
         else
         {
             // PICTURESUB && RENDERSUB
+            unsigned ii, x0 = UINT_MAX, y0 = UINT_MAX, x1 = 0, y1 = 0;
+
+            // Empty rectangles can retain invalid placement coordinates.
+            // Exclude them when finding the total bounding rectangle.
+            for (ii = 0; !clear_sub && ii < subtitle.num_rects; ii++)
+            {
+                AVSubtitleRect *rect = subtitle.rects[ii];
+                if (rect->w <= 0 || rect->h <= 0)
+                    continue;
+                if (rect->x < x0)
+                    x0 = rect->x;
+                if (rect->y < y0)
+                    y0 = rect->y;
+                if (rect->x + rect->w > x1)
+                    x1 = rect->x + rect->w;
+                if (rect->y + rect->h > y1)
+                    y1 = rect->y + rect->h;
+            }
+            clear_sub = x0 == UINT_MAX;
+
             if (!clear_sub)
             {
-                unsigned ii, x0, y0, x1, y1;
-
-                x0 = subtitle.rects[0]->x;
-                y0 = subtitle.rects[0]->y;
-                x1 = subtitle.rects[0]->x + subtitle.rects[0]->w;
-                y1 = subtitle.rects[0]->y + subtitle.rects[0]->h;
-
-                // First, find total bounding rectangle
-                for (ii = 1; ii < subtitle.num_rects; ii++)
-                {
-                    if (subtitle.rects[ii]->x < x0)
-                        x0 = subtitle.rects[ii]->x;
-                    if (subtitle.rects[ii]->y < y0)
-                        y0 = subtitle.rects[ii]->y;
-                    if (subtitle.rects[ii]->x + subtitle.rects[ii]->w > x1)
-                        x1 = subtitle.rects[ii]->x + subtitle.rects[ii]->w;
-                    if (subtitle.rects[ii]->y + subtitle.rects[ii]->h > y1)
-                        y1 = subtitle.rects[ii]->y + subtitle.rects[ii]->h;
-                }
-
                 out = hb_frame_buffer_init(AV_PIX_FMT_YUVA444P, x1 - x0, y1 - y0);
                 memset(out->plane[3].data, 0, out->plane[3].stride*out->plane[3].height);
 
@@ -641,6 +641,8 @@ int decavsubWork( hb_decavsub_context_t * ctx,
                 for (ii = 0; ii < subtitle.num_rects; ii++)
                 {
                     AVSubtitleRect *rect = subtitle.rects[ii];
+                    if (rect->w <= 0 || rect->h <= 0)
+                        continue;
 
                     int off_x = rect->x - x0;
                     int off_y = rect->y - y0;
