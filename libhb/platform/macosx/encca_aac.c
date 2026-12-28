@@ -149,7 +149,7 @@ static int aac_channel_layout_map_count = sizeof(aac_channel_layout_map) / sizeo
 
 static AudioChannelLayoutTag get_aac_tag(const AVChannelLayout *in_layout)
 {
-    for (int i = 0; i <= aac_channel_layout_map_count; i++)
+    for (int i = 0; i < aac_channel_layout_map_count; i++)
     {
         if (!av_channel_layout_compare(in_layout, &aac_channel_layout_map[i].chl))
         {
