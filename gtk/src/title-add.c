@@ -206,6 +206,21 @@ void ghb_finalize_job (GhbValue *settings)
     ghb_value_free(&preset);
 }
 
+#if HB_PROJECT_FEATURE_QSV
+// Same as EnableQuickSyncDecoding in WinGui: decode on the GPU for QSV encodes
+static void apply_qsv_decode_pref (GhbValue *settings)
+{
+    GhbValue *video = ghb_get_job_video_settings(settings);
+    int vcodec = hb_video_encoder_get_from_name(ghb_dict_get_string(video, "Encoder"));
+
+    if (ghb_dict_get_bool(ghb_ud()->prefs, "EnableQuickSyncDecoding") &&
+        hb_qsv_available() > 0 && (vcodec & HB_VCODEC_QSV_MASK))
+    {
+        ghb_dict_set_int(video, "HardwareDecode", HB_DECODE_QSV | HB_DECODE_FORCE_HW);
+    }
+}
+#endif
+
 gboolean
 ghb_add_title_to_queue (signal_user_data_t *ud, GhbValue *settings, gint batch)
 {
@@ -219,6 +234,9 @@ ghb_add_title_to_queue (signal_user_data_t *ud, GhbValue *settings, gint batch)
         ud->queue = ghb_array_new();
 
     ghb_finalize_job(settings);
+#if HB_PROJECT_FEATURE_QSV
+    apply_qsv_decode_pref(settings);
+#endif
 
     GhbValue *titleDict  = ghb_get_title_settings(settings);
     GhbValue *jobDict    = ghb_get_job_settings(settings);

@@ -6141,6 +6141,22 @@ battery is charged.</property>
                                 </layout>
                               </object>
                             </child>
+                            <child>
+                              <object class="GtkCheckButton" id="EnableQuickSyncDecoding">
+                                <property name="visible">0</property>
+                                <property name="label" translatable="yes">Use Intel QSV hardware decoding for QSV encodes</property>
+                                <property name="focusable">1</property>
+                                <property name="tooltip-text" translatable="yes">Decode the video on the Intel GPU when a QSV encoder is selected.
+
+  When only crop, scale, rotate and format filters are used, the frames stay in video memory from decode to encode.</property>
+                                <property name="halign">start</property>
+                                <signal name="toggled" handler="pref_changed_cb" swapped="no"/>
+                                <layout>
+                                  <property name="row">8</property>
+                                  <property name="column">0</property>
+                                </layout>
+                              </object>
+                            </child>
                           </object>
                         </child>
                         <child>

@@ -76,6 +76,7 @@
         "RemoveFinishedJobs": false,
         "SyncTitleSettings": true,
         "AutoScan": false,
+        "EnableQuickSyncDecoding": false,
         "AddCC": false,
         "EncodeLogLocation": false,
         "ShowMiniPreview": true,
