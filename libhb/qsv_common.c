@@ -1930,7 +1930,6 @@ void hb_qsv_info_print()
     // is QSV available and usable?
     if (hb_qsv_available())
     {
-#if defined(_WIN32) || defined(__MINGW32__)
         if (hb_list_count(g_qsv_adapters_details_list))
         {
             char gpu_list_str[256] = "";
@@ -1946,7 +1945,6 @@ void hb_qsv_info_print()
             hb_log("Intel Quick Sync Video support: yes, gpu list: %s", gpu_list_str);
         }
         else
-#endif
         {
             hb_log("Intel Quick Sync Video support: yes");
         }
