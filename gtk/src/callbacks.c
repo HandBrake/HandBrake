@@ -749,12 +749,11 @@ parse_datestring(const char *src, struct tm *tm)
 
     datemap maps[1] = { ymdThmsZ };
 
-    for (guint i = 0; i < sizeof(maps); i++)
+    for (guint i = 0; i < G_N_ELEMENTS(maps); i++)
     {
-        if (hb_validate_param_string(maps[i].pattern, src))
+        if (hb_validate_param_string(maps[i].pattern, src) == 0)
         {
-            av_small_strptime(src, maps[i].format, tm);
-            return 1;
+            return av_small_strptime(src, maps[i].format, tm) != NULL;
         }
     }
     return 0;
@@ -766,7 +765,7 @@ get_creation_date(const char *pattern, const char *metaValue, const char *file)
     char date[11] = "";
     if (metaValue != NULL && strlen(metaValue) > 1)
     {
-        struct tm tm;
+        struct tm tm = {0};
         if (parse_datestring(metaValue, &tm))
         {
             strftime(date, 11, pattern, &tm);
