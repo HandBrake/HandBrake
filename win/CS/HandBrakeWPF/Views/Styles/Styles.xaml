@@ -102,6 +102,17 @@
         <Setter Property="FontSize" Value="26" />
     </Style>
 
+    <!-- Section heading and separator for flat (card free) settings pages. -->
+    <Style x:Key="PageSectionHeader" TargetType="TextBlock" BasedOn="{StaticResource subHeader}">
+        <Setter Property="Margin" Value="0,0,0,8" />
+    </Style>
+
+    <Style x:Key="SectionDivider" TargetType="Border">
+        <Setter Property="Height" Value="1" />
+        <Setter Property="Margin" Value="0,16,0,12" />
+        <Setter Property="Background" Value="{DynamicResource Ui.CardBorder}" />
+    </Style>
+
     <Style x:Key="CardStyle" TargetType="Border">
         <Setter Property="Background" Value="{DynamicResource Ui.CardBackground}" />
         <Setter Property="BorderBrush" Value="{DynamicResource Ui.CardBorder}" />

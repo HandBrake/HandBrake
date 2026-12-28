@@ -58,63 +58,50 @@
 
     </UserControl.Resources>
 
-    <Grid Margin="0,0,0,10">
+    <Grid Background="{DynamicResource Ui.DialogBackground}">
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="180" />
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
-            <RowDefinition Height="*" />
-            <RowDefinition Height="Auto" />
-        </Grid.RowDefinitions>
+        <!--  Navigation  -->
+        <Border Grid.Column="0"
+                Background="{DynamicResource Ui.CardBackground}"
+                BorderBrush="{DynamicResource Ui.CardBorder}"
+                BorderThickness="0,0,1,0">
+            <DockPanel Margin="10">
+                <TextBlock DockPanel.Dock="Top" Margin="0,0,0,10" Style="{StaticResource pageHeader}" Text="{x:Static Properties:Resources.Preferences}" TextWrapping="Wrap" />
 
-        <!-- Row 1 -->
-        <Grid  Grid.Row="0" Grid.ColumnSpan="2">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="*" />
-            </Grid.ColumnDefinitions>
+                <Button DockPanel.Dock="Top"
+                        MinWidth="75"
+                        Margin="0,0,0,10"
+                        HorizontalAlignment="Left"
+                        Command="{Binding RelayCommand}"
+                        CommandParameter="Close"
+                        Content="{x:Static Properties:Resources.OptionsView_BackButton}"
+                        IsDefault="True"
+                        Style="{StaticResource PrimaryButtonStyle}" />
 
-            <TextBlock Text="{x:Static Properties:Resources.Preferences}" Style="{StaticResource windowTitle}" Margin="10,10,10,10" Grid.Row="0" />
-        </Grid>
-
-        <Grid Grid.Column="0" Grid.Row="1" HorizontalAlignment="Left">
-            <Grid.RowDefinitions>
-                <RowDefinition Height="*"/>
-                <RowDefinition Height="Auto" />
-            </Grid.RowDefinitions>
-
-            <StackPanel Orientation="Vertical" Margin="11,0,-1,0">
-
-                <Button Content="{x:Static Properties:Resources.OptionsView_BackButton}" IsDefault="True" Command="{Binding RelayCommand}" CommandParameter="Close" 
-                            HorizontalAlignment="Left" Padding="12,2" Margin="0,0,0,10" />
+                <Button DockPanel.Dock="Bottom" Command="{Binding RelayCommand}" CommandParameter="LaunchHelp" Background="Transparent" BorderThickness="0"
+                        HorizontalAlignment="Left" Padding="0,2" ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_LaunchsHelp}">
+                    <Button.Content>
+                        <Image Source="/Views/Images/question.png" Width="16" />
+                    </Button.Content>
+                </Button>
 
                 <ListBox x:Name="optionCategories" ItemsSource="{Binding Source={StaticResource OptionTabsList}, Converter={StaticResource optionTabConverter}}" SelectedItem="{Binding SelectedTab}"
-                                 BorderThickness="0" Background="Transparent" ItemContainerStyle="{StaticResource ModernListBoxItemStyle}" Width="150">
+                         BorderThickness="0" Background="Transparent" ItemContainerStyle="{StaticResource ModernListBoxItemStyle}">
                     <ListBox.ItemTemplate>
                         <DataTemplate>
-                                <TextBlock Text="{Binding Converter={StaticResource tabNameConverter}}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Grid.Column="1" />
+                            <TextBlock Text="{Binding Converter={StaticResource tabNameConverter}}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
                         </DataTemplate>
                     </ListBox.ItemTemplate>
                 </ListBox>
+            </DockPanel>
+        </Border>
 
-            </StackPanel>
-        </Grid>
-
-        <StackPanel Grid.Row="2" Grid.Column="0">
-            <Button Command="{Binding RelayCommand}" CommandParameter="LaunchHelp" Background="Transparent" BorderThickness="0"
-                    HorizontalAlignment="Left" Padding="0,2" Margin="10,0,0,0" ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_LaunchsHelp}">
-                <Button.Content>
-                    <Image Source="/Views/Images/question.png" Width="16" />
-                </Button.Content>
-            </Button>
-        </StackPanel>
-
-
-        <ScrollViewer Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" Margin="0,10,0,0">
-            <StackPanel Orientation="Vertical">
+        <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="0,5,20,20" Orientation="Vertical">
 
                 <StackPanel Name="General" Orientation="Vertical" Margin="10,5,0,0"
                             Visibility="{Binding SelectedTab, Converter={StaticResource tabConverter}, ConverterParameter={x:Static local:OptionsTab.General}}">
@@ -153,7 +140,7 @@
 
                 <StackPanel Name="About" Orientation="Vertical" Margin="10,5,0,0"
                             Visibility="{Binding SelectedTab, Converter={StaticResource tabConverter}, ConverterParameter={x:Static local:OptionsTab.About}}">
-                    <TextBlock Text="{x:Static Properties:Resources.Options_About}" Style="{StaticResource pageHeader}"  />
+                    <TextBlock Margin="10,5,0,10" Text="{x:Static Properties:Resources.Options_About}" Style="{StaticResource pageHeader}"  />
                     <views:AboutView x:Name="AboutViewModel" DataContext="{Binding AboutViewModel}" />
                 </StackPanel>
             </StackPanel>

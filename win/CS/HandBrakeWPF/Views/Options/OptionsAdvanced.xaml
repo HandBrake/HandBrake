@@ -40,17 +40,17 @@
 
         <TextBlock Text="{x:Static Properties:Resources.Options_Advanced}" Style="{StaticResource pageHeader}"  />
 
-        <StackPanel Orientation="Vertical" Margin="0,10,0,10">
+        <StackPanel Orientation="Vertical" Margin="0,10,0,0">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_SystemOptions}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+            <TextBlock Text="{x:Static Properties:Resources.Options_SystemOptions}" Style="{StaticResource PageSectionHeader}" />
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <StackPanel Orientation="Vertical">
 
                 <CheckBox Content="{x:Static Properties:Resources.Options_PreventSleep}" IsChecked="{Binding PreventSleep}" />
 
                 <CheckBox Content="{x:Static Properties:Resources.Options_PauseOnLowBattery}" IsChecked="{Binding PauseOnLowBattery}" Visibility="{Binding HasSystemBattery, Converter={StaticResource boolToVisConverter}}" />
-                <StackPanel Orientation="Horizontal" Margin="20,0,0,0" Visibility="{Binding HasSystemBattery, Converter={StaticResource boolToVisConverter}}">
-                    <TextBlock Text="{x:Static Properties:Resources.Options_LowBatteryLevel}" Width="230" VerticalAlignment="Center" />
+                <StackPanel Orientation="Horizontal" Margin="22,0,0,0" Visibility="{Binding HasSystemBattery, Converter={StaticResource boolToVisConverter}}">
+                    <TextBlock Text="{x:Static Properties:Resources.Options_LowBatteryLevel}" Width="278" TextWrapping="Wrap" VerticalAlignment="Center" />
                     <TextBox x:Name="LowBatteryLevel" Text="{Binding LowBatteryLevel, UpdateSourceTrigger=PropertyChanged}"  Width="120" VerticalContentAlignment="Center" />
                     <TextBlock Text="%" VerticalAlignment="Center" Margin="5,0,0,0" />
                 </StackPanel>
@@ -60,31 +60,32 @@
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
-                    <TextBlock Text="{x:Static Properties:Resources.Options_LowDiskspaceLevelText}" TextWrapping="Wrap" Width="250"  />
+                    <TextBlock Text="{x:Static Properties:Resources.Options_LowDiskspaceLevelText}" TextWrapping="Wrap" Width="300"  />
 
                     <TextBox x:Name="PauseOnLowDiskspaceLevel" Text="{Binding PauseOnLowDiskspaceLevel, Converter={StaticResource fileSizeConverter}, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center"  Width="120"/>
                     <TextBlock Text="{x:Static Properties:Resources.Options_LowDiskspaceSizeGB}" VerticalAlignment="Center" Margin="5,0,0,0" />
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
-                    <TextBlock Text="{x:Static Properties:Resources.Options_PriorityLevel}" Width="250" VerticalAlignment="Center" />
+                    <TextBlock Text="{x:Static Properties:Resources.Options_PriorityLevel}" Width="300" VerticalAlignment="Center" />
                     <ComboBox Name="processPriorityLevel" ItemsSource="{Binding PriorityLevelOptions, Converter={StaticResource ProcessPriorityConverter}}" SelectedItem="{Binding SelectedPriority, Converter={StaticResource ProcessPriorityConverter}}" Width="120" />
                 </StackPanel>
             </StackPanel>
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Margin="0,10,0,10">
+        <Border Style="{StaticResource SectionDivider}" />
 
-            
-            <TextBlock Text="{x:Static Properties:Resources.Options_FileHandling}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+        <StackPanel Orientation="Vertical">
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <TextBlock Text="{x:Static Properties:Resources.Options_FileHandling}" Style="{StaticResource PageSectionHeader}" />
+
+            <StackPanel Orientation="Vertical">
                 <CheckBox  IsChecked="{Binding RecursiveFolderScan}" Content="{x:Static Properties:Resources.Options_RecursiveFolderScan}" />
 
                 <TextBlock Text="{x:Static Properties:Resources.Options_ExcludeExtensions}" Margin="0,5,0,0"/>
                 <TextBlock Text="{x:Static Properties:Resources.Options_ExcludeExtensionsInfo}" Margin="0,0,0,10" Style="{StaticResource subText}" />
 
-                <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+                <StackPanel Orientation="Vertical">
                     <ListBox ItemsSource="{Binding ExcludedFileExtensions}" Width="150" HorizontalAlignment="Left" Height="100" >
 
                         <ListBox.ItemContainerStyle>
@@ -129,13 +130,15 @@
 
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Margin="0,10,0,10">
+        <Border Style="{StaticResource SectionDivider}" />
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_AdvancedOptions}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+        <StackPanel Orientation="Vertical">
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <TextBlock Text="{x:Static Properties:Resources.Options_AdvancedOptions}" Style="{StaticResource PageSectionHeader}" />
 
-                <CheckBox Content="{x:Static Properties:Resources.Options_DvdRead}" IsChecked="{Binding DisableLibdvdNav}" Margin="0,8,0,0" />
+            <StackPanel Orientation="Vertical">
+
+                <CheckBox Content="{x:Static Properties:Resources.Options_DvdRead}" IsChecked="{Binding DisableLibdvdNav}" />
 
                 <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
                     <TextBlock Text="{x:Static Properties:Resources.Options_PreviewScanCount}" VerticalAlignment="Center" Width="300" />
@@ -164,53 +167,55 @@
             </StackPanel>
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Margin="0,10,0,10">
-            <TextBlock Text="{x:Static Properties:Resources.Options_x264}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
-            <StackPanel Orientation="Horizontal" Margin="20,0,0,0">
-                <TextBlock Text="{x:Static Properties:Resources.Options_x264Granularity}" VerticalAlignment="Center" Width="250" />
+        <Border Style="{StaticResource SectionDivider}" />
+
+        <StackPanel Orientation="Vertical">
+            <TextBlock Text="{x:Static Properties:Resources.Options_x264}" Style="{StaticResource PageSectionHeader}" />
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="{x:Static Properties:Resources.Options_x264Granularity}" VerticalAlignment="Center" Width="300" />
                 <ComboBox Name="x264Granularity" ItemsSource="{Binding ConstantQualityGranularity}" SelectedItem="{Binding SelectedGranularity}" Width="120"/>
             </StackPanel>
         </StackPanel>
 
         <StackPanel Orientation="Vertical"  Visibility="{Binding IsProcessIsolationAllowed, Converter={StaticResource boolToVisConverter}}" >
 
-            <StackPanel Orientation="Horizontal">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation}" Style="{StaticResource subHeader}" Margin="0,10,0,10"/>
+            <Border Style="{StaticResource SectionDivider}" />
+
+            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation}" Style="{StaticResource PageSectionHeader}" />
+
+            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation_Warning1}" TextWrapping="Wrap" Style="{StaticResource subText}" />
+            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation_Warning2}" TextWrapping="Wrap" Style="{StaticResource subText}" />
+
+            <CheckBox Content="{x:Static Properties:Resources.OptionsView_EnableWorkerProcesses}" IsChecked="{Binding RemoteServiceEnabled}" Margin="0,10,0,0" />
+
+            <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                <TextBlock Text="{x:Static Properties:Resources.OptionsView_WorkerDefaultPort}" Width="300" TextWrapping="Wrap" />
+                <TextBox Text="{Binding RemoteServicePort}" Width="120" IsEnabled="{Binding RemoteServiceEnabled}"  />
             </StackPanel>
 
-
-            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation_Warning1}" Margin="20,0,0,0"  TextWrapping="Wrap" Style="{StaticResource subText}" />
-            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ProcessIsolation_Warning2}" Margin="20,0,0,0"  TextWrapping="Wrap" Style="{StaticResource subText}" />
-
-            <CheckBox Content="{x:Static Properties:Resources.OptionsView_EnableWorkerProcesses}" IsChecked="{Binding RemoteServiceEnabled}" Margin="20,10,0,0" />
-
-            <StackPanel Orientation="Horizontal" Margin="20,10,0,0">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_WorkerDefaultPort}" />
-                <TextBox Text="{Binding RemoteServicePort}" Width="100" IsEnabled="{Binding RemoteServiceEnabled}"  />
-            </StackPanel>
-
-            <StackPanel Orientation="Horizontal" Margin="20,10,0,0" IsEnabled="{Binding IsSimultaneousEncodesSupported}" >
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_SimultaneousEncodes}" VerticalAlignment="Center"/>
+            <StackPanel Orientation="Horizontal" Margin="0,6,0,0" IsEnabled="{Binding IsSimultaneousEncodesSupported}" >
+                <TextBlock Text="{x:Static Properties:Resources.OptionsView_SimultaneousEncodes}" Width="300" TextWrapping="Wrap" VerticalAlignment="Center"/>
                 <ComboBox ItemsSource="{Binding SimultaneousEncodesList}" SelectedItem="{Binding SimultaneousEncodes}" IsEnabled="{Binding RemoteServiceEnabled}" />
 
             </StackPanel>
             <StackPanel Orientation="Vertical">
                 <TextBlock Text="{x:Static Properties:Resources.OptionsView_SimultaneousHardwareLimitNotice}" Visibility="{Binding IsSimultaneousEncodesSupported, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" 
-                                       Margin="20,0,0,0" TextWrapping="Wrap" Style="{StaticResource subText}" />
+                                       TextWrapping="Wrap" Style="{StaticResource subText}" />
 
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotSupported}" Margin="20,0,0,0" Visibility="{Binding IsSimultaneousEncodesSupported, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotSupported}" Visibility="{Binding IsSimultaneousEncodesSupported, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
             </StackPanel>
 
         </StackPanel>
 
+        <Border Style="{StaticResource SectionDivider}" />
 
-        <StackPanel Orientation="Vertical" Margin="0,15,0,10">
+        <StackPanel Orientation="Vertical">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_Logging}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+            <TextBlock Text="{x:Static Properties:Resources.Options_Logging}" Style="{StaticResource PageSectionHeader}" />
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <StackPanel Orientation="Vertical">
                 <StackPanel Orientation="Horizontal">
-                    <TextBlock Text="{x:Static Properties:Resources.Options_LogLevel}" Width="250" VerticalAlignment="Center" />
+                    <TextBlock Text="{x:Static Properties:Resources.Options_LogLevel}" Width="300" VerticalAlignment="Center" />
                     <ComboBox Name="logVerbosityLevel" ItemsSource="{Binding LogVerbosityOptions, Converter={StaticResource LogLevelConverter}}" SelectedItem="{Binding SelectedVerbosity, Converter={StaticResource LogLevelConverter}}" Width="120" />
                 </StackPanel>
 
@@ -222,7 +227,7 @@
 
                 <CheckBox Content="{x:Static Properties:Resources.Options_CopyLogToEncDir}" Margin="0,25,0,0" IsChecked="{Binding CopyLogToEncodeDirectory}" />
                 <CheckBox Content="{x:Static Properties:Resources.Options_CopyLogToDir}" Margin="0,5,0,0" IsChecked="{Binding CopyLogToSpecifiedLocation}" />
-                <StackPanel Orientation="Horizontal" Margin="25,5,0,10">
+                <StackPanel Orientation="Horizontal" Margin="22,5,0,0">
                     <TextBlock Text="{x:Static Properties:Resources.Options_LogPath}" VerticalAlignment="Center" />
                     <TextBox Width="380" Text="{Binding LogDirectory}" />
                     <Button Content="{x:Static Properties:Resources.Browse}" Margin="5,0,0,0" Command="{Binding RelayCommand}" CommandParameter="BrowseLogPath" />
