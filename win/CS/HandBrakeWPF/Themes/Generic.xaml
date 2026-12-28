@@ -17,6 +17,9 @@
     <SolidColorBrush x:Key="Ui.Background" />
     <SolidColorBrush x:Key="Ui.BackgroundLight" />
     <SolidColorBrush x:Key="Ui.BackgroundDark" />
+    <SolidColorBrush x:Key="Ui.DialogBackground" Color="Transparent" />
+    <SolidColorBrush x:Key="Ui.CardBackground" Color="Transparent" />
+    <SolidColorBrush x:Key="Ui.CardBorder" Color="Gray" />
     <SolidColorBrush x:Key="ButtonGlyphBrush" Color="#444"/>
 
     <!-- TextBlock -->

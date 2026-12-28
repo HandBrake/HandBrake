@@ -30,6 +30,9 @@
     <SolidColorBrush x:Key="Ui.Border" Color="#4A4F55" />
     <SolidColorBrush x:Key="Ui.BorderHover" Color="#6B727A" />
     <SolidColorBrush x:Key="Ui.ProgressTrack" Color="#4A4F55" />
+    <SolidColorBrush x:Key="Ui.DialogBackground" Color="#2B2D30" />
+    <SolidColorBrush x:Key="Ui.CardBackground" Color="#33363A" />
+    <SolidColorBrush x:Key="Ui.CardBorder" Color="#44484E" />
 
     <SolidColorBrush x:Key="Ui.Background" Color="#3D4146" />
     <SolidColorBrush x:Key="Ui.BackgroundLight" Color="#C0C0C0" />

@@ -4,6 +4,58 @@
 
     <Style x:Key="LocalMenuItemBaseStyle" TargetType="MenuItem" BasedOn="{StaticResource {x:Type MenuItem}}" />
 
+    <Style TargetType="{x:Type TextBox}" BasedOn="{StaticResource {x:Type TextBox}}">
+        <Setter Property="Background" Value="{DynamicResource Ui.Field.Background}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Ui.Field.Border}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="Padding" Value="6,2" />
+        <!-- WPF would otherwise derive the caret colour from the translucent background. -->
+        <Setter Property="CaretBrush" Value="{DynamicResource {x:Static SystemColors.ControlTextBrushKey}}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type TextBox}">
+                    <Grid SnapsToDevicePixels="True">
+                        <Border x:Name="TextBoxBorder"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="4">
+                            <ScrollViewer x:Name="PART_ContentHost" Focusable="False" />
+                        </Border>
+                        <!-- A bottom-only border with the same radius, so the line follows the corners. -->
+                        <Border x:Name="BottomBorder"
+                                BorderBrush="{DynamicResource Ui.Field.BorderStrong}"
+                                BorderThickness="0,0,0,1"
+                                CornerRadius="4"
+                                IsHitTestVisible="False" />
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="BottomBorder" Property="BorderThickness" Value="0,0,0,2" />
+                            <Setter TargetName="BottomBorder" Property="BorderBrush" Value="{DynamicResource Ui.Accent}" />
+                        </Trigger>
+                        <Trigger Property="BorderThickness" Value="0">
+                            <Setter TargetName="TextBoxBorder" Property="Background" Value="Transparent" />
+                            <Setter TargetName="BottomBorder" Property="Visibility" Value="Collapsed" />
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter TargetName="TextBoxBorder" Property="Opacity" Value="0.55" />
+                            <Setter TargetName="BottomBorder" Property="Opacity" Value="0.55" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="{DynamicResource Ui.Field.BackgroundHover}" />
+            </Trigger>
+            <Trigger Property="IsKeyboardFocused" Value="True">
+                <Setter Property="Background" Value="{DynamicResource Ui.Field.BackgroundFocused}" />
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
     <!-- List Box Styling -->
     <Style x:Key="ModernListBoxItemStyle" TargetType="{x:Type ListBoxItem}" BasedOn="{StaticResource {x:Type ListBoxItem}}">
         <Setter Property="Background" Value="Transparent"/>
