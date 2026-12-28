@@ -45,6 +45,32 @@
             <Setter Property="ToolTipService.ShowDuration" Value="10000" />
         </Style>
 
+        <Style x:Key="QueueCardStyle" TargetType="Border" BasedOn="{StaticResource CardStyle}">
+            <Setter Property="CornerRadius" Value="6" />
+            <Setter Property="Padding" Value="12,6" />
+        </Style>
+
+        <Style x:Key="QueueDetailValueStyle" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+            <Setter Property="Margin" Value="0,4" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="QueueDetailLabelStyle" TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}">
+            <Setter Property="Margin" Value="0,4,16,4" />
+            <Setter Property="Opacity" Value="0.7" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Source={x:Static SystemParameters.HighContrast}}" Value="True">
+                    <Setter Property="Opacity" Value="1" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="QueueSectionHeaderStyle" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Margin" Value="2,0,0,6" />
+        </Style>
+
         <Style x:Key="RotatingImageStyle" TargetType="{x:Type Image}">
             <Style.Triggers>
                 <DataTrigger Binding="{Binding Status, Converter={StaticResource enumComboConverter}}" Value="Waiting">
@@ -113,9 +139,7 @@
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
                     <RowDefinition Height="*" />
-                    <RowDefinition Height="Auto" />
                 </Grid.RowDefinitions>
 
                 <Grid Grid.Row="0"  HorizontalAlignment="Stretch" Margin="10,0,5,5">
@@ -212,220 +236,226 @@
                     </Menu>
                 </Grid>
 
-                <Border BorderThickness="1,1,1,0" BorderBrush="DarkGray" Grid.Row="1" Margin="10,0,5,0" SnapsToDevicePixels="True"  HorizontalAlignment="Stretch"
-                        Visibility="{Binding IsStartTimeEnabled, Converter={StaticResource boolToVisConverter}}" >
-                    <Grid HorizontalAlignment="Stretch" >
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="Auto" />
-                        </Grid.ColumnDefinitions>
+                <Border Grid.Row="1" Margin="10,0,5,10" SnapsToDevicePixels="True" CornerRadius="6" BorderThickness="1"
+                        BorderBrush="{DynamicResource Ui.CardBorder}" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
 
-                        <!--  Settings  -->
-                        <StackPanel Orientation="Vertical" Grid.Column="0" Margin="0,3,5,3" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="27">
+                        <Border BorderThickness="0,0,0,1" BorderBrush="{DynamicResource Ui.CardBorder}" Grid.Row="0" HorizontalAlignment="Stretch"
+                                Visibility="{Binding IsStartTimeEnabled, Converter={StaticResource boolToVisConverter}}" >
+                            <Grid HorizontalAlignment="Stretch" >
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
 
-                            <TextBlock Text="{x:Static Properties:Resources.QueueView_QueueStartTime}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                <!--  Settings  -->
+                                <StackPanel Orientation="Vertical" Grid.Column="0" Margin="0,3,5,3" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" MinHeight="27">
 
-                            <StackPanel Orientation="Horizontal" Grid.Column="0" Margin="0,3,5,3" HorizontalAlignment="Center" VerticalAlignment="Center" MinHeight="27">
-                                <controls:SimpleTimeControl Hour="{Binding StartHour, Mode=TwoWay}" Minute="{Binding StartMinute, Mode=TwoWay}" DataContext="{Binding}" Width="90" />
+                                    <TextBlock Text="{x:Static Properties:Resources.QueueView_QueueStartTime}" HorizontalAlignment="Center" VerticalAlignment="Center" />
 
-                                <Button Content="{x:Static Properties:Resources.QueueView_CancelDelayStart}" Margin="10,0,0,0" Command="{Binding RelayCommand}" CommandParameter="CancelDelayedStart"
-                                        VerticalAlignment="Center" />
-                            </StackPanel>
-                        </StackPanel>
-                    </Grid>
-                </Border>
+                                    <StackPanel Orientation="Horizontal" Grid.Column="0" Margin="0,3,5,3" HorizontalAlignment="Center" VerticalAlignment="Center" MinHeight="27">
+                                        <controls:SimpleTimeControl Hour="{Binding StartHour, Mode=TwoWay}" Minute="{Binding StartMinute, Mode=TwoWay}" DataContext="{Binding}" Width="90" />
 
-                <ListBox Tag="{Binding}" x:Name="queueJobs" Grid.Row="2" Margin="10,0,5,0"
-                             dd:DragDrop.DropHandler="{Binding}"
-                             dd:DragDrop.IsDragSource="True"
-                             dd:DragDrop.IsDropTarget="True"
-                             ItemsSource="{Binding QueueTasks, Mode=OneWay}"
-                             helpers:ListBoxHelper.SelectedItems="{Binding SelectedItems}" 
-                             SelectedItem="{Binding SelectedTask}"
-                             SelectionMode="Extended"
-                             BorderThickness="1"
-                             ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                                        <Button Content="{x:Static Properties:Resources.QueueView_CancelDelayStart}" Margin="10,0,0,0" Command="{Binding RelayCommand}" CommandParameter="CancelDelayedStart"
+                                                VerticalAlignment="Center" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
 
-                    <ListBox.CommandBindings>
-                        <CommandBinding Command="Delete" Executed="DeleteItem_OnClick" />
-                    </ListBox.CommandBindings>
+                        <ListBox Tag="{Binding}" x:Name="queueJobs" Grid.Row="1" Padding="3"
+                                     dd:DragDrop.DropHandler="{Binding}"
+                                     dd:DragDrop.IsDragSource="True"
+                                     dd:DragDrop.IsDropTarget="True"
+                                     ItemsSource="{Binding QueueTasks, Mode=OneWay}"
+                                     helpers:ListBoxHelper.SelectedItems="{Binding SelectedItems}" 
+                                     SelectedItem="{Binding SelectedTask}"
+                                     SelectionMode="Extended"
+                                     BorderThickness="0"
+                                     Background="Transparent"
+                                     ScrollViewer.HorizontalScrollBarVisibility="Disabled">
 
-                    <ListBox.ContextMenu>
-                        <ContextMenu Opened="ContextMenu_OnOpened">
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_PlayMediaFile}" Command="{Binding RelayCommand}" CommandParameter="PlayFile" InputGestureText="Ctrl + P" />
-                            <Separator />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_MoveToTop}" x:Name="moveToTopMenuItem" Command="{Binding RelayCommand}" CommandParameter="MoveToTop" InputGestureText="Ctrl + T"  />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_MoveToBottom}" x:Name="moveToBottomMenuItem" Command="{Binding RelayCommand}" CommandParameter="MoveToBottom" InputGestureText="Ctrl + B"  />
-                            <Separator />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_Reset}" x:Name="ResetMenuItem" Click="QueueItem_Retry"  InputGestureText="Ctrl + R"/>
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_Delete}" x:Name="DeleteMenuItem" Click="QueueItem_Delete" InputGestureText="Del" />
-                            <Separator />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_Edit}" x:Name="EditMenuItem" Click="QueueItem_Edit" InputGestureText="Ctrl + E" />
-                            <Separator />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_OpenSourceDir}" x:Name="openSourceDir" Click="OpenSourceDir_OnClick" InputGestureText="Ctrl + I" />
-                            <MenuItem Header="{x:Static Properties:Resources.QueueView_OpenDestDir}" x:Name="openDestDir" Click="OpenDestDir_OnClick" InputGestureText="Ctrl + D" />
+                            <ListBox.CommandBindings>
+                                <CommandBinding Command="Delete" Executed="DeleteItem_OnClick" />
+                            </ListBox.CommandBindings>
 
-                        </ContextMenu>
-                    </ListBox.ContextMenu>
+                            <ListBox.ContextMenu>
+                                <ContextMenu Opened="ContextMenu_OnOpened">
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_PlayMediaFile}" Command="{Binding RelayCommand}" CommandParameter="PlayFile" InputGestureText="Ctrl + P" />
+                                    <Separator />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_MoveToTop}" x:Name="moveToTopMenuItem" Command="{Binding RelayCommand}" CommandParameter="MoveToTop" InputGestureText="Ctrl + T"  />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_MoveToBottom}" x:Name="moveToBottomMenuItem" Command="{Binding RelayCommand}" CommandParameter="MoveToBottom" InputGestureText="Ctrl + B"  />
+                                    <Separator />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_Reset}" x:Name="ResetMenuItem" Click="QueueItem_Retry"  InputGestureText="Ctrl + R"/>
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_Delete}" x:Name="DeleteMenuItem" Click="QueueItem_Delete" InputGestureText="Del" />
+                                    <Separator />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_Edit}" x:Name="EditMenuItem" Click="QueueItem_Edit" InputGestureText="Ctrl + E" />
+                                    <Separator />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_OpenSourceDir}" x:Name="openSourceDir" Click="OpenSourceDir_OnClick" InputGestureText="Ctrl + I" />
+                                    <MenuItem Header="{x:Static Properties:Resources.QueueView_OpenDestDir}" x:Name="openDestDir" Click="OpenDestDir_OnClick" InputGestureText="Ctrl + D" />
 
-                    <ListBox.ItemContainerStyle>
-                        <Style TargetType="{x:Type ListBoxItem}" BasedOn="{StaticResource ModernListBoxItemStyle}">
-                            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
-                            <Setter Property="Margin" Value="0,0,0,1" />
-                        </Style>
-                    </ListBox.ItemContainerStyle>
+                                </ContextMenu>
+                            </ListBox.ContextMenu>
 
-                    <ListBox.ItemTemplate>
-                        <DataTemplate x:Name="QueueItemTemplate">
-                            <Grid>
-                                <Grid.RowDefinitions>
-                                    <RowDefinition Height="Auto" />
-                                </Grid.RowDefinitions>
+                            <ListBox.ItemContainerStyle>
+                                <Style TargetType="{x:Type ListBoxItem}" BasedOn="{StaticResource ModernListBoxItemStyle}">
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                    <Setter Property="Margin" Value="0,0,0,1" />
+                                </Style>
+                            </ListBox.ItemContainerStyle>
 
-                                <Grid  Visibility="{Binding TaskType, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueTaskType.EncodeTask}}" >
-                                    <Grid Visibility="{Binding IsShuttingDown, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="40" />
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-
+                            <ListBox.ItemTemplate>
+                                <DataTemplate x:Name="QueueItemTemplate">
+                                    <Grid>
                                         <Grid.RowDefinitions>
-                                            <RowDefinition Height="Auto" />
                                             <RowDefinition Height="Auto" />
                                         </Grid.RowDefinitions>
 
-                                        <!--  Marker  -->
-                                        <Image Grid.Column="0" Width="16" Height="16" SnapsToDevicePixels="True" Style="{StaticResource RotatingImageStyle}">
-                                            <Image.LayoutTransform>
-                                                <RotateTransform CenterX="8" CenterY="8" Angle="0"/>
-                                            </Image.LayoutTransform>
-                                        </Image>
+                                        <Grid  Visibility="{Binding TaskType, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueTaskType.EncodeTask}}" >
+                                            <Grid Visibility="{Binding IsShuttingDown, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="40" />
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
 
-                                        <!--  Settings  -->
-                                        <Grid Grid.Column="1" Margin="0,2,5,2" VerticalAlignment="Center">
-                                            <Grid.RowDefinitions>
-                                                <RowDefinition Height="Auto" />
-                                            </Grid.RowDefinitions>
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto" />
+                                                    <RowDefinition Height="Auto" />
+                                                </Grid.RowDefinitions>
 
+                                                <!--  Marker  -->
+                                                <Image Grid.Column="0" Width="16" Height="16" SnapsToDevicePixels="True" Style="{StaticResource RotatingImageStyle}">
+                                                    <Image.LayoutTransform>
+                                                        <RotateTransform CenterX="8" CenterY="8" Angle="0"/>
+                                                    </Image.LayoutTransform>
+                                                </Image>
+
+                                                <!--  Settings  -->
+                                                <Grid Grid.Column="1" Margin="0,2,5,2" VerticalAlignment="Center">
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="Auto" />
+                                                    </Grid.RowDefinitions>
+
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="*" />
+                                                        <ColumnDefinition Width="Auto" />
+                                                    </Grid.ColumnDefinitions>
+
+                                                    <Grid Grid.Row="0" Grid.Column="0"  VerticalAlignment="Center">
+                                                        <Grid.RowDefinitions>
+                                                            <RowDefinition Height="Auto" />
+                                                            <RowDefinition Height="Auto" />
+                                                            <RowDefinition Height="Auto" />
+                                                        </Grid.RowDefinitions>
+                                                        <TextBlock Text="{Binding Task.Destination, Converter={StaticResource filePathToFilenameConverter}}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,5,0" Grid.Row="0" 
+                                                                   Style="{StaticResource subHeaderSmall}"/>
+
+                                                        <ProgressBar Minimum="0" Height="4" Maximum="100" Grid.Row="1" Name="pbStatus" HorizontalAlignment="Stretch" Margin="0,5,10,0"
+                                                                     Value="{Binding JobProgress.ProgressValue}" IsIndeterminate="{Binding JobProgress.IntermediateProgress}"
+                                                                     Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.InProgress}}" />
+
+                                                        <!-- Extended Info -->
+                                                        <Grid Visibility="{Binding DataContext.ExtendedQueueDisplay, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}, Converter={StaticResource boolToVisConverter}}"
+                                                              Grid.Row="2">
+
+                                                            <TextBlock Text="{Binding JobProgress.JobStatusShort}" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" TextTrimming="CharacterEllipsis"
+                                                                       Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.InProgress}}"
+                                                                       Margin="0,3,0,2" Style="{StaticResource subTextSmall}" />
+
+                                                            <TextBlock Text="{Binding Statistics.SummaryCompleteStats}" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" TextTrimming="CharacterEllipsis"
+                                                                       Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.Completed}}"
+                                                                       Margin="0,3,0,2" Style="{StaticResource subTextSmall}" />
+                                                        </Grid>
+                                                    </Grid>
+
+                                                    <Button Grid.Row="0" Grid.Column="1" HorizontalAlignment="Right" Style="{StaticResource RemoveItemButtonStyle}" Click="QueueDeleteJob_OnClick"
+                                                            AutomationProperties.Name="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" ToolTip="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" />
+                                                </Grid>
+                                            </Grid>
+
+                                            <Grid Visibility="{Binding IsShuttingDown, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}">
+
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="40" />
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
+
+
+                                                <!--  Marker  -->
+                                                <Image Grid.Column="0" Width="16" Height="16" Source="Images/information.png" SnapsToDevicePixels="True">
+                                                    <Image.LayoutTransform>
+                                                        <RotateTransform CenterX="8" CenterY="8" Angle="0"/>
+                                                    </Image.LayoutTransform>
+                                                </Image>
+
+                                                <TextBlock Text="{x:Static Properties:Resources.QueueView_EncodeShutdown}" Margin="10" Grid.Column="1" />
+                                            </Grid>
+
+
+                                        </Grid>
+
+                                        <Grid Visibility="{Binding TaskType, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueTaskType.Breakpoint}}" >
                                             <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="40" />
                                                 <ColumnDefinition Width="*" />
                                                 <ColumnDefinition Width="Auto" />
                                             </Grid.ColumnDefinitions>
 
-                                            <Grid Grid.Row="0" Grid.Column="0"  VerticalAlignment="Center">
-                                                <Grid.RowDefinitions>
-                                                    <RowDefinition Height="Auto" />
-                                                    <RowDefinition Height="Auto" />
-                                                    <RowDefinition Height="Auto" />
-                                                </Grid.RowDefinitions>
-                                                <TextBlock Text="{Binding Task.Destination, Converter={StaticResource filePathToFilenameConverter}}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="0,0,5,0" Grid.Row="0" 
-                                                           Style="{StaticResource subHeaderSmall}"/>
+                                            <!--  Marker  -->
+                                            <Image Source="Images/stop.png" Grid.Column="0" Width="16" Height="16" SnapsToDevicePixels="True" />
 
-                                                <ProgressBar Minimum="0" Height="4" Maximum="100" Grid.Row="1" Name="pbStatus" HorizontalAlignment="Stretch" Margin="0,5,10,0"
-                                                             Value="{Binding JobProgress.ProgressValue}" IsIndeterminate="{Binding JobProgress.IntermediateProgress}"
-                                                             Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.InProgress}}" />
+                                            <!--  Settings  -->
+                                            <Grid Grid.Column="1" Margin="0,3,5,3" VerticalAlignment="Center" MinHeight="23">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*" />
+                                                    <ColumnDefinition Width="Auto" />
+                                                </Grid.ColumnDefinitions>
 
-                                                <!-- Extended Info -->
-                                                <Grid Visibility="{Binding DataContext.ExtendedQueueDisplay, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}, Converter={StaticResource boolToVisConverter}}"
-                                                      Grid.Row="2">
-
-                                                    <TextBlock Text="{Binding JobProgress.JobStatusShort}" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" TextTrimming="CharacterEllipsis"
-                                                               Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.InProgress}}"
-                                                               Margin="0,3,0,2" Style="{StaticResource subTextSmall}" />
-
-                                                    <TextBlock Text="{Binding Statistics.SummaryCompleteStats}" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" TextTrimming="CharacterEllipsis"
-                                                               Visibility="{Binding Status, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueItemStatus.Completed}}"
-                                                               Margin="0,3,0,2" Style="{StaticResource subTextSmall}" />
-                                                </Grid>
+                                                <TextBlock Text="{x:Static Properties:Resources.QueueView_Stop}" Grid.Column="0" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Center" />
                                             </Grid>
-
-                                            <Button Grid.Row="0" Grid.Column="1" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,0,0,0" Click="QueueDeleteJob_OnClick"
-                                                    AutomationProperties.Name="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" ToolTip="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" >
-                                                <Button.Template>
-                                                    <ControlTemplate>
-                                                        <Image Width="16" Height="16" VerticalAlignment="Center" Source="Images/close64.png" />
-                                                    </ControlTemplate>
-                                                </Button.Template>
-                                            </Button>
                                         </Grid>
                                     </Grid>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
 
-                                    <Grid Visibility="{Binding IsShuttingDown, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}">
+                        <Border BorderThickness="0,1,0,0" BorderBrush="{DynamicResource Ui.CardBorder}" Grid.Row="2">
+                            <Menu HorizontalAlignment="Center" VerticalAlignment="Center" Background="Transparent"   
+                                      AutomationProperties.Name="{x:Static Properties:Resources.QueueView_WhenDone}">
+                                <MenuItem>
+                                    <MenuItem.Header>
+                                        <StackPanel Height="32" Orientation="Horizontal">
+                                            <TextBlock VerticalAlignment="Center"
+                                                       FontWeight="SemiBold"
+                                                       Text="{x:Static Properties:Resources.QueueView_WhenDone}" />
+                                            <Label Margin="8,0,0,0"
+                                                   VerticalAlignment="Center"
+                                                   Content="{Binding WhenDoneAction, Converter={StaticResource enumComboConverter}}" />
+                                            <Path Height="5"
+                                                  Margin="2,2,2,0"
+                                                  Data="M 0 0 L 4 4 L 8 0 Z"
+                                                  Fill="{DynamicResource ButtonGlyphBrush}" />
+                                        </StackPanel>
+                                    </MenuItem.Header>
 
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="40" />
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-
-
-                                        <!--  Marker  -->
-                                        <Image Grid.Column="0" Width="16" Height="16" Source="Images/information.png" SnapsToDevicePixels="True">
-                                            <Image.LayoutTransform>
-                                                <RotateTransform CenterX="8" CenterY="8" Angle="0"/>
-                                            </Image.LayoutTransform>
-                                        </Image>
-
-                                        <TextBlock Text="{x:Static Properties:Resources.QueueView_EncodeShutdown}" Margin="10" Grid.Column="1" />
-                                    </Grid>
-
-
-                                </Grid>
-
-                                <Grid Visibility="{Binding TaskType, Converter={StaticResource EnumToVisibilityConverter}, ConverterParameter={x:Static model:QueueTaskType.Breakpoint}}" >
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="40" />
-                                        <ColumnDefinition Width="*" />
-                                        <ColumnDefinition Width="Auto" />
-                                    </Grid.ColumnDefinitions>
-
-                                    <!--  Marker  -->
-                                    <Image Source="Images/stop.png" Grid.Column="0" Width="16" Height="16" SnapsToDevicePixels="True" />
-
-                                    <!--  Settings  -->
-                                    <Grid Grid.Column="1" Margin="0,3,5,3" VerticalAlignment="Center" MinHeight="23">
-                                        <Grid.ColumnDefinitions>
-                                            <ColumnDefinition Width="*" />
-                                            <ColumnDefinition Width="Auto" />
-                                        </Grid.ColumnDefinitions>
-
-                                        <TextBlock Text="Stop" Grid.Column="0" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Center" />
-                                    </Grid>
-                                </Grid>
-                            </Grid>
-                        </DataTemplate>
-                    </ListBox.ItemTemplate>
-                </ListBox>
-
-                <Border BorderThickness="1,0,1,1" BorderBrush="DarkGray" Grid.Row="3" Margin="10,0,5,10" SnapsToDevicePixels="True" >
-                    <Menu HorizontalAlignment="Center" VerticalAlignment="Center" Background="Transparent"   
-                              AutomationProperties.Name="{x:Static Properties:Resources.QueueView_WhenDone}">
-                        <MenuItem>
-                            <MenuItem.Header>
-                                <StackPanel Height="32" Orientation="Horizontal">
-                                    <TextBlock VerticalAlignment="Center"
-                                               FontWeight="Bold"
-                                               Text="{x:Static Properties:Resources.QueueView_WhenDone}" />
-                                    <Label Margin="8,0,0,0"
-                                           VerticalAlignment="Center"
-                                           Content="{Binding WhenDoneAction, Converter={StaticResource enumComboConverter}}" />
-                                    <Path Height="5"
-                                          Margin="2,2,2,0"
-                                          Data="M 0 0 L 4 4 L 8 0 Z"
-                                          Fill="{DynamicResource ButtonGlyphBrush}" />
-                                </StackPanel>
-                            </MenuItem.Header>
-
-                            <MenuItem x:Name="doNothing" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="0" Header="{x:Static Properties:Resources.WhenDone_DoNothing}" />
-                            <MenuItem x:Name="shutdown" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="1" Header="{x:Static Properties:Resources.WhenDone_Shutdown}" />
-                            <MenuItem x:Name="suspend" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="2" Header="{x:Static Properties:Resources.WhenDone_Suspend}" />
-                            <MenuItem x:Name="hibernate" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="3" Header="{x:Static Properties:Resources.WhenDone_Hibernate}"/>
-                            <MenuItem x:Name="lock" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="4" Header="{x:Static Properties:Resources.WhenDone_LockSystem}" />
-                            <MenuItem x:Name="logoff" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="5" Header="{x:Static Properties:Resources.WhenDone_Logoff}"/>
-                            <MenuItem x:Name="quit" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="6" Header="{x:Static Properties:Resources.WhenDone_QuitHandBrake}"/>
-                        </MenuItem>
-                    </Menu>
+                                    <MenuItem x:Name="doNothing" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="0" Header="{x:Static Properties:Resources.WhenDone_DoNothing}" />
+                                    <MenuItem x:Name="shutdown" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="1" Header="{x:Static Properties:Resources.WhenDone_Shutdown}" />
+                                    <MenuItem x:Name="suspend" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="2" Header="{x:Static Properties:Resources.WhenDone_Suspend}" />
+                                    <MenuItem x:Name="hibernate" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="3" Header="{x:Static Properties:Resources.WhenDone_Hibernate}"/>
+                                    <MenuItem x:Name="lock" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="4" Header="{x:Static Properties:Resources.WhenDone_LockSystem}" />
+                                    <MenuItem x:Name="logoff" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="5" Header="{x:Static Properties:Resources.WhenDone_Logoff}"/>
+                                    <MenuItem x:Name="quit" Command="{Binding DataContext.WhenDoneCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" CommandParameter="6" Header="{x:Static Properties:Resources.WhenDone_QuitHandBrake}"/>
+                                </MenuItem>
+                            </Menu>
+                        </Border>
+                    </Grid>
                 </Border>
             </Grid>
 
@@ -433,13 +463,13 @@
                         MinWidth="550" Width="550"
                         Visibility="{Binding IsSimpleView, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" >
                 <TabItem Header="{x:Static Properties:Resources.QueueView_Summary}">
-                    <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="5,5,0,5">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
 
-                        <StackPanel>
-                            <TextBlock Text="{x:Static Properties:Resources.QueueView_JobInformationNotAvailable}" Margin="0,10,0,0" 
+                        <StackPanel Margin="10" Grid.IsSharedSizeScope="True">
+                            <TextBlock Text="{x:Static Properties:Resources.QueueView_JobInformationNotAvailable}" TextWrapping="Wrap"
                                        Visibility="{Binding JobInfoVisible, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
 
-                            <StackPanel Orientation="Vertical"  Margin="5,5,0,5" Visibility="{Binding JobInfoVisible, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}">
+                            <StackPanel Orientation="Vertical" Visibility="{Binding JobInfoVisible, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}">
 
                                 <StackPanel Orientation="Horizontal" >
 
@@ -506,74 +536,88 @@
                                 </StackPanel>
 
                                 <!-- Job Summary -->
-                                <Grid Style="{StaticResource LongToolTipHolder}" Margin="0,10,0,0" >
-                                    <Grid.Resources>
-                                        <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
-                                            <Setter Property="Margin" Value="0,5,0,5" />
-                                        </Style>
-                                    </Grid.Resources>
+                                <Border Style="{StaticResource QueueCardStyle}" Margin="0,10,0,0">
+                                    <Grid Style="{StaticResource LongToolTipHolder}">
+                                        <Grid.Resources>
+                                            <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
+                                        </Grid.Resources>
 
-                                    <Grid.RowDefinitions>
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                        <RowDefinition Height="Auto" />
-                                    </Grid.RowDefinitions>
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                        </Grid.RowDefinitions>
 
-                                    <Grid.ColumnDefinitions>
-                                        <ColumnDefinition Width="Auto" MinWidth="100" />
-                                        <ColumnDefinition Width="*" />
-                                    </Grid.ColumnDefinitions>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" MinWidth="100" SharedSizeGroup="QueueSummaryLabel" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Status}" VerticalAlignment="Top"  Grid.Row="0" />
-                                    <TextBlock Text="{Binding SelectedTask.JobProgress.JobStatus}" TextWrapping="WrapWithOverflow" VerticalAlignment="Top" TextTrimming="CharacterEllipsis" Grid.Row="0" Grid.Column="1" />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Status}" Grid.Row="0" />
+                                        <TextBlock Text="{Binding SelectedTask.JobProgress.JobStatus}" Grid.Row="0" Grid.Column="1" />
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Source}" VerticalAlignment="Top" Grid.Row="1" Grid.Column="0" />
-                                    <TextBlock Text="{Binding SelectedTask.Task.Source}" TextWrapping="Wrap" Grid.Row="1" Grid.Column="1" />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Source}" Grid.Row="1" />
+                                        <TextBlock Text="{Binding SelectedTask.Task.Source}" Grid.Row="1" Grid.Column="1" />
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.MainView_Title}" VerticalAlignment="Top" Grid.Row="2" Grid.Column="0" />
-                                    <StackPanel Orientation="Horizontal"  Grid.Row="2" Grid.Column="1" Margin="0,0,0,0" >
-                                        <TextBlock Text="{Binding SelectedTask.Task.Title}" TextWrapping="Wrap"/>
-                                        <TextBlock Text="{Binding SelectedTask.Task.PointToPointMode, Converter={StaticResource PointToPointConverter}}" TextWrapping="Wrap" Margin="10,0,0,0" FontWeight="Bold"/>
-                                        <TextBlock Text=":" FontWeight="Bold" />
-                                        <TextBlock Text="{Binding SelectedTask.Task.StartPoint}" TextWrapping="Wrap" Margin="5,0,0,0"/>
-                                        <TextBlock Text="{x:Static Properties:Resources.QueueView_PointToPointTo}" TextWrapping="Wrap" Margin="5,0,5,0"/>
-                                        <TextBlock Text="{Binding SelectedTask.Task.EndPoint}" TextWrapping="Wrap"/>
-                                    </StackPanel>
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.MainView_Title}" Grid.Row="2" />
+                                        <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.Column="1">
+                                            <TextBlock Text="{Binding SelectedTask.Task.Title}" />
+                                            <TextBlock Text="{Binding SelectedTask.Task.PointToPointMode, Converter={StaticResource PointToPointConverter}}" Margin="10,4,0,4" />
+                                            <TextBlock Text=":" />
+                                            <TextBlock Text="{Binding SelectedTask.Task.StartPoint}" Margin="5,4,0,4" />
+                                            <TextBlock Text="{x:Static Properties:Resources.QueueView_PointToPointTo}" Margin="5,4" />
+                                            <TextBlock Text="{Binding SelectedTask.Task.EndPoint}" />
+                                        </StackPanel>
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Destination}" VerticalAlignment="Top" Grid.Row="3" Grid.Column="0" />
-                                    <TextBlock Text="{Binding SelectedTask.Task.Destination}" TextWrapping="Wrap" Grid.Row="3" Grid.Column="1" />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Destination}" Grid.Row="3" />
+                                        <TextBlock Text="{Binding SelectedTask.Task.Destination}" Grid.Row="3" Grid.Column="1" />
+                                    </Grid>
+                                </Border>
 
-                                    <TextBlock FontWeight="Bold" VerticalAlignment="Top" Text="{x:Static Properties:Resources.QueueView_SelectedPresets}" Grid.Row="4" Grid.Column="0"   />
-                                    <TextBlock Text="{Binding SelectedTask.SelectedPresetKey}" Grid.Row="4" Grid.Column="1" />
-                                    
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_PictureSettings}" VerticalAlignment="Top" Grid.Row="5" Grid.Column="0" />
-                                    <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource pictureSettingsDescConverter}}" TextWrapping="Wrap" Grid.Row="5" Grid.Column="1"  />
+                                <Border Style="{StaticResource QueueCardStyle}" Margin="0,8,0,0">
+                                    <Grid Style="{StaticResource LongToolTipHolder}">
+                                        <Grid.Resources>
+                                            <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
+                                        </Grid.Resources>
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_FilterSettings}" VerticalAlignment="Top" Grid.Row="6" Grid.Column="0" />
-                                    <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource filterSettingsDescConverter}}" TextWrapping="Wrap" Grid.Row="6" Grid.Column="1"  />
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="Auto" />
+                                        </Grid.RowDefinitions>
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Video}" Grid.Row="7" Grid.Column="0" />
-                                    <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource videoOptionsTooltipConverter}}" Grid.Row="7" Grid.Column="1" TextWrapping="Wrap"  />
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" MinWidth="100" SharedSizeGroup="QueueSummaryLabel" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
 
-                                    <TextBlock FontWeight="Bold" VerticalAlignment="Top" Grid.Row="8" Grid.Column="0"  Text="{x:Static Properties:Resources.QueueView_Advanced}" />
-                                    <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource encoderOptionsTooltipConverter}}" Grid.Row="8" Grid.Column="1" TextWrapping="Wrap"  />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_SelectedPresets}" Grid.Row="0" />
+                                        <TextBlock Text="{Binding SelectedTask.SelectedPresetKey}" Grid.Row="0" Grid.Column="1" />
 
-                                    <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Audio}"  Grid.Row="9" Grid.Column="0" VerticalAlignment="Top"/>
-                                    <TextBlock Text="{Binding SelectedTask.Task.AudioTracks, Converter={StaticResource audioTrackDisplayConverter}}" TextWrapping="Wrap" Grid.Row="9" Grid.Column="1" />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_PictureSettings}" Grid.Row="1" />
+                                        <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource pictureSettingsDescConverter}}" Grid.Row="1" Grid.Column="1" />
 
-                                    <TextBlock FontWeight="Bold" VerticalAlignment="Top" Text="{x:Static Properties:Resources.QueueView_Subtitles}" Grid.Row="10" Grid.Column="0"   />
-                                    <TextBlock Text="{Binding SelectedTask.Task.SubtitleTracks, Converter={StaticResource subtitleTrackDisplayConverter}}" Grid.Row="10" Grid.Column="1" />
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_FilterSettings}" Grid.Row="2" />
+                                        <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource filterSettingsDescConverter}}" Grid.Row="2" Grid.Column="1" />
 
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Video}" Grid.Row="3" />
+                                        <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource videoOptionsTooltipConverter}}" Grid.Row="3" Grid.Column="1" />
 
-                                </Grid>
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Advanced}" Grid.Row="4" />
+                                        <TextBlock Text="{Binding SelectedTask.Task, Converter={StaticResource encoderOptionsTooltipConverter}}" Grid.Row="4" Grid.Column="1" />
+
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Audio}" Grid.Row="5" />
+                                        <TextBlock Text="{Binding SelectedTask.Task.AudioTracks, Converter={StaticResource audioTrackDisplayConverter}}" Grid.Row="5" Grid.Column="1" />
+
+                                        <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Subtitles}" Grid.Row="6" />
+                                        <TextBlock Text="{Binding SelectedTask.Task.SubtitleTracks, Converter={StaticResource subtitleTrackDisplayConverter}}" Grid.Row="6" Grid.Column="1" />
+                                    </Grid>
+                                </Border>
 
                             </StackPanel>
                         </StackPanel>
@@ -582,105 +626,101 @@
                 </TabItem>
 
                 <TabItem Header="{x:Static Properties:Resources.QueueView_Statistics}">
-                    <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="10,0,0,5">
-                        <StackPanel>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel Margin="10" Grid.IsSharedSizeScope="True">
 
                             <!-- Job Stats -->
-                            <TextBlock Text="{x:Static Properties:Resources.QueueView_JobStats}" FontWeight="Bold" Margin="0,10,0,5" />
-                            <Grid Style="{StaticResource LongToolTipHolder}" Margin="10,5,0,0" >
-                                <Grid.Resources>
-                                    <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
-                                        <Setter Property="Margin" Value="0,5,0,5" />
-                                    </Style>
-                                </Grid.Resources>
+                            <TextBlock Style="{StaticResource QueueSectionHeaderStyle}" Text="{x:Static Properties:Resources.QueueView_JobStats}" />
+                            <Border Style="{StaticResource QueueCardStyle}">
+                                <Grid Style="{StaticResource LongToolTipHolder}">
+                                    <Grid.Resources>
+                                        <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
+                                    </Grid.Resources>
 
-                                <Grid.RowDefinitions>
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                </Grid.RowDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
 
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto" MinWidth="160" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" MinWidth="160" SharedSizeGroup="QueueStatisticsLabel" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_StartTime}" VerticalAlignment="Top" Grid.Row="0" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.StartTimeDisplay}" TextWrapping="Wrap" Grid.Row="0" Grid.Column="1" />
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_StartTime}" Grid.Row="0" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.StartTimeDisplay}" Grid.Row="0" Grid.Column="1" />
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_EndTime}" VerticalAlignment="Top" Grid.Row="1" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.EndTimeDisplay}" TextWrapping="Wrap" Grid.Row="1" Grid.Column="1" />
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_EndTime}" Grid.Row="1" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.EndTimeDisplay}" Grid.Row="1" Grid.Column="1" />
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Duration}" VerticalAlignment="Top" Grid.Row="2" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.DurationDisplay}" TextWrapping="Wrap" Grid.Row="2" Grid.Column="1" />
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Duration}" Grid.Row="2" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.DurationDisplay}" Grid.Row="2" Grid.Column="1" />
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_PausedDuration}" VerticalAlignment="Top" Grid.Row="3" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.PausedDisplay}" TextWrapping="Wrap" Grid.Row="3" Grid.Column="1" />
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_PausedDuration}" Grid.Row="3" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.PausedDisplay}" Grid.Row="3" Grid.Column="1" />
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_AverageEncodeSpeed}" VerticalAlignment="Top" Grid.Row="4" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.EncodingSpeedDisplay}" TextWrapping="Wrap" Grid.Row="4" Grid.Column="1" />
-
-                            </Grid>
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_AverageEncodeSpeed}" Grid.Row="4" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.EncodingSpeedDisplay}" Grid.Row="4" Grid.Column="1" />
+                                </Grid>
+                            </Border>
 
                             <!-- Content Stats -->
-                            <TextBlock Text="{x:Static Properties:Resources.QueueView_ContentStats}" FontWeight="Bold" Margin="0,10,0,5" />
-                            <Grid Style="{StaticResource LongToolTipHolder}" Margin="10,5,0,0">
-                                <Grid.Resources>
-                                    <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
-                                        <Setter Property="Margin" Value="0,5,0,5" />
-                                    </Style>
-                                </Grid.Resources>
+                            <TextBlock Style="{StaticResource QueueSectionHeaderStyle}" Text="{x:Static Properties:Resources.QueueView_ContentStats}" Margin="2,14,0,6" />
+                            <Border Style="{StaticResource QueueCardStyle}">
+                                <Grid Style="{StaticResource LongToolTipHolder}">
+                                    <Grid.Resources>
+                                        <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
+                                    </Grid.Resources>
 
-                                <Grid.RowDefinitions>
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                </Grid.RowDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                        <RowDefinition Height="Auto" />
+                                    </Grid.RowDefinitions>
 
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto" MinWidth="160" />
-                                    <ColumnDefinition Width="*" />
-                                </Grid.ColumnDefinitions>
-                                
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_SourceLength}" VerticalAlignment="Top" Grid.Row="0" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.SourceLength}" TextWrapping="Wrap" Grid.Row="0" Grid.Column="1" />
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" MinWidth="160" SharedSizeGroup="QueueStatisticsLabel" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_Length}" VerticalAlignment="Top" Grid.Row="1" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.ContentLength}" TextWrapping="Wrap" Grid.Row="1" Grid.Column="1" />
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_SourceLength}" Grid.Row="0" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.SourceLength}" Grid.Row="0" Grid.Column="1" />
 
-                                <TextBlock FontWeight="Bold" Text="{x:Static Properties:Resources.QueueView_FileSize}" VerticalAlignment="Top" Grid.Row="2" Grid.Column="0" />
-                                <TextBlock Text="{Binding SelectedTask.Statistics.FileSizeDisplay}" TextWrapping="Wrap" Grid.Row="2" Grid.Column="1"  />
-                            </Grid>
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Length}" Grid.Row="1" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.ContentLength}" Grid.Row="1" Grid.Column="1" />
+
+                                    <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_FileSize}" Grid.Row="2" />
+                                    <TextBlock Text="{Binding SelectedTask.Statistics.FileSizeDisplay}" Grid.Row="2" Grid.Column="1" />
+                                </Grid>
+                            </Border>
 
                         </StackPanel>
                     </ScrollViewer>
                 </TabItem>
 
                 <TabItem Header="{x:Static Properties:Resources.MainView_ActivityLog}">
-                    <TextBox ScrollViewer.VerticalScrollBarVisibility="Visible" Text="{Binding ActivityLog, Mode=OneWay}" TextWrapping="Wrap" x:Name="logText">
-                        <TextBox.ContextMenu>
-                            <ContextMenu>
-                                <MenuItem Header="{x:Static Properties:Resources.LogView_CopyClipboard}" Command="{Binding RelayCommand}" CommandParameter="CopyLog" >
-                                    <MenuItem.Icon>
-                                        <Image Width="16" Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Copy.png'}" />
-                                    </MenuItem.Icon>
-                                </MenuItem>
-                                <MenuItem Header="{x:Static Properties:Resources.LogView_OpenLogDir}" Command="{Binding RelayCommand}" CommandParameter="OpenLogDirectory">
-                                    <MenuItem.Icon>
-                                        <Image Width="16" Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Folder.png'}" />
-                                    </MenuItem.Icon>
-                                </MenuItem>
-                            </ContextMenu>
-                        </TextBox.ContextMenu>
-                    </TextBox>
+                    <Border Style="{StaticResource QueueCardStyle}" Margin="10" Padding="0">
+                        <TextBox x:Name="logText" Text="{Binding ActivityLog, Mode=OneWay}" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                                 FontFamily="Consolas" BorderThickness="0" Padding="8,6" VerticalContentAlignment="Top">
+                            <TextBox.ContextMenu>
+                                <ContextMenu>
+                                    <MenuItem Header="{x:Static Properties:Resources.LogView_CopyClipboard}" Command="{Binding RelayCommand}" CommandParameter="CopyLog" >
+                                        <MenuItem.Icon>
+                                            <Image Width="16" Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Copy.png'}" />
+                                        </MenuItem.Icon>
+                                    </MenuItem>
+                                    <MenuItem Header="{x:Static Properties:Resources.LogView_OpenLogDir}" Command="{Binding RelayCommand}" CommandParameter="OpenLogDirectory">
+                                        <MenuItem.Icon>
+                                            <Image Width="16" Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Folder.png'}" />
+                                        </MenuItem.Icon>
+                                    </MenuItem>
+                                </ContextMenu>
+                            </TextBox.ContextMenu>
+                        </TextBox>
+                    </Border>
                 </TabItem>
             </TabControl>
 
