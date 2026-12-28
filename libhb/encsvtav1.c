@@ -14,6 +14,7 @@
 #include "handbrake/hdr10plus.h"
 #include "handbrake/dovi_common.h"
 #include "handbrake/extradata.h"
+#include "handbrake/bitstream.h"
 
 #include "libavutil/avutil.h"
 #include "svt-av1/EbSvtAv1ErrorCodes.h"
@@ -417,6 +418,82 @@ void encsvtClose(hb_work_object_t *w)
     w->private_data = NULL;
 }
 
+static int64_t get_leb128(hb_bitstream_t *bs)
+{
+    int64_t value = 0;
+    for (int i = 0; i < 8; i++)
+    {
+        int leb128_byte = hb_bitstream_get_bits(bs, 8);
+        value |= (int64_t)((leb128_byte & 0x7f) << (i * 7));
+        if (!(leb128_byte & 0x80))
+        {
+            break;
+        }
+    }
+    return value;
+}
+
+static int parse_obu_header(hb_bitstream_t *bs, int *obu_type)
+{
+    int obu_size, obu_extension_flag, obu_has_size_field;
+    int64_t size;
+
+    hb_bitstream_skip_bits(bs, 1); // obu_forbidden_bit
+    *obu_type = hb_bitstream_get_bits(bs, 4);
+    obu_extension_flag = hb_bitstream_get_bits(bs, 1);
+    obu_has_size_field = hb_bitstream_get_bits(bs, 1);
+    hb_bitstream_skip_bits(bs, 1); // obu_reserved_1bit
+
+    if (obu_extension_flag)
+    {
+        hb_bitstream_skip_bits(bs, 3); // temporal_id
+        hb_bitstream_skip_bits(bs, 2); // spatial_id
+        hb_bitstream_skip_bits(bs, 3); // extension_header_reserved_3bits
+    }
+
+    obu_size = obu_has_size_field ? get_leb128(bs) :
+                    hb_bitstream_get_remaining_bits(bs) / 8;
+
+    if (hb_bitstream_get_remaining_bits(bs) < 0 ||
+        hb_bitstream_get_remaining_bits(bs) / 8 < obu_size)
+    {
+        return -1;
+    }
+
+    hb_bitstream_skip_bytes(bs, obu_size);
+    size = obu_size + 1 + obu_extension_flag;
+
+    return size;
+}
+
+static int is_disposable(EbBufferHeaderType *headerPtr)
+{
+    hb_bitstream_t bs;
+    int nb_frames = 0;
+
+    hb_bitstream_init(&bs, headerPtr->p_buffer, headerPtr->n_filled_len, 0);
+
+    while (hb_bitstream_get_remaining_bits(&bs) > 0)
+    {
+        int type;
+        int64_t len = parse_obu_header(&bs, &type);
+        if (len <= 0 || type == 1) // AV1_OBU_SEQUENCE_HEADER
+        {
+            return 0;
+        }
+
+        if (type == 6 || type == 3) // AV1_OBU_FRAME and AV1_OBU_FRAME_HEADER
+        {
+            if (++nb_frames > 1)
+            {
+                return 0;
+            }
+        }
+    }
+
+    return 1;
+}
+
 static int read_in_data(EbSvtAv1EncConfiguration *param, const hb_buffer_t *in, EbBufferHeaderType *header_ptr)
 {
     EbSvtIOFormat *in_data = (EbSvtIOFormat *)header_ptr->p_buffer;
@@ -594,7 +671,12 @@ static int receive(hb_work_object_t *w, hb_buffer_t **out, int done)
             break;
     }
 
-    buf->s.flags |= HB_FLAG_FRAMETYPE_REF;
+    if (headerPtr->pic_type != EB_AV1_NON_REF_PICTURE ||
+        (headerPtr->flags & EB_BUFFERFLAG_IS_ALT_REF) ||
+        is_disposable(headerPtr) == 0)
+    {
+        buf->s.flags |= HB_FLAG_FRAMETYPE_REF;
+    }
 
     svt_av1_enc_release_out_buffer(&headerPtr);
 
