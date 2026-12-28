@@ -155,6 +155,8 @@ typedef struct hb_qsv_info_s
     // H.264, H.265: B-frames can be used as references
 #define HB_QSV_CAP_B_REF_PYRAMID     (1LL <<  1)
 #define HB_QSV_CAP_LOWPOWER_ENCODE   (1LL <<  2)
+    // low power encode kept VBR at init (VDEnc BRC needs the HuC firmware)
+#define HB_QSV_CAP_LOWPOWER_BRC      (1LL <<  7)
     // mfxExtVideoSignalInfo
 #define HB_QSV_CAP_VUI_VSINFO        (1LL <<  3)
     // mfxExtChromaLocInfo

@@ -951,6 +951,20 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
                 if ((status = MFXVideoENCODE_Init(session, &videoParam)) >= MFX_ERR_NONE)
                 {
                     info->available = 1;
+
+                    /*
+                     * Low power bitrate control needs the HuC firmware.
+                     * Without it, the runtime can silently drop LowPower
+                     * or VBR, so check what Init kept.
+                     */
+                    mfxVideoParam initParam = {0};
+                    if (lowpower == MFX_CODINGOPTION_ON &&
+                        MFXVideoENCODE_GetVideoParam(session, &initParam) >= MFX_ERR_NONE &&
+                        initParam.mfx.LowPower == MFX_CODINGOPTION_ON &&
+                        initParam.mfx.RateControlMethod == MFX_RATECONTROL_VBR)
+                    {
+                        info->capabilities |= HB_QSV_CAP_LOWPOWER_BRC;
+                    }
                 }
                 else if (info->codec_id == MFX_CODEC_AVC)
                 {
@@ -3417,12 +3431,16 @@ int hb_qsv_param_default(hb_qsv_param_t *param, hb_qsv_info_t *info)
 
         param->low_power              = 0;
 
-#if defined(_WIN32) || defined(__MINGW32__)
         if (info->capabilities & HB_QSV_CAP_LOWPOWER_ENCODE)
         {
+#if defined(_WIN32) || defined(__MINGW32__)
             param->low_power          = 1;
-        }
+#else
+            // i915 loads the HuC firmware by default only since Alder Lake,
+            // so enable low power only where its bitrate control works (#4768)
+            param->low_power          = !!(info->capabilities & HB_QSV_CAP_LOWPOWER_BRC);
 #endif
+        }
     }
     else
     {
