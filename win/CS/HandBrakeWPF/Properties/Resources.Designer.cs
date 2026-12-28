@@ -7319,6 +7319,24 @@ namespace HandBrakeWPF.Properties {
                 return ResourceManager.GetString("QueueView_Stop", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Stop Encoding.
+        /// </summary>
+        public static string QueueView_StopEncoding {
+            get {
+                return ResourceManager.GetString("QueueView_StopEncoding", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Complete Current and Stop.
+        /// </summary>
+        public static string QueueView_CompleteCurrentAndStop {
+            get {
+                return ResourceManager.GetString("QueueView_CompleteCurrentAndStop", resourceCulture);
+            }
+        }
         
         /// <summary>
         ///   Looks up a localized string similar to Subtitles:.
@@ -7614,7 +7632,7 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to There are currently jobs running. Would you like to complete the current jobs before stopping the queue?.
+        ///   Looks up a localized string similar to There are currently jobs running. Would you like to:. 
         /// </summary>
         public static string QueueViewModel_StopButContinueJob {
             get {

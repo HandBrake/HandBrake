@@ -104,6 +104,20 @@ namespace HandBrakeWPF.Services
         /// <returns>
         /// The MessageBoxResult Object
         /// </returns>
+        public MessageBoxResult ShowChoiceMessageBox(string message, string header, string firstButtonText, string secondButtonText, string cancelButtonText, MessageBoxImage image)
+        {
+            MessageBoxWindow window = new MessageBoxWindow();
+            window.SetupThreeButton(header, message, firstButtonText, secondButtonText, cancelButtonText, image);
+            if (Application.Current.MainWindow != null && Application.Current.MainWindow.IsActive)
+            {
+                window.Owner = Application.Current.MainWindow;
+                window.WindowStartupLocation = WindowStartupLocation.CenterOwner;
+            }
+
+            window.ShowDialog();
+            return window.MessageBoxResult;
+        }
+
         public MessageBoxResult ShowMessageBox(string message, string header, MessageBoxButton buttons, MessageBoxImage image)
         {
             AppThemeMode mode = userSettingService.GetUserSetting<AppThemeMode>(UserSettingConstants.DarkThemeMode);

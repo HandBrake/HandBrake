@@ -2324,6 +2324,12 @@ Please choose a different preset.</value>
   <data name="QueueView_Stop" xml:space="preserve">
     <value>Stop</value>
   </data>
+  <data name="QueueView_StopEncoding" xml:space="preserve">
+    <value>Stop Encoding</value>
+  </data>
+  <data name="QueueView_CompleteCurrentAndStop" xml:space="preserve">
+    <value>Complete Current and Stop</value>
+  </data>
   <data name="String1" xml:space="preserve">
     <value />
   </data>
@@ -2812,7 +2818,7 @@ To allow multiple simultaneous encodes, turn on "Process Isolation" in Tools Men
     <value>Move Up</value>
   </data>
   <data name="QueueViewModel_StopButContinueJob" xml:space="preserve">
-    <value>There are currently jobs running. Would you like to complete the current jobs before stopping the queue?</value>
+    <value>There are currently jobs running. Would you like to:</value>
   </data>
   <data name="Options_AddExt" xml:space="preserve">
     <value>Add Extension</value>
@@ -2851,7 +2857,7 @@ To allow multiple simultaneous encodes, turn on "Process Isolation" in Tools Men
     <value>Use Advanced Queue View</value>
   </data>
   <data name="QueueView_SimpleQueueDisplay" xml:space="preserve">
-    <value>Use Simple Queue View</value>
+    <value>Job Details Panel</value>
   </data>
   <data name="VideoView_LosslessEncodeOnly" xml:space="preserve">
     <value>Lossless encoding only.</value>

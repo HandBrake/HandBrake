@@ -225,8 +225,12 @@
                             <Separator />
                             <MenuItem Command="{Binding RelayCommand}" CommandParameter="ExportCli" Header="{x:Static Properties:Resources.QueueView_ExportCLI}" />
                             <Separator />
-                            <MenuItem Command="{Binding RelayCommand}" CommandParameter="ChangeQueueDisplay" x:Name="extendedQueueDisplay" Header="{x:Static Properties:Resources.QueueView_ExtendedQueueDisplay}" />
-                            <MenuItem Command="{Binding RelayCommand}" CommandParameter="ToggleSimpleQueueDisplay" x:Name="simpleQueueDisplay" Header="{x:Static Properties:Resources.QueueView_SimpleQueueDisplay}" />
+                            <MenuItem Command="{Binding RelayCommand}" CommandParameter="ChangeQueueDisplay"
+                                      x:Name="extendedQueueDisplay" Header="{x:Static Properties:Resources.QueueView_ExtendedQueueDisplay}"
+                                      IsCheckable="True" IsChecked="{Binding ExtendedQueueDisplay, Mode=OneWay}" />
+                            <MenuItem Command="{Binding RelayCommand}" CommandParameter="ToggleSimpleQueueDisplay"
+                                      x:Name="simpleQueueDisplay" Header="{x:Static Properties:Resources.QueueView_SimpleQueueDisplay}"
+                                      IsCheckable="True" IsChecked="{Binding IsSimpleView, Converter={StaticResource notBooleanConverter}, Mode=OneWay}" />
 
                             <Separator Visibility="{Binding IsNightly, Converter={StaticResource boolToVisConverter}}" />
                             <MenuItem Header="Debug" Visibility="{Binding IsNightly, Converter={StaticResource boolToVisConverter}}">
@@ -405,20 +409,21 @@
                                             <Grid.ColumnDefinitions>
                                                 <ColumnDefinition Width="40" />
                                                 <ColumnDefinition Width="*" />
-                                                <ColumnDefinition Width="Auto" />
                                             </Grid.ColumnDefinitions>
 
                                             <!--  Marker  -->
                                             <Image Source="Images/stop.png" Grid.Column="0" Width="16" Height="16" SnapsToDevicePixels="True" />
 
                                             <!--  Settings  -->
-                                            <Grid Grid.Column="1" Margin="0,3,5,3" VerticalAlignment="Center" MinHeight="23">
+                                            <Grid Grid.Column="1" Margin="0,2,5,2" VerticalAlignment="Center">
                                                 <Grid.ColumnDefinitions>
                                                     <ColumnDefinition Width="*" />
                                                     <ColumnDefinition Width="Auto" />
                                                 </Grid.ColumnDefinitions>
 
-                                                <TextBlock Text="{x:Static Properties:Resources.QueueView_Stop}" Grid.Column="0" HorizontalAlignment="Left" Margin="0,0,0,0" VerticalAlignment="Center" />
+                                                <TextBlock Text="{x:Static Properties:Resources.QueueView_Stop}" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" />
+                                                <Button Grid.Column="1" HorizontalAlignment="Right" Style="{StaticResource RemoveItemButtonStyle}" Click="QueueDeleteJob_OnClick"
+                                                        AutomationProperties.Name="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" ToolTip="{x:Static Properties:ResourcesTooltips.QueueView_DeleteJob}" />
                                             </Grid>
                                         </Grid>
                                     </Grid>
@@ -536,8 +541,7 @@
                                 </StackPanel>
 
                                 <!-- Job Summary -->
-                                <Border Style="{StaticResource QueueCardStyle}" Margin="0,10,0,0">
-                                    <Grid Style="{StaticResource LongToolTipHolder}">
+                                <Grid Style="{StaticResource LongToolTipHolder}" Margin="0,10,0,0">
                                         <Grid.Resources>
                                             <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
                                         </Grid.Resources>
@@ -573,10 +577,8 @@
                                         <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Destination}" Grid.Row="3" />
                                         <TextBlock Text="{Binding SelectedTask.Task.Destination}" Grid.Row="3" Grid.Column="1" />
                                     </Grid>
-                                </Border>
 
-                                <Border Style="{StaticResource QueueCardStyle}" Margin="0,8,0,0">
-                                    <Grid Style="{StaticResource LongToolTipHolder}">
+                                <Grid Style="{StaticResource LongToolTipHolder}" Margin="0,8,0,0">
                                         <Grid.Resources>
                                             <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
                                         </Grid.Resources>
@@ -617,7 +619,6 @@
                                         <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_Subtitles}" Grid.Row="6" />
                                         <TextBlock Text="{Binding SelectedTask.Task.SubtitleTracks, Converter={StaticResource subtitleTrackDisplayConverter}}" Grid.Row="6" Grid.Column="1" />
                                     </Grid>
-                                </Border>
 
                             </StackPanel>
                         </StackPanel>
@@ -631,8 +632,7 @@
 
                             <!-- Job Stats -->
                             <TextBlock Style="{StaticResource QueueSectionHeaderStyle}" Text="{x:Static Properties:Resources.QueueView_JobStats}" />
-                            <Border Style="{StaticResource QueueCardStyle}">
-                                <Grid Style="{StaticResource LongToolTipHolder}">
+                            <Grid Style="{StaticResource LongToolTipHolder}">
                                     <Grid.Resources>
                                         <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
                                     </Grid.Resources>
@@ -665,12 +665,10 @@
                                     <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_AverageEncodeSpeed}" Grid.Row="4" />
                                     <TextBlock Text="{Binding SelectedTask.Statistics.EncodingSpeedDisplay}" Grid.Row="4" Grid.Column="1" />
                                 </Grid>
-                            </Border>
 
                             <!-- Content Stats -->
                             <TextBlock Style="{StaticResource QueueSectionHeaderStyle}" Text="{x:Static Properties:Resources.QueueView_ContentStats}" Margin="2,14,0,6" />
-                            <Border Style="{StaticResource QueueCardStyle}">
-                                <Grid Style="{StaticResource LongToolTipHolder}">
+                            <Grid Style="{StaticResource LongToolTipHolder}">
                                     <Grid.Resources>
                                         <Style TargetType="TextBlock" BasedOn="{StaticResource QueueDetailValueStyle}" />
                                     </Grid.Resources>
@@ -695,7 +693,6 @@
                                     <TextBlock Style="{StaticResource QueueDetailLabelStyle}" Text="{x:Static Properties:Resources.QueueView_FileSize}" Grid.Row="2" />
                                     <TextBlock Text="{Binding SelectedTask.Statistics.FileSizeDisplay}" Grid.Row="2" Grid.Column="1" />
                                 </Grid>
-                            </Border>
 
                         </StackPanel>
                     </ScrollViewer>

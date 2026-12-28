@@ -326,24 +326,26 @@ namespace HandBrakeWPF.ViewModels
         {
             if (this.queueProcessor.IsEncoding)
             {
-                MessageBoxResult result = this.errorService.ShowMessageBox(
+                MessageBoxResult result = this.errorService.ShowChoiceMessageBox(
                     Resources.QueueViewModel_StopButContinueJob,
                     Resources.Question,
-                    MessageBoxButton.YesNoCancel,
+                    Resources.QueueView_StopEncoding,
+                    Resources.QueueView_CompleteCurrentAndStop,
+                    Resources.Generic_Cancel,
                     MessageBoxImage.Question);
 
                 if (result == MessageBoxResult.Yes)
                 {
-                    this.queueProcessor.Stop(false);
+                    this.IsQueueRunning = false;
+                    this.queueProcessor.Stop(true);
                 }
-                else if (result == MessageBoxResult.Cancel)
+                else if (result == MessageBoxResult.No)
                 {
-                    return;
+                    this.queueProcessor.Stop(false);
                 }
                 else
                 {
-                    this.IsQueueRunning = false;
-                    this.queueProcessor.Stop(true);
+                    return;
                 }
             }
             else

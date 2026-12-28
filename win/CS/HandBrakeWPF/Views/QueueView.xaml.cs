@@ -135,7 +135,7 @@ namespace HandBrakeWPF.Views
             }
 
             this.DeleteMenuItem.Header = this.queueJobs.SelectedItems.Count > 1 ? Properties.Resources.QueueView_DeleteSelected : Properties.Resources.QueueView_Delete;
-            this.DeleteMenuItem.IsEnabled = (this.mouseActiveQueueTask != null || this.queueJobs.SelectedItems.Count >= 1) && (this.mouseActiveQueueTask?.TaskType != QueueTaskType.Breakpoint);
+            this.DeleteMenuItem.IsEnabled = this.mouseActiveQueueTask != null || this.queueJobs.SelectedItems.Count >= 1;
             this.EditMenuItem.IsEnabled = this.mouseActiveQueueTask != null && this.queueJobs.SelectedItems.Count == 1;
             this.openSourceDir.IsEnabled = this.mouseActiveQueueTask != null && this.queueJobs.SelectedItems.Count == 1;
             this.openDestDir.IsEnabled = this.mouseActiveQueueTask != null && this.queueJobs.SelectedItems.Count == 1;
@@ -250,23 +250,8 @@ namespace HandBrakeWPF.Views
 
         private void OptionsMenu_OnSubmenuOpened(object sender, RoutedEventArgs e)
         {
-            if (((QueueViewModel)this.DataContext).ExtendedQueueDisplay)
-            {
-                this.extendedQueueDisplay.Header = Properties.Resources.QueueView_MinimalQueueDisplay;
-            }
-            else
-            {
-                this.extendedQueueDisplay.Header = Properties.Resources.QueueView_ExtendedQueueDisplay;
-            }
-
-            if (((QueueViewModel)this.DataContext).IsSimpleView)
-            {
-                this.simpleQueueDisplay.Header = Properties.Resources.QueueView_AdvancedQueueDisplay;
-            }
-            else
-            {
-                this.simpleQueueDisplay.Header = Properties.Resources.QueueView_SimpleQueueDisplay;
-            }
+            this.extendedQueueDisplay.Header = Properties.Resources.QueueView_ExtendedQueueDisplay;
+            this.simpleQueueDisplay.Header = Properties.Resources.QueueView_SimpleQueueDisplay;
         }
 
         private void QueueView_OnClosing(object sender, CancelEventArgs e)
