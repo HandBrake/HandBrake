@@ -10,6 +10,20 @@
     <UserControl.Resources>
         <converters:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
         <converters:ThemeImageConverter x:Key="themeConverter" />
+
+        <Style x:Key="SourceButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Static ToolBar.ButtonStyleKey}}">
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Margin" Value="13,2,0,2" />
+        </Style>
+
+        <Style x:Key="NoticeStyle" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource Ui.DialogBackground}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Ui.CardBorder}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="4" />
+            <Setter Property="Padding" Value="10" />
+            <Setter Property="Margin" Value="20,0,20,12" />
+        </Style>
     </UserControl.Resources>
 
     <Grid Height="{Binding ElementName=sourcePanel, Path=ActualHeight}">
@@ -19,219 +33,150 @@
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
-        <Grid VerticalAlignment="Stretch" Grid.Column="0" Width="300" Background="{DynamicResource Ui.Background}">
+        <Grid VerticalAlignment="Stretch" Grid.Column="0" Width="320" Background="{DynamicResource Ui.Background}">
             <Grid.RowDefinitions>
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="*" />
                 <RowDefinition Height="Auto" />
                 <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
 
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="30" />
-            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Row="0" Margin="20,12,20,0" Text="{x:Static Properties:Resources.SourceSelection_SourceSelection}" Style="{StaticResource pageHeader}" />
 
+            <ScrollViewer Grid.Row="1" Focusable="False" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="0,0,0,10">
+                <StackPanel>
+                    <!-- Title Specific Scan -->
+                    <StackPanel Margin="20,15,20,0">
+                        <WrapPanel Orientation="Horizontal">
+                            <TextBlock Text="{x:Static Properties:Resources.SourceSelection_ChooseSpecificTitle}" TextWrapping="Wrap" />
 
-            <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="20,8,0,0">
-                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_SourceSelection}" Style="{StaticResource pageHeader}" />
-            </StackPanel>
+                            <controls:NumberBox Width="60" Height="24" Margin="10,0,0,0" ToolTip="{x:Static Properties:ResourcesTooltips.SourceSelection_TitleSpecific}"
+                                                Minimum="0" Maximum="5000" Number="{Binding TitleSpecificScan, Mode=TwoWay}" />
+                        </WrapPanel>
 
-            <!-- Title Specific Scan -->
-            <StackPanel Grid.Row="1" Orientation="Vertical" HorizontalAlignment="Left"  Margin="20,15,0,0">
-                <WrapPanel Orientation="Horizontal">
-                    <TextBlock Text="{x:Static Properties:Resources.SourceSelection_ChooseSpecificTitle}" TextWrapping="Wrap" />
+                        <Border Style="{StaticResource SectionDivider}" />
 
-                    <controls:NumberBox Width="60" Height="24" Margin="10,0,0,0" ToolTip="{x:Static Properties:ResourcesTooltips.SourceSelection_TitleSpecific}"
-                                Minimum="0" Maximum="5000" Number="{Binding TitleSpecificScan, Mode=TwoWay}" />
-                </WrapPanel>
-
-                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_ChooseVideo}" Margin="0,10,0,0" TextWrapping="Wrap" />
-            </StackPanel>
-
-            <!-- Source Types -->
-
-            <!-- Ctrl + R -->
-            <Button Grid.Row="2"  AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseFolder}" Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
-                    Command="{Binding RelayCommand}" CommandParameter="FolderScan"
-                    Margin="20,5,0,0" Padding="8" HorizontalAlignment="Left">
-                <Grid MinWidth="240">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                    </Grid.ColumnDefinitions>
-                    <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/Folder.png'}" Width="32" Grid.Column="0" />
-                    <StackPanel Orientation="Vertical" Grid.Column="1" Margin="5">
-                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_FolderBatchScan}" VerticalAlignment="Center" Margin="5,0,0,0" />
-                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_OpenFolderWIth}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="5,0,0,0" />
+                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_ChooseVideo}" Margin="0,0,0,6" TextWrapping="Wrap" />
                     </StackPanel>
-                </Grid>
-            </Button>
 
-            <!--Ctrl + F-->
-            <Button Grid.Row="3"  AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseFile}" Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}" Command="{Binding RelayCommand}" CommandParameter="FileScan"
-                    Margin="20,5,0,0" Padding="8" HorizontalAlignment="Left">
-                <Grid MinWidth="240">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                    </Grid.ColumnDefinitions>
-                    <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/File.png'}" Width="32" Height="32" Grid.Column="0" />
-                    <StackPanel Orientation="Vertical" Grid.Column="1">
-                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_File}" VerticalAlignment="Center" Margin="5,0,0,0" />
-                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_SingleVideoFile}" TextWrapping="Wrap" VerticalAlignment="Center" Margin="5,0,0,0" />
-                    </StackPanel>
-                </Grid>
-            </Button>
+                    <!-- Source Types -->
 
-            <ListBox Grid.Row="4" ItemsSource="{Binding Drives}" Background="Transparent"  BorderThickness="0" Margin="16,25,0,0"
-                     ScrollViewer.HorizontalScrollBarVisibility="Disabled">
-
-                <ListBox.Resources>
-                    <Style TargetType="{x:Type ListBoxItem}" BasedOn="{StaticResource {x:Type ListBoxItem}}">
-                        <Setter Property="Background" Value="Transparent"/>
-                        <Setter Property="HorizontalContentAlignment" Value="{Binding HorizontalContentAlignment, RelativeSource={RelativeSource AncestorType={x:Type ItemsControl}}}"/>
-                        <Setter Property="VerticalContentAlignment" Value="{Binding VerticalContentAlignment, RelativeSource={RelativeSource AncestorType={x:Type ItemsControl}}}"/>
-                        <Setter Property="Padding" Value="0,0,0,0"/>
-                        <Setter Property="Template">
-                            <Setter.Value>
-                                <ControlTemplate TargetType="{x:Type ListBoxItem}">
-                                    <Border x:Name="Bd" CornerRadius="3" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" SnapsToDevicePixels="true">
-                                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}"/>
-                                    </Border>
-                                    <ControlTemplate.Triggers>
-                                        <Trigger Property="IsSelected" Value="true">
-                                            <Setter Property="Background" TargetName="Bd" Value="{DynamicResource {x:Static SystemColors.HighlightBrushKey}}"/>
-                                            <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.HighlightTextBrushKey}}"/>
-                                        </Trigger>
-                                        <MultiTrigger>
-                                            <MultiTrigger.Conditions>
-                                                <Condition Property="IsSelected" Value="true"/>
-                                                <Condition Property="Selector.IsSelectionActive" Value="false"/>
-                                            </MultiTrigger.Conditions>
-                                            <Setter Property="Background" TargetName="Bd" Value="{DynamicResource {x:Static SystemColors.InactiveSelectionHighlightBrushKey}}"/>
-                                            <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.InactiveSelectionHighlightTextBrushKey}}"/>
-                                        </MultiTrigger>
-                                        <Trigger Property="IsEnabled" Value="false">
-                                            <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.GrayTextBrushKey}}"/>
-                                        </Trigger>
-                                        <Trigger Property="IsMouseOver" Value="True">
-                                            <Setter Property="Background" Value="Transparent"/>
-                                        </Trigger>
-                                    </ControlTemplate.Triggers>
-                                </ControlTemplate>
-                            </Setter.Value>
-                        </Setter>
-                    </Style>
-
-                </ListBox.Resources>
-
-                <ListBox.ItemTemplate>
-                    <DataTemplate>
-                        <Button Style="{StaticResource {x:Static ToolBar.ButtonStyleKey}}"
-                                Command="{Binding DataContext.ProcessDriveCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type UserControl}}}" CommandParameter="{Binding Tag}"
-                                Margin="2,0,0,10" Padding="8" HorizontalAlignment="Left" 
-                                Tag="{Binding}" AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseDisc}">
-                            <StackPanel Orientation="Horizontal" MinWidth="240">
-                                <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/Disc.png'}" Width="32" />
-                                <StackPanel Orientation="Vertical">
-                                    <TextBlock Text="{Binding Text}" VerticalAlignment="Center" Margin="5,0,0,0" />
-                                    <TextBlock Text="{x:Static Properties:Resources.SourceSelection_OpenDVDBluray}" VerticalAlignment="Center" Margin="5,0,0,0" />
-                                </StackPanel>
+                    <!-- Ctrl + R -->
+                    <Button AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseFolder}" Style="{StaticResource SourceButtonStyle}"
+                            Command="{Binding RelayCommand}" CommandParameter="FolderScan">
+                        <Grid Width="260" Margin="4,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/Folder.png'}" Width="32" Height="32" />
+                            <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_FolderBatchScan}" FontWeight="SemiBold" FontSize="13" TextWrapping="Wrap" />
+                                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_OpenFolderWIth}" TextWrapping="Wrap" Opacity="0.75" />
                             </StackPanel>
-                        </Button>
-                    </DataTemplate>
-                </ListBox.ItemTemplate>
-            </ListBox>
+                        </Grid>
+                    </Button>
 
-            <Border Grid.Row="7"
-                    Background="{StaticResource Ui.Ultralight}"
-                    BorderBrush="{StaticResource Ui.Light}"
-                    BorderThickness="1"
-                    CornerRadius="6"
-                    Margin="20,10,0,20"
-                    Padding="10"
-                    HorizontalAlignment="Stretch"
-                    Visibility="{Binding UpdateAvailable, Converter={StaticResource BooleanToVisibilityConverter}}">
-                <Grid>
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                    </Grid.ColumnDefinitions>
+                    <!--Ctrl + F-->
+                    <Button AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseFile}" Style="{StaticResource SourceButtonStyle}"
+                            Command="{Binding RelayCommand}" CommandParameter="FileScan">
+                        <Grid Width="260" Margin="4,6">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/File.png'}" Width="32" Height="32" />
+                            <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_File}" FontWeight="SemiBold" FontSize="13" TextWrapping="Wrap" />
+                                <TextBlock Text="{x:Static Properties:Resources.SourceSelection_SingleVideoFile}" TextWrapping="Wrap" Opacity="0.75" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
 
-                    <Image Grid.Column="0" Source="../Views/Images/information64.png" Width="40" VerticalAlignment="Top" />
+                    <ItemsControl ItemsSource="{Binding Drives}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button Style="{StaticResource SourceButtonStyle}"
+                                        Command="{Binding DataContext.ProcessDriveCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type UserControl}}}" CommandParameter="{Binding Tag}"
+                                        Tag="{Binding}" AutomationProperties.Name="{x:Static Properties:Resources.SourceSelection_ChooseDisc}">
+                                    <Grid Width="260" Margin="4,6">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='../Views/Images/Disc.png'}" Width="32" Height="32" />
+                                        <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                                            <TextBlock Text="{Binding Text}" FontWeight="SemiBold" FontSize="13" TextWrapping="Wrap" />
+                                            <TextBlock Text="{x:Static Properties:Resources.SourceSelection_OpenDVDBluray}" TextWrapping="Wrap" Opacity="0.75" />
+                                        </StackPanel>
+                                    </Grid>
+                                </Button>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </ScrollViewer>
 
-                    <StackPanel Grid.Column="1" Orientation="Vertical" Margin="10,0,0,0">
-                        <TextBlock Style="{StaticResource subHeader}"
-                                   Text="{x:Static Properties:Resources.SourceSelection_UpdateAvailable}"
-                                   TextWrapping="Wrap" />
+            <StackPanel Grid.Row="2">
+                <Border Style="{StaticResource NoticeStyle}" Visibility="{Binding UpdateAvailable, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
 
-                        <Button Content="{x:Static Properties:Resources.SourceSelection_UpdateNow}"
-                                Margin="0,8,0,0"
-                                Padding="10,2"
-                                Command="{Binding RelayCommand}"
-                                CommandParameter="CheckForUpdates"
-                                HorizontalAlignment="Left" />
-                    </StackPanel>
-                </Grid>
-            </Border>
+                        <Image Source="../Views/Images/information64.png" Width="40" VerticalAlignment="Top" />
 
-            <Border Grid.Row="7"
-                    Background="{StaticResource Ui.Ultralight}"
-                    BorderBrush="{StaticResource Ui.Light}"
-                    BorderThickness="1"
-                    CornerRadius="4"
-                    Margin="20,10,0,20"
-                    Padding="10"
-                    HorizontalAlignment="Stretch"
-                    Visibility="{Binding IsOldNightly, Converter={StaticResource BooleanToVisibilityConverter}}">
-                <Grid>
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                    </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                            <TextBlock Style="{StaticResource subHeader}" Text="{x:Static Properties:Resources.SourceSelection_UpdateAvailable}" TextWrapping="Wrap" />
 
-                    <Image Grid.Column="0" Source="../Views/Images/information.png" Width="28" VerticalAlignment="Top" />
+                            <Button Content="{x:Static Properties:Resources.SourceSelection_UpdateNow}" Style="{StaticResource PrimaryButtonStyle}"
+                                    Margin="0,8,0,0" Padding="12,3" HorizontalAlignment="Left"
+                                    Command="{Binding RelayCommand}" CommandParameter="CheckForUpdates" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
 
-                    <StackPanel Grid.Column="1" Orientation="Vertical" Margin="10,0,0,0">
-                        <TextBlock Style="{StaticResource subText}"
-                                   Text="{x:Static Properties:Resources.SourceSelection_NightlyUpdate}"
-                                   TextWrapping="Wrap" />
+                <Border Style="{StaticResource NoticeStyle}" Visibility="{Binding IsOldNightly, Converter={StaticResource BooleanToVisibilityConverter}}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
 
-                        <Button Content="{x:Static Properties:Resources.SourceSelection_NightlyUpdateUrl}"
-                                Margin="0,8,0,0"
-                                Padding="10,2"
-                                Command="{Binding RelayCommand}"
-                                CommandParameter="NightlyUpdate"
-                                HorizontalAlignment="Left" />
-                    </StackPanel>
-                </Grid>
-            </Border>
+                        <Image Source="../Views/Images/information.png" Width="28" VerticalAlignment="Top" />
 
-            <!-- Cancel Window -->
-            <StackPanel Grid.Row="8" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,2,10">
-                <Button  Command="{Binding RelayCommand}" CommandParameter="CloseSourceSelection" Content="{x:Static Properties:Resources.Generic_Cancel}" IsCancel="True"  Padding="8,2" />
+                        <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                            <TextBlock Style="{StaticResource subText}" Text="{x:Static Properties:Resources.SourceSelection_NightlyUpdate}" TextWrapping="Wrap" />
+
+                            <Button Content="{x:Static Properties:Resources.SourceSelection_NightlyUpdateUrl}" Style="{StaticResource PrimaryButtonStyle}"
+                                    Margin="0,8,0,0" Padding="12,3" HorizontalAlignment="Left"
+                                    Command="{Binding RelayCommand}" CommandParameter="NightlyUpdate" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
             </StackPanel>
 
-            <WrapPanel Grid.Row="9" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,2,10">
-                <TextBlock>           
-                    <Hyperlink x:Name="Preferences" NavigateUri="/"  RequestNavigate="OpenOptions_OnRequestNavigate" ><TextBlock FontSize="12" Text="{x:Static Properties:Resources.Preferences}"/></Hyperlink>
-                </TextBlock>
-                <TextBlock Text="|"  Margin="5,0,5,0"/>
-                <TextBlock>           
-                    <Hyperlink x:Name="help" NavigateUri="/" RequestNavigate="Help_OnRequestNavigate" ><TextBlock FontSize="12" Text="{x:Static Properties:Resources.SourceSelection_Help}"/></Hyperlink>
-                </TextBlock>
-                <TextBlock Text="|"  Margin="5,0,5,0"/>
-                <TextBlock>           
-                    <Hyperlink x:Name="AboutHandBrake" NavigateUri="/" RequestNavigate="AboutHandBrake_OnRequestNavigate"> <TextBlock FontSize="12" Text="{x:Static Properties:Resources.SourceSelection_AboutHandBrake}" /></Hyperlink>
-                </TextBlock>
-            </WrapPanel>
+            <!-- Footer -->
+            <Border Grid.Row="3" Background="{DynamicResource Ui.DialogBackground}" BorderBrush="{DynamicResource Ui.CardBorder}" BorderThickness="0,1,0,0" Padding="20,10,12,10">
+                <StackPanel>
+                    <WrapPanel>
+                        <TextBlock Margin="0,0,16,2">
+                            <Hyperlink x:Name="Preferences" NavigateUri="/"  RequestNavigate="OpenOptions_OnRequestNavigate" ><TextBlock FontSize="12" Text="{x:Static Properties:Resources.Preferences}"/></Hyperlink>
+                        </TextBlock>
+                        <TextBlock Margin="0,0,16,2">
+                            <Hyperlink x:Name="help" NavigateUri="/" RequestNavigate="Help_OnRequestNavigate" ><TextBlock FontSize="12" Text="{x:Static Properties:Resources.SourceSelection_Help}"/></Hyperlink>
+                        </TextBlock>
+                        <TextBlock Margin="0,0,0,2">
+                            <Hyperlink x:Name="AboutHandBrake" NavigateUri="/" RequestNavigate="AboutHandBrake_OnRequestNavigate"> <TextBlock FontSize="12" Text="{x:Static Properties:Resources.SourceSelection_AboutHandBrake}" /></Hyperlink>
+                        </TextBlock>
+                    </WrapPanel>
+
+                    <!-- Cancel Window -->
+                    <Button Margin="0,8,0,0" MinWidth="70" Padding="8,3" HorizontalAlignment="Right" IsCancel="True"
+                            Command="{Binding RelayCommand}" CommandParameter="CloseSourceSelection" Content="{x:Static Properties:Resources.Generic_Cancel}" />
+                </StackPanel>
+            </Border>
         </Grid>
 
         <Grid Grid.Column="1"
@@ -239,26 +184,21 @@
               Opacity="{Binding Source={x:Static themes:ThemeLoader.ThemeOpacity}}"
               VerticalAlignment="Stretch"
               HorizontalAlignment="Stretch">
-            <Border Margin="100,150"
-                    Padding="20"
-                    CornerRadius="10"
-                    BorderThickness="2"
-                    BorderBrush="{StaticResource Ui.ContrastLight}"
-                    Background="#24000000"
-                    VerticalAlignment="Stretch"
-                    HorizontalAlignment="Stretch">
-                <Grid>
-                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-                        <TextBlock Text="{x:Static Properties:Resources.SourceSelection_DropFileHere}"
-                                   TextWrapping="Wrap"
-                                   TextAlignment="Center"
-                                   Foreground="White"
-                                   FontSize="22"
-                                   FontWeight="SemiBold"
-                                   Margin="24" />
-                    </StackPanel>
-                </Grid>
-            </Border>
+            <Grid Margin="60" MaxWidth="640" MaxHeight="420">
+                <Rectangle RadiusX="12" RadiusY="12" Stroke="#99FFFFFF" StrokeThickness="2" StrokeDashArray="6 4" Fill="#24000000" />
+
+                <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Margin="24">
+                    <Path Data="M 12,0 L 12,24 M 2,15 L 12,25 L 22,15 M 0,32 L 24,32" Stroke="White" StrokeThickness="2.5"
+                          StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round"
+                          Width="40" Height="52" Stretch="Uniform" HorizontalAlignment="Center" Margin="0,0,0,16" />
+                    <TextBlock Text="{x:Static Properties:Resources.SourceSelection_DropFileHere}"
+                               TextWrapping="Wrap"
+                               TextAlignment="Center"
+                               Foreground="White"
+                               FontSize="22"
+                               FontWeight="SemiBold" />
+                </StackPanel>
+            </Grid>
         </Grid>
     </Grid>
 </UserControl>
