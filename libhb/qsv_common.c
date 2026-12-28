@@ -2276,7 +2276,6 @@ int hb_qsv_get_memory_type(hb_job_t *job)
 
 static int are_filters_supported(hb_list_t *filters)
 {
-#if defined(_WIN32) || defined(__MINGW32__)
     int num_sw_filters = 0;
     for (int i = 0; i < hb_list_count(filters); i++)
     {
@@ -2307,9 +2306,6 @@ static int are_filters_supported(hb_list_t *filters)
         }
     }
     return num_sw_filters == 0;
-#else // other OS
-    return 0;
-#endif
 }
 
 static int can_use_full_hw_pipeline(hb_list_t *filters)
@@ -2324,19 +2320,15 @@ static int can_use_full_hw_pipeline(hb_list_t *filters)
 
 int hb_qsv_full_path_is_enabled(hb_job_t *job)
 {
-    int qsv_full_path_is_enabled = 0;
     if (!job || !job->qsv_ctx)
     {
         return 0;
     }
-#if defined(_WIN32) || defined(__MINGW32__)
     hb_qsv_info_t *info = hb_qsv_encoder_info_get(hb_qsv_get_adapter_index(), job->vcodec);
 
-    qsv_full_path_is_enabled = (job->hw_decode & HB_DECODE_QSV &&
+    return (job->hw_decode & HB_DECODE_QSV &&
         info && hb_qsv_implementation_is_hardware(info->implementation) &&
-        job->qsv_ctx && can_use_full_hw_pipeline(job->list_filter));
-#endif
-    return qsv_full_path_is_enabled;
+        can_use_full_hw_pipeline(job->list_filter));
 }
 
 int hb_qsv_atoindex(const char* const *arr, const char *str, int *err)

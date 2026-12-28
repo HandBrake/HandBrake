@@ -50,7 +50,7 @@ hb_filter_object_t hb_filter_rotate =
  * Mode 7: Flip horiz & vert plus Rotate 90' (aka 270:0)
  */
 
-#if HB_PROJECT_FEATURE_QSV && (defined( _WIN32 ) || defined( __MINGW32__ ))
+#if HB_PROJECT_FEATURE_QSV
 static int qsv_rotate_init(hb_filter_private_t * pv, hb_filter_init_t * init, int angle, int flip)
 {
     hb_rational_t par    = init->geometry.par;
@@ -145,7 +145,7 @@ static int rotate_init(hb_filter_object_t * filter, hb_filter_init_t * init)
         cclock = "cclock";
     }
 
-#if HB_PROJECT_FEATURE_QSV && (defined( _WIN32 ) || defined( __MINGW32__ ))
+#if HB_PROJECT_FEATURE_QSV
     if (init->hw_pix_fmt == AV_PIX_FMT_QSV)
     {
         qsv_rotate_init(pv, init, angle, flip);
