@@ -3432,7 +3432,9 @@ static int syncSubtitleWork( hb_work_object_t * w, hb_buffer_t ** buf_in,
         pv->stream->flush = 1;
         // sanitizeSubtitle requires EOF buffer to recognize that
         // it needs to flush all subtitles.
+        hb_lock(pv->common->mutex);
         hb_list_add(pv->stream->in_queue, hb_buffer_eof_init());
+        hb_unlock(pv->common->mutex);
         flushStreamsLock(pv->common);
         if (pv->common->job->indepth_scan)
         {
