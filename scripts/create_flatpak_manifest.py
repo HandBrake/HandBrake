@@ -94,8 +94,19 @@ class FlatpakManifest:
             self.extensions += ['org.freedesktop.Sdk.Extension.rust-stable'];
             self.build_path += ['/usr/lib/sdk/rust-stable/bin'];
 
+        # Intel QSV and AMD VCE only exist on x86_64. Keep them out of the
+        # build on other architectures so one manifest can serve all of them.
+        x86_64_only = ("qsv", "vce")
+        x86_64_config = []
+
         for feature in features:
-            self.hbconfig.append("--enable-" + feature)
+            if feature in x86_64_only:
+                x86_64_config.append("--enable-" + feature)
+            else:
+                self.hbconfig.append("--enable-" + feature)
+
+        if len(x86_64_config) > 0:
+            self.hbmodule["build-options"].update({'arch': {'x86_64': {'config-opts': x86_64_config}}})
 
         if len(self.extensions) > 0:
             self.manifest["sdk-extensions"] = self.extensions
