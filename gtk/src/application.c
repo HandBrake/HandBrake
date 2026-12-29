@@ -851,6 +851,8 @@ ghb_application_activate (GApplication *app)
 #if HB_PROJECT_FEATURE_QSV
     gtk_widget_set_visible(ghb_builder_widget("EnableQuickSyncDecoding"),
                            hb_qsv_available() > 0);
+    gtk_widget_set_visible(ghb_builder_widget("UseQSVDecodeForNonQSVEnc"),
+                           hb_qsv_available() > 0);
 #endif
 
     // Load the presets files

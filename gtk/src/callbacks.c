@@ -428,6 +428,7 @@ static GhbBinding widget_bindings[] =
     {"VideoEncoder", "active-id", "svt_av1|svt_av1_10bit|x264|x264_10bit", "x264FastDecode", "visible"},
     {"auto_name", "active", NULL, "autoname_box", "sensitive"},
     {"CustomTmpEnable", "active", NULL, "CustomTmpDir", "sensitive"},
+    {"EnableQuickSyncDecoding", "active", NULL, "UseQSVDecodeForNonQSVEnc", "sensitive"},
     {"PresetCategory", "active-id", "new", "PresetCategoryName", "visible"},
     {"PresetCategory", "active-id", "new", "PresetCategoryEntryLabel", "visible"},
     {"DiskFreeCheck", "active", NULL, "DiskFreeLimitGB", "sensitive"},

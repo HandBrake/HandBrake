@@ -207,14 +207,26 @@ void ghb_finalize_job (GhbValue *settings)
 }
 
 #if HB_PROJECT_FEATURE_QSV
-// Same as EnableQuickSyncDecoding in WinGui: decode on the GPU for QSV encodes
+// Same as WinGui: EnableQuickSyncDecoding decodes on the GPU for QSV encodes,
+// UseQSVDecodeForNonQSVEnc also for software encodes
 static void apply_qsv_decode_pref (GhbValue *settings)
 {
+    GhbValue *prefs = ghb_ud()->prefs;
     GhbValue *video = ghb_get_job_video_settings(settings);
-    int vcodec = hb_video_encoder_get_from_name(ghb_dict_get_string(video, "Encoder"));
+    const char *encoder = ghb_dict_get_string(video, "Encoder");
 
-    if (ghb_dict_get_bool(ghb_ud()->prefs, "EnableQuickSyncDecoding") &&
-        hb_qsv_available() > 0 && (vcodec & HB_VCODEC_QSV_MASK))
+    if (encoder == NULL || hb_qsv_available() <= 0 ||
+        !ghb_dict_get_bool(prefs, "EnableQuickSyncDecoding"))
+    {
+        return;
+    }
+
+    int vcodec = hb_video_encoder_get_from_name(encoder);
+    gboolean sw_encoder = !ghb_video_encoder_is_hw_encoder(encoder) &&
+                          !hb_video_encoder_is_vaapi(vcodec);
+
+    if ((vcodec & HB_VCODEC_QSV_MASK) ||
+        (sw_encoder && ghb_dict_get_bool(prefs, "UseQSVDecodeForNonQSVEnc")))
     {
         ghb_dict_set_int(video, "HardwareDecode", HB_DECODE_QSV | HB_DECODE_FORCE_HW);
     }
