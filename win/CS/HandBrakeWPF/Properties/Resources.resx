@@ -807,7 +807,7 @@ Hint: File overwrite behaviour can be controlled in preferences. </value>
     <value>For Additional Tracks:</value>
   </data>
   <data name="AudioView_WhenAutoPassthru" xml:space="preserve">
-    <value>When 'Auto Passthru' is selected as the audio codec.</value>
+    <value>When 'Auto Passthru' is selected as the audio codec on the 'Track Selection' tab.</value>
   </data>
   <data name="ChaptersView_ChapterMarkers" xml:space="preserve">
     <value>Chapter Markers</value>

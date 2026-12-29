@@ -355,25 +355,6 @@
                 </Grid>
             </TabItem>
 
-            <TabItem Name="trackNamingTab" Header="{x:Static Properties:Resources.AudioDefaultView_TrackNamingTab}">
-
-                <!-- Track Naming -->
-                <StackPanel Orientation="Vertical" Margin="10,4,10,10">
-
-                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_NamingBehaviour}" Style="{StaticResource subHeaderSmall}" Margin="0,10,0,5" />
-
-                    <CheckBox Content="{x:Static Properties:Resources.AudioDefaultsView_PassthruTrackNames}" IsChecked="{Binding AudioBehaviours.AudioTrackNamePassthru}" Margin="10,0,0,0" />
-                    <StackPanel Orientation="Horizontal" Margin="10,5,0,0">
-                        <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoNaming}" />
-                        <ComboBox ItemsSource="{Binding TrackNamingBehaviours, Converter={StaticResource audioTrackNamingConverter}}" 
-                                  SelectedItem="{Binding AudioBehaviours.AudioAutomaticNamingBehavior, Converter={StaticResource audioTrackNamingConverter}}"
-                                  ToolTip="{x:Static Properties:ResourcesTooltips.AudioDefaultView_AutoNamingTooltip}"
-                                  Margin="5,5,0,0" Width="150"/>
-                    </StackPanel>
-
-                </StackPanel>
-            </TabItem>
-
             <TabItem Name="passthruBehaviourTab" Header="{x:Static Properties:Resources.AudioDefaultView_PassthruBehaviourTab}">
 
                 <!-- Auto Passthru -->
@@ -406,7 +387,7 @@
                         <StackPanel Orientation="Vertical" VerticalAlignment="Center">
                             <TextBlock Margin="10,0,5,0" Text="{x:Static Properties:Resources.AudioView_OtherwiseFallbackEncoder}" />
                         </StackPanel>
-                        
+
                         <ComboBox VerticalAlignment="Center" Width="110" Margin="5,0,5,0" DisplayMemberPath="DisplayName" VerticalContentAlignment="Center"
                                   ToolTip="{x:Static Properties:ResourcesTooltips.AudioView_OtherwiseFallbackEncoder}">
                             <ComboBox.SelectedItem>
@@ -426,6 +407,25 @@
                 </StackPanel>
             </TabItem>
 
+            <TabItem Name="trackNamingTab" Header="{x:Static Properties:Resources.AudioDefaultView_TrackNamingTab}">
+
+                <!-- Track Naming -->
+                <StackPanel Orientation="Vertical" Margin="10,4,10,10">
+
+                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_NamingBehaviour}" Style="{StaticResource subHeaderSmall}" Margin="0,10,0,5" />
+
+                    <CheckBox Content="{x:Static Properties:Resources.AudioDefaultsView_PassthruTrackNames}" IsChecked="{Binding AudioBehaviours.AudioTrackNamePassthru}" Margin="10,0,0,0" />
+                    <StackPanel Orientation="Horizontal" Margin="10,5,0,0">
+                        <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoNaming}" />
+                        <ComboBox ItemsSource="{Binding TrackNamingBehaviours, Converter={StaticResource audioTrackNamingConverter}}" 
+                                  SelectedItem="{Binding AudioBehaviours.AudioAutomaticNamingBehavior, Converter={StaticResource audioTrackNamingConverter}}"
+                                  ToolTip="{x:Static Properties:ResourcesTooltips.AudioDefaultView_AutoNamingTooltip}"
+                                  Margin="5,5,0,0" Width="150"/>
+                    </StackPanel>
+
+                </StackPanel>
+            </TabItem>
+            
         </TabControl>
         
         <!--  Controls  -->

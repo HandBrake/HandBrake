@@ -725,7 +725,7 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to When &apos;Auto Passthru&apos; is selected as the audio codec..
+        ///   Looks up a localized string similar to When &apos;Auto Passthru&apos; is selected as the audio codec on the &apos;Track Selection&apos; tab..
         /// </summary>
         public static string AudioView_WhenAutoPassthru {
             get {
@@ -6609,14 +6609,14 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to (Displaying {0} of {1}).
+        ///   Looks up a localized string similar to Choose titles:.
         /// </summary>
-        public static string QueueSelectionView_TitleCountDisplay {
+        public static string QueueSelectionView_ChooseTitles {
             get {
-                return ResourceManager.GetString("QueueSelectionView_TitleCountDisplay", resourceCulture);
+                return ResourceManager.GetString("QueueSelectionView_ChooseTitles", resourceCulture);
             }
         }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to Max Duration:.
         /// </summary>
@@ -6625,22 +6625,13 @@ namespace HandBrakeWPF.Properties {
                 return ResourceManager.GetString("QueueSelectionView_MaxDuration", resourceCulture);
             }
         }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to Min Duration:.
         /// </summary>
         public static string QueueSelectionView_MinDuration {
             get {
                 return ResourceManager.GetString("QueueSelectionView_MinDuration", resourceCulture);
-            }
-        }
-
-        /// <summary>
-        ///   Looks up a localized string similar to Choose titles:.
-        /// </summary>
-        public static string QueueSelectionView_ChooseTitles {
-            get {
-                return ResourceManager.GetString("QueueSelectionView_ChooseTitles", resourceCulture);
             }
         }
         
@@ -6677,6 +6668,15 @@ namespace HandBrakeWPF.Properties {
         public static string QueueSelectionView_Title {
             get {
                 return ResourceManager.GetString("QueueSelectionView_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to (Displaying {0} of {1}).
+        /// </summary>
+        public static string QueueSelectionView_TitleCountDisplay {
+            get {
+                return ResourceManager.GetString("QueueSelectionView_TitleCountDisplay", resourceCulture);
             }
         }
         
@@ -6808,6 +6808,24 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Complete Current and Stop.
+        /// </summary>
+        public static string QueueView_CompleteCurrentAndStop {
+            get {
+                return ResourceManager.GetString("QueueView_CompleteCurrentAndStop", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Content.
+        /// </summary>
+        public static string QueueView_ContentStats {
+            get {
+                return ResourceManager.GetString("QueueView_ContentStats", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Currently Paused.
         /// </summary>
         public static string QueueView_CurrentlyPaused {
@@ -6842,43 +6860,7 @@ namespace HandBrakeWPF.Properties {
                 return ResourceManager.GetString("QueueView_Destination", resourceCulture);
             }
         }
-
-        /// <summary>
-        ///   Looks up a localized string similar to Status:.
-        /// </summary>
-        public static string QueueView_Status {
-            get {
-                return ResourceManager.GetString("QueueView_Status", resourceCulture);
-            }
-        }
-
-        /// <summary>
-        ///   Looks up a localized string similar to to.
-        /// </summary>
-        public static string QueueView_PointToPointTo {
-            get {
-                return ResourceManager.GetString("QueueView_PointToPointTo", resourceCulture);
-            }
-        }
-
-        /// <summary>
-        ///   Looks up a localized string similar to Job.
-        /// </summary>
-        public static string QueueView_JobStats {
-            get {
-                return ResourceManager.GetString("QueueView_JobStats", resourceCulture);
-            }
-        }
-
-        /// <summary>
-        ///   Looks up a localized string similar to Content.
-        /// </summary>
-        public static string QueueView_ContentStats {
-            get {
-                return ResourceManager.GetString("QueueView_ContentStats", resourceCulture);
-            }
-        }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to Encode Duration:.
         /// </summary>
@@ -6984,6 +6966,15 @@ namespace HandBrakeWPF.Properties {
         public static string QueueView_JobInformationNotAvailable {
             get {
                 return ResourceManager.GetString("QueueView_JobInformationNotAvailable", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Job.
+        /// </summary>
+        public static string QueueView_JobStats {
+            get {
+                return ResourceManager.GetString("QueueView_JobStats", resourceCulture);
             }
         }
         
@@ -7186,6 +7177,15 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to to.
+        /// </summary>
+        public static string QueueView_PointToPointTo {
+            get {
+                return ResourceManager.GetString("QueueView_PointToPointTo", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Queue will automatically start at:.
         /// </summary>
         public static string QueueView_QueueStartTime {
@@ -7240,7 +7240,7 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Use Simple Queue View.
+        ///   Looks up a localized string similar to Job Details Panel.
         /// </summary>
         public static string QueueView_SimpleQueueDisplay {
             get {
@@ -7312,6 +7312,15 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Status:.
+        /// </summary>
+        public static string QueueView_Status {
+            get {
+                return ResourceManager.GetString("QueueView_Status", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Stop.
         /// </summary>
         public static string QueueView_Stop {
@@ -7319,22 +7328,13 @@ namespace HandBrakeWPF.Properties {
                 return ResourceManager.GetString("QueueView_Stop", resourceCulture);
             }
         }
-
+        
         /// <summary>
         ///   Looks up a localized string similar to Stop Encoding.
         /// </summary>
         public static string QueueView_StopEncoding {
             get {
                 return ResourceManager.GetString("QueueView_StopEncoding", resourceCulture);
-            }
-        }
-
-        /// <summary>
-        ///   Looks up a localized string similar to Complete Current and Stop.
-        /// </summary>
-        public static string QueueView_CompleteCurrentAndStop {
-            get {
-                return ResourceManager.GetString("QueueView_CompleteCurrentAndStop", resourceCulture);
             }
         }
         
@@ -7632,7 +7632,7 @@ namespace HandBrakeWPF.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to There are currently jobs running. Would you like to:. 
+        ///   Looks up a localized string similar to There are currently jobs running. Would you like to:.
         /// </summary>
         public static string QueueViewModel_StopButContinueJob {
             get {
