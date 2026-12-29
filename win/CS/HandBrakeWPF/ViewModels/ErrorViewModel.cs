@@ -12,6 +12,7 @@ namespace HandBrakeWPF.ViewModels
     using System;
     using System.Diagnostics;
     using System.IO;
+    using System.Text.RegularExpressions;
     using System.Windows;
 
     using HandBrake.App.Core.Utilities;
@@ -50,10 +51,27 @@ namespace HandBrakeWPF.ViewModels
             set
             {
                 this.details = value;
-                this.NotifyOfPropertyChange(() =>this.Details);
-                if (this.details != Resources.ErrorViewModel_NoFurtherInformation)
+                if (value != null)
                 {
-                    this.AppendExceptionLog(this.Details);
+                    try
+                    {
+                        this.details = Regex.Replace(
+                            value,
+                            @"(?m)(^[ \t]*at [^\r\n]*? in )(?:[A-Z]:|\\\\|(?=/))[^\r\n]*?[\\/]((?:win[\\/]CS)[\\/][^\r\n]*?\.cs)(?=:line \d+\r?$)",
+                            "$1$2",
+                            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant,
+                            TimeSpan.FromSeconds(1));
+                    }
+                    catch (Exception e)
+                    {
+                        Debug.WriteLine(e);
+                    }
+                }
+
+                this.NotifyOfPropertyChange(() =>this.Details);
+                if (value != Resources.ErrorViewModel_NoFurtherInformation)
+                {
+                    this.AppendExceptionLog(string.IsNullOrEmpty(value) ? Resources.ErrorViewModel_NoFurtherInformation : value);
                 }
             }
         }
