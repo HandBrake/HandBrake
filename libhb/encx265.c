@@ -403,6 +403,7 @@ int encx265Init(hb_work_object_t *w, hb_job_t *job)
      */
     param->sourceWidth    = job->width;
     param->sourceHeight   = job->height;
+    param->bCopyPicToFrame = 1;
 
     switch (job->output_pix_fmt)
     {
