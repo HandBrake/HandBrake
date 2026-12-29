@@ -1147,7 +1147,7 @@ void hb_json_job_scan( hb_handle_t * h, const char * json_job )
 
     dict = hb_value_json(json_job);
 
-    int title_index, hw_decode, keep_duplicate_titles;
+    int title_index, hw_decode = 0, keep_duplicate_titles = 0;
     const char *path = NULL;
 
     result = json_unpack_ex(dict, &error, 0, "{s:{s:s, s:i, s?i, s?b}}",

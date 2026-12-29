@@ -126,6 +126,11 @@
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsNvencAvailable, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
                     <TextBlock Text="Nvidia NVENC" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
                     <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotAvailable}" Margin="25,5,0,0" />
+
+                    <StackPanel Orientation="Horizontal" >
+                        <Image Source="../Images/warningsmall.png" Margin="25,10,0,5"  Visibility="{Binding DisplayNvidiaDriverWarning, Converter={StaticResource boolToVisConverter}}" />
+                        <TextBlock Text="{x:Static Properties:Resources.OptionsViewVideo_UnsupportedIntelDriver}" Margin="10,10,0,5"  FontWeight="SemiBold" Visibility="{Binding DisplayNvidiaDriverWarning, Converter={StaticResource boolToVisConverter}}" />
+                    </StackPanel>
                 </StackPanel>
 
                 <!-- VCN -->

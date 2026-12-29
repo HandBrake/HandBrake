@@ -1280,8 +1280,8 @@ preset_reload_action_cb(GSimpleAction *action, GVariant *param,
     }
 }
 
-static gboolean
-video_encoder_is_hw_encoder (const char *encoder_name)
+gboolean
+ghb_video_encoder_is_hw_encoder (const char *encoder_name)
 {
     const char *hw_prefixes[] = {
         "qsv_",
@@ -1379,7 +1379,7 @@ ghb_presets_menu_init(signal_user_data_t *ud)
                     // Don't show official presets that use an unavailable hardware encoder
                     // User-created presets are shown but disabled
                     const char *encoder_name = ghb_dict_get_string(dict, "VideoEncoder");
-                    if (video_encoder_is_hw_encoder(encoder_name))
+                    if (ghb_video_encoder_is_hw_encoder(encoder_name))
                     {
                         int encoder_id = hb_video_encoder_get_from_name(encoder_name);
                         if (!hb_video_encoder_is_supported(encoder_id))
