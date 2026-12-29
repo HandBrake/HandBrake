@@ -282,7 +282,8 @@ static int reader_init( hb_work_object_t * w, hb_job_t * job )
     {
         int count = hb_list_count(job->title->list_chapter);
 
-        if (job->chapter_end > count || job->chapter_start > count || job->chapter_start > job->chapter_end)
+        if (job->chapter_start <= 0 ||  job->chapter_end <= 0 ||
+            job->chapter_end > count || job->chapter_start > count || job->chapter_start > job->chapter_end)
         {
             hb_error("Invalid chapter start/end indexes");
             return 1;
