@@ -6157,6 +6157,23 @@ battery is charged.</property>
                                 </layout>
                               </object>
                             </child>
+                            <child>
+                              <object class="GtkCheckButton" id="UseQSVDecodeForNonQSVEnc">
+                                <property name="visible">0</property>
+                                <property name="label" translatable="yes">Also use Intel QSV hardware decoding for software encodes</property>
+                                <property name="focusable">1</property>
+                                <property name="tooltip-text" translatable="yes">Decode the video on the Intel GPU when a software encoder such as x264, x265 or SVT-AV1 is selected.
+
+  The decoded frames are copied to system memory for the filters and the encoder.</property>
+                                <property name="halign">start</property>
+                                <property name="margin-start">24</property>
+                                <signal name="toggled" handler="pref_changed_cb" swapped="no"/>
+                                <layout>
+                                  <property name="row">9</property>
+                                  <property name="column">0</property>
+                                </layout>
+                              </object>
+                            </child>
                           </object>
                         </child>
                         <child>
