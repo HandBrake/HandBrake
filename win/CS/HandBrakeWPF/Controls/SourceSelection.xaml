@@ -159,8 +159,16 @@
 
             <!-- Footer -->
             <Border Grid.Row="3" Background="{DynamicResource Ui.DialogBackground}" BorderBrush="{DynamicResource Ui.CardBorder}" BorderThickness="0,1,0,0" Padding="20,10,12,10">
-                <StackPanel>
-                    <WrapPanel>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+                    <!-- Cancel Window -->
+                    <Button Margin="0,0,0,0" MinWidth="70" Padding="8,3" HorizontalAlignment="Right" IsCancel="True"
+                            Command="{Binding RelayCommand}" CommandParameter="CloseSourceSelection" Content="{x:Static Properties:Resources.Generic_Cancel}" />
+
+                    <WrapPanel Margin="0,5,0,0" Grid.Row="1" HorizontalAlignment="Right">
                         <TextBlock Margin="0,0,16,2">
                             <Hyperlink x:Name="Preferences" NavigateUri="/"  RequestNavigate="OpenOptions_OnRequestNavigate" ><TextBlock FontSize="12" Text="{x:Static Properties:Resources.Preferences}"/></Hyperlink>
                         </TextBlock>
@@ -171,11 +179,7 @@
                             <Hyperlink x:Name="AboutHandBrake" NavigateUri="/" RequestNavigate="AboutHandBrake_OnRequestNavigate"> <TextBlock FontSize="12" Text="{x:Static Properties:Resources.SourceSelection_AboutHandBrake}" /></Hyperlink>
                         </TextBlock>
                     </WrapPanel>
-
-                    <!-- Cancel Window -->
-                    <Button Margin="0,8,0,0" MinWidth="70" Padding="8,3" HorizontalAlignment="Right" IsCancel="True"
-                            Command="{Binding RelayCommand}" CommandParameter="CloseSourceSelection" Content="{x:Static Properties:Resources.Generic_Cancel}" />
-                </StackPanel>
+                </Grid>
             </Border>
         </Grid>
 
