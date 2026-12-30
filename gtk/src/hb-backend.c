@@ -2259,6 +2259,8 @@ language_opts_set(signal_user_data_t *ud, const gchar *name,
                            -1);
         g_free(lang);
     }
+    gtk_tree_sortable_set_sort_column_id(GTK_TREE_SORTABLE(store), 0,
+                                         GTK_SORT_ASCENDING);
 }
 
 static void
