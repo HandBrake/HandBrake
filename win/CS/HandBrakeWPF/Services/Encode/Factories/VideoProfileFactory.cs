@@ -89,7 +89,7 @@ namespace HandBrakeWPF.Services.Encode.Factories
                 case "main422-12":
                     return "Main 4:2:2 12bit";
                 case "main422-12-intra":
-                    return "Main 422 12bit Intra";
+                    return "Main 4:2:2 12bit Intra";
                 case "main444-12":
                     return "Main 4:4:4 12bit";
                 case "main444-12-intra":
