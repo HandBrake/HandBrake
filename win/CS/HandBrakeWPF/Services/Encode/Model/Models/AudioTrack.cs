@@ -173,6 +173,19 @@ namespace HandBrakeWPF.Services.Encode.Model.Models
             set
             {
                 this.scannedTrack = value;
+                // A passthru encoder is only valid for a source track of the same codec.
+                // When the source track changes to a different codec, the current encoder
+                // is no longer in the encoder dropdown's (filtered) list and WPF clears
+                // the selection, leaving the track with no encoder at all. Replace an
+                // incompatible passthru encoder with a valid one instead, mirroring the
+                // validation in the AudioBehaviourTrack constructor above.
+                if (this.scannedTrack != null && this.scannedTrack.Codec != 0 && this.encoder != null && this.encoder.IsPassthru &&
+                    !HandBrakeEncoderHelpers.AudioEncoderIsCompatible(this.scannedTrack.Codec, this.encoder))
+                {
+                    HBAudioEncoder fallbackEncoder = HandBrakeEncoderHelpers.GetPassthruFallback(this.encoder.Id);
+                    this.Encoder = fallbackEncoder ?? HandBrakeEncoderHelpers.GetAudioEncoder(HBAudioEncoder.AvAac);
+                }
+
                 this.NotifyOfPropertyChange(() => this.ScannedTrack);
                 this.NotifyOfPropertyChange(() => this.TrackReference);
 
@@ -251,7 +264,10 @@ namespace HandBrakeWPF.Services.Encode.Model.Models
 
             set
             {
-                if (object.Equals(this.encoder, value))
+                // Every audio track requires an encoder, so never clear it. WPF tries
+                // to do exactly that when the current encoder is not in the dropdown's
+                // filtered list (e.g. after the source track or container changes).
+                if (value == null || object.Equals(this.encoder, value))
                 {
                     return;
                 }
