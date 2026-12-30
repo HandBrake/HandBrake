@@ -24,6 +24,9 @@ namespace HandBrakeWPF.Services.Encode.Model.Models
     using System.Linq;
     using System.Text.Json.Serialization;
 
+    using HandBrakeWPF.Helpers;
+    using HandBrakeWPF.ViewModels.Interfaces;
+
     public class AudioTrack : PropertyChangedBase
     {
         private int bitrate;
@@ -173,6 +176,26 @@ namespace HandBrakeWPF.Services.Encode.Model.Models
             set
             {
                 this.scannedTrack = value;
+
+                // The new source may use a codec which the passthru encoder doesn't support.
+                if (value != null && this.IsPassthru && !HandBrakeEncoderHelpers.AudioEncoderIsCompatible(value.Codec, this.Encoder))
+                {
+                    // Bit of a hack but save a larger refactoring to do this for now.
+                    HBAudioEncoder fallbackHbEncoder = HandBrakeEncoderHelpers.GetAudioEncoder("av_aac");
+                    IAudioViewModel avm = IoCHelper.Get<IAudioViewModel>();
+                    HBAudioEncoder fallbackEncoder = avm?.AudioBehaviours?.AudioFallbackEncoder;
+                    if (fallbackEncoder != null)
+                    {
+                        fallbackHbEncoder = HandBrakeEncoderHelpers.GetAudioEncoder(fallbackEncoder.ShortName);
+                    }
+
+                    this.Encoder = fallbackHbEncoder;
+                }
+
+                // Settle the mixdown before the mixdown list is rebuilt. Otherwise the ComboBox drops the
+                // unsupported selection, writes "none" back mid-refresh and is left blank.
+                this.GetDefaultMixdownIfNull();
+
                 this.NotifyOfPropertyChange(() => this.ScannedTrack);
                 this.NotifyOfPropertyChange(() => this.TrackReference);
 
@@ -182,7 +205,8 @@ namespace HandBrakeWPF.Services.Encode.Model.Models
                     this.TrackName = this.scannedTrack.Name;
                 }
 
-                this.GetDefaultMixdownIfNull();
+                // The mixdown list is rebuilt for the new source, so refresh the selection even if the value is unchanged.
+                this.NotifyOfPropertyChange(() => this.MixDown);
 
                 this.PassthruTrackName();
                 this.AutoNameTrack();
