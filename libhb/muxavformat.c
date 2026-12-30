@@ -458,13 +458,13 @@ static int avformatInit( hb_mux_object_t * m )
         case HB_VCODEC_FFMPEG_NVENC_AV1_10BIT:
         case HB_VCODEC_FFMPEG_VCE_AV1:
         case HB_VCODEC_FFMPEG_VCE_AV1_10BIT:
-        case HB_VCODEC_FFMPEG_MF_AV1:
         case HB_VCODEC_FFMPEG_VAAPI_AV1:
             track->st->codecpar->codec_id = AV_CODEC_ID_AV1;
             break;
 
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
+        case HB_VCODEC_FFMPEG_MF_AV1:
         {
             const AVBitStreamFilter  *bsf;
             AVBSFContext             *ctx;
@@ -1798,3 +1798,4 @@ hb_mux_object_t * hb_mux_avformat_init( hb_job_t * job )
     m->job       = job;
     return m;
 }
+
