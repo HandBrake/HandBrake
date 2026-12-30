@@ -60,7 +60,7 @@ namespace HandBrakeWPF.ViewModels
                             @"(?m)(^[ \t]*at [^\r\n]*? in )(?:[A-Z]:|\\\\|(?=/))[^\r\n]*?[\\/]((?:win[\\/]CS)[\\/][^\r\n]*?\.cs)(?=:line \d+\r?$)",
                             "$1$2",
                             RegexOptions.IgnoreCase | RegexOptions.CultureInvariant,
-                            TimeSpan.FromSeconds(1));
+                            TimeSpan.FromSeconds(5));
                     }
                     catch (Exception e)
                     {
