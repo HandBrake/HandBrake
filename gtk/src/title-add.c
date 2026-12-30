@@ -173,11 +173,11 @@ void ghb_finalize_job (GhbValue *settings)
     job    = ghb_dict_get(settings, "Job");
     encoder = ghb_settings_video_encoder_codec(settings, "VideoEncoder");
 
-    if (encoder > 0 &&
-        (encoder & (HB_VCODEC_FFMPEG_VCE_H264 |
-                    HB_VCODEC_FFMPEG_VCE_H265 |
-                    HB_VCODEC_FFMPEG_VCE_H265_10BIT |
-                    HB_VCODEC_FFMPEG_VCE_AV1)))
+    if (encoder == HB_VCODEC_FFMPEG_VCE_H264 ||
+        encoder == HB_VCODEC_FFMPEG_VCE_H265 ||
+        encoder == HB_VCODEC_FFMPEG_VCE_H265_10BIT ||
+        encoder == HB_VCODEC_FFMPEG_VCE_AV1 ||
+        encoder == HB_VCODEC_FFMPEG_VCE_AV1_10BIT)
     {
         if (ghb_dict_get_bool(ghb_ud()->prefs, "AmfHwDecode"))
         {
