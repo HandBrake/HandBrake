@@ -2164,7 +2164,7 @@ Ahol támogatott, a rendszer importálja a felhasználói készleteket.</value>
     <value>Új verzió érhető el!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright (C) 2003-2026 The HandBrake Team</value>
+    <value>Copyright (C) 2003-2027 The HandBrake Team</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>Alacsony akkumulátor töltöttségi szint:</value>

@@ -1,4 +1,4 @@
-/* Copyright (C) 2022-2026 HandBrake Team
+/* Copyright (C) 2022-2027 HandBrake Team
  * SPDX-License-Identifier: GPL-2.0-or-later */
 
 #pragma once

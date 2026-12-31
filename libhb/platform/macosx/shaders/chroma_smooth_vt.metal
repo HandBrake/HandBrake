@@ -1,6 +1,6 @@
 /* chroma_smooth.metal
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
 
    port of FFmpeg unsharp.cl.
 
