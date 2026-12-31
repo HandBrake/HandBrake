@@ -14,15 +14,55 @@
 
     <Window.Resources>
         <converters:BooleanToVisibilityConverter x:Key="booleanToVisibilityConverter" />
+
+        <!-- Floats over the image, so it needs a background which is opaque in every theme. -->
+        <Style x:Key="OverlayCardStyle" TargetType="Border" BasedOn="{StaticResource CardStyle}">
+            <Setter Property="Background" Value="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="12" />
+            <Setter Property="Opacity" Value="0.95" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Source={x:Static SystemParameters.HighContrast}}" Value="True">
+                    <Setter Property="Opacity" Value="1" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="PreviewButtonStyle" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+            <Setter Property="MinWidth" Value="75" />
+            <Setter Property="MinHeight" Value="26" />
+            <Setter Property="Padding" Value="10,2" />
+        </Style>
+
+        <Style x:Key="PreviewPrimaryButtonStyle" TargetType="Button" BasedOn="{StaticResource PrimaryButtonStyle}">
+            <Setter Property="MinWidth" Value="75" />
+            <Setter Property="MinHeight" Value="26" />
+            <Setter Property="Padding" Value="10,2" />
+        </Style>
     </Window.Resources>
 
     <Window.ContextMenu>
-        <ContextMenu AutomationProperties.Name="Preview Context Menu">
-            <MenuItem Header="{x:Static Properties:Resources.StaticPreviewView_ShowPictureSettingsAdjustment}" Command="{Binding RelayCommand}" CommandParameter="ShowCropPanel" />
+        <ContextMenu AutomationProperties.Name="Preview Context Menu" DataContext="{Binding PlacementTarget.DataContext, RelativeSource={RelativeSource Self}}">
+            <ContextMenu.Resources>
+                <Style x:Key="StillPreviewMenuItemStyle" TargetType="MenuItem" BasedOn="{StaticResource {x:Type MenuItem}}">
+                    <Style.Triggers>
+                        <DataTrigger Binding="{Binding IsMediaPlayerVisible}" Value="True">
+                            <Setter Property="IsEnabled" Value="False" />
+                        </DataTrigger>
+                        <DataTrigger Binding="{Binding IsEncoding}" Value="True">
+                            <Setter Property="IsEnabled" Value="False" />
+                        </DataTrigger>
+                    </Style.Triggers>
+                </Style>
+            </ContextMenu.Resources>
+            <MenuItem Header="{x:Static Properties:Resources.StaticPreviewView_ShowPictureSettingsAdjustment}"
+                      Style="{StaticResource StillPreviewMenuItemStyle}" IsCheckable="True" IsChecked="{Binding ShowPictureSettingControls, Mode=TwoWay}" />
+            <MenuItem Header="{x:Static Properties:Resources.StaticPreviewView_ShowCropBoundaries}"
+                      Style="{StaticResource StillPreviewMenuItemStyle}" IsCheckable="True" IsChecked="{Binding ShowCropBoundaries, Mode=TwoWay}" />
         </ContextMenu>
     </Window.ContextMenu>
     
-    <Grid>
+    <Grid Background="{DynamicResource Ui.DialogBackground}">
 
         <Border VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}"
                 Visibility="{Binding PreviewNotAvailable, Converter={StaticResource booleanToVisibilityConverter}}">
@@ -43,8 +83,7 @@
 
         <Canvas x:Name="dragCanvas" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" Background="Transparent" IsHitTestVisible="True"
                 SizeChanged="DragCanvas_OnSizeChanged">
-            <Border x:Name="cropSettingsBorder" BorderBrush="{DynamicResource Ui.ContrastLight}" BorderThickness="1" CornerRadius="10"
-                    Padding="8" MinWidth="220" Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" Opacity="0.95"
+            <Border x:Name="cropSettingsBorder" Style="{StaticResource OverlayCardStyle}" MinWidth="220" Cursor="SizeAll"
                     Visibility="{Binding ShowPictureSettingControls, Converter={StaticResource booleanToVisibilityConverter}}"
                     MouseLeftButtonDown="CropSettingsBorder_OnMouseLeftButtonDown"
                     MouseLeftButtonUp="CropSettingsBorder_OnMouseLeftButtonUp"
@@ -56,126 +95,105 @@
             </Border>
         </Canvas>
 
-        <Border BorderBrush="{DynamicResource Ui.ContrastLight}" BorderThickness="1" CornerRadius="12" Padding="12"
-                VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="16" MinWidth="560" MaxWidth="920"
-                Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}" Opacity="0.94">
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                </Grid.RowDefinitions>
+        <!-- Control Panel -->
+        <Border Style="{StaticResource OverlayCardStyle}" VerticalAlignment="Bottom" HorizontalAlignment="Center"
+                Margin="16" MinWidth="560" MaxWidth="920">
+            <StackPanel>
 
-                <Grid Margin="0,0,0,8" Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                    </Grid.ColumnDefinitions>
-                    <TextBlock Text="{x:Static Properties:Resources.StaticPreview_Previews}" Margin="0,0,12,0" Style="{StaticResource sectionHeader}" />
-                    <Slider Maximum="{Binding TotalPreviews}" Minimum="0"
-                            AutomationProperties.Name="{x:Static Properties:Resources.StaticPreviewView_SelectPreviewImage}"
-                            Value="{Binding SelectedPreviewImage}" Grid.Column="1"
-                            VerticalAlignment="Center" HorizontalAlignment="Stretch"
-                            Background="Transparent" TickPlacement="TopLeft" />
-                </Grid>
+                <StackPanel Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
 
-                <WrapPanel Grid.Row="1" Margin="0,0,0,8"
-                           Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
-                    <CheckBox IsChecked="{Binding ShowPictureSettingControls}" Margin="0,0,20,0"
-                              Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
-                        <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_ShowPictureSettingsAdjustment}" />
-                    </CheckBox>
+                    <!-- Preview Image Selection -->
+                    <DockPanel>
+                        <TextBlock Text="{x:Static Properties:Resources.StaticPreview_Previews}" Margin="0,0,12,0" Style="{StaticResource subHeaderSmall}" />
+                        <Slider Maximum="{Binding TotalPreviews}" Minimum="0" Value="{Binding SelectedPreviewImage}"
+                                AutomationProperties.Name="{x:Static Properties:Resources.StaticPreviewView_SelectPreviewImage}"
+                                VerticalAlignment="Center" Background="Transparent" TickPlacement="BottomRight" IsSnapToTickEnabled="True" />
+                    </DockPanel>
 
-                    <CheckBox IsChecked="{Binding ShowCropBoundaries}">
-                        <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_ShowCropBoundaries}" />
-                    </CheckBox>
-                </WrapPanel>
+                    <!-- Still image options -->
+                    <WrapPanel Margin="0,8,0,0"
+                               Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
+                        <CheckBox IsChecked="{Binding ShowPictureSettingControls}" Margin="0,0,20,0" VerticalContentAlignment="Center">
+                            <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_ShowPictureSettingsAdjustment}" />
+                        </CheckBox>
 
-                <Grid Grid.Row="2">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="*" />
-                        <ColumnDefinition Width="Auto" />
-                    </Grid.ColumnDefinitions>
+                        <CheckBox IsChecked="{Binding ShowCropBoundaries}" VerticalContentAlignment="Center">
+                            <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_ShowCropBoundaries}" />
+                        </CheckBox>
+                    </WrapPanel>
 
-                    <Button Grid.Column="0" Content="{x:Static Properties:Resources.StaticPreviewView_LivePreview}"
-                            Command="{Binding RelayCommand}" CommandParameter="EncodeFile"
-                            Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}" />
+                    <!-- Player Controls -->
+                    <StackPanel Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}}">
+                        <Border Style="{StaticResource SectionDivider}" Margin="0,12" />
 
-                    <Button Grid.Column="1" Padding="8,2" Click="PlayVideo_OnClick" Margin="6,0,0,0"
-                            Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}}">
-                        <Grid>
-                            <StackPanel Orientation="Horizontal" Visibility="{Binding IsPlaying, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
-                                <Image Source="Images/Play_small.png" Height="16" VerticalAlignment="Center" />
-                                <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_Play}" Margin="4,0,0,0" VerticalAlignment="Center" />
+                        <WrapPanel>
+                            <Button Style="{StaticResource PreviewButtonStyle}" Click="PlayVideo_OnClick">
+                                <Grid>
+                                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsPlaying, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
+                                        <Image Source="Images/Play_small.png" Height="16" VerticalAlignment="Center" />
+                                        <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_Play}" Margin="4,0,0,0" VerticalAlignment="Center" />
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal" Visibility="{Binding IsPlaying, Converter={StaticResource booleanToVisibilityConverter}}">
+                                        <Image Source="Images/stop.png" Width="14" Height="14" VerticalAlignment="Center" />
+                                        <TextBlock Text="{x:Static Properties:Resources.MainView_Stop}" Margin="4,0,0,0" VerticalAlignment="Center" />
+                                    </StackPanel>
+                                </Grid>
+                            </Button>
+
+                            <Button Style="{StaticResource PreviewButtonStyle}" Margin="6,0,0,0" Command="{Binding RelayCommand}" CommandParameter="ClosePlayer"
+                                    Content="{x:Static Properties:Resources.StaticPreviewView_ClosePlayer}" />
+
+                            <TextBlock Margin="20,0,8,0" Text="{x:Static Properties:Resources.StaticPreview_Volume}" />
+                            <Slider x:Name="volumeSlider" VerticalAlignment="Center" ValueChanged="ChangeMediaVolume"
+                                    AutomationProperties.Name="{x:Static Properties:Resources.StaticPreview_Volume}"
+                                    Minimum="0" Maximum="1" Value="0.5" Width="180" Background="Transparent" TickPlacement="None" />
+                            <TextBlock Margin="8,0,0,0" MinWidth="32" Text="{Binding ElementName=volumeSlider, Path=Value, StringFormat={}{0:0%}}" />
+                        </WrapPanel>
+                    </StackPanel>
+
+                    <Border Style="{StaticResource SectionDivider}" Margin="0,12" />
+
+                    <!-- Encode Preview -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <WrapPanel VerticalAlignment="Center">
+                            <StackPanel Orientation="Horizontal" Margin="0,0,16,0">
+                                <TextBlock Margin="0,0,8,0" VerticalAlignment="Center" Text="{x:Static Properties:Resources.StaticPreviewView_Duration}" />
+                                <ComboBox Width="70" ItemsSource="{Binding AvailableDurations}" SelectedItem="{Binding Duration}"
+                                          AutomationProperties.Name="{x:Static Properties:Resources.StaticPreviewView_Duration}" />
                             </StackPanel>
-                            <StackPanel Orientation="Horizontal" Visibility="{Binding IsPlaying, Converter={StaticResource booleanToVisibilityConverter}}">
-                                <Image Source="Images/stop.png" Width="14" Height="14" VerticalAlignment="Center" />
-                                <TextBlock Text="{x:Static Properties:Resources.MainView_Stop}" Margin="4,0,0,0" VerticalAlignment="Center" />
-                            </StackPanel>
-                        </Grid>
-                    </Button>
 
-                    <Button Grid.Column="2" Margin="6,0,0,0" Command="{Binding RelayCommand}" CommandParameter="ClosePlayer"
-                            Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}}">
-                        <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_ClosePlayer}" VerticalAlignment="Center" />
-                    </Button>
+                            <CheckBox IsChecked="{Binding UseExternalPlayer}" VerticalAlignment="Center" VerticalContentAlignment="Center">
+                                <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_UseExternalPlayer}" />
+                            </CheckBox>
+                        </WrapPanel>
 
-                    <TextBlock Grid.Column="3" Margin="16,0,6,0" Text="{x:Static Properties:Resources.StaticPreviewView_Duration}"
-                               Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}" />
-                    <ComboBox Grid.Column="4" Width="70" ItemsSource="{Binding AvailableDurations}" SelectedItem="{Binding Duration}"
-                              Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="16,0,0,0">
+                            <Button Style="{StaticResource PreviewPrimaryButtonStyle}" Content="{x:Static Properties:Resources.StaticPreviewView_LivePreview}"
+                                    Command="{Binding RelayCommand}" CommandParameter="EncodeFile" />
+                            <Button Style="{StaticResource PreviewButtonStyle}" Margin="6,0,0,0" IsCancel="True"
+                                    Command="{Binding RelayCommand}" CommandParameter="CloseWindow"
+                                    Content="{x:Static Properties:Resources.Generic_Close}" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
 
-                    <CheckBox Grid.Column="5" Margin="14,0,0,0" IsChecked="{Binding UseExternalPlayer}" VerticalAlignment="Center"
-                              Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}">
-                        <TextBlock Text="{x:Static Properties:Resources.StaticPreviewView_UseExternalPlayer}" />
-                    </CheckBox>
+                <!-- Encoding Progress -->
+                <StackPanel Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}}">
+                    <TextBlock Text="{x:Static Properties:Resources.StaticPreview_EncodingPreview}" Margin="0,0,0,8" Style="{StaticResource subHeaderSmall}" />
 
-                    <Button Grid.Column="6" Margin="12,0,0,0" IsCancel="True"
-                            Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=true}"
-                            Command="{Binding RelayCommand}" CommandParameter="CloseWindow"
-                            Content="{x:Static Properties:Resources.Generic_Close}" />
-                </Grid>
-
-                <Grid Grid.Row="3" Margin="0,8,0,0"
-                      Visibility="{Binding IsMediaPlayerVisible, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=false}">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                    </Grid.ColumnDefinitions>
-                    <TextBlock Grid.Column="0" Margin="0,0,8,0" Text="{x:Static Properties:Resources.StaticPreview_Volume}" />
-                    <Slider Grid.Column="1" Name="volumeSlider" VerticalAlignment="Center" ValueChanged="ChangeMediaVolume"
-                            Minimum="0" Maximum="1" Value="0.5" Width="180" Background="Transparent" TickPlacement="None" />
-                    <TextBlock Grid.Column="2" Margin="8,0,0,0" Text="{Binding ElementName=volumeSlider, Path=Value, StringFormat={}{0:0%}}" />
-                </Grid>
-
-                <Grid Grid.Row="4" Margin="0,10,0,0" Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}}">
-                    <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="*" />
-                        <ColumnDefinition Width="Auto" />
-                        <ColumnDefinition Width="Auto" />
-                    </Grid.ColumnDefinitions>
-                    <Grid.RowDefinitions>
-                        <RowDefinition Height="Auto" />
-                        <RowDefinition Height="Auto" />
-                    </Grid.RowDefinitions>
-                    <TextBlock Text="{x:Static Properties:Resources.StaticPreview_EncodingPreview}" Margin="0,0,0,8" Style="{StaticResource sectionHeader}" />
-
-                    <ProgressBar Grid.Row="1" Grid.Column="0" MinHeight="20" Maximum="100" Minimum="0"
-                                 Value="{Binding PercentageValue}" VerticalAlignment="Center" />
-                    <TextBlock Grid.Row="1" Grid.Column="1" Margin="8,0,0,0" Text="{Binding Percentage}" HorizontalAlignment="Right" />
-                    <Button Grid.Row="1" Grid.Column="2" MinHeight="20" Margin="10,0,0,0"
-                            Content="{x:Static Properties:Resources.StaticPreviewView_CancelPreview}" Command="{Binding RelayCommand}" CommandParameter="CancelEncode"
-                            Visibility="{Binding IsEncoding, Converter={StaticResource booleanToVisibilityConverter}, ConverterParameter=false}" />
-                </Grid>
-            </Grid>
+                    <DockPanel>
+                        <Button DockPanel.Dock="Right" Style="{StaticResource PreviewButtonStyle}" Margin="12,0,0,0"
+                                Content="{x:Static Properties:Resources.StaticPreviewView_CancelPreview}" Command="{Binding RelayCommand}" CommandParameter="CancelEncode" />
+                        <TextBlock DockPanel.Dock="Right" Margin="8,0,0,0" MinWidth="56" TextAlignment="Right" Text="{Binding Percentage}" />
+                        <ProgressBar Height="8" Maximum="100" Minimum="0" Value="{Binding PercentageValue}" VerticalAlignment="Center" />
+                    </DockPanel>
+                </StackPanel>
+            </StackPanel>
         </Border>
 
     </Grid>
