@@ -192,7 +192,8 @@ int hb_map_vce_preset_name(int vcodec, const char *preset)
 {
     if (preset)
     {
-        if (vcodec == HB_VCODEC_FFMPEG_VCE_AV1)
+        if (vcodec == HB_VCODEC_FFMPEG_VCE_AV1 ||
+            vcodec == HB_VCODEC_FFMPEG_VCE_AV1_10BIT)
         {
             if (strcmp(preset, "high quality") == 0) {
                 return AMF_VIDEO_ENCODER_AV1_QUALITY_PRESET_HIGH_QUALITY;
@@ -396,6 +397,7 @@ static const int vce_encoders[] =
     HB_VCODEC_FFMPEG_VCE_H265,
     HB_VCODEC_FFMPEG_VCE_H265_10BIT,
     HB_VCODEC_FFMPEG_VCE_AV1,
+    HB_VCODEC_FFMPEG_VCE_AV1_10BIT,
     HB_VCODEC_INVALID
 };
 
