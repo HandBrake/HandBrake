@@ -219,34 +219,33 @@ namespace HandBrakeWPF.ViewModels
 
         public void OrderByName()
         {
-            if (this.nameDesc)
-            {
-                TitleList = new BindingList<SelectionTitle>(TitleList.OrderByDescending(o => o.Title.SourcePath).ToList());
-            }
-            else
-            {
-                TitleList = new BindingList<SelectionTitle>(TitleList.OrderBy(o => o.Title.SourcePath).ToList());
-            }
-
-            this.NotifyOfPropertyChange(() => TitleList);
-            this.RefreshFilteredTitles();
+            this.SortByName(o => o.Title.SourcePath, Comparer<string>.Default, this.nameDesc);
             this.nameDesc = !this.nameDesc;
         }
 
         public void OrderByNameNatural()
         {
-            if (this.nameNaturalDesc)
+            this.SortByName(GetNaturalSortName, NaturalStringComparer.Instance, this.nameNaturalDesc);
+            this.nameNaturalDesc = !this.nameNaturalDesc;
+        }
+
+        private void SortByName(Func<SelectionTitle, string> getName, IComparer<string> comparer, bool descending)
+        {
+            // Titles on a disc all share one source path, so fall back to the playlist (Blu-ray) and title number.
+            List<SelectionTitle> sorted = this.TitleList
+                .OrderBy(getName, comparer)
+                .ThenBy(o => o.Title.Playlist?.Trim(), comparer)
+                .ThenBy(o => o.Title.TitleNumber)
+                .ToList();
+
+            if (descending)
             {
-                TitleList = new BindingList<SelectionTitle>(TitleList.OrderByDescending(o => GetNaturalSortName(o), NaturalStringComparer.Instance).ToList());
-            }
-            else
-            {
-                TitleList = new BindingList<SelectionTitle>(TitleList.OrderBy(o => GetNaturalSortName(o), NaturalStringComparer.Instance).ToList());
+                sorted.Reverse();
             }
 
-            this.NotifyOfPropertyChange(() => TitleList);
+            this.TitleList = new BindingList<SelectionTitle>(sorted);
+            this.NotifyOfPropertyChange(() => this.TitleList);
             this.RefreshFilteredTitles();
-            this.nameNaturalDesc = !this.nameNaturalDesc;
         }
 
         private static string GetNaturalSortName(SelectionTitle selectionTitle)
