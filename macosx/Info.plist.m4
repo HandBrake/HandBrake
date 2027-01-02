@@ -62,7 +62,7 @@ dnl
 	<key>LSRequiresNativeExecution</key>
 	<true />
 	<key>NSHumanReadableCopyright</key>
-	<string>Copyright © 2003-2026 __HB_name Team.
+	<string>Copyright © 2003-2027 __HB_name Team.
 GPLv2 license.</string>
 	<key>NSMainNibFile</key>
 	<string>MainMenu</string>

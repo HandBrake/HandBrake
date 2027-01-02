@@ -11,6 +11,7 @@ namespace HandBrakeWPF.Views
 {
     using System;
     using System.Windows;
+    using System.Windows.Controls.Primitives;
     using System.Windows.Input;
 
     using HandBrakeWPF.Helpers;
@@ -33,6 +34,16 @@ namespace HandBrakeWPF.Views
         {
             base.OnSourceInitialized(e);
             WindowHelper.SetDarkMode(this);
+        }
+
+        private void OptionsButton_OnClick(object sender, RoutedEventArgs e)
+        {
+            if (sender is FrameworkElement { ContextMenu: not null } button)
+            {
+                button.ContextMenu.PlacementTarget = button;
+                button.ContextMenu.Placement = PlacementMode.Bottom;
+                button.ContextMenu.IsOpen = true;
+            }
         }
 
         private void SelectionGrid_OnKeyDown(object sender, KeyEventArgs e)

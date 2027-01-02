@@ -1,6 +1,6 @@
 /* callbacks.c
  *
- * Copyright (C) 2008-2026 John Stebbins <stebbins@stebbins>
+ * Copyright (C) 2008-2027 John Stebbins <stebbins@stebbins>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2,
@@ -707,7 +707,7 @@ ghb_cache_volnames(signal_user_data_t *ud)
     return NULL;
 }
 
-static const gchar*
+const gchar*
 get_extension(signal_user_data_t *ud, GhbValue *settings)
 {
     const char *mux_id;

@@ -445,7 +445,7 @@ namespace HandBrakeWPF.ViewModels
                                 return;
                             }
 
-                            if (value == this.SelectedTitle.SourcePath)
+                            if (value == this.SelectedTitle?.SourcePath)
                             {
                                 this.errorService.ShowMessageBox(Resources.Main_MatchingFileOverwriteWarning, Resources.Error, MessageBoxButton.OK, MessageBoxImage.Error);
                                 return;

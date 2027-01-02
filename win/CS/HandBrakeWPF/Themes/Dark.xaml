@@ -30,10 +30,24 @@
     <SolidColorBrush x:Key="Ui.Border" Color="#4A4F55" />
     <SolidColorBrush x:Key="Ui.BorderHover" Color="#6B727A" />
     <SolidColorBrush x:Key="Ui.ProgressTrack" Color="#4A4F55" />
+    <SolidColorBrush x:Key="Ui.DialogBackground" Color="#2B2D30" />
+    <SolidColorBrush x:Key="Ui.CardBackground" Color="#33363A" />
+    <SolidColorBrush x:Key="Ui.CardBorder" Color="#44484E" />
 
     <SolidColorBrush x:Key="Ui.Background" Color="#3D4146" />
     <SolidColorBrush x:Key="Ui.BackgroundLight" Color="#C0C0C0" />
     <SolidColorBrush x:Key="Ui.BackgroundDark" Color="Black" />
+
+    <!-- Menus -->
+    <SolidColorBrush x:Key="Menu.Static.Background" Color="#33363A" />
+    <SolidColorBrush x:Key="Menu.Static.Foreground" Color="#E6E8EB" />
+    <SolidColorBrush x:Key="Menu.Static.Separator" Color="#44484E" />
+    <SolidColorBrush x:Key="Menu.Popup.Background" Color="#2B2D30" />
+    <SolidColorBrush x:Key="Menu.Popup.Border" Color="#4A4F55" />
+    <SolidColorBrush x:Key="Menu.Gesture.Foreground" Color="#9AA0A6" />
+    <SolidColorBrush x:Key="Menu.Disabled.Foreground" Color="#797F86" />
+    <SolidColorBrush x:Key="MenuItem.Highlight.Background" Color="#43484F" />
+    <DropShadowEffect x:Key="Menu.Shadow" BlurRadius="12" ShadowDepth="3" Direction="270" Color="Black" Opacity="0.45" />
 
 
     <!-- General -->
@@ -101,15 +115,6 @@
     <!-- Text Entry Controls -->
     <Style TargetType="TextBox"  BasedOn="{StaticResource {x:Type TextBox}}">
         <Setter Property="Background" Value="{DynamicResource Ui.Light}" />
-        <Setter Property="ContextMenu">
-            <Setter.Value>
-                <ContextMenu>
-                    <MenuItem Command="ApplicationCommands.Copy" />
-                    <MenuItem Command="ApplicationCommands.Cut" />
-                    <MenuItem Command="ApplicationCommands.Paste" />
-                </ContextMenu>
-            </Setter.Value>
-        </Setter>
     </Style>
 
     <Style TargetType="{x:Type TextBlock}">
@@ -218,7 +223,7 @@
     <ResourceDictionary.MergedDictionaries>
         <ResourceDictionary Source="Controls/ComboBoxDark.xaml" />
         <ResourceDictionary Source="Controls/ButtonDark.xaml" />
-        <ResourceDictionary Source="Controls/ContextMenuDark.xaml" />
+        <ResourceDictionary Source="Controls/ContextMenuBoth.xaml" />
         <ResourceDictionary Source="Controls/ToolbarDark.xaml" />
         <ResourceDictionary Source="Controls/ProgressBarBoth.xaml" />
     </ResourceDictionary.MergedDictionaries>

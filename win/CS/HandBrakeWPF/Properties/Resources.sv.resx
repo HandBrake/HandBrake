@@ -2164,7 +2164,7 @@ Användarförinställningar som stöds har importerats.</value>
     <value>En ny version finns tillgänglig!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright © 2003-2026 The HandBrake Team</value>
+    <value>Copyright © 2003-2027 The HandBrake Team</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>Låg batterinivå:</value>

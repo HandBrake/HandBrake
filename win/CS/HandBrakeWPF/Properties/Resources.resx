@@ -807,7 +807,7 @@ Hint: File overwrite behaviour can be controlled in preferences. </value>
     <value>For Additional Tracks:</value>
   </data>
   <data name="AudioView_WhenAutoPassthru" xml:space="preserve">
-    <value>When 'Auto Passthru' is selected as the audio codec.</value>
+    <value>When 'Auto Passthru' is selected as the audio codec on the 'Track Selection' tab.</value>
   </data>
   <data name="ChaptersView_ChapterMarkers" xml:space="preserve">
     <value>Chapter Markers</value>
@@ -2164,7 +2164,7 @@ Where supported, any user presets will have been imported.</value>
     <value>A new version is available!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright (C) 2003-2026 The HandBrake Team</value>
+    <value>Copyright (C) 2003-2027 The HandBrake Team</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>Low battery level:</value>
@@ -2323,6 +2323,12 @@ Please choose a different preset.</value>
   </data>
   <data name="QueueView_Stop" xml:space="preserve">
     <value>Stop</value>
+  </data>
+  <data name="QueueView_StopEncoding" xml:space="preserve">
+    <value>Stop Encoding</value>
+  </data>
+  <data name="QueueView_CompleteCurrentAndStop" xml:space="preserve">
+    <value>Complete Current and Stop</value>
   </data>
   <data name="String1" xml:space="preserve">
     <value />
@@ -2812,7 +2818,7 @@ To allow multiple simultaneous encodes, turn on "Process Isolation" in Tools Men
     <value>Move Up</value>
   </data>
   <data name="QueueViewModel_StopButContinueJob" xml:space="preserve">
-    <value>There are currently jobs running. Would you like to complete the current jobs before stopping the queue?</value>
+    <value>There are currently jobs running. Would you like to:</value>
   </data>
   <data name="Options_AddExt" xml:space="preserve">
     <value>Add Extension</value>
@@ -2851,7 +2857,7 @@ To allow multiple simultaneous encodes, turn on "Process Isolation" in Tools Men
     <value>Use Advanced Queue View</value>
   </data>
   <data name="QueueView_SimpleQueueDisplay" xml:space="preserve">
-    <value>Use Simple Queue View</value>
+    <value>Job Details Panel</value>
   </data>
   <data name="VideoView_LosslessEncodeOnly" xml:space="preserve">
     <value>Lossless encoding only.</value>

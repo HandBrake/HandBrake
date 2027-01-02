@@ -44,7 +44,7 @@
         <TextBlock Text="{x:Static Properties:Resources.Options_Video}" Style="{StaticResource pageHeader}" />
 
 
-        <Grid Visibility="{Binding IsSafeMode, Converter={StaticResource boolToVisConverter}}" Margin="10,5,10,0">
+        <Grid Visibility="{Binding IsSafeMode, Converter={StaticResource boolToVisConverter}}" Margin="0,10,0,0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
@@ -56,7 +56,7 @@
         </Grid>
 
 
-        <Grid Visibility="{Binding IsHardwareFallbackMode, Converter={StaticResource boolToVisConverter}}" Margin="10,5,0,0">
+        <Grid Visibility="{Binding IsHardwareFallbackMode, Converter={StaticResource boolToVisConverter}}" Margin="0,10,0,0">
             <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
@@ -75,15 +75,17 @@
                                 Margin="0,10,0,0" />
         </Grid>
 
-        <StackPanel Orientation="Vertical" Margin="0,0,0,20" Visibility="{Binding IsHardwareOptionsVisible, Converter={StaticResource boolToVisConverter}}">
+        <StackPanel Orientation="Vertical" Margin="0,10,0,0" Visibility="{Binding IsHardwareOptionsVisible, Converter={StaticResource boolToVisConverter}}">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_Hardware}" Style="{StaticResource subHeader}" Margin="0,10,0,10" />
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_EncodeNotes}" Margin="0,0,20,10" Style="{StaticResource subText}" TextWrapping="Wrap" />
+            <TextBlock Text="{x:Static Properties:Resources.Options_Hardware}" Style="{StaticResource PageSectionHeader}" />
+            <StackPanel Orientation="Vertical">
+                <TextBlock Text="{x:Static Properties:Resources.OptionsView_EncodeNotes}" Style="{StaticResource subText}" TextWrapping="Wrap" />
+
+                <Border Style="{StaticResource SectionDivider}" />
 
                 <!-- QuickSync -->
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsQuickSyncAvailable, Converter={StaticResource boolToVisConverter}}">
-                    <TextBlock Text="Intel QuickSync" Style="{StaticResource subHeader}" />
+                    <TextBlock Text="Intel QuickSync" Style="{StaticResource subHeaderSmall}" />
                     <StackPanel Orientation="Horizontal">
                         <Image Source="../Images/warningsmall.png" Margin="25,10,0,5"  Visibility="{Binding DisplayIntelDriverWarning, Converter={StaticResource boolToVisConverter}}" />
                         <TextBlock Text="{x:Static Properties:Resources.OptionsViewVideo_UnsupportedIntelDriver}" Margin="10,10,0,5"  FontWeight="SemiBold" Visibility="{Binding DisplayIntelDriverWarning, Converter={StaticResource boolToVisConverter}}" />
@@ -102,14 +104,15 @@
                               IsEnabled="{Binding CanSetQsvDecForOtherEncodes}" Visibility="{Binding IsQuickSyncAvailable, Converter={StaticResource boolToVisConverter}}" IsChecked="{Binding UseQSVDecodeForNonQSVEnc}" />
                 </StackPanel>
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsQuickSyncAvailable, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                    <TextBlock Text="Intel QuickSync" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="Intel QuickSync" Style="{StaticResource subHeaderSmall}" />
                     <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotAvailable}" Margin="25,5,0,0" />
                 </StackPanel>
 
+                <Border Style="{StaticResource SectionDivider}" />
 
                 <!-- NVENC -->
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsNvencAvailable, Converter={StaticResource boolToVisConverter}}">
-                    <TextBlock Text="Nvidia NVENC" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="Nvidia NVENC" Style="{StaticResource subHeaderSmall}" />
                     <StackPanel Orientation="Horizontal" >
                         <Image Source="../Images/warningsmall.png" Margin="25,10,0,5"  Visibility="{Binding DisplayNvidiaDriverWarning, Converter={StaticResource boolToVisConverter}}" />
                         <TextBlock Text="{x:Static Properties:Resources.OptionsViewVideo_UnsupportedIntelDriver}" Margin="10,10,0,5"  FontWeight="SemiBold" Visibility="{Binding DisplayNvidiaDriverWarning, Converter={StaticResource boolToVisConverter}}" />
@@ -124,7 +127,7 @@
                               Visibility="{Binding IsNvdecAvailable, Converter={StaticResource boolToVisConverter}}" IsChecked="{Binding EnableNvDecSupport}" />
                 </StackPanel>
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsNvencAvailable, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                    <TextBlock Text="Nvidia NVENC" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="Nvidia NVENC" Style="{StaticResource subHeaderSmall}" />
                     <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotAvailable}" Margin="25,5,0,0" />
 
                     <StackPanel Orientation="Horizontal" >
@@ -133,9 +136,11 @@
                     </StackPanel>
                 </StackPanel>
 
+                <Border Style="{StaticResource SectionDivider}" />
+
                 <!-- VCN -->
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsVceAvailable, Converter={StaticResource boolToVisConverter}}">
-                    <TextBlock Text="AMD VCN" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="AMD VCN" Style="{StaticResource subHeaderSmall}" />
                     <StackPanel Orientation="Horizontal"  Margin="25,5,0,2">
                         <Image Source="../Images/Complete.png" Width="16" Height="16"  Margin="0,0,5,0" Grid.Column="0" />
                         <TextBlock Text="{x:Static Properties:Resources.OptionsView_Available}" />
@@ -146,13 +151,15 @@
 
                 </StackPanel>
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsVceAvailable, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                    <TextBlock Text="AMD VCN" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="AMD VCN" Style="{StaticResource subHeaderSmall}" />
                     <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotAvailable}" Margin="25,5,0,0" />
                 </StackPanel>
 
+                <Border Style="{StaticResource SectionDivider}" />
+
                 <!-- DirectX -->
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsARMDevice, Converter={StaticResource boolToVisConverter}}">
-                    <TextBlock Text="Media Foundation (ARM Devices)" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="Media Foundation (ARM Devices)" Style="{StaticResource subHeaderSmall}" />
                     <StackPanel Orientation="Horizontal"  Margin="25,5,0,2">
                         <Image Source="../Images/Complete.png" Width="16" Height="16"  Margin="0,0,5,0" Grid.Column="0" />
                         <TextBlock Text="{x:Static Properties:Resources.OptionsView_Available}" />
@@ -161,7 +168,7 @@
                     <CheckBox Content="{x:Static Properties:Resources.OptionsView_EnableDirectXDecoding}" Margin="25,5,0,0" IsEnabled="{Binding IsDirectXAvailable}" IsChecked="{Binding EnableDirectXDecoding}" />
                 </StackPanel>
                 <StackPanel Orientation="Vertical" Visibility="{Binding IsARMDevice, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                    <TextBlock Text="Media Foundation (ARM Devices)" Style="{StaticResource subHeader}" Margin="0,15,0,0" />
+                    <TextBlock Text="Media Foundation (ARM Devices)" Style="{StaticResource subHeaderSmall}" />
                     <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotAvailable}" Margin="25,5,0,0" />
                 </StackPanel>
 

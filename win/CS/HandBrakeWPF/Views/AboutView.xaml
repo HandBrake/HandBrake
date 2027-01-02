@@ -74,9 +74,12 @@
                     </TextBlock>
                 </StackPanel>
 
-                <TextBlock Grid.Row="5" Margin="5,10,0,5" Text="{x:Static Properties:Resources.AboutView_License}" />
+                <StackPanel Grid.Row="5">
+                    <Border Margin="5,16,10,12" Style="{StaticResource SectionDivider}" />
+                    <TextBlock Margin="5,0,0,8" Style="{StaticResource subHeader}" Text="{x:Static Properties:Resources.AboutView_License}" />
+                </StackPanel>
 
-                <TextBox Text="{Binding License, Mode=OneWay}" Grid.Row="6" Margin="10,0,10,10" HorizontalAlignment="Stretch"
+                <TextBox Text="{Binding License, Mode=OneWay}" Grid.Row="6" Margin="5,0,10,10" HorizontalAlignment="Stretch"
                          VerticalAlignment="Stretch" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" />
 
          

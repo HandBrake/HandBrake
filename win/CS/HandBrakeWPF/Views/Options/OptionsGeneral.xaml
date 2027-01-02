@@ -41,88 +41,96 @@
 
         <StackPanel Orientation="Vertical" Margin="0,10,0,0" Visibility="{Binding CheckForUpdatesAllowed, Converter={StaticResource boolToVisConverter}}">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_OnStartup}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+            <TextBlock Text="{x:Static Properties:Resources.Options_OnStartup}" Style="{StaticResource PageSectionHeader}" />
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <StackPanel Orientation="Vertical">
                 <CheckBox Content="{x:Static Properties:Resources.Options_CheckForUpdates}" IsChecked="{Binding CheckForUpdates}" />
-                <ComboBox Name="checkForUpdateFrequency" ItemsSource="{Binding CheckForUpdatesFrequencies, Converter={StaticResource UpdateCheckConverter}}" SelectedItem="{Binding CheckForUpdatesFrequency, Converter={StaticResource UpdateCheckConverter}}" Margin="25,0,0,5" HorizontalAlignment="Left" Width="120"></ComboBox>
+                <ComboBox Name="checkForUpdateFrequency" ItemsSource="{Binding CheckForUpdatesFrequencies, Converter={StaticResource UpdateCheckConverter}}" SelectedItem="{Binding CheckForUpdatesFrequency, Converter={StaticResource UpdateCheckConverter}}" Margin="22,2,0,0" HorizontalAlignment="Left" Width="120"></ComboBox>
             </StackPanel>
+
+            <Border Style="{StaticResource SectionDivider}" />
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Margin="0,10,0,10">
+        <StackPanel Orientation="Vertical">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_UserInterface}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+            <TextBlock Text="{x:Static Properties:Resources.Options_UserInterface}" Style="{StaticResource PageSectionHeader}" />
 
-            <StackPanel Orientation="Horizontal"  Margin="20,0,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_Language}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox DisplayMemberPath="Name" ItemsSource="{Binding InterfaceLanguages}" SelectedItem="{Binding SelectedLanguage}" Margin="5,0,0,0" HorizontalAlignment="Left" Width="245" />
-            </StackPanel>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
 
-            <StackPanel Orientation="Horizontal"  Margin="20,0,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_RightToleftMode}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox ItemsSource="{Binding RightToLeftModes, Converter={StaticResource RightToLeftConverter}}" SelectedItem="{Binding SelectedRightToLeftMode, Converter={StaticResource RightToLeftConverter}}" 
-                                      Margin="5,0,0,0" HorizontalAlignment="Left" MinWidth="158" />
-            </StackPanel>
+                <TextBlock Grid.Row="0" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_Language}" />
+                <ComboBox Grid.Row="0" Grid.Column="1" Width="245" DisplayMemberPath="Name" ItemsSource="{Binding InterfaceLanguages}" SelectedItem="{Binding SelectedLanguage}" />
 
-            <StackPanel Orientation="Horizontal"  Margin="20,15,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_DarkThemeMode}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox ItemsSource="{Binding DarkThemeModes, Converter={StaticResource ThemeSettingConverter}}" SelectedItem="{Binding AppThemeMode, Converter={StaticResource ThemeSettingConverter}}" 
-                                      Margin="5,0,0,0" HorizontalAlignment="Left" Width="150" />
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_RequiresRestart}" Margin="5,0,0,0" />
-            </StackPanel>
+                <TextBlock Grid.Row="1" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_RightToleftMode}" />
+                <ComboBox Grid.Row="1" Grid.Column="1" Width="245" ItemsSource="{Binding RightToLeftModes, Converter={StaticResource RightToLeftConverter}}" SelectedItem="{Binding SelectedRightToLeftMode, Converter={StaticResource RightToLeftConverter}}" />
 
-            <StackPanel Orientation="Horizontal"  Margin="20,0,0,5" Visibility="Collapsed">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_ThemeImageType}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox ItemsSource="{Binding ThemeImageTypes, Converter={StaticResource ThemeImageTypeConverter}}" SelectedItem="{Binding SelectedThemeImageType, Converter={StaticResource ThemeImageTypeConverter}}" 
-                                      Margin="5,0,0,0" HorizontalAlignment="Left" Width="150" />
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_RequiresRestart}" Margin="5,0,0,0" />
-            </StackPanel>
+                <TextBlock Grid.Row="2" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_DarkThemeMode}" />
+                <ComboBox Grid.Row="2" Grid.Column="1" Width="245" ItemsSource="{Binding DarkThemeModes, Converter={StaticResource ThemeSettingConverter}}" SelectedItem="{Binding AppThemeMode, Converter={StaticResource ThemeSettingConverter}}" />
+                <TextBlock Grid.Row="2" Grid.Column="2" Margin="8,0,0,0" Text="{x:Static Properties:Resources.OptionsView_RequiresRestart}" />
 
-            <StackPanel Orientation="Vertical" Margin="20,5,0,0">
+                <TextBlock Grid.Row="3" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_ThemeImageType}" Visibility="Collapsed" />
+                <ComboBox Grid.Row="3" Grid.Column="1" Width="245" ItemsSource="{Binding ThemeImageTypes, Converter={StaticResource ThemeImageTypeConverter}}" SelectedItem="{Binding SelectedThemeImageType, Converter={StaticResource ThemeImageTypeConverter}}" Visibility="Collapsed" />
+                <TextBlock Grid.Row="3" Grid.Column="2" Margin="8,0,0,0" Text="{x:Static Properties:Resources.OptionsView_RequiresRestart}" Visibility="Collapsed" />
+
+                <TextBlock Grid.Row="4" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_PresetDisplayMode}" />
+                <ComboBox Grid.Row="4" Grid.Column="1" Width="245" ItemsSource="{Binding PresetDisplayModes, Converter={StaticResource PresetDisplayModeConverter}}" SelectedItem="{Binding SelectedPresetDisplayMode, Converter={StaticResource PresetDisplayModeConverter}}"
+                          ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_PresetDisplayModes}" />
+
+                <TextBlock Grid.Row="5" Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_PresetUiType}" />
+                <ComboBox Grid.Row="5" Grid.Column="1" Width="245" ItemsSource="{Binding PresetUiTypes, Converter={StaticResource PresetUiTypeConverter}}" SelectedItem="{Binding SelectedPresetUiType, Converter={StaticResource PresetUiTypeConverter}}"
+                          ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_PresetDisplayToolbarModes}" />
+            </Grid>
+
+            <StackPanel Orientation="Vertical" Margin="0,10,0,0">
                 <CheckBox Content="{x:Static Properties:Resources.Options_MinimiseTray}" IsChecked="{Binding MinimiseToTray}" />
                 <CheckBox Content="{x:Static Properties:Resources.Options_ClearCompleted}" IsChecked="{Binding ClearQueueOnEncodeCompleted}" />
                 <CheckBox Content="{x:Static Properties:Resources.OptionsView_ShowStatusInTitleBar}" IsChecked="{Binding ShowStatusInTitleBar}" />
                 <CheckBox Content="{x:Static Properties:Resources.OptionsView_ShowPreviewOnSummaryTab}" IsChecked="{Binding ShowPreviewOnSummaryTab}" />
             </StackPanel>
 
-            <StackPanel Orientation="Horizontal"  Margin="20,10,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_PresetDisplayMode}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox ItemsSource="{Binding PresetDisplayModes, Converter={StaticResource PresetDisplayModeConverter}}" SelectedItem="{Binding SelectedPresetDisplayMode, Converter={StaticResource PresetDisplayModeConverter}}" 
-                                      Margin="5,0,0,0" HorizontalAlignment="Left" Width="150" ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_PresetDisplayModes}" />
+            <Border Style="{StaticResource SectionDivider}" />
 
-            </StackPanel>
-
-            <StackPanel Orientation="Horizontal"  Margin="20,0,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.OptionsView_PresetUiType}"  Margin="0,0,0,0" VerticalAlignment="Center"/>
-                <ComboBox ItemsSource="{Binding PresetUiTypes, Converter={StaticResource PresetUiTypeConverter}}" SelectedItem="{Binding SelectedPresetUiType, Converter={StaticResource PresetUiTypeConverter}}" 
-                          Margin="5,0,0,0" HorizontalAlignment="Left" Width="150" ToolTip="{x:Static Properties:ResourcesTooltips.OptionsView_PresetDisplayToolbarModes}" />
-
-            </StackPanel>
-
-
-            <TextBlock Text="{x:Static Properties:Resources.Options_ApplicationToolbar}" Style="{StaticResource subHeader}" Margin="0,10,0,10"/>
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <TextBlock Text="{x:Static Properties:Resources.Options_ApplicationToolbar}" Style="{StaticResource PageSectionHeader}" />
+            <StackPanel Orientation="Vertical">
                 <CheckBox Content="{x:Static Properties:Resources.Options_ShowToolbarAddAll}" IsChecked="{Binding ShowAddAllToQueue}" />
                 <CheckBox Content="{x:Static Properties:Resources.Options_ShowToolbarAddSelection}" IsChecked="{Binding ShowAddSelectionToQueue}" />
             </StackPanel>
 
-
+            <Border Style="{StaticResource SectionDivider}" />
         </StackPanel>
 
-        <StackPanel Orientation="Vertical" Margin="0,0,0,10">
+        <StackPanel Orientation="Vertical">
 
-            <TextBlock Text="{x:Static Properties:Resources.Options_PathToMediaPlayer}" Style="{StaticResource subHeader}" Margin="0,0,0,10"/>
+            <TextBlock Text="{x:Static Properties:Resources.Options_PathToMediaPlayer}" Style="{StaticResource PageSectionHeader}" />
 
-            <StackPanel Orientation="Vertical" Margin="20,0,0,0">
+            <Grid HorizontalAlignment="Left">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
 
-                <StackPanel Orientation="Horizontal">
-                    <TextBlock VerticalAlignment="Center" Text="{x:Static Properties:Resources.Options_Path}" />
-                    <TextBox Name="vlcPath" Text="{Binding VLCPath}"  Width="250" />
-                    <Button Content="{x:Static Properties:Resources.Browse}" Command="{Binding RelayCommand}" CommandParameter="BrowseVlcPath" Margin="5,0,0,0" />
-                </StackPanel>
-                <TextBlock Margin="35,0,0,0" Text="{x:Static Properties:Resources.Options_VideoPreviewPath}" />
-
-            </StackPanel>
+                <TextBlock Margin="0,0,10,0" Text="{x:Static Properties:Resources.Options_Path}" />
+                <TextBox Grid.Column="1" Name="vlcPath" Text="{Binding VLCPath}" Width="380" />
+                <Button Grid.Column="2" Margin="6,0,0,0" MinWidth="75" Content="{x:Static Properties:Resources.Browse}" Command="{Binding RelayCommand}" CommandParameter="BrowseVlcPath" />
+                <TextBlock Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Margin="0,4,0,0" Style="{StaticResource subText}" Text="{x:Static Properties:Resources.Options_VideoPreviewPath}" />
+            </Grid>
         </StackPanel>
 
     </StackPanel>

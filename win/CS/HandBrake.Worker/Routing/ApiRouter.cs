@@ -34,6 +34,15 @@ namespace HandBrake.Worker.Routing
         private HandBrakeInstance handbrakeInstance;
         private ILogHandler logHandler;
         private InstanceWatcher instanceWatcher;
+        private WorkerOperation currentOperation;
+
+        private enum WorkerOperation
+        {
+            None,
+            Scan,
+            Encode,
+            Paused,
+        }
 
         public event EventHandler TerminationEvent;
         private readonly object stateLock = new object();
@@ -45,6 +54,35 @@ namespace HandBrake.Worker.Routing
             return versionInfo;
         }
 
+        public string GetStatus(HttpListenerRequest request)
+        {
+            WorkerStatusResult result = new WorkerStatusResult();
+            lock (this.stateLock)
+            {
+                if (this.currentOperation == WorkerOperation.Encode)
+                {
+                    JsonState state = this.handbrakeInstance?.GetProgress();
+                    double progress = state?.Working != null
+                        ? Math.Clamp(state.Working.Progress * 100, 0, 100)
+                        : TaskState.FromRepositoryValue(state?.State) == TaskState.Muxing ? 100 : 0;
+
+                    result.Status = "Encoding";
+                    result.Progress = Math.Round(progress, 1);
+                }
+                else
+                {
+                    result.Status = this.currentOperation switch
+                    {
+                        WorkerOperation.Scan => "Scanning",
+                        WorkerOperation.Paused => "Paused",
+                        _ => "Idle",
+                    };
+                }
+            }
+
+            return JsonSerializer.Serialize(result, JsonSettings.Options);
+        }
+
         /* Encode API */
 
         public string StartEncode(HttpListenerRequest request)
@@ -54,6 +92,11 @@ namespace HandBrake.Worker.Routing
 
             if (!string.IsNullOrEmpty(requestPostData))
             {
+                lock (this.stateLock)
+                {
+                    this.currentOperation = WorkerOperation.Encode;
+                }
+
                 EncodeCommand command = JsonSerializer.Deserialize<EncodeCommand>(requestPostData, JsonSettings.Options);
 
                 this.Initialise(command.InitialiseCommand);
@@ -69,6 +112,10 @@ namespace HandBrake.Worker.Routing
         public string StopEncode(HttpListenerRequest request)
         {
             this.handbrakeInstance?.StopEncode();
+            lock (this.stateLock)
+            {
+                this.currentOperation = WorkerOperation.None;
+            }
 
             return (string)null;
         }
@@ -76,6 +123,10 @@ namespace HandBrake.Worker.Routing
         public string PauseEncode(HttpListenerRequest request)
         {
             this.handbrakeInstance?.PauseEncode();
+            lock (this.stateLock)
+            {
+                this.currentOperation = WorkerOperation.Paused;
+            }
 
             return null;
         }
@@ -83,6 +134,10 @@ namespace HandBrake.Worker.Routing
         public string ResumeEncode(HttpListenerRequest request)
         {
             this.handbrakeInstance?.ResumeEncode();
+            lock (this.stateLock)
+            {
+                this.currentOperation = WorkerOperation.Encode;
+            }
 
             return null;
         }
@@ -118,6 +173,11 @@ namespace HandBrake.Worker.Routing
 
             if (!string.IsNullOrEmpty(requestPostData))
             {
+                lock (this.stateLock)
+                {
+                    this.currentOperation = WorkerOperation.Scan;
+                }
+
                 ScanCommand command = JsonSerializer.Deserialize<ScanCommand>(requestPostData, JsonSettings.Options);
 
                 this.Initialise(command.InitialiseCommand);
@@ -133,6 +193,11 @@ namespace HandBrake.Worker.Routing
         public string StopScan(HttpListenerRequest request)
         {
             this.handbrakeInstance?.StopScan();
+            lock (this.stateLock)
+            {
+                this.currentOperation = WorkerOperation.None;
+            }
+
             return (string)null;
         }
 
@@ -284,6 +349,7 @@ namespace HandBrake.Worker.Routing
             {
                 this.completedScanState = new JsonState() { WorkDone = new WorkDone() { Error = 0 } };
                 this.completedScanState.State = TaskState.WorkDone.Code;
+                this.currentOperation = WorkerOperation.None;
             }
         }
 
@@ -293,6 +359,7 @@ namespace HandBrake.Worker.Routing
             {
                 this.completedState = new JsonState() { WorkDone = new WorkDone() { Error = e.Error } };
                 this.completedState.State = TaskState.WorkDone.Code;
+                this.currentOperation = WorkerOperation.None;
                 this.logHandler.ShutdownFileWriter();
                 this.handbrakeInstance.Dispose();
                 HandBrakeUtils.DisposeGlobal();

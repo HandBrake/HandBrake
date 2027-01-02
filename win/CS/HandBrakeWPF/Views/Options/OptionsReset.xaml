@@ -29,28 +29,30 @@
 
         <TextBlock Text="{x:Static Properties:Resources.Options_Reset}" Style="{StaticResource pageHeader}"  />
 
-        <TextBlock Text="{x:Static Properties:Resources.Options_UserSettings}" Style="{StaticResource subHeader}" Margin="0,10,0,10"/>
+        <TextBlock Text="{x:Static Properties:Resources.Options_UserSettings}" Style="{StaticResource PageSectionHeader}" Margin="0,10,0,8"/>
 
-        <StackPanel Orientation="Horizontal"  Margin="20,0,0,20">
-            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ResetSettingsToDefaults}" />
-            <Button Content="{x:Static Properties:Resources.Options_Reset}" HorizontalAlignment="Left" Command="{Binding RelayCommand}" CommandParameter="ResetHandBrake" />
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_ResetSettingsToDefaults}" />
+            <Button MinWidth="75" Content="{x:Static Properties:Resources.Options_Reset}" HorizontalAlignment="Left" Command="{Binding RelayCommand}" CommandParameter="ResetHandBrake" />
         </StackPanel>
 
-        <TextBlock Text="{x:Static Properties:Resources.Options_BuiltInPresets}" Style="{StaticResource subHeader}"  Margin="0,10,0,10"/>
+        <Border Style="{StaticResource SectionDivider}" />
 
-        <StackPanel Orientation="Horizontal"  Margin="20,0,0,20">
-            <TextBlock Text="{x:Static Properties:Resources.OptionsView_ResetBuildInPresets}" />
-            <Button Content="{x:Static Properties:Resources.Options_Reset}" HorizontalAlignment="Left" Command="{Binding RelayCommand}" CommandParameter="ResetBuiltInPresets" />
+        <TextBlock Text="{x:Static Properties:Resources.Options_BuiltInPresets}" Style="{StaticResource PageSectionHeader}" />
+
+        <StackPanel Orientation="Horizontal">
+            <TextBlock Margin="0,0,10,0" Text="{x:Static Properties:Resources.OptionsView_ResetBuildInPresets}" />
+            <Button MinWidth="75" Content="{x:Static Properties:Resources.Options_Reset}" HorizontalAlignment="Left" Command="{Binding RelayCommand}" CommandParameter="ResetBuiltInPresets" />
             <TextBlock Text="{x:Static Properties:Resources.OptionsView_ResetBuildInPresetsNotice}" Margin="10,0,0,0" Style="{StaticResource subText}" />
-
         </StackPanel>
 
+        <Border Style="{StaticResource SectionDivider}" />
 
-        <TextBlock Text="{x:Static Properties:Resources.OptionsView_WindowsNotificationsBanner}" Style="{StaticResource subHeader}"  Margin="0,10,0,10"/>
+        <TextBlock Text="{x:Static Properties:Resources.OptionsView_WindowsNotificationsBanner}" Style="{StaticResource PageSectionHeader}" />
 
-        <StackPanel Orientation="Vertical"  Margin="20,0,0,20">
+        <StackPanel Orientation="Vertical">
             <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotificationRemovalText}" />
-            <Button Content="{x:Static Properties:Resources.OptionsView_UninstallToast}" HorizontalAlignment="Left" Margin="0,5,0,5" 
+            <Button Content="{x:Static Properties:Resources.OptionsView_UninstallToast}" HorizontalAlignment="Left" Margin="0,8,0,8" 
                                 Command="{Binding RelayCommand}" CommandParameter="UninstallNotifications" />
             <TextBlock Text="{x:Static Properties:Resources.OptionsView_NotificationRemovalSubText}" FontStyle="Italic" TextWrapping="Wrap" />
         </StackPanel>

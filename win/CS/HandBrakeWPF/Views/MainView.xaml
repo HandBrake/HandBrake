@@ -74,10 +74,11 @@
             <!--  Main Menu  -->
             <Menu MinHeight="23" x:Name="mainAppMenu" Visibility="{Binding IsLegacyMenuShown, Converter={StaticResource boolToVisConverter}}"
                   HorizontalAlignment="Stretch"
-                  VerticalAlignment="Top">
+                  VerticalAlignment="Top"
+                  Padding="4,2,4,0">
                 <Menu.Resources>
                     <Style TargetType="MenuItem" BasedOn="{StaticResource {x:Type MenuItem}}">
-                        <Setter Property="MinHeight" Value="23" />
+                        <Setter Property="MinHeight" Value="28" />
                     </Style>
                 </Menu.Resources>
                 <MenuItem Header="{x:Static Properties:Resources.MainView_FileMenu}">
@@ -218,7 +219,9 @@
                                 <Label Margin="2,0,0,0" VerticalAlignment="Center" Content="{x:Static Properties:Resources.MainView_AddToQueue}" />
                             </StackPanel>
 
-                            <Grid x:Name="dropdown" Background="Transparent" >
+                            <Rectangle Width="1" Margin="4,6,0,6" Fill="{DynamicResource ButtonGlyphBrush}" Opacity="0.2" />
+
+                            <Grid x:Name="dropdown" Background="Transparent" MinWidth="18">
                                 <Path Height="5" Margin="4,2,2,0" VerticalAlignment="Center" HorizontalAlignment="Center"
                                   Data="M 0 0 L 4 4 L 8 0 Z"
                                   Fill="{DynamicResource ButtonGlyphBrush}" x:Name="dropdownArrow" />

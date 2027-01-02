@@ -2165,7 +2165,7 @@ VLC and MPC-HC are supported. Other players may also work but are not validated.
     <value>Доступна новая версия!</value>
   </data>
   <data name="About_Copyright" xml:space="preserve">
-    <value>Copyright (C) 2003-2026 The HandBrake Team</value>
+    <value>Copyright (C) 2003-2027 The HandBrake Team</value>
   </data>
   <data name="Options_LowBatteryLevel" xml:space="preserve">
     <value>Низкий уровень батареи:</value>
