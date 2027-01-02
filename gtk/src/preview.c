@@ -772,6 +772,21 @@ preview_duration_changed_cb (GtkWidget *widget, gpointer data)
     ghb_pref_save(ud->prefs, name);
 }
 
+G_MODULE_EXPORT void
+show_crop_changed_cb (GtkWidget *widget, gpointer data)
+{
+    signal_user_data_t *ud = ghb_ud();
+    ghb_log_func();
+    ghb_widget_to_setting (ud->prefs, widget);
+    const gchar *name = ghb_get_setting_key(widget);
+    ghb_pref_save(ud->prefs, name);
+
+    if (ud->preview->width > 0 && ud->preview->height > 0)
+    {
+        ghb_set_preview_image(ud);
+    }
+}
+
 static guint hud_timeout_id = 0;
 static guint hud_fade_id = 0;
 

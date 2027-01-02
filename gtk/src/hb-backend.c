@@ -4881,14 +4881,166 @@ ghb_pause_resume_queue (void)
     }
 }
 
+static void
+vert_line(
+    GdkPixbuf * pb,
+    guint8 r,
+    guint8 g,
+    guint8 b,
+    gint x,
+    gint y,
+    gint len,
+    gint width)
+{
+    guint8 *pixels = gdk_pixbuf_get_pixels (pb);
+    guint8 *dst;
+    gint ii, jj;
+    gint channels = gdk_pixbuf_get_n_channels (pb);
+    gint stride = gdk_pixbuf_get_rowstride (pb);
+
+    for (jj = 0; jj < width; jj++)
+    {
+        dst = pixels + y * stride + (x+jj) * channels;
+        for (ii = 0; ii < len; ii++)
+        {
+            dst[0] = r;
+            dst[1] = g;
+            dst[2] = b;
+            dst += stride;
+        }
+    }
+}
+
+static void
+horz_line(
+    GdkPixbuf * pb,
+    guint8 r,
+    guint8 g,
+    guint8 b,
+    gint x,
+    gint y,
+    gint len,
+    gint width)
+{
+    guint8 *pixels = gdk_pixbuf_get_pixels (pb);
+    guint8 *dst;
+    gint ii, jj;
+    gint channels = gdk_pixbuf_get_n_channels (pb);
+    gint stride = gdk_pixbuf_get_rowstride (pb);
+
+    for (jj = 0; jj < width; jj++)
+    {
+        dst = pixels + (y+jj) * stride + x * channels;
+        for (ii = 0; ii < len; ii++)
+        {
+            dst[0] = r;
+            dst[1] = g;
+            dst[2] = b;
+            dst += channels;
+        }
+    }
+}
+
+static void
+hash_pixbuf(
+    GdkPixbuf * pb,
+    gint        x,
+    gint        y,
+    gint        w,
+    gint        h,
+    gint        step,
+    gint        orientation)
+{
+    gint ii, jj;
+    gint line_width = 8;
+    struct
+    {
+        guint8 r;
+        guint8 g;
+        guint8 b;
+    } c[4] =
+    {{0x80, 0x80, 0x80},{0xC0, 0x80, 0x70},{0x80, 0xA0, 0x80},{0x70, 0x80, 0xA0}};
+
+    if (!orientation)
+    {
+        // vertical lines
+        for (ii = x, jj = 0; ii+line_width < x+w; ii += step, jj++)
+        {
+            vert_line(pb, c[jj&3].r, c[jj&3].g, c[jj&3].b, ii, y, h, line_width);
+        }
+    }
+    else
+    {
+        // horizontal lines
+        for (ii = y, jj = 0; ii+line_width < y+h; ii += step, jj++)
+        {
+            horz_line(pb, c[jj&3].r, c[jj&3].g, c[jj&3].b, x, ii, w, line_width);
+        }
+    }
+}
+
+// Disable cropping so the cropped region can be shown in the preview.
+// The uncropped frame keeps the same scale as the cropped output.
+static void
+get_preview_uncropped_settings(GhbValue *settings, const hb_geometry_t *srcGeo)
+{
+    gint width, height, crop[4];
+
+    width = ghb_dict_get_int(settings, "scale_width");
+    height = ghb_dict_get_int(settings, "scale_height");
+
+    crop[0] = ghb_dict_get_int(settings, "PictureTopCrop");
+    crop[1] = ghb_dict_get_int(settings, "PictureBottomCrop");
+    crop[2] = ghb_dict_get_int(settings, "PictureLeftCrop");
+    crop[3] = ghb_dict_get_int(settings, "PictureRightCrop");
+
+    gdouble xscale = (gdouble)width / (srcGeo->width - crop[2] - crop[3]);
+    gdouble yscale = (gdouble)height / (srcGeo->height - crop[0] - crop[1]);
+
+    width += xscale * (crop[2] + crop[3]);
+    height += yscale * (crop[0] + crop[1]);
+
+    ghb_dict_set_int(settings, "scale_width", MULTIPLE_MOD(width, 2));
+    ghb_dict_set_int(settings, "scale_height", MULTIPLE_MOD(height, 2));
+    ghb_dict_set_int(settings, "PictureTopCrop", 0);
+    ghb_dict_set_int(settings, "PictureBottomCrop", 0);
+    ghb_dict_set_int(settings, "PictureLeftCrop", 0);
+    ghb_dict_set_int(settings, "PictureRightCrop", 0);
+
+    // Padding is sized for the cropped output
+    ghb_dict_set_string(settings, "PicturePadMode", "none");
+}
+
 GdkPixbuf*
 ghb_get_preview_image(
     gint index,
     signal_user_data_t *ud)
 {
     GhbValue * settings, * job;
+    const hb_title_t * title;
+    hb_geometry_crop_t srcGeo;
+    gint title_id, titleindex;
+    gboolean show_crop;
 
     settings = ghb_value_dup(ud->settings);
+
+    title_id = ghb_dict_get_int(settings, "title");
+    title = ghb_lookup_title(title_id, &titleindex);
+    show_crop = title != NULL &&
+                ghb_dict_get_bool(ud->prefs, "preview_show_crop");
+    if (show_crop)
+    {
+        int angle, hflip;
+
+        // Crop settings are relative to the rotated title
+        srcGeo.geometry = title->geometry;
+        memcpy(srcGeo.crop, &title->crop, 4 * sizeof(int));
+        angle = ghb_dict_get_int(settings, "rotate");
+        hflip = ghb_dict_get_int(settings, "hflip");
+        hb_rotate_geometry(&srcGeo, &srcGeo, angle, hflip);
+        get_preview_uncropped_settings(settings, &srcGeo.geometry);
+    }
+
     ghb_finalize_job(settings);
     job = ghb_get_job_settings(settings);
 
@@ -4940,6 +5092,35 @@ ghb_get_preview_image(
         }
         src_line += image->plane[0].stride;
         dst += stride;
+    }
+
+    if (show_crop)
+    {
+        gint c0, c1, c2, c3;
+        c0 = ghb_dict_get_int(ud->settings, "PictureTopCrop");
+        c1 = ghb_dict_get_int(ud->settings, "PictureBottomCrop");
+        c2 = ghb_dict_get_int(ud->settings, "PictureLeftCrop");
+        c3 = ghb_dict_get_int(ud->settings, "PictureRightCrop");
+
+        gdouble xscale = (gdouble)image->width / srcGeo.geometry.width;
+        gdouble yscale = (gdouble)image->height / srcGeo.geometry.height;
+
+        int previewWidth = image->width;
+        int previewHeight = image->height;
+
+        c0 *= yscale;
+        c1 *= yscale;
+        c2 *= xscale;
+        c3 *= xscale;
+
+        // Top
+        hash_pixbuf(preview, 0, 0, previewWidth, c0, 32, 0);
+        // Bottom
+        hash_pixbuf(preview, 0, previewHeight-c1, previewWidth, c1, 32, 0);
+        // Left
+        hash_pixbuf(preview, 0, 0, c2, previewHeight, 32, 1);
+        // Right
+        hash_pixbuf(preview, previewWidth-c3, 0, c3, previewHeight, 32, 1);
     }
 
     hb_image_close(&image);
