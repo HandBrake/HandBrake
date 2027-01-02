@@ -1,6 +1,6 @@
 /* hb-backend.c
  *
- * Copyright (C) 2008-2026 John Stebbins <stebbins@stebbins>
+ * Copyright (C) 2008-2027 John Stebbins <stebbins@stebbins>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2,
@@ -2259,6 +2259,8 @@ language_opts_set(signal_user_data_t *ud, const gchar *name,
                            -1);
         g_free(lang);
     }
+    gtk_tree_sortable_set_sort_column_id(GTK_TREE_SORTABLE(store), 0,
+                                         GTK_SORT_ASCENDING);
 }
 
 static void

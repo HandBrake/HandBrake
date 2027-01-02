@@ -1,6 +1,6 @@
 /* callbacks.c
  *
- * Copyright (C) 2008-2026 John Stebbins <stebbins@stebbins>
+ * Copyright (C) 2008-2027 John Stebbins <stebbins@stebbins>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2,
@@ -428,6 +428,7 @@ static GhbBinding widget_bindings[] =
     {"VideoEncoder", "active-id", "svt_av1|svt_av1_10bit|x264|x264_10bit", "x264FastDecode", "visible"},
     {"auto_name", "active", NULL, "autoname_box", "sensitive"},
     {"CustomTmpEnable", "active", NULL, "CustomTmpDir", "sensitive"},
+    {"EnableQuickSyncDecoding", "active", NULL, "UseQSVDecodeForNonQSVEnc", "sensitive"},
     {"PresetCategory", "active-id", "new", "PresetCategoryName", "visible"},
     {"PresetCategory", "active-id", "new", "PresetCategoryEntryLabel", "visible"},
     {"DiskFreeCheck", "active", NULL, "DiskFreeLimitGB", "sensitive"},
@@ -706,7 +707,7 @@ ghb_cache_volnames(signal_user_data_t *ud)
     return NULL;
 }
 
-static const gchar*
+const gchar*
 get_extension(signal_user_data_t *ud, GhbValue *settings)
 {
     const char *mux_id;

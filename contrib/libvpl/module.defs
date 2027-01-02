@@ -1,11 +1,11 @@
 $(eval $(call import.MODULE.defs,LIBVPL,libvpl))
 $(eval $(call import.CONTRIB.defs,LIBVPL))
 
-LIBVPL.FETCH.url       = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/libvpl-2.17.0.tar.gz
-LIBVPL.FETCH.url      += https://github.com/intel/libvpl/archive/refs/tags/v2.17.0.tar.gz
-LIBVPL.FETCH.sha256    = 4de3e2faf1e8307fb282e4a43f443191810f6a6b0a484fffa7995ba1c814c6ec
-LIBVPL.FETCH.basename  = libvpl-2.17.0.tar.gz
-LIBVPL.EXTRACT.tarbase = libvpl-2.17.0
+LIBVPL.FETCH.url       = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/libvpl-2.18.0.tar.gz
+LIBVPL.FETCH.url      += https://github.com/intel/libvpl/archive/refs/tags/v2.18.0.tar.gz
+LIBVPL.FETCH.sha256    = 94c7cec85c81564f5d3c2f0226dfd74c72cdcc35ab881a4b143d27ec6c2028be
+LIBVPL.FETCH.basename  = libvpl-2.18.0.tar.gz
+LIBVPL.EXTRACT.tarbase = libvpl-2.18.0
 
 LIBVPL.build_dir             = build
 LIBVPL.CONFIGURE.exe         = cmake

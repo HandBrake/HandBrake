@@ -32,26 +32,22 @@
         <Audio:AudioTrackNamingConverter x:Key="audioTrackNamingConverter" />
     </Window.Resources>
 
-    <Grid VerticalAlignment="Stretch" Margin="10,10,10,10">
+    <Grid VerticalAlignment="Stretch" Background="{DynamicResource Ui.DialogBackground}">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-
-        <StackPanel Grid.Row="0" Margin="0,0,0,0">
-            <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_PaneTitle}"  Style="{StaticResource windowTitle}"   />
-            <TextBlock Text="{x:Static Properties:Resources.AudioDefaultView_ExplanationSubTitle}" Style="{StaticResource subText}" />
-        </StackPanel>
-
+        <TextBlock Grid.Row="0" Margin="10,10,10,0" Text="{x:Static Properties:Resources.AudioDefaultView_ExplanationSubTitle}" Style="{StaticResource subText}" TextWrapping="Wrap" />
 
         <TabControl Name="tabControl" Grid.Row="1"
-                    Margin="15,10,10,6"
+                    Margin="10,6,10,10"
+                    Background="{DynamicResource Ui.CardBackground}"
                     HorizontalAlignment="Stretch" 
                     VerticalAlignment="Stretch">
             <TabItem Name="trackTab" Header="{x:Static Properties:Resources.AudioDefaultView_TrackSelectionTab}">
-                <Grid Margin="10,0,0,10">
+                <Grid Margin="10,4,10,10">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto" />
                         <RowDefinition Height="Auto" />
@@ -86,15 +82,14 @@
                         </Grid.ColumnDefinitions>
 
                         <!-- Audio -->
-                        <TextBlock Text="{x:Static Properties:Resources.AudioView_TrackSelectionBehaviour}" Grid.Column="0" Grid.Row="1" Margin="0,0,5,0" HorizontalAlignment="Left"  VerticalAlignment="Center" 
-                                   Style="{StaticResource sectionHeader}" />
+                        <TextBlock Text="{x:Static Properties:Resources.AudioView_TrackSelectionBehaviour}" Grid.Column="0" Grid.Row="1" Margin="0,0,5,0" HorizontalAlignment="Left"  VerticalAlignment="Center" />
                         <ComboBox Name="autoAudioMode" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Left"
                           ItemsSource="{Binding AudioBehaviourModeList, Converter={StaticResource audioBehaviourConverter}}" 
                           SelectedItem="{Binding AudioBehaviours.SelectedBehaviour, Converter={StaticResource audioBehaviourConverter}}" Width="210" Margin="0,0,5,0" />
                     </Grid>
 
                     <!-- Language Selection -->
-                    <TextBlock Text="{x:Static Properties:Resources.Shared_ChooseLanguages}" Margin="0,10,0,0" Grid.Row="2" Grid.Column="0" Style="{StaticResource sectionHeader}"  />
+                    <TextBlock Text="{x:Static Properties:Resources.Shared_ChooseLanguages}" Margin="0,10,0,0" Grid.Row="2" Grid.Column="0" Style="{StaticResource subHeaderSmall}"  />
                     <Grid Margin="20,5,0,0" Grid.Row="3" Grid.Column="0" >
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="*" />
@@ -136,10 +131,10 @@
                         </StackPanel>
                     </Grid>
 
-                    <Separator Grid.Row="4" Grid.ColumnSpan="3" Margin="0,20,0,0"/>
+                    <Border Grid.Row="4" Grid.ColumnSpan="3" Height="1" Margin="-10,12,-10,0" Background="{DynamicResource Ui.CardBorder}" />
 
                     <!-- Tracks -->
-                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoAddTracks}" Style="{StaticResource sectionHeader}"  Margin="0,10,0,0" Grid.Row="5" Grid.Column="0" />
+                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoAddTracks}" Style="{StaticResource subHeaderSmall}"  Margin="0,10,0,0" Grid.Row="5" Grid.Column="0" />
 
                     <Grid Grid.Row="6" Margin="25,10,0,0" Grid.ColumnSpan="3">
                         <Grid.ColumnDefinitions>
@@ -154,11 +149,11 @@
                             <ColumnDefinition Width="55" />
                         </Grid.ColumnDefinitions>
 
-                        <TextBlock Grid.Column="0" Margin="0" VerticalAlignment="Center" FontWeight="Bold" Text="{x:Static Properties:Resources.AudioView_Codec}" />
-                        <TextBlock Grid.Column="1" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="Bold" Text="{x:Static Properties:Resources.AudioView_Mixdown}" />
-                        <TextBlock Grid.Column="2" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="Bold" Text="{x:Static Properties:Resources.AudioView_Samplerate}" />
-                        <TextBlock Grid.Column="3" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="Bold" Text="{x:Static Properties:Resources.AudioView_DRC}"  />
-                        <TextBlock Grid.Column="4" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="Bold" Text="{x:Static Properties:Resources.AudioView_Gain}"  />
+                        <TextBlock Grid.Column="0" Margin="0" VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static Properties:Resources.AudioView_Codec}" />
+                        <TextBlock Grid.Column="1" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static Properties:Resources.AudioView_Mixdown}" />
+                        <TextBlock Grid.Column="2" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static Properties:Resources.AudioView_Samplerate}" />
+                        <TextBlock Grid.Column="3" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static Properties:Resources.AudioView_DRC}"  />
+                        <TextBlock Grid.Column="4" Margin="4,0,0,0" VerticalAlignment="Center" FontWeight="SemiBold" Text="{x:Static Properties:Resources.AudioView_Gain}"  />
                     </Grid>
 
                     <Grid VerticalAlignment="Top" Margin="10,0,0,0" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="3">
@@ -337,12 +332,8 @@
 
                                         <!--  Delete  -->
                                         <StackPanel Grid.Column="2" Grid.Row="0" VerticalAlignment="Center">
-                                            <Button Style="{StaticResource TransparentButtonStyle}" Command="{Binding DataContext.RemoveTrackCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" 
-                                        CommandParameter="{Binding}">
-                                                <Button.Content>
-                                                    <Image Width="16" Height="16" Margin="10,0,10,0" Source="Images/close64.png" />
-                                                </Button.Content>
-                                            </Button>
+                                            <Button Style="{StaticResource RemoveItemButtonStyle}" Margin="7,0" Command="{Binding DataContext.RemoveTrackCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Window}}}" 
+                                        CommandParameter="{Binding}" AutomationProperties.Name="{x:Static Properties:Resources.QueueView_Delete}" />
                                         </StackPanel>
                                     </Grid>
 
@@ -364,30 +355,11 @@
                 </Grid>
             </TabItem>
 
-            <TabItem Name="trackNamingTab" Header="{x:Static Properties:Resources.AudioDefaultView_TrackNamingTab}">
-
-                <!-- Track Naming -->
-                <StackPanel Orientation="Vertical" Margin="10,0,0,0">
-
-                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_NamingBehaviour}" Style="{StaticResource sectionHeader}" Margin="0,10,0,5" />
-
-                    <CheckBox Content="{x:Static Properties:Resources.AudioDefaultsView_PassthruTrackNames}" IsChecked="{Binding AudioBehaviours.AudioTrackNamePassthru}" Margin="10,0,0,0" />
-                    <StackPanel Orientation="Horizontal" Margin="10,5,0,0">
-                        <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoNaming}" />
-                        <ComboBox ItemsSource="{Binding TrackNamingBehaviours, Converter={StaticResource audioTrackNamingConverter}}" 
-                                  SelectedItem="{Binding AudioBehaviours.AudioAutomaticNamingBehavior, Converter={StaticResource audioTrackNamingConverter}}"
-                                  ToolTip="{x:Static Properties:ResourcesTooltips.AudioDefaultView_AutoNamingTooltip}"
-                                  Margin="5,5,0,0" Width="150"/>
-                    </StackPanel>
-
-                </StackPanel>
-            </TabItem>
-
             <TabItem Name="passthruBehaviourTab" Header="{x:Static Properties:Resources.AudioDefaultView_PassthruBehaviourTab}">
 
                 <!-- Auto Passthru -->
-                <StackPanel Orientation="Vertical" Margin="10,0,0,5"   HorizontalAlignment="Left">
-                    <TextBlock Text="{x:Static Properties:Resources.AudioView_AutoPassthruBehaviour}" Style="{StaticResource sectionHeader}" Margin="0,10,0,5" />
+                <StackPanel Orientation="Vertical" Margin="10,4,10,10"   HorizontalAlignment="Left">
+                    <TextBlock Text="{x:Static Properties:Resources.AudioView_AutoPassthruBehaviour}" Style="{StaticResource subHeaderSmall}" Margin="0,10,0,5" />
                     <StackPanel Margin="5,10,0,0"
                         Orientation="Vertical">
                         <TextBlock Margin="5,0,5,0" Text="{x:Static Properties:Resources.AudioView_WhenAutoPassthru}" VerticalAlignment="Center" />
@@ -415,7 +387,7 @@
                         <StackPanel Orientation="Vertical" VerticalAlignment="Center">
                             <TextBlock Margin="10,0,5,0" Text="{x:Static Properties:Resources.AudioView_OtherwiseFallbackEncoder}" />
                         </StackPanel>
-                        
+
                         <ComboBox VerticalAlignment="Center" Width="110" Margin="5,0,5,0" DisplayMemberPath="DisplayName" VerticalContentAlignment="Center"
                                   ToolTip="{x:Static Properties:ResourcesTooltips.AudioView_OtherwiseFallbackEncoder}">
                             <ComboBox.SelectedItem>
@@ -435,33 +407,59 @@
                 </StackPanel>
             </TabItem>
 
+            <TabItem Name="trackNamingTab" Header="{x:Static Properties:Resources.AudioDefaultView_TrackNamingTab}">
+
+                <!-- Track Naming -->
+                <StackPanel Orientation="Vertical" Margin="10,4,10,10">
+
+                    <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_NamingBehaviour}" Style="{StaticResource subHeaderSmall}" Margin="0,10,0,5" />
+
+                    <CheckBox Content="{x:Static Properties:Resources.AudioDefaultsView_PassthruTrackNames}" IsChecked="{Binding AudioBehaviours.AudioTrackNamePassthru}" Margin="10,0,0,0" />
+                    <StackPanel Orientation="Horizontal" Margin="10,5,0,0">
+                        <TextBlock Text="{x:Static Properties:Resources.AudioDefaultsView_AutoNaming}" />
+                        <ComboBox ItemsSource="{Binding TrackNamingBehaviours, Converter={StaticResource audioTrackNamingConverter}}" 
+                                  SelectedItem="{Binding AudioBehaviours.AudioAutomaticNamingBehavior, Converter={StaticResource audioTrackNamingConverter}}"
+                                  ToolTip="{x:Static Properties:ResourcesTooltips.AudioDefaultView_AutoNamingTooltip}"
+                                  Margin="5,5,0,0" Width="150"/>
+                    </StackPanel>
+
+                </StackPanel>
+            </TabItem>
+            
         </TabControl>
         
-        <Border BorderBrush="DarkGray" BorderThickness="0,1,0,0" SnapsToDevicePixels="True" Grid.Row="2" Margin="10,15,0,0" >
-            <Grid Margin="0,10,0,0">
+        <!--  Controls  -->
+        <Border Grid.Row="2"
+                Padding="10,8"
+                Background="{DynamicResource Ui.CardBackground}"
+                BorderBrush="{DynamicResource Ui.CardBorder}"
+                BorderThickness="0,1,0,0">
+            <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*" />
                     <ColumnDefinition Width="Auto" />
                     <ColumnDefinition Width="Auto" />
                 </Grid.ColumnDefinitions>
 
-                <Button Command="{Binding RelayCommand}" CommandParameter="LaunchHelp" Background="Transparent" BorderThickness="0" Grid.Column="0" HorizontalAlignment="Left" Padding="0,2">
+                <Button Command="{Binding RelayCommand}" CommandParameter="LaunchHelp" Background="Transparent" BorderThickness="0" Grid.Column="0" HorizontalAlignment="Left" Padding="0,2"
+                        AutomationProperties.Name="{x:Static Properties:Resources.MainView_Help}">
                     <Button.Content>
                         <Image Source="/Views/Images/question.png" Width="16" />
                     </Button.Content>
                 </Button>
 
                 <Button Grid.Column="1"
+                        MinWidth="75"
                         Command="{Binding RelayCommand}" CommandParameter="Cancel"
-                        Content="{x:Static Properties:Resources.Generic_Cancel}"
-                        Padding="8,2"
-                        Margin="0,0,5,0"/>
+                        Content="{x:Static Properties:Resources.Generic_Cancel}" />
 
                 <Button Grid.Column="2"
+                        MinWidth="75"
+                        Margin="6,0,0,0"
                         Command="{Binding RelayCommand}" CommandParameter="Save"
                         Content="{x:Static Properties:Resources.Generic_Save}"
                         IsDefault="True"
-                        Padding="8,2" />
+                        Style="{StaticResource PrimaryButtonStyle}" />
             </Grid>
         </Border>
 

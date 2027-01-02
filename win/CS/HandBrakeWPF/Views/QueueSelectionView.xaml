@@ -23,232 +23,251 @@
         <main:PointToPointConverter x:Key="PointToPointConverter" />
         <Converters:LongToIntConverter x:Key="longToIntConverter" />
 
+        <Style x:Key="SecondaryTextStyle" TargetType="TextBlock" BasedOn="{StaticResource BaseTextBlockStyle}">
+            <Setter Property="Opacity" Value="0.7" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Source={x:Static SystemParameters.HighContrast}}" Value="True">
+                    <Setter Property="Opacity" Value="1" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
     </Window.Resources>
 
-    <Grid HorizontalAlignment="Stretch"
-          VerticalAlignment="Stretch">
+    <Grid Background="{DynamicResource Ui.DialogBackground}">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto" />
-            <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
-            <RowDefinition Height="Auto" />
             <RowDefinition Height="Auto" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
         <!--  Header  -->
-        <TextBlock Text="{x:Static Properties:Resources.QueueSelectionView_Title}" Style="{StaticResource windowTitle}"  Margin="10,10,10,10" Grid.Row="0" />
-
-        <!-- Text -->
-        <Grid Grid.Row="1" Margin="10,0,10,0">
+        <Grid Grid.Row="0" Margin="12,10">
             <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
 
-            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                <TextBlock Text="{x:Static Properties:Resources.QueueSelectionView_ChooseTitles}" FontSize="14" />
-                <TextBlock Text="{Binding TitleCountDisplay}" FontSize="14" Margin="5,0,0,0" />
+            <StackPanel VerticalAlignment="Center" Orientation="Horizontal">
+                <TextBlock Style="{StaticResource SecondaryTextStyle}" Text="{x:Static Properties:Resources.QueueSelectionView_ChooseTitles}" />
+                <TextBlock Margin="5,0,0,0" Style="{StaticResource SecondaryTextStyle}" Text="{Binding TitleCountDisplay}" />
             </StackPanel>
 
-            <Menu HorizontalAlignment="Right" Background="Transparent" VerticalAlignment="Center" Grid.Column="2" Margin="0,0,0,0">
-                <MenuItem>
-                    <MenuItem.Header>
-                        <StackPanel Height="27" Orientation="Horizontal">
-                            <Image Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Advanced.png'}" Width="20" Height="20" VerticalAlignment="Center" />
-                            <TextBlock VerticalAlignment="Center"
-                                       Text="{x:Static Properties:Resources.QueueView_Options}" Margin="5,0,0,0" />
-                            <Path Height="5"
-                                  Margin="2,2,0,0"
-                                  Data="M 0 0 L 4 4 L 8 0 Z"
-                                  Fill="{DynamicResource ButtonGlyphBrush}" />
-                        </StackPanel>
-                    </MenuItem.Header>
-                    <MenuItem Header="Select All" Command="{Binding RelayCommand}" CommandParameter="SelectAll" />
-                    <MenuItem Header="Deselect All" Command="{Binding RelayCommand}" CommandParameter="UnSelectAll" />
-                    <MenuItem Header="Invert Selection" Command="{Binding RelayCommand}" CommandParameter="InvertSelection" />
-                    <Separator />
-                    <MenuItem Header="Order by Title" Command="{Binding RelayCommand}" CommandParameter="OrderByTitle" />
-                    <MenuItem Header="Order by Duration" IsChecked="{Binding OrderedByDuration}" Command="{Binding RelayCommand}" CommandParameter="OrderByDuration" />
-                    <MenuItem Header="Order by Name" IsChecked="{Binding OrderedByName}" Command="{Binding RelayCommand}" CommandParameter="OrderByName" />
-                    <MenuItem Header="Order by Name (Natural)" Command="{Binding RelayCommand}" CommandParameter="OrderByNameNatural" />
-                </MenuItem>
-            </Menu>
+            <Button Grid.Column="1"
+                    Height="28"
+                    Padding="10,0"
+                    VerticalAlignment="Center"
+                    AutomationProperties.Name="{x:Static Properties:Resources.QueueView_Options}"
+                    Click="OptionsButton_OnClick">
+                <StackPanel Orientation="Horizontal">
+                    <Image Width="16" Height="16" Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Advanced.png'}" />
+                    <TextBlock Margin="6,0,0,0" Text="{x:Static Properties:Resources.QueueView_Options}" />
+                    <Path Height="5"
+                          Margin="6,2,0,0"
+                          VerticalAlignment="Center"
+                          Data="M 0 0 L 4 4 L 8 0 Z"
+                          Fill="{DynamicResource ButtonGlyphBrush}" />
+                </StackPanel>
+                <Button.ContextMenu>
+                    <ContextMenu>
+                        <MenuItem Header="Select All" Command="{Binding RelayCommand}" CommandParameter="SelectAll" />
+                        <MenuItem Header="Deselect All" Command="{Binding RelayCommand}" CommandParameter="UnSelectAll" />
+                        <MenuItem Header="Invert Selection" Command="{Binding RelayCommand}" CommandParameter="InvertSelection" />
+                        <Separator />
+                        <MenuItem Header="Order by Title" Command="{Binding RelayCommand}" CommandParameter="OrderByTitle" />
+                        <MenuItem Header="Order by Duration" Command="{Binding RelayCommand}" CommandParameter="OrderByDuration" />
+                        <MenuItem Header="Order by Name" Command="{Binding RelayCommand}" CommandParameter="OrderByName" />
+                        <MenuItem Header="Order by Name (Natural)" Command="{Binding RelayCommand}" CommandParameter="OrderByNameNatural" />
+                    </ContextMenu>
+                </Button.ContextMenu>
+            </Button>
         </Grid>
 
-        <!-- Selection -->
-        <ListBox x:Name="SelectionGrid" Grid.Row="2"
-                 MinHeight="240"
-                 Margin="10,10,10,10"
-                 VerticalAlignment="Stretch"
-                 HorizontalAlignment="Stretch"
-                 ItemsSource="{Binding FilteredTitleList}"
-                 SelectionMode="Single" 
-                 PreviewKeyDown="SelectionGrid_OnKeyDown"
-                 dd:DragDrop.DropHandler="{Binding}"
-                 dd:DragDrop.IsDragSource="True"
-                 dd:DragDrop.IsDropTarget="True">
-            <ListBox.Template>
-                <ControlTemplate TargetType="ListBox">
-                    <Border Background="{TemplateBinding Background}"
-                            BorderBrush="{TemplateBinding BorderBrush}"
-                            BorderThickness="{TemplateBinding BorderThickness}"
-                            CornerRadius="2"
-                            SnapsToDevicePixels="True">
-                        <Grid>
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="Auto" />
-                                <RowDefinition Height="*" />
-                            </Grid.RowDefinitions>
+        <!--  Selection  -->
+        <Border Grid.Row="1" Margin="12,0" Padding="0" Style="{StaticResource CardStyle}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
 
-                            <Grid Grid.Row="0" Margin="10,5,10,5" VerticalAlignment="Center">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="Auto" />
-                                </Grid.ColumnDefinitions>
-
-                                <Border BorderBrush="{StaticResource Ui.ContrastLight}" BorderThickness="0,0,0,1" Padding="0,0,0,5">
-                                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                                        <TextBlock Text="{x:Static Properties:Resources.MainView_Filters}" FontWeight="Bold" Margin="0,0,10,0" VerticalAlignment="Center" />
-                                        <TextBlock Text="{x:Static Properties:Resources.AddPresetView_Name}" Margin="0,0,5,0" VerticalAlignment="Center" />
-                                        <TextBox Text="{Binding NameFilter, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="160" VerticalContentAlignment="Center" />
-                                        <TextBlock Text="{x:Static Properties:Resources.QueueSelectionView_MinDuration}" Margin="12,0,5,0" VerticalAlignment="Center" />
-                                        <controls:TimeSpanBox Number="{Binding MinimumDuration, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                                                              Minimum="0" AllowEmpty="True" ShowTimeSpan="True" MinWidth="100" />
-                                        <TextBlock Text="{x:Static Properties:Resources.QueueSelectionView_MaxDuration}" Margin="12,0,5,0" VerticalAlignment="Center" />
-                                        <controls:TimeSpanBox Number="{Binding MaximumDuration, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                                                              Minimum="0" AllowEmpty="True" ShowTimeSpan="True" MinWidth="100" />
-                                    </StackPanel>
-                                </Border>
-                            </Grid>
-
-                            <ScrollViewer Grid.Row="1" Focusable="False" Padding="{TemplateBinding Padding}">
-                                <ItemsPresenter SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
-                            </ScrollViewer>
-                        </Grid>
-                    </Border>
-                </ControlTemplate>
-            </ListBox.Template>
-            <ListBox.ItemContainerStyle>
-                <Style TargetType="ListBoxItem" BasedOn="{StaticResource ModernListBoxItemStyle}">
-                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
-                    <Setter Property="Margin" Value="0,0,0,1" />
-                </Style>
-            </ListBox.ItemContainerStyle>
-
-            <ListBox.ContextMenu>
-                <ContextMenu>
-                    <MenuItem Header="Select All" Command="{Binding RelayCommand}" CommandParameter="SelectAll" />
-                    <MenuItem Header="Deselect All" Command="{Binding RelayCommand}" CommandParameter="UnSelectAll" />
-                    <MenuItem Header="Invert Selection" Command="{Binding RelayCommand}" CommandParameter="InvertSelection" />
-                    <Separator />
-                    <MenuItem Header="Order by Title" Command="{Binding RelayCommand}" CommandParameter="OrderByTitle" />
-                    <MenuItem Header="Order by Duration" Command="{Binding RelayCommand}" CommandParameter="OrderByDuration" />
-                    <MenuItem Header="Order by Name"  Command="{Binding RelayCommand}" CommandParameter="OrderByName" />
-                    <MenuItem Header="Order by Name (Natural)" Command="{Binding RelayCommand}" CommandParameter="OrderByNameNatural" />
-                </ContextMenu>
-            </ListBox.ContextMenu>
-
-            <ListBox.ItemTemplate>
-                <DataTemplate>
-                    <Grid HorizontalAlignment="Stretch" MinHeight="32" Margin="5">
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                        </Grid.RowDefinitions>
+                <!--  Filters  -->
+                <Border Grid.Row="0"
+                        Padding="10,8"
+                        BorderBrush="{DynamicResource Ui.CardBorder}"
+                        BorderThickness="0,0,0,1">
+                    <Grid>
                         <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
                             <ColumnDefinition Width="Auto" />
                         </Grid.ColumnDefinitions>
-                        
-                        <CheckBox IsChecked="{Binding IsSelected}" Grid.RowSpan="3" Grid.Row="0" Grid.Column="0" Margin="0,0,5,0" VerticalAlignment="Center" />
 
-                        <TextBlock Text="Title:" Margin="0,0,5,0" FontWeight="Bold" Grid.Row="0" Grid.Column="1" />
-                        <TextBlock Text="{Binding Title}" Margin="5,0,5,0" Grid.Row="0" Grid.Column="2" />
+                        <TextBlock Grid.Column="0" Margin="0,0,12,0" Style="{StaticResource subHeaderSmall}" Text="{x:Static Properties:Resources.MainView_Filters}" />
 
-                        <TextBlock Text="Source:" Margin="0,0,5,0" FontWeight="Bold" Grid.Row="1" Grid.Column="1" />
-                        <TextBlock Text="{Binding SourceName}" Margin="5,0,5,0" Grid.Row="1" Grid.Column="2" />
+                        <TextBlock Grid.Column="1" Margin="0,0,5,0" Text="{x:Static Properties:Resources.AddPresetView_Name}" />
+                        <TextBox Grid.Column="2"
+                                 VerticalContentAlignment="Center"
+                                 AutomationProperties.Name="{x:Static Properties:Resources.AddPresetView_Name}"
+                                 Text="{Binding NameFilter, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
 
-                        <TextBlock Text="{Binding SourceInfo}" Margin="5,0,5,0" Grid.Row="2" Grid.Column="2" Foreground="{DynamicResource Ui.ContrastLight}" />
+                        <TextBlock Grid.Column="3" Margin="12,0,5,0" Text="{x:Static Properties:Resources.QueueSelectionView_MinDuration}" />
+                        <controls:TimeSpanBox Grid.Column="4"
+                                              MinWidth="90"
+                                              AllowEmpty="True"
+                                              Minimum="0"
+                                              Number="{Binding MinimumDuration, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                              ShowTimeSpan="True" />
 
+                        <TextBlock Grid.Column="5" Margin="12,0,5,0" Text="{x:Static Properties:Resources.QueueSelectionView_MaxDuration}" />
+                        <controls:TimeSpanBox Grid.Column="6"
+                                              MinWidth="90"
+                                              AllowEmpty="True"
+                                              Minimum="0"
+                                              Number="{Binding MaximumDuration, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                              ShowTimeSpan="True" />
                     </Grid>
+                </Border>
 
-                </DataTemplate>
-            </ListBox.ItemTemplate>
-        </ListBox>
+                <ListBox x:Name="SelectionGrid" Grid.Row="1"
+                         Padding="3"
+                         Background="Transparent"
+                         BorderThickness="0"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                         ItemsSource="{Binding FilteredTitleList}"
+                         SelectionMode="Single"
+                         PreviewKeyDown="SelectionGrid_OnKeyDown"
+                         dd:DragDrop.DropHandler="{Binding}"
+                         dd:DragDrop.IsDragSource="True"
+                         dd:DragDrop.IsDropTarget="True">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem" BasedOn="{StaticResource ModernListBoxItemStyle}">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                            <Setter Property="Margin" Value="0,0,0,1" />
+                        </Style>
+                    </ListBox.ItemContainerStyle>
 
-        <!-- Range Limits -->
-        <StackPanel Orientation="Vertical" Grid.Row="3" Margin="10,0,0,0">
+                    <ListBox.ContextMenu>
+                        <ContextMenu>
+                            <MenuItem Header="Select All" Command="{Binding RelayCommand}" CommandParameter="SelectAll" />
+                            <MenuItem Header="Deselect All" Command="{Binding RelayCommand}" CommandParameter="UnSelectAll" />
+                            <MenuItem Header="Invert Selection" Command="{Binding RelayCommand}" CommandParameter="InvertSelection" />
+                            <Separator />
+                            <MenuItem Header="Order by Title" Command="{Binding RelayCommand}" CommandParameter="OrderByTitle" />
+                            <MenuItem Header="Order by Duration" Command="{Binding RelayCommand}" CommandParameter="OrderByDuration" />
+                            <MenuItem Header="Order by Name" Command="{Binding RelayCommand}" CommandParameter="OrderByName" />
+                            <MenuItem Header="Order by Name (Natural)" Command="{Binding RelayCommand}" CommandParameter="OrderByNameNatural" />
+                        </ContextMenu>
+                    </ListBox.ContextMenu>
 
-            <TextBlock Text="{x:Static Properties:Resources.QueueSelectionView_RangeLimits}" FontSize="14" />
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Grid Margin="2,4">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
 
-            <CheckBox Content="{x:Static Properties:Resources.QueueSelectionView_RangeLimitsDesc}" IsChecked="{Binding RangeLimits.IsEnabled}" Margin="0,5,0,5" />
+                                <CheckBox Grid.Column="0"
+                                          MinWidth="0"
+                                          Margin="0,0,10,0"
+                                          VerticalAlignment="Center"
+                                          IsChecked="{Binding IsSelected}" />
 
-            <StackPanel Orientation="Horizontal" Margin="17,0,0,0" IsEnabled="{Binding RangeLimits.IsEnabled}">
-                <ComboBox Name="PointToPointMode" MinWidth="80" Margin="5,0,0,0"
-                          ItemsSource="{Binding RangeMode, Converter={StaticResource PointToPointConverter}}" ToolTip="{x:Static Properties:ResourcesTooltips.MainView_Range}"
-                          SelectedItem="{Binding RangeLimits.SelectedPointToPoint, Converter={StaticResource PointToPointConverter}}" />
-                <ComboBox Name="StartPoint" MinWidth="60" Margin="5,0,0,0" ItemsSource="{Binding StartEndRangeItems}"
-                          SelectedItem="{Binding RangeLimits.SelectedStartPoint, Converter={StaticResource longToIntConverter}}"
-                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_StartPoint}"
-                          Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
-                <controls:TimeSpanBox  Number="{Binding RangeLimits.SelectedStartPoint, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                          Minimum="0" AllowEmpty="False" ShowTimeSpan="{Binding RangeLimits.IsTimespanRange}"
-                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_StartPoint}"
-                          MinWidth="72" Margin="5,0,0,0"  Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
+                                <StackPanel Grid.Column="1">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Style="{StaticResource subHeaderSmall}" Text="{x:Static Properties:Resources.MainView_Title}" />
+                                        <TextBlock Margin="3,0,0,0" Style="{StaticResource subHeaderSmall}" Text="{Binding Title}" />
+                                    </StackPanel>
+                                    <TextBlock Margin="0,2,0,0"
+                                               Text="{Binding SourceName}"
+                                               TextTrimming="CharacterEllipsis"
+                                               ToolTip="{Binding SourceName}" />
+                                    <TextBlock Margin="0,2,0,0"
+                                               Style="{StaticResource SecondaryTextStyle}"
+                                               Text="{Binding SourceInfo}"
+                                               TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Grid>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </Border>
 
-                <TextBlock Margin="4,0,0,0" Text="{x:Static Properties:Resources.MainView_through}" />
-                <ComboBox Name="EndPoint" MinWidth="60" Margin="4,0,0,0" 
-                          ItemsSource="{Binding StartEndRangeItems}" 
-                          SelectedItem="{Binding RangeLimits.SelectedEndPoint, Converter={StaticResource longToIntConverter}}"
-                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_EndPoint}"
-                          Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
-                <controls:TimeSpanBox  Number="{Binding RangeLimits.SelectedEndPoint, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
-                          Minimum="0" AllowEmpty="False" ShowTimeSpan="{Binding RangeLimits.IsTimespanRange}"
-                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_EndPoint}"
-                          MinWidth="72" Margin="5,0,0,0"  
-                          Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode,  Converter={StaticResource boolToVisConverter},  ConverterParameter=false}" />
+        <!--  Range Limits and Preset  -->
+        <Border Grid.Row="2" Margin="12,8,12,12" Style="{StaticResource CardStyle}">
+            <StackPanel>
+                <TextBlock Style="{StaticResource subHeaderSmall}" Text="{x:Static Properties:Resources.QueueSelectionView_RangeLimits}" />
 
+                <CheckBox Content="{x:Static Properties:Resources.QueueSelectionView_RangeLimitsDesc}" IsChecked="{Binding RangeLimits.IsEnabled}" Margin="0,5,0,5" />
+
+                <StackPanel Orientation="Horizontal" Margin="17,0,0,0" IsEnabled="{Binding RangeLimits.IsEnabled}">
+                    <ComboBox Name="PointToPointMode" MinWidth="80" Margin="5,0,0,0"
+                              ItemsSource="{Binding RangeMode, Converter={StaticResource PointToPointConverter}}" ToolTip="{x:Static Properties:ResourcesTooltips.MainView_Range}"
+                              SelectedItem="{Binding RangeLimits.SelectedPointToPoint, Converter={StaticResource PointToPointConverter}}" />
+                    <ComboBox Name="StartPoint" MinWidth="60" Margin="5,0,0,0" ItemsSource="{Binding StartEndRangeItems}"
+                              SelectedItem="{Binding RangeLimits.SelectedStartPoint, Converter={StaticResource longToIntConverter}}"
+                              ToolTip="{x:Static Properties:ResourcesTooltips.MainView_StartPoint}"
+                              Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                    <controls:TimeSpanBox Number="{Binding RangeLimits.SelectedStartPoint, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                          Minimum="0" AllowEmpty="False" ShowTimeSpan="{Binding RangeLimits.IsTimespanRange}"
+                                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_StartPoint}"
+                                          MinWidth="72" Margin="5,0,0,0" Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
+
+                    <TextBlock Margin="4,0,0,0" Text="{x:Static Properties:Resources.MainView_through}" />
+                    <ComboBox Name="EndPoint" MinWidth="60" Margin="4,0,0,0"
+                              ItemsSource="{Binding StartEndRangeItems}"
+                              SelectedItem="{Binding RangeLimits.SelectedEndPoint, Converter={StaticResource longToIntConverter}}"
+                              ToolTip="{x:Static Properties:ResourcesTooltips.MainView_EndPoint}"
+                              Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                    <controls:TimeSpanBox Number="{Binding RangeLimits.SelectedEndPoint, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                          Minimum="0" AllowEmpty="False" ShowTimeSpan="{Binding RangeLimits.IsTimespanRange}"
+                                          ToolTip="{x:Static Properties:ResourcesTooltips.MainView_EndPoint}"
+                                          MinWidth="72" Margin="5,0,0,0"
+                                          Visibility="{Binding RangeLimits.ShowTextEntryForPointToPointMode, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
+                </StackPanel>
+
+                <Border Style="{StaticResource SectionDivider}" Margin="-10,10" />
+
+                <!--  Preset  -->
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Margin="0,0,8,0" Style="{StaticResource subHeaderSmall}" Text="{x:Static Properties:Resources.MainView_SelectedPresets}" />
+                    <TextBlock Text="{Binding CurrentPreset}" TextWrapping="Wrap" />
+                </StackPanel>
+
+                <DockPanel Margin="0,8,0,0" Visibility="{Binding IsAutoNamingEnabled, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
+                    <Image DockPanel.Dock="Left" Width="16" Height="16" Margin="0,0,8,0" Source="Images/WarningSmall.png" />
+                    <TextBlock Text="{x:Static Properties:Resources.QueueSelection_AutoNameWarning}" TextWrapping="Wrap" />
+                </DockPanel>
             </StackPanel>
-        </StackPanel>
- 
-
-        <!-- Checklist -->
-        <StackPanel Orientation="Vertical" Grid.Row="4" Margin="10,10,10,0">
-            <StackPanel Orientation="Vertical" Margin="0,0,0,5">
-                <TextBlock Text="{x:Static Properties:Resources.MainView_SelectedPresets}" FontSize="14" />
-                <TextBlock Text="{Binding CurrentPreset}" TextWrapping="Wrap" Margin="0,5,0,0" />
-            </StackPanel>
-          
-            <TextBlock Text="{x:Static Properties:Resources.QueueSelection_AutoNameWarning}"
-                       TextWrapping="Wrap" Visibility="{Binding IsAutoNamingEnabled, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"/>
-        </StackPanel>
+        </Border>
 
         <!--  Controls  -->
-        <Grid Grid.Row="5"
-              Margin="0,20,0,0">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="Auto" />
-            </Grid.ColumnDefinitions>
-
-            <Button Grid.Column="1"
-                    Margin="0,5,10,10"
-                    Command="{Binding RelayCommand}" CommandParameter="Cancel"
-                    Content="{x:Static Properties:Resources.Generic_Cancel}"
-                    IsCancel="True"
-                    Padding="8,2" />
-            <Button Grid.Column="2"
-                    Margin="0,5,10,10"
-                    Command="{Binding RelayCommand}" CommandParameter="Add"
-                    Content="{x:Static Properties:Resources.Generic_Add}"
-                    IsDefault="True"
-                    Padding="8,2" />
-        </Grid>
+        <Border Grid.Row="3"
+                Padding="12,8"
+                Background="{DynamicResource Ui.CardBackground}"
+                BorderBrush="{DynamicResource Ui.CardBorder}"
+                BorderThickness="0,1,0,0">
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+                <Button MinWidth="75"
+                        Command="{Binding RelayCommand}"
+                        CommandParameter="Cancel"
+                        Content="{x:Static Properties:Resources.Generic_Cancel}"
+                        IsCancel="True" />
+                <Button MinWidth="75"
+                        Margin="6,0,0,0"
+                        Command="{Binding RelayCommand}"
+                        CommandParameter="Add"
+                        Content="{x:Static Properties:Resources.Generic_Add}"
+                        IsDefault="True"
+                        Style="{StaticResource PrimaryButtonStyle}" />
+            </StackPanel>
+        </Border>
 
     </Grid>
 </Window>

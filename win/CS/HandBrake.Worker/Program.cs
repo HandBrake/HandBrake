@@ -130,6 +130,7 @@ namespace HandBrake.Worker
             apiHandlers.Add("IsTokenSet", IsTokenSet);
             apiHandlers.Add("RegisterToken", RegisterToken);
             apiHandlers.Add("Version", router.GetVersionInfo);
+            apiHandlers.Add("Status", router.GetStatus);
 
             // Logging
             apiHandlers.Add("GetAllLogMessages", router.GetAllLogMessages);

@@ -1,6 +1,6 @@
 /* sync.c
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
    It may be used under the terms of the GNU General Public License v2.
@@ -3432,7 +3432,9 @@ static int syncSubtitleWork( hb_work_object_t * w, hb_buffer_t ** buf_in,
         pv->stream->flush = 1;
         // sanitizeSubtitle requires EOF buffer to recognize that
         // it needs to flush all subtitles.
+        hb_lock(pv->common->mutex);
         hb_list_add(pv->stream->in_queue, hb_buffer_eof_init());
+        hb_unlock(pv->common->mutex);
         flushStreamsLock(pv->common);
         if (pv->common->job->indepth_scan)
         {

@@ -26,6 +26,14 @@ namespace HandBrakeWPF.Controls
 
         public MessageBoxResult MessageBoxResult { get; private set; }
 
+        public void SetupThreeButton(string header, string messageBoxText, string firstButtonText, string secondButtonText, string cancelButtonText, MessageBoxImage icon)
+        {
+            this.Setup(header, messageBoxText, MessageBoxButton.YesNoCancel, icon);
+            this.yes.Content = firstButtonText;
+            this.no.Content = secondButtonText;
+            this.Cancel.Content = cancelButtonText;
+        }
+
         public void Setup(string header, string messageBoxText, MessageBoxButton buttons, MessageBoxImage icon)
         {
             this.Title = header;

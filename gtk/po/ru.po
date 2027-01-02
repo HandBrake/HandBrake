@@ -1,5 +1,5 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2026 HandBrake Team
+# Copyright (C) 2027 HandBrake Team
 # This file is distributed under the same license as the ghb package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
@@ -487,11 +487,11 @@ msgstr "О программе"
 
 #: src/ui/ghb.ui:1303
 msgid ""
-"Copyright © 2008-2024 John Stebbins\n"
-"Copyright © 2004-2024, HandBrake Devs"
+"Copyright © 2008-2027 John Stebbins\n"
+"Copyright © 2004-2027, HandBrake Devs"
 msgstr ""
-"Авторские права © 2008-2024 John Stebbins\n"
-"Авторские права © 2004-2024, HandBrake Devs"
+"Авторские права © 2008-2027 John Stebbins\n"
+"Авторские права © 2004-2027, HandBrake Devs"
 
 #: src/ui/ghb.ui:1305
 msgid "Multithreaded video transcoder"

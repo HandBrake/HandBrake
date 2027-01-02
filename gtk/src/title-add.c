@@ -1,6 +1,6 @@
 /* title-add.c
  *
- * Copyright (C) 2008-2026 John Stebbins <stebbins@stebbins>
+ * Copyright (C) 2008-2027 John Stebbins <stebbins@stebbins>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2,
@@ -206,6 +206,33 @@ void ghb_finalize_job (GhbValue *settings)
     ghb_value_free(&preset);
 }
 
+#if HB_PROJECT_FEATURE_QSV
+// Same as WinGui: EnableQuickSyncDecoding decodes on the GPU for QSV encodes,
+// UseQSVDecodeForNonQSVEnc also for software encodes
+static void apply_qsv_decode_pref (GhbValue *settings)
+{
+    GhbValue *prefs = ghb_ud()->prefs;
+    GhbValue *video = ghb_get_job_video_settings(settings);
+    const char *encoder = ghb_dict_get_string(video, "Encoder");
+
+    if (encoder == NULL || hb_qsv_available() <= 0 ||
+        !ghb_dict_get_bool(prefs, "EnableQuickSyncDecoding"))
+    {
+        return;
+    }
+
+    int vcodec = hb_video_encoder_get_from_name(encoder);
+    gboolean sw_encoder = !ghb_video_encoder_is_hw_encoder(encoder) &&
+                          !hb_video_encoder_is_vaapi(vcodec);
+
+    if ((vcodec & HB_VCODEC_QSV_MASK) ||
+        (sw_encoder && ghb_dict_get_bool(prefs, "UseQSVDecodeForNonQSVEnc")))
+    {
+        ghb_dict_set_int(video, "HardwareDecode", HB_DECODE_QSV | HB_DECODE_FORCE_HW);
+    }
+}
+#endif
+
 gboolean
 ghb_add_title_to_queue (signal_user_data_t *ud, GhbValue *settings, gint batch)
 {
@@ -219,6 +246,9 @@ ghb_add_title_to_queue (signal_user_data_t *ud, GhbValue *settings, gint batch)
         ud->queue = ghb_array_new();
 
     ghb_finalize_job(settings);
+#if HB_PROJECT_FEATURE_QSV
+    apply_qsv_decode_pref(settings);
+#endif
 
     GhbValue *titleDict  = ghb_get_title_settings(settings);
     GhbValue *jobDict    = ghb_get_job_settings(settings);

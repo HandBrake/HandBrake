@@ -1,6 +1,6 @@
 /* qsv_common.c
  *
- * Copyright (c) 2003-2026 HandBrake Team
+ * Copyright (c) 2003-2027 HandBrake Team
  * This file is part of the HandBrake source code.
  * Homepage: <http://handbrake.fr/>.
  * It may be used under the terms of the GNU General Public License v2.
@@ -951,6 +951,20 @@ static int query_capabilities(mfxSession session, int index, mfxVersion version,
                 if ((status = MFXVideoENCODE_Init(session, &videoParam)) >= MFX_ERR_NONE)
                 {
                     info->available = 1;
+
+                    /*
+                     * Low power bitrate control needs the HuC firmware.
+                     * Without it, the runtime can silently drop LowPower
+                     * or VBR, so check what Init kept.
+                     */
+                    mfxVideoParam initParam = {0};
+                    if (lowpower == MFX_CODINGOPTION_ON &&
+                        MFXVideoENCODE_GetVideoParam(session, &initParam) >= MFX_ERR_NONE &&
+                        initParam.mfx.LowPower == MFX_CODINGOPTION_ON &&
+                        initParam.mfx.RateControlMethod == MFX_RATECONTROL_VBR)
+                    {
+                        info->capabilities |= HB_QSV_CAP_LOWPOWER_BRC;
+                    }
                 }
                 else if (info->codec_id == MFX_CODEC_AVC)
                 {
@@ -1930,7 +1944,6 @@ void hb_qsv_info_print()
     // is QSV available and usable?
     if (hb_qsv_available())
     {
-#if defined(_WIN32) || defined(__MINGW32__)
         if (hb_list_count(g_qsv_adapters_details_list))
         {
             char gpu_list_str[256] = "";
@@ -1946,7 +1959,6 @@ void hb_qsv_info_print()
             hb_log("Intel Quick Sync Video support: yes, gpu list: %s", gpu_list_str);
         }
         else
-#endif
         {
             hb_log("Intel Quick Sync Video support: yes");
         }
@@ -2276,7 +2288,6 @@ int hb_qsv_get_memory_type(hb_job_t *job)
 
 static int are_filters_supported(hb_list_t *filters)
 {
-#if defined(_WIN32) || defined(__MINGW32__)
     int num_sw_filters = 0;
     for (int i = 0; i < hb_list_count(filters); i++)
     {
@@ -2307,9 +2318,6 @@ static int are_filters_supported(hb_list_t *filters)
         }
     }
     return num_sw_filters == 0;
-#else // other OS
-    return 0;
-#endif
 }
 
 static int can_use_full_hw_pipeline(hb_list_t *filters)
@@ -2324,19 +2332,15 @@ static int can_use_full_hw_pipeline(hb_list_t *filters)
 
 int hb_qsv_full_path_is_enabled(hb_job_t *job)
 {
-    int qsv_full_path_is_enabled = 0;
     if (!job || !job->qsv_ctx)
     {
         return 0;
     }
-#if defined(_WIN32) || defined(__MINGW32__)
     hb_qsv_info_t *info = hb_qsv_encoder_info_get(hb_qsv_get_adapter_index(), job->vcodec);
 
-    qsv_full_path_is_enabled = (job->hw_decode & HB_DECODE_QSV &&
+    return (job->hw_decode & HB_DECODE_QSV &&
         info && hb_qsv_implementation_is_hardware(info->implementation) &&
-        job->qsv_ctx && can_use_full_hw_pipeline(job->list_filter));
-#endif
-    return qsv_full_path_is_enabled;
+        can_use_full_hw_pipeline(job->list_filter));
 }
 
 int hb_qsv_atoindex(const char* const *arr, const char *str, int *err)
@@ -3427,12 +3431,16 @@ int hb_qsv_param_default(hb_qsv_param_t *param, hb_qsv_info_t *info)
 
         param->low_power              = 0;
 
-#if defined(_WIN32) || defined(__MINGW32__)
         if (info->capabilities & HB_QSV_CAP_LOWPOWER_ENCODE)
         {
+#if defined(_WIN32) || defined(__MINGW32__)
             param->low_power          = 1;
-        }
+#else
+            // i915 loads the HuC firmware by default only since Alder Lake,
+            // so enable low power only where its bitrate control works (#4768)
+            param->low_power          = !!(info->capabilities & HB_QSV_CAP_LOWPOWER_BRC);
 #endif
+        }
     }
     else
     {

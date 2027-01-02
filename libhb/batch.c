@@ -1,6 +1,6 @@
 /* batch.c
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
    It may be used under the terms of the GNU General Public License v2.
@@ -78,7 +78,7 @@ hb_batch_t * hb_batch_init( hb_handle_t *h, char * path, hb_list_t * exclude_ext
     // Find all regular files
     ii = 0;
     hb_rewinddir(dir);
-    while ( (entry = hb_readdir( dir ) ) )
+    while ( (entry = hb_readdir( dir ) ) && ii < count )
     {
         filename = hb_strdup_printf( "%s" DIR_SEP_STR "%s", path, entry->d_name );
         

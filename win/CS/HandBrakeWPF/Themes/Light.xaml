@@ -22,10 +22,24 @@
     <SolidColorBrush x:Key="Ui.Border" Color="#D0D0D0" />
     <SolidColorBrush x:Key="Ui.BorderHover" Color="#A8A8A8" />
     <SolidColorBrush x:Key="Ui.ProgressTrack" Color="#E6E6E6" />
+    <SolidColorBrush x:Key="Ui.DialogBackground" Color="#F3F3F3" />
+    <SolidColorBrush x:Key="Ui.CardBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="Ui.CardBorder" Color="#E2E2E2" />
 
 
     <SolidColorBrush x:Key="Ui.Blue" Color="#00579f" />
     <SolidColorBrush x:Key="Ui.BlueBright" Color="#006cc5" />
+
+    <!-- Menus -->
+    <SolidColorBrush x:Key="Menu.Static.Background" Color="#F3F3F3" />
+    <SolidColorBrush x:Key="Menu.Static.Foreground" Color="#1F1F1F" />
+    <SolidColorBrush x:Key="Menu.Static.Separator" Color="#E2E2E2" />
+    <SolidColorBrush x:Key="Menu.Popup.Background" Color="#F9F9F9" />
+    <SolidColorBrush x:Key="Menu.Popup.Border" Color="#D0D0D0" />
+    <SolidColorBrush x:Key="Menu.Gesture.Foreground" Color="#666666" />
+    <SolidColorBrush x:Key="Menu.Disabled.Foreground" Color="#8F8F8F" />
+    <SolidColorBrush x:Key="MenuItem.Highlight.Background" Color="#EAEAEA" />
+    <DropShadowEffect x:Key="Menu.Shadow" BlurRadius="12" ShadowDepth="3" Direction="270" Color="Black" Opacity="0.18" />
 
     <!-- StatusBar -->
     <Style TargetType="StatusBar">
@@ -150,7 +164,7 @@
         <ResourceDictionary Source="Controls/ComboBoxLight.xaml" />
         <ResourceDictionary Source="Controls/ButtonLight.xaml" />
         <ResourceDictionary Source="Controls/ToolbarLight.xaml" />
-        <ResourceDictionary Source="Controls/ContextMenuLight.xaml" />
+        <ResourceDictionary Source="Controls/ContextMenuBoth.xaml" />
         <ResourceDictionary Source="Controls/ProgressBarBoth.xaml" />
     </ResourceDictionary.MergedDictionaries>
 

@@ -1,6 +1,6 @@
 /* muxavformat.c
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
    It may be used under the terms of the GNU General Public License v2.
@@ -322,6 +322,9 @@ static int avformatInit( hb_mux_object_t * m )
 
             av_dict_set(&av_opts, "brand", "mp42", 0);
             av_dict_set(&av_opts, "strict", "experimental", 0);
+            // FFmpeg 9 derives a large movie timescale (e.g. 720000)
+            // that some readers can't handle, keep 1000 as before
+            av_dict_set(&av_opts, "movie_timescale", "1000", 0);
             if (job->optimize)
                 av_dict_set(&av_opts, "movflags", "faststart+disable_chpl+write_colr", 0);
             else
@@ -335,6 +338,7 @@ static int avformatInit( hb_mux_object_t * m )
             meta_mux = META_MUX_MOV;
 
             av_dict_set(&av_opts, "strict", "experimental", 0);
+            av_dict_set(&av_opts, "movie_timescale", "1000", 0);
             if (job->optimize)
                 av_dict_set(&av_opts, "movflags", "faststart+disable_chpl+write_colr+negative_cts_offsets", 0);
             else
@@ -454,13 +458,13 @@ static int avformatInit( hb_mux_object_t * m )
         case HB_VCODEC_FFMPEG_NVENC_AV1_10BIT:
         case HB_VCODEC_FFMPEG_VCE_AV1:
         case HB_VCODEC_FFMPEG_VCE_AV1_10BIT:
-        case HB_VCODEC_FFMPEG_MF_AV1:
         case HB_VCODEC_FFMPEG_VAAPI_AV1:
             track->st->codecpar->codec_id = AV_CODEC_ID_AV1;
             break;
 
         case HB_VCODEC_FFMPEG_QSV_AV1_10BIT:
         case HB_VCODEC_FFMPEG_QSV_AV1:
+        case HB_VCODEC_FFMPEG_MF_AV1:
         {
             const AVBitStreamFilter  *bsf;
             AVBSFContext             *ctx;

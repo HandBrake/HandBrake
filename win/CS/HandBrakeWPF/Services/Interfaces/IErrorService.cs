@@ -65,5 +65,7 @@ namespace HandBrakeWPF.Services.Interfaces
         /// The MessageBoxResult Object
         /// </returns>
         MessageBoxResult ShowMessageBox(string message, string header, MessageBoxButton buttons, MessageBoxImage image);
+
+        MessageBoxResult ShowChoiceMessageBox(string message, string header, string firstButtonText, string secondButtonText, string cancelButtonText, MessageBoxImage image);
     }
 }

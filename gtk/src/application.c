@@ -1,6 +1,6 @@
 /* application.c
  *
- * Copyright (C) 2008-2026 John Stebbins <stebbins@stebbins>
+ * Copyright (C) 2008-2027 John Stebbins <stebbins@stebbins>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License version 2,
@@ -380,9 +380,11 @@ GHB_DECLARE_ACTION_CB(title_add_action_cb);
 GHB_DECLARE_ACTION_CB(title_add_multiple_action_cb);
 GHB_DECLARE_ACTION_CB(title_add_all_action_cb);
 GHB_DECLARE_ACTION_CB(queue_start_action_cb);
+GHB_DECLARE_ACTION_CB(queue_start_later_action_cb);
 GHB_DECLARE_ACTION_CB(queue_pause_action_cb);
 GHB_DECLARE_ACTION_CB(queue_play_file_action_cb);
 GHB_DECLARE_ACTION_CB(queue_export_action_cb);
+GHB_DECLARE_ACTION_CB(queue_export_selected_action_cb);
 GHB_DECLARE_ACTION_CB(queue_import_action_cb);
 GHB_DECLARE_ACTION_CB(queue_move_top_action_cb);
 GHB_DECLARE_ACTION_CB(queue_move_bottom_action_cb);
@@ -471,10 +473,13 @@ map_actions (GtkApplication *app, signal_user_data_t *ud)
         { "queue-delete-complete", queue_delete_complete_action_cb },
         { "queue-delete-all",      queue_delete_all_action_cb      },
         { "queue-export",          queue_export_action_cb          },
+        { "queue-export-selected", queue_export_selected_action_cb },
         { "queue-import",          queue_import_action_cb          },
         { "queue-edit",            queue_edit_action_cb            },
         { "queue-show-sidebar",    NULL,
           NULL, "false",           queue_show_sidebar_action_cb    },
+        { "queue-start-later",     NULL,
+          NULL, "false",           queue_start_later_action_cb     },
         { "dvd-open",              dvd_source_activate_cb, "s"     },
         { "hbfd",                  NULL,
           NULL, "false",           hbfd_action_cb                  },
@@ -847,6 +852,13 @@ ghb_application_activate (GApplication *app)
 
     // Initialize HB work threads
     ghb_backend_init(logLevel);
+
+#if HB_PROJECT_FEATURE_QSV
+    gtk_widget_set_visible(ghb_builder_widget("EnableQuickSyncDecoding"),
+                           hb_qsv_available() > 0);
+    gtk_widget_set_visible(ghb_builder_widget("UseQSVDecodeForNonQSVEnc"),
+                           hb_qsv_available() > 0);
+#endif
 
     // Load the presets files
     ghb_presets_load(ud);

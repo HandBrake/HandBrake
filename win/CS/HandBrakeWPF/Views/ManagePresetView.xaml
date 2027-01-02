@@ -9,6 +9,7 @@
         xmlns:picture="clr-namespace:HandBrakeWPF.Converters.Picture"
         Title="{Binding Title}"
         Width="450"
+        MaxHeight="800"
         ResizeMode="NoResize"
         SizeToContent="Height"
         WindowStartupLocation="CenterScreen"
@@ -18,168 +19,167 @@
     <Window.Resources>
         <Converters:BooleanToVisibilityConverter x:Key="boolToVisConverter" />
         <picture:ResolutionLimitConverter x:Key="resolutionLimitConverter" />
+
+        <Style x:Key="FieldLabel" TargetType="TextBlock" BasedOn="{StaticResource BaseTextBlockStyle}">
+            <Setter Property="Margin" Value="0,0,0,2" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+        </Style>
+
+        <Style x:Key="SettingLabel" TargetType="TextBlock" BasedOn="{StaticResource FieldLabel}">
+            <Setter Property="Margin" Value="0,0,10,0" />
+        </Style>
     </Window.Resources>
 
-    <Grid HorizontalAlignment="Stretch"
-          VerticalAlignment="Stretch">
+    <Grid Background="{DynamicResource Ui.DialogBackground}">
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
-            <RowDefinition Height="Auto" />
             <RowDefinition Height="*" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
-        <TextBlock Text="{x:Static Properties:Resources.MainView_PresetManage}" Style="{StaticResource windowTitle}"  Margin="10,0,10,10" Grid.Row="0" />
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto" Focusable="False">
+            <StackPanel Margin="10">
 
-        <!--  Header  -->
-
-
-        <!-- Main Content -->
-        <Grid Grid.Row="1" >
-            <Grid.RowDefinitions>
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="Auto" />
-                <RowDefinition Height="*" />
-                <RowDefinition Height="Auto" />
-            </Grid.RowDefinitions>
-
-            <!-- Row 2 -->
-            <!--<StackPanel Orientation="Horizontal" Grid.Row="1" Margin="10,0,0,0" HorizontalAlignment="Stretch" >
-
-                <Button Content="Set Default" Margin="0,0,5,0" Visibility="{Binding Preset.IsDefault, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"
-                            Command="{Binding RelayCommand}" CommandParameter="SetCurrentPresetAsDefault" />
-
-                <Button AutomationProperties.Name="{x:Static Properties:Resources.PresetManagerView_Delete}" Command="{Binding RelayCommand}" CommandParameter="DeletePreset" 
-                            Visibility="{Binding Preset.IsDefault, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" >
-                    <Button.Content>
-                        <StackPanel Orientation="Horizontal">
-                            <Image Width="16" Height="16" VerticalAlignment="Center" Margin="0,0,5,0"
-                                               Source="{Binding Converter={StaticResource themeConverter}, ConverterParameter='Remove.png'}">
-                            </Image>
-                            <TextBlock Text="{x:Static Properties:Resources.PresetManagerView_Delete}" VerticalAlignment="Center" />
-                        </StackPanel>
-
-                    </Button.Content>
-                </Button>
-
-            </StackPanel>-->
-
-
-            <!-- Row 3 -->
-            <TextBlock Text="{x:Static Properties:Resources.ManagePresetView_RestrictedPreset}" HorizontalAlignment="Center" FontStyle="Italic" Grid.Row="2"
-                               Margin="0,5,0,10"
-                               Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
-
-
-            <!--  Header  -->
-            <Grid Grid.Row="3" Margin="10,10,10,0">
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="120" />
-                    <ColumnDefinition Width="*" />
-                </Grid.ColumnDefinitions>
-
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="Auto" />
-                    <RowDefinition Height="*" />
-                </Grid.RowDefinitions>
-
-                <!--  Name  -->
-                <TextBlock Grid.Row="0" Grid.Column="0" Text="{x:Static Properties:Resources.AddPresetView_Name}" />
-                <TextBox HorizontalAlignment="Stretch" Text="{Binding Preset.Name, UpdateSourceTrigger=PropertyChanged}"  Grid.Row="0" Grid.Column="1" 
-                         Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"/>
-                <TextBlock HorizontalAlignment="Stretch" Text="{Binding Preset.Name, UpdateSourceTrigger=PropertyChanged}"  Grid.Row="0" Grid.Column="1"
+                <TextBlock Margin="0,0,0,8"
+                           HorizontalAlignment="Center"
+                           FontStyle="Italic"
+                           Text="{x:Static Properties:Resources.ManagePresetView_RestrictedPreset}"
+                           TextWrapping="Wrap"
                            Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
 
-                <!--<TextBlock Grid.Row="1" Grid.Column="0" Text="{x:Static Properties:Resources.AddPresetView_IsDefault}"  Margin="0,10,0,0"  />
-                <StackPanel Orientation="Horizontal"  Grid.Row="1" Grid.Column="1"  Margin="0,10,0,0" >
-                    <TextBlock HorizontalAlignment="Stretch" Text="{x:Static Properties:Resources.Yes}" Visibility="{Binding Preset.IsDefault, Converter={StaticResource boolToVisConverter}, ConverterParameter=False}" />
-                    <TextBlock HorizontalAlignment="Stretch" Text="{x:Static Properties:Resources.No}" Visibility="{Binding Preset.IsDefault, Converter={StaticResource boolToVisConverter}, ConverterParameter=True}" />
-                </StackPanel>-->
+                <!--  Preset Details  -->
+                <Border Style="{StaticResource CardStyle}">
+                    <StackPanel>
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="{x:Static Properties:Resources.AddPresetView_Name}" />
+                        <TextBox AutomationProperties.Name="{x:Static Properties:Resources.AddPresetView_Name}"
+                                 Text="{Binding Preset.Name, UpdateSourceTrigger=PropertyChanged}"
+                                 Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                        <TextBlock Text="{Binding Preset.Name}"
+                                   TextWrapping="Wrap"
+                                   Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
 
-                <!--  Description  -->
-                <TextBlock Grid.Row="2" Grid.Column="0" Margin="0,10,0,0" Text="{x:Static Properties:Resources.AddPresetView_Description}" VerticalAlignment="Top" />
-                <TextBox Grid.Row="2" Grid.Column="1" Margin="0,10,0,0" Text="{Binding Preset.Description, UpdateSourceTrigger=PropertyChanged}" Height="80" TextWrapping="WrapWithOverflow" VerticalContentAlignment="Top" 
-                             Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"  />
-                <TextBlock Grid.Row="2" Grid.Column="1" Margin="0,10,0,0" Text="{Binding Preset.Description, UpdateSourceTrigger=PropertyChanged}" TextWrapping="WrapWithOverflow" 
-                             Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}"  />
+                        <TextBlock Style="{StaticResource FieldLabel}" Margin="0,8,0,2" Text="{x:Static Properties:Resources.AddPresetView_Description}" />
+                        <TextBox Height="60"
+                                 TextWrapping="Wrap"
+                                 VerticalContentAlignment="Top"
+                                 VerticalScrollBarVisibility="Auto"
+                                 AutomationProperties.Name="{x:Static Properties:Resources.AddPresetView_Description}"
+                                 Text="{Binding Preset.Description, UpdateSourceTrigger=PropertyChanged}"
+                                 Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                        <TextBlock Text="{Binding Preset.Description}"
+                                   TextWrapping="Wrap"
+                                   Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
 
-                <!-- Category -->
-                <TextBlock Grid.Row="3" Grid.Column="0" Margin="0,10,0,0" Text="{x:Static Properties:Resources.AddPresetView_Category}" />
-                <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Vertical" Margin="0,10,0,0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Margin="0,8,0,2" Text="{x:Static Properties:Resources.AddPresetView_Category}" />
+                        <ComboBox AutomationProperties.Name="{x:Static Properties:Resources.AddPresetView_Category}"
+                                  DisplayMemberPath="Category"
+                                  ItemsSource="{Binding UserPresetCategories}"
+                                  SelectedItem="{Binding SelectedUserPresetCategory}"
+                                  Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                        <TextBlock Text="{Binding Preset.Category}"
+                                   TextWrapping="Wrap"
+                                   Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
+                    </StackPanel>
+                </Border>
 
-                    <ComboBox ItemsSource="{Binding UserPresetCategories}" SelectedItem="{Binding SelectedUserPresetCategory}" DisplayMemberPath="Category" Width="250" HorizontalAlignment="Left"
-                                  Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"/>
-                    <TextBlock Text="{Binding Preset.Category, UpdateSourceTrigger=PropertyChanged}" 
-                                 Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=false}" />
-                </StackPanel>
+                <!--  Settings (not editable for built-in presets)  -->
+                <Border Style="{StaticResource CardStyle}" Margin="0,8,0,0" Padding="10,6"
+                        Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
 
-                <!--  Settings  -->
-                <TextBlock Text="{x:Static Properties:Resources.PictureSettingsView_ResLimit}" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center"  Margin="0,15,0,5"
-                               Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
-                <ComboBox ItemsSource="{Binding ResolutionLimitModes, Converter={StaticResource resolutionLimitConverter}}"  
-                          SelectedItem="{Binding SelectedPictureSettingsResLimitMode, Converter={StaticResource resolutionLimitConverter}}" 
-                          Width="150" Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Margin="0,15,0,5" 
-                          AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_ResLimit}"
-                          Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                        <TextBlock Grid.Row="0" Style="{StaticResource SettingLabel}" Text="{x:Static Properties:Resources.PictureSettingsView_ResLimit}" />
+                        <ComboBox Grid.Row="0"
+                                  Grid.Column="1"
+                                  Width="170"
+                                  AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_ResLimit}"
+                                  ItemsSource="{Binding ResolutionLimitModes, Converter={StaticResource resolutionLimitConverter}}"
+                                  SelectedItem="{Binding SelectedPictureSettingsResLimitMode, Converter={StaticResource resolutionLimitConverter}}" />
 
+                        <!--  Max Width and Max Height  -->
+                        <Grid Grid.Row="1"
+                              Grid.Column="1"
+                              Width="170"
+                              Visibility="{Binding IsCustomMaxRes, Converter={StaticResource boolToVisConverter}}">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
 
-                <!-- MAX Width and MAX Height -->
-                <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal"  Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}">
-                    <controls:NumberBox Number="{Binding CustomWidth, Mode=TwoWay}" UpdateBindingOnTextChange="True"
-                                    Modulus="2" Minimum="0" Width="60"
-                                    AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_MaxWidth}" Visibility="{Binding IsCustomMaxRes, Converter={StaticResource boolToVisConverter}}" />
+                            <controls:NumberBox Grid.Column="0"
+                                                AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_MaxWidth}"
+                                                Minimum="0"
+                                                Modulus="2"
+                                                Number="{Binding CustomWidth, Mode=TwoWay}"
+                                                UpdateBindingOnTextChange="True" />
+                            <TextBlock Grid.Column="1" Margin="8,0" Text="×" />
+                            <controls:NumberBox Grid.Column="2"
+                                                AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_MaxHeight}"
+                                                Minimum="0"
+                                                Modulus="2"
+                                                Number="{Binding CustomHeight, Mode=TwoWay}"
+                                                UpdateBindingOnTextChange="True" />
+                        </Grid>
 
-                    <TextBlock Text="x" Visibility="{Binding IsCustomMaxRes, Converter={StaticResource boolToVisConverter}}" VerticalAlignment="Center" Margin="10,0,10,0" />
-                    <controls:NumberBox Number="{Binding CustomHeight, Mode=TwoWay}" UpdateBindingOnTextChange="True"
-                                    Modulus="2" Minimum="0" Width="60"
-                                    AutomationProperties.Name="{x:Static Properties:Resources.PictureSettingsView_MaxHeight}" Visibility="{Binding IsCustomMaxRes, Converter={StaticResource boolToVisConverter}}" />
-                </StackPanel>
+                        <Border Grid.Row="2" Grid.ColumnSpan="2" Height="1" Margin="-10,4" Background="{DynamicResource Ui.CardBorder}" />
 
-                <TextBlock Text="Audio:" Grid.Row="6" VerticalAlignment="Center" Margin="0,15,0,0" Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"  />
-                <Button Content="{x:Static Properties:Resources.AudioViewModel_ConfigureDefaults}" Grid.Row="6"  Grid.Column="1" HorizontalAlignment="Left" Margin="0,15,0,0" Padding="8,2"
-                    Command="{Binding RelayCommand}" CommandParameter="EditAudioDefaults"  Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}"  />
+                        <TextBlock Grid.Row="3" Style="{StaticResource SettingLabel}" Text="{x:Static Properties:Resources.QueueView_Audio}" />
+                        <Button Grid.Row="3"
+                                Grid.Column="1"
+                                MinWidth="170"
+                                AutomationProperties.HelpText="{x:Static Properties:Resources.QueueView_Audio}"
+                                Command="{Binding RelayCommand}"
+                                CommandParameter="EditAudioDefaults"
+                                Content="{x:Static Properties:Resources.AudioViewModel_ConfigureDefaults}" />
 
-                <TextBlock Text="Subtitles:" Grid.Row="7" VerticalAlignment="Center" Margin="0,5,0,0" Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
-                <Button Content="{x:Static Properties:Resources.SubtitlesViewModel_ConfigureDefaults}" Grid.Row="7"  Grid.Column="1" HorizontalAlignment="Left" Margin="0,5,0,0" Padding="8,2"
-                    Command="{Binding RelayCommand}" CommandParameter="EditSubtitleDefaults" Visibility="{Binding Preset.IsBuildIn, Converter={StaticResource boolToVisConverter}, ConverterParameter=true}" />
+                        <Border Grid.Row="4" Grid.ColumnSpan="2" Height="1" Margin="-10,4" Background="{DynamicResource Ui.CardBorder}" />
 
-            </Grid>
+                        <TextBlock Grid.Row="5" Style="{StaticResource SettingLabel}" Text="{x:Static Properties:Resources.QueueView_Subtitles}" />
+                        <Button Grid.Row="5"
+                                Grid.Column="1"
+                                MinWidth="170"
+                                AutomationProperties.HelpText="{x:Static Properties:Resources.QueueView_Subtitles}"
+                                Command="{Binding RelayCommand}"
+                                CommandParameter="EditSubtitleDefaults"
+                                Content="{x:Static Properties:Resources.SubtitlesViewModel_ConfigureDefaults}" />
+                    </Grid>
+                </Border>
 
-        </Grid>
-
+            </StackPanel>
+        </ScrollViewer>
 
         <!--  Controls  -->
-        <Grid Grid.Row="3"
-              Margin="0,10,0,0">
-
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="Auto" />
-            </Grid.ColumnDefinitions>
-
-            <Button Grid.Column="1"
-                    Margin="0,5,10,10"
-                    Command="{Binding RelayCommand}" CommandParameter="Cancel"
-                    Content="{x:Static Properties:Resources.Generic_Cancel}"
-                    IsCancel="True"
-                    Padding="8,2" />
-            <Button Grid.Column="2"
-                    Margin="0,5,10,10"
-                    Command="{Binding RelayCommand}" CommandParameter="Save"
-                    Content="{x:Static Properties:Resources.Generic_Save}"
-                    IsDefault="True"
-                    Padding="8,2" />
-        </Grid>
+        <Border Grid.Row="1"
+                Padding="10,8"
+                Background="{DynamicResource Ui.CardBackground}"
+                BorderBrush="{DynamicResource Ui.CardBorder}"
+                BorderThickness="0,1,0,0">
+            <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+                <Button MinWidth="75"
+                        Command="{Binding RelayCommand}"
+                        CommandParameter="Cancel"
+                        Content="{x:Static Properties:Resources.Generic_Cancel}"
+                        IsCancel="True" />
+                <Button MinWidth="75"
+                        Margin="6,0,0,0"
+                        Command="{Binding RelayCommand}"
+                        CommandParameter="Save"
+                        Content="{x:Static Properties:Resources.Generic_Save}"
+                        IsDefault="True"
+                        Style="{StaticResource PrimaryButtonStyle}" />
+            </StackPanel>
+        </Border>
 
     </Grid>
 </Window>

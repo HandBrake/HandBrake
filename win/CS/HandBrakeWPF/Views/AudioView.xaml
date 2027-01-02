@@ -274,12 +274,8 @@
                         <!--  Delete  -->
                         <StackPanel Grid.Column="2" Grid.Row="0" VerticalAlignment="Center">
 
-                            <Button Style="{StaticResource TransparentButtonStyle}" Command="{Binding DataContext.RemoveCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type UserControl}}}"          
-                                    CommandParameter="{Binding}">
-                                <Button.Content>
-                                    <Image Width="16" Height="16" Margin="10,0,10,0" Source="Images/close64.png" />
-                                </Button.Content>
-                            </Button>                                                        
+                            <Button Style="{StaticResource RemoveItemButtonStyle}" Margin="7,0" Command="{Binding DataContext.RemoveCommand, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type UserControl}}}"          
+                                    CommandParameter="{Binding}" AutomationProperties.Name="{x:Static Properties:Resources.QueueView_Delete}" />
                         </StackPanel>
 
                     </Grid>

@@ -1,6 +1,6 @@
 /* reader.c
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
    It may be used under the terms of the GNU General Public License v2.
@@ -282,7 +282,8 @@ static int reader_init( hb_work_object_t * w, hb_job_t * job )
     {
         int count = hb_list_count(job->title->list_chapter);
 
-        if (job->chapter_end > count || job->chapter_start > count || job->chapter_start > job->chapter_end)
+        if (job->chapter_start <= 0 ||  job->chapter_end <= 0 ||
+            job->chapter_end > count || job->chapter_start > count || job->chapter_start > job->chapter_end)
         {
             hb_error("Invalid chapter start/end indexes");
             return 1;

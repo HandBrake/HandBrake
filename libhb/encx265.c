@@ -1,6 +1,6 @@
 /* encx265.c
 
-   Copyright (c) 2003-2026 HandBrake Team
+   Copyright (c) 2003-2027 HandBrake Team
    This file is part of the HandBrake source code
    Homepage: <http://handbrake.fr/>.
    It may be used under the terms of the GNU General Public License v2.
@@ -403,6 +403,7 @@ int encx265Init(hb_work_object_t *w, hb_job_t *job)
      */
     param->sourceWidth    = job->width;
     param->sourceHeight   = job->height;
+    param->bCopyPicToFrame = 1;
 
     switch (job->output_pix_fmt)
     {
@@ -417,6 +418,9 @@ int encx265Init(hb_work_object_t *w, hb_job_t *job)
         case AV_PIX_FMT_YUV444P12:
         case AV_PIX_FMT_YUV444P16:
             param->internalCsp = X265_CSP_I444;
+            break;
+        default:
+            param->internalCsp = X265_CSP_I420;
     }
 
     /*

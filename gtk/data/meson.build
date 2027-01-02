@@ -1,4 +1,4 @@
-# Copyright (C) 2026-2026 HandBrake Team
+# Copyright (C) 2026-2027 HandBrake Team
 # SPDX-License-Identifier: GPL-2.0-or-later
 
 data = gnome.compile_resources('data_res', 'data_res.gresource.xml',
